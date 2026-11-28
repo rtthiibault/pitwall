@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28T21:31:08.161Z",
+ "updated": "2026-11-28T22:01:13.041Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-28T22:01:08.161Z",
+ "next": "2026-11-28T22:31:13.041Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_15ou629",
+   "timestamp": "2026-11-28T21:29:05.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen évoque l'atout de Mercedes au Qatar : \"Si j'essaie de faire pareil, je pars en tête-à-queue immédiatement !\"",
+   "summary": "Max Verstappen estime que Red Bull ne peut tout simplement pas rivaliser avec Mercedes en termes de performance sur le circuit international de Lusail, après avoir signé le sixième temps des qualifications du Grand Prix du Qatar de Formule 1. Après quatre…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/max-verstappen-evoque-atout-mercedes-qatar/10878844/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/68VwpjV2/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-11-28T22:01:13.041Z"
+  },
   {
    "id": "news_17j2f3i",
    "timestamp": "2026-11-28T21:04:37.000Z",
@@ -856,19 +882,6 @@
     "teamId": "rb"
    },
    "firstSeen": "2026-11-27T18:26:18.206Z"
-  },
-  {
-   "id": "news_1rhcdm9",
-   "timestamp": "2026-11-27T17:16:03.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La FIA confirme un gel des moteurs et encadre les essais avant le retour des V8",
-   "summary": "Les motoristes de Formule 1 ne seront plus autorisés à travailler sur l'actuelle génération d'unités de puissance à partir de la mi-saison 2028. C'est ce qu'a révélé Nikolas Tombazis, responsable Monoplace de la FIA, dans un entretien exclusif accordé à…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/fia-confirms-gel-moteurs-avant-retour-v8/10878335/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arED5G2/s6/arvid-lindblad-racing-bulls-an.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-27T17:26:08.248Z"
   }
  ]
 }
