@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28T19:00:43.445Z",
+ "updated": "2026-11-28T19:30:48.307Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-28T19:30:43.445Z",
+ "next": "2026-11-28T20:00:48.307Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,71 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ixputv",
+   "timestamp": "2026-11-28T19:25:03.000Z",
+   "category": "PADDOCK",
+   "title": "George Russell retrouve la pole position au Qatar : « Ça faisait un bail ! »",
+   "summary": "Jack Brabham, Graham Hill, Jacky Ickx, Jacques Villeneuve, Juan Pablo Montoya et Mark Webber : voilà les noms que rejoint George Russell au nombre de pole positions en Formule 1, après avoir signé la 13e de sa carrière ce samedi 28 novembre au Qatar. Le…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/george-russell-retrouve-la-pole-position-au-qatar-ca-faisait-un-bail.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1566.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "russell"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mercedes"
+   },
+   "firstSeen": "2026-11-28T19:30:48.307Z"
+  },
+  {
+   "id": "news_1hw4ldw",
+   "timestamp": "2026-11-28T19:20:25.000Z",
+   "category": "PADDOCK",
+   "title": "La grille de départ du Grand Prix du Qatar de F1 2026",
+   "summary": "George Russell a pris le meilleur sur son équipier Kimi Antonelli, les deux Flèches d’Argent s’élanceront en première ligne ce dimanche à 17h (heure de Paris) pour l’avant-dernier Grand Prix de la saison 2026 de Formule 1. Les deux McLaren de Lando Norris et…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/la-grille-de-depart-du-grand-prix-du-qatar-de-f1-2026.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1364-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-28T19:30:48.307Z"
+  },
+  {
+   "id": "news_6oko00",
+   "timestamp": "2026-11-28T19:17:29.000Z",
+   "category": "PADDOCK",
+   "title": "Russell devance Antonelli et décroche la pole à Lusail",
+   "summary": "George Russell a décroché une pole position éclatante pour le Grand Prix de Formule 1 du Qatar, devançant son coéquipier Kimi Antonelli alors que Mercedes a survolé la concurrence à Doha. Sur le circuit exigeant de Lusail, qui sollicite fortement l'appui…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/george-russell-devance-kimi-antonelli-decroche-pole-lusail/10878741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlKJ5MY/s6/george-russell-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-28T19:30:48.307Z"
+  },
+  {
+   "id": "news_1x8xzjh",
+   "timestamp": "2026-11-28T19:02:41.000Z",
+   "category": "PADDOCK",
+   "title": "GP du Qatar – Qualifications : Une première ligne 100% Mercedes, Isack Hadjar 5e",
+   "summary": "Après avoir subi un deuxième week-end consécutif sans podium à Las Vegas, Mercedes veut reprendre sa marche en avant au Qatar. Et visiblement, le tracé de Losail sied à merveille à la monoplace de Brackley ! Car Kimi Antonelli a largement dominé les trois…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/gp-du-qatar-qualifications-une-premiere-ligne-100-mercedes-isack-hadjar-4e.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1500.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-28T19:30:48.307Z"
+  },
   {
    "id": "news_natuoo",
    "timestamp": "2026-11-28T17:30:00.000Z",
@@ -792,84 +857,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_221.jpg",
    "impact": null,
    "firstSeen": "2026-11-27T14:55:40.133Z"
-  },
-  {
-   "id": "news_uq0ays",
-   "timestamp": "2026-11-27T14:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "GP du Qatar, EL1 : Antonelli et Mercedes F1 en tête, Ferrari légèrement en retrait",
-   "summary": "C'est l'heure du Grand Prix du Qatar, avant-dernière manche de la saison 2026 de F1, qui débute avec les EL1 en ce vendredi après-midi. Une séance qui va permettre de préparer sereinement la suite du week-end, alors que Losail avait accueilli un week-end de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gp-du-qatar-el1-antonelli-et-mercedes-f1-en-tete-ferrari-legerement-en-retrait,213797.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456820_hires.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "antonelli"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mercedes"
-   },
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_1tqg9qd",
-   "timestamp": "2026-11-27T13:19:00.000Z",
-   "category": "PADDOCK",
-   "title": "Stroll démolit le spectacle donné par la F1 et veut retrouver le DRS",
-   "summary": "Lance Stroll n'a guère été séduit par le spectacle offert par la Formule 1 lors du Grand Prix de Las Vegas, malgré les nombreuses batailles en piste et les écarts particulièrement faibles entre les monoplaces. Alors que cette épreuve a relancé le débat sur le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stroll-demolit-le-spectacle-donne-par-la-f1-et-veut-retrouver-le-drs,213791.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin3_10_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_24fckz",
-   "timestamp": "2026-11-27T13:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "LIVE F1 - GP du Qatar : les essais libres 1 en direct à Losail",
-   "summary": "C'est l'heure du Grand Prix du Qatar, avant-dernière manche de la saison 2026 de F1, qui débute avec les EL1 en ce vendredi après-midi. Une séance qui va permettre de préparer sereinement la suite du week-end, alors que Losail avait accueilli un week-end de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-gp-du-qatar-les-essais-libres-1-en-direct-a-losail,213797.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_80_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-27T13:25:09.600Z"
-  },
-  {
-   "id": "news_a20c9v",
-   "timestamp": "2026-11-27T12:32:00.000Z",
-   "category": "PADDOCK",
-   "title": "Isack Hadjar vise sa première victoire en F1 en 2026 : « Il me reste deux courses, je peux prendre des risques »",
-   "summary": "Déçu certes, mais loin d’être abattu. Ce jeudi au Qatar, Isack Hadjar est apparu détendu, et même souriant au moment d’évoquer son duel pour la victoire avec Max Verstappen dimanche dernier, à Las Vegas. Certes, les consignes d’équipe, et surtout, cette…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/isack-hadjar-vise-sa-premiere-victoire-en-f1-en-2026-il-me-reste-deux-courses-je-peux-prendre-des-risques.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/STL86979.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hadjar"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-11-27T12:55:05.132Z"
   }
  ]
 }
