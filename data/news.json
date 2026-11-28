@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28T22:01:13.041Z",
+ "updated": "2026-11-28T22:31:18.213Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-28T22:31:13.041Z",
+ "next": "2026-11-28T23:01:18.213Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_eih95m",
+   "timestamp": "2026-11-28T22:06:18.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari abasourdie par son manque de rythme au Qatar : \"Nous sommes plus proches de Racing Bulls que de Red Bull\"",
+   "summary": "Ferrari cherche à comprendre pourquoi son rythme a été aussi mauvais durant le week-end du Grand Prix du Qatar, au point de se retrouver à lutter avec Racing Bulls dans le ventre mou de la Formule 1. Charles Leclerc s'est qualifié septième, à une seconde…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/ferrari-abasourdie-manque-rythme-qatar/10878860/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK15VXB0/s6/charles-leclerc-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-28T22:31:18.213Z"
+  },
   {
    "id": "news_15ou629",
    "timestamp": "2026-11-28T21:29:05.000Z",
@@ -855,32 +868,6 @@
    "url": "https://www.autohebdo.fr/actualites/f1/gp-du-qatar-el2-antonelli-encore-en-tete-leclerc-et-gasly-provoquent-des-drapeaux-rouges.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_695.jpg",
    "impact": null,
-   "firstSeen": "2026-11-27T18:26:18.206Z"
-  },
-  {
-   "id": "news_lo8nbe",
-   "timestamp": "2026-11-27T17:55:45.000Z",
-   "category": "PADDOCK",
-   "title": "L'appel d'Audi contre la décision sur Tsunoda à Monza a été rejeté",
-   "summary": "Plus de deux mois après le Grand Prix d'Italie, le classement de la course a enfin été définitivement confirmé. Audi estimait que Yuki Tsunoda, pilote Racing Bulls qui avait été appelé en renfort à la suite de la blessure au poignet d'Isack Hadjar et de la…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/appel-audi-gp-italie-2026-rejete/10878360/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "tsunoda"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.25,
-    "impactLabel": "Cotes +25%",
-    "teamId": "rb"
-   },
    "firstSeen": "2026-11-27T18:26:18.206Z"
   }
  ]
