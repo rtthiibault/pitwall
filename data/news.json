@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T19:35:18.491Z",
+ "updated": "2026-11-29T20:05:22.427Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T20:05:18.491Z",
+ "next": "2026-11-29T20:35:22.427Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 123
+   "n": 125
   },
   {
    "name": "F1i",
@@ -26,6 +26,71 @@
   }
  ],
  "items": [
+  {
+   "id": "news_lxun50",
+   "timestamp": "2026-11-29T20:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Handicapé par des dégâts, Hadjar se satisfait de sa performance au Qatar : « J’étais là »",
+   "summary": "Qualifié au cinquième rang, juste devant son équipier Max Verstappen, Isack Hadjar avait de quoi espérer une belle course au Qatar, malgré une Red Bull assez délicate à piloter, se montrant particulièrement sous-vireuse à Losail. Le Français aura rapidement…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/handicape-par-des-degats-hadjar-se-satisfait-de-sa-performance-au-qatar-jetais-la.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1944-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:05:22.427Z"
+  },
+  {
+   "id": "news_1yz2nqm",
+   "timestamp": "2026-11-29T19:53:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bearman estime que Haas F1 a gâché une occasion, Komatsu défend l'équipe",
+   "summary": "Oliver Bearman estime que Haas F1 a laissé échapper une belle occasion de marquer des points lors du Grand Prix du Qatar, après avoir subi l'undercut de Gabriel Bortoleto. Onzième à l'arrivée, le Britannique considère pourtant avoir réalisé l'un de ses…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-estime-que-haas-f1-a-gache-une-occasion-komatsu-defend-l-equipe,213884.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/bearman-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:05:22.427Z"
+  },
+  {
+   "id": "news_1qev6ko",
+   "timestamp": "2026-11-29T19:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Audi F1 a piégé Haas au Qatar et remonte à deux points de sa rivale",
+   "summary": "Audi F1 a réduit à deux points son retard sur Haas au championnat des constructeurs grâce à la dixième place décrochée par Gabriel Bortoleto lors du Grand Prix du Qatar. Le Brésilien a parfaitement exploité une stratégie agressive reposant sur un premier arrêt…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-a-piege-haas-au-qatar-et-remonte-a-deux-points-de-sa-rivale,213885.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/bortoleto-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:05:22.427Z"
+  },
+  {
+   "id": "news_1ac0f45",
+   "timestamp": "2026-11-29T19:39:17.000Z",
+   "category": "PADDOCK",
+   "title": "Russell méritait mieux, Stroll en souffrance : les notes du Grand Prix du Qatar",
+   "summary": "George Russell : 8/10 Depuis la pole, il avait tout bien fait, jusqu’à rouler sur un bout de carbone, resté accroché sous sa Mercedes, qui l’a privé de la victoire. Kimi Antonelli : 8/10 Une dixième victoire chanceuse, comme à Madrid, mais non moins méritée…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/russell-meritait-mieux-stroll-en-souffrance-les-notes-du-grand-prix-du-qatar.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/Notes-Qatar.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:05:22.427Z"
+  },
+  {
+   "id": "news_sjklh1",
+   "timestamp": "2026-11-29T19:30:26.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen avait une Red Bull 'criblée de trous' à cause de Hadjar, qui a aussi perdu gros",
+   "summary": "Red Bull espérait mieux du Grand Prix du Qatar en ayant été au niveau des pilotes McLaren F1 tout au long du week-end. Max Verstappen termine quatrième entre Oscar Piastri et Lando Norris, tandis qu'Isack Hadjar est arrivé en huitième place derrière les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-avait-une-red-bull-criblee-de-trous-a-cause-de-hadjar-qui-a-aussi,213890.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458261_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:05:22.427Z"
+  },
   {
    "id": "news_1do8nie",
    "timestamp": "2026-11-29T19:27:00.000Z",
@@ -868,71 +933,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1426-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T21:31:08.161Z"
-  },
-  {
-   "id": "news_100c51u",
-   "timestamp": "2026-11-28T21:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "« Celle-là, elle fait un peu mal » : Battu par les McLaren, Isack Hadjar envisage toujours le podium au Qatar",
-   "summary": "Après un vendredi difficile à Losail, les Red Bull semblaient bien plus dans le coup lors des deux premières phases des qualifications, Isack Hadjar s’offrant même le luxe de se placer entre les Mercedes de George Russell et Kimi Antonelli en fin de Q2. Le…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/celle-la-elle-fait-un-peu-mal-battu-par-les-mclaren-isack-hadjar-envisage-toujours-le-podium-au-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1426-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T00:31:52.718Z"
-  },
-  {
-   "id": "news_1uppb8q",
-   "timestamp": "2026-11-28T20:56:00.000Z",
-   "category": "PADDOCK",
-   "title": "Williams F1 atteint ses limites au Qatar mais conserve un atout stratégique",
-   "summary": "Williams F1 n'a pas réussi à franchir le cap de la Q1 lors des qualifications du Grand Prix du Qatar, Carlos Sainz et Alex Albon devant se contenter des 17e et 18e places. Si l'Espagnol regrette d'avoir été gêné par le trafic dans la préparation de sa dernière…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-atteint-ses-limites-au-qatar-mais-conserve-un-atout-strategique,213853.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457539_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_1h9h56g",
-   "timestamp": "2026-11-28T20:47:08.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Câmara écope de trois places de pénalité sur la grille pour avoir gêné Bortoleto en qualifications",
-   "summary": "Le rookie de Haas, Rafael Câmara, a écopé de trois places de pénalité sur la grille pour avoir gêné son compatriote Gabriel Bortoleto lors des qualifications du Grand Prix du Qatar de Formule 1. À l'approche du dernier virage du circuit de Lusail, lors de sa…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/rafael-camara-ecope-trois-places-penalite-gene-gabriel-bortoleto-qualifications/10878817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyKNewY/s6/rafael-camara-haas-f1.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T21:01:03.201Z"
-  },
-  {
-   "id": "news_ri58zd",
-   "timestamp": "2026-11-28T20:44:37.000Z",
-   "category": "PADDOCK",
-   "title": "Lindblad a battu une Ferrari, Lawson vit un week-end 'difficile'",
-   "summary": "Racing Bulls a connu une qualification solide au Grand Prix du Qatar, avec les deux voitures en Q3 à Losail, et même une des deux VCARB 03 qui s'élancera entre les Ferrari au départ de la course. Arvid Linbdlad est satisfait de son week-end jusqu'ici et il est…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lindblad-a-battu-une-ferrari-lawson-vit-un-week-end-difficile,213857.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457548_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_11372jk",
-   "timestamp": "2026-11-28T20:36:54.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton, 9e sur la grille, ne se dit même plus frustré par les performances de Ferrari",
-   "summary": "Lewis Hamilton ne se montre guère optimiste concernant ses perspectives de remontée lors du Grand Prix du Qatar, après avoir décroché la neuvième place des qualifications à Losail. Le septuple champion du monde estime que Ferrari a fait du mieux possible avec…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-9e-sur-la-grille-ne-se-dit-meme-plus-frustre-par-les-performances-de,213858.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457451_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
   }
  ]
 }
