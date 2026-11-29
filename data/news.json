@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T19:05:14.308Z",
+ "updated": "2026-11-29T19:35:18.491Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T19:35:14.308Z",
+ "next": "2026-11-29T20:05:18.491Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 123
   },
   {
    "name": "F1i",
@@ -26,6 +26,58 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1do8nie",
+   "timestamp": "2026-11-29T19:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lewis Hamilton sans solution au Qatar : « On a été plus lents ce week-end que sur le reste de la saison »",
+   "summary": "Si George Russell attend 2027 avec impatience pour conjurer le sort, Lewis Hamilton ne semble pas très nostalgique non plus à l’idée de tirer un trait sur cet exercice 2026. Bien que le septuple champion du monde soit bien loin de la mine maussade qu’il…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/lewis-hamilton-sans-solution-au-qatar-on-a-ete-plus-lents-ce-week-end-que-sur-le-reste-de-la-saison.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1382.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T19:35:18.491Z"
+  },
+  {
+   "id": "news_1farzho",
+   "timestamp": "2026-11-29T19:21:02.000Z",
+   "category": "PADDOCK",
+   "title": "Russell juge \"inacceptable\" l'absence de VSC pour les débris à Losail",
+   "summary": "La saison 2026 de George Russell, marquée par la malchance, s'est poursuivie dans la même lignée au Grand Prix du Qatar. Des dégâts sur sa monoplace l'ont empêché de convertir sa pole position en victoire, laissant son coéquipier et champion du monde Kimi…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/russell-juge-inacceptable-absence-vsc-debris-qatar/10879205/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7LaBmY/s6/george-russell-mercedes-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T19:35:18.491Z"
+  },
+  {
+   "id": "news_bikzg",
+   "timestamp": "2026-11-29T19:18:25.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton révèle un étrange problème sur sa Ferrari et ne cache plus son épuisement",
+   "summary": "Lewis Hamilton a révélé avoir perdu au moins sept à huit secondes lors du Grand Prix du Qatar en raison d'un étrange problème d'affichage sur le volant de sa Ferrari durant une période de voiture de sécurité virtuelle. Sixième à l'arrivée après s'être élancé…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-revele-un-etrange-probleme-sur-sa-ferrari-et-ne-cache-plus-son,213888.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458247_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T19:35:18.491Z"
+  },
+  {
+   "id": "news_1pitpsp",
+   "timestamp": "2026-11-29T19:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "Gasly désemparé au volant de son Alpine F1 : 'je ne suis vraiment pas certain de ce qui s'est passé'",
+   "summary": "Alpine F1 a connu un retour à la réalité particulièrement difficile au Grand Prix du Qatar, une semaine après avoir placé ses deux monoplaces dans les points à Las Vegas. Franco Colapinto et Pierre Gasly ont terminé respectivement 13e et 14e à Losail, sur un…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gasly-desempare-au-volant-de-son-alpine-f1-je-ne-suis-vraiment-pas-certain-de,213886.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/gasly-8.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T19:35:18.491Z"
+  },
   {
    "id": "news_str3yu",
    "timestamp": "2026-11-29T19:00:00.000Z",
@@ -879,58 +931,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-9e-sur-la-grille-ne-se-dit-meme-plus-frustre-par-les-performances-de,213858.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457451_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_19rudpy",
-   "timestamp": "2026-11-28T20:32:45.000Z",
-   "category": "PADDOCK",
-   "title": "Premier accroc entre compatriotes : Câmara pénalisé pour avoir gêné Bortoleto",
-   "summary": "Ils étaient apparus très complices lors du dernier Grand Prix du Brésil, se prenant dans les bras avant le début de la conférence de presse qu’ils partageaient avec Franco Colapinto. Gabriel Bortoleto et Rafael Câmara se connaissent depuis de longues années et…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/premier-accroc-entre-compatriotes-camara-penalise-pour-avoir-gene-bortoleto.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126023_089.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T21:01:03.201Z"
-  },
-  {
-   "id": "news_sqfb65",
-   "timestamp": "2026-11-28T20:30:47.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli explique sa frustration après les qualifications : \"Je voulais être le dernier en piste\"",
-   "summary": "Le champion du monde Kimi Antonelli estime que Mercedes a eu tort de ne pas respecter ses souhaits lors des qualifications du Grand Prix du Qatar, ce qui \"a clairement eu un impact\" alors qu'il a été battu par son coéquipier en Formule 1, George Russell…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/kimi-antonelli-explique-frustration-apres-qualifications/10878804/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdK9VQY/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T21:01:03.201Z"
-  },
-  {
-   "id": "news_1qhj9b",
-   "timestamp": "2026-11-28T20:26:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Hadjar pense que Red Bull 'aurait pu faire mieux', Verstappen veut 'jouer sa chance' pour le podium",
-   "summary": "Red Bull a monopolisé la troisième ligne en qualifications du Grand Prix du Qatar, alors que la Q1 semblait montrer une RB22 capable de rivaliser avec la W17 de Mercedes F1. Dans cette première partie de qualification, Isack Hadjar et Max Verstappen s'étaient…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-pense-que-red-bull-aurait-pu-faire-mieux-verstappen-veut-jouer-sa-chance,213860.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457649_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_1i40tsh",
-   "timestamp": "2026-11-28T20:17:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bearman célèbre sa 11e place comme une pole au Qatar, Câmara se prend une pénalité sur la grille",
-   "summary": "Haas F1 a réalisé des progrès particulièrement encourageants au fil du week-end du Grand Prix du Qatar, au point de permettre à Oliver Bearman de décrocher une 11e place inespérée lors des qualifications à Losail. Le Britannique a célébré son dernier tour…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-celebre-sa-11e-place-comme-une-pole-au-qatar-camara-se-prend-une,213854.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457454_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T10:03:37.827Z"
   }
