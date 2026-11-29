@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T12:34:01.597Z",
+ "updated": "2026-11-29T13:04:06.291Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T13:04:01.597Z",
+ "next": "2026-11-29T13:34:06.291Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 123
+   "n": 124
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_18gx85m",
+   "timestamp": "2026-11-29T12:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Stella : Mercedes F1 'envoie un message pour 2027' avec sa domination au Qatar",
+   "summary": "Andrea Stella estime que la domination écrasante de Mercedes F1 au Grand Prix du Qatar constitue un message adressé à l'ensemble des écuries du plateau concernant le potentiel aérodynamique des monoplaces de la génération 2026. Selon le directeur de McLaren…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stella-mercedes-f1-envoie-un-message-pour-2027-avec-sa-domination-au-qatar,213873.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457655_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T13:04:06.291Z"
+  },
   {
    "id": "news_grb58w",
    "timestamp": "2026-11-29T11:42:00.000Z",
@@ -882,19 +895,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456948_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T16:00:02.064Z"
-  },
-  {
-   "id": "news_fzou00",
-   "timestamp": "2026-11-28T14:45:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Sainz veut une évolution des pénalités en F1, Antonelli propose une solution concrète",
-   "summary": "Carlos Sainz a appelé la FIA à revoir les modalités d'application des pénalités en Formule 1 pour la saison 2027, alors que les pilotes ont rencontré les commissaires sportifs jeudi au Grand Prix du Qatar afin de revenir sur plusieurs décisions controversées…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-veut-une-evolution-des-penalites-en-f1-antonelli-propose-une-solution,213835.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456694_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T14:59:54.011Z"
   }
  ]
 }
