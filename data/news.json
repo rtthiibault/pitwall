@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T18:05:06.310Z",
+ "updated": "2026-11-29T18:35:10.333Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T18:35:06.310Z",
+ "next": "2026-11-29T19:05:10.333Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 120
+   "n": 121
   },
   {
    "name": "F1i",
@@ -26,6 +26,83 @@
   }
  ],
  "items": [
+  {
+   "id": "news_19qn4jj",
+   "timestamp": "2026-11-29T18:22:00.000Z",
+   "category": "PADDOCK",
+   "title": "Leclerc est heureux pour Ferrari au Qatar après 'un week-end difficile'",
+   "summary": "Charles Leclerc a terminé septième du Grand Prix du Qatar ce dimanche, juste derrière l'autre Ferrari de Lewis Hamilton, avec qui il a été en lutte pendant une partie de la course. Mais la Scuderia a figé les positions, ce qui n'a pas plu au pilote de la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-est-heureux-pour-ferrari-au-qatar-apres-un-week-end-difficile,213889.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/leclerc-9.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "leclerc"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "ferrari"
+   },
+   "firstSeen": "2026-11-29T18:35:10.333Z"
+  },
+  {
+   "id": "news_kydv00",
+   "timestamp": "2026-11-29T18:17:22.000Z",
+   "category": "TECHNIQUE",
+   "title": "Oscar Piastri de retour au premier plan au Qatar : « Heureux d’avoir pu dépasser Max »",
+   "summary": "Troisième à Las Vegas, troisième au Qatar… Oscar Piastri revit quelque peu au cours de ces deux derniers Grands Prix en date. En lutte pour la couronne mondiale de F1 en 2025, le pilote McLaren n’était plus monté sur la boîte depuis Miami cette saison, et…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/oscar-piastri-de-retour-au-premier-plan-au-qatar-heureux-davoir-pu-depasser-max.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_321.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "mclaren"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-11-29T18:35:10.333Z"
+  },
+  {
+   "id": "news_160zsq8",
+   "timestamp": "2026-11-29T18:10:49.000Z",
+   "category": "PADDOCK",
+   "title": "Piastri signe 'le meilleur résultat possible' au Qatar après une fin de course 'stressante'",
+   "summary": "Oscar Piastri confirme son retour en forme avec un nouveau podium au Grand Prix du Qatar. Une troisième place qui fait suite à celle de Las Vegas la semaine dernière et qui confirme de bons progrès pour le pilote McLaren F1. Il se félicite d'un tel résultat et…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-signe-le-meilleur-resultat-possible-au-qatar-apres-une-fin-de-course,213892.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458203_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T18:35:10.333Z"
+  },
+  {
+   "id": "news_1roo9qe",
+   "timestamp": "2026-11-29T17:57:25.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli voulait rendre la victoire à Russell, le Britannique l'aurait refusé",
+   "summary": "Mercedes F1 a gagné un Grand Prix du Qatar durant lequel les deux W17 ont dominé, Kimi Antonelli signant sa dixième victoire de la saison, et George Russell complétant le doublé. Mais la course n'a pas été de tout repos avec une bataille intense entre les deux…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-voulait-rendre-la-victoire-a-russell-le-britannique-l-aurait-refuse,213893.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458271_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T18:35:10.333Z"
+  },
   {
    "id": "news_1i0nu4a",
    "timestamp": "2026-11-29T17:53:32.000Z",
@@ -843,71 +920,6 @@
     "teamId": "alpine"
    },
    "firstSeen": "2026-11-28T20:00:53.166Z"
-  },
-  {
-   "id": "news_1w8gnm4",
-   "timestamp": "2026-11-28T19:46:40.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari sombre au Qatar, Leclerc et Vasseur cherchent l'origine du problème",
-   "summary": "Ferrari a connu sa pire séance de qualifications de la saison en matière de rythme pur au Grand Prix du Qatar, selon les propres mots de Frédéric Vasseur. Charles Leclerc et Lewis Hamilton n'ont pu faire mieux que septième et neuvième sur le circuit de Losail…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-sombre-au-qatar-leclerc-et-vasseur-cherchent-l-origine-du-probleme,213859.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457576_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_o6nb3y",
-   "timestamp": "2026-11-28T19:35:09.000Z",
-   "category": "PADDOCK",
-   "title": "Battu par Russell, Antonelli veut « parler à son équipe » après la Q3 du Qatar",
-   "summary": "Impérial en essais libres, Kimi Antonelli a donc subi la loi de son équipier George Russell lors de chaque segment des qualifications du Grand Prix du Qatar. Si l’Italien a reconnu la supériorité de son équipier et l’a félicité pour son travail, le fait…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/battu-par-russell-antonelli-veut-parler-a-son-equipe-apres-la-q3-du-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1196-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T20:00:53.166Z"
-  },
-  {
-   "id": "news_1g1nid4",
-   "timestamp": "2026-11-28T19:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 ne parvient pas à quitter le fond de grille à Losail",
-   "summary": "Aston Martin F1 n'est pas parvenue à quitter le fond du classement lors des qualifications du Grand Prix du Qatar, Fernando Alonso et Lance Stroll devant se contenter des 19e et 20e places sur la grille de départ devant les Cadillac. Malgré des tours dont il…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-ne-parvient-pas-a-quitter-le-fond-de-grille-a-losail,213852.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457509_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_ixputv",
-   "timestamp": "2026-11-28T19:25:03.000Z",
-   "category": "PADDOCK",
-   "title": "George Russell retrouve la pole position au Qatar : « Ça faisait un bail ! »",
-   "summary": "Jack Brabham, Graham Hill, Jacky Ickx, Jacques Villeneuve, Juan Pablo Montoya et Mark Webber : voilà les noms que rejoint George Russell au nombre de pole positions en Formule 1, après avoir signé la 13e de sa carrière ce samedi 28 novembre au Qatar. Le…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/george-russell-retrouve-la-pole-position-au-qatar-ca-faisait-un-bail.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1566.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "russell"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mercedes"
-   },
-   "firstSeen": "2026-11-28T19:30:48.307Z"
   }
  ]
 }
