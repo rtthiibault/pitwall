@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T11:03:47.597Z",
+ "updated": "2026-11-29T11:33:52.351Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T11:33:47.597Z",
+ "next": "2026-11-29T12:03:52.351Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_15njs1i",
+   "timestamp": "2026-11-29T11:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Arvid Lindblad a hâte de défier les Ferrari au Qatar : « Voyons si nous sommes capables de les challenger »",
+   "summary": "Particulièrement honnête sur la déception qui l’a traversé après son erreur commise à Las Vegas, Arvid Lindblad fait face à l’opportunité de rebondir à Losail. Coupable d’avoir perdu le contrôle de sa monoplace derrière la Voiture de sécurité dans le Nevada…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/arvid-lindblad-a-hate-de-defier-les-ferrari-au-qatar-voyons-si-nous-sommes-capables-de-les-challenger.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_03326029_191.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T11:33:52.351Z"
+  },
+  {
+   "id": "news_1yflw6q",
+   "timestamp": "2026-11-29T10:53:00.000Z",
+   "category": "PADDOCK",
+   "title": "Russell a retrouvé le plaisir de piloter, Antonelli analyse son déficit de performance",
+   "summary": "Comment analyser ces qualifications dominées par Mercedes F1 au Qatar ? George Russell affirme avoir retrouvé au volant de sa Mercedes W17 des sensations qui lui manquaient depuis plusieurs semaines, décrochant la pole position devant son équipier Kimi…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-a-retrouve-le-plaisir-de-piloter-antonelli-analyse-son-deficit-de,213877.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457722_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T11:33:52.351Z"
+  },
   {
    "id": "news_1nb5go2",
    "timestamp": "2026-11-29T10:47:04.000Z",
@@ -869,32 +895,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_755-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T13:59:44.467Z"
-  },
-  {
-   "id": "news_pmvue2",
-   "timestamp": "2026-11-28T13:17:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rosberg écarte déjà Russell de la lutte pour le titre F1 en 2027",
-   "summary": "Nico Rosberg doute fortement de la capacité de George Russell à se mêler à la lutte pour le titre mondial de Formule 1 en 2027, après la défaite particulièrement difficile à encaisser du Britannique face à son équipier Kimi Antonelli cette saison. Le champion…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/rosberg-ecarte-deja-russell-de-la-lutte-pour-le-titre-f1-en-2027,213784.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456923_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T13:29:41.236Z"
-  },
-  {
-   "id": "news_k4xm0m",
-   "timestamp": "2026-11-28T13:10:07.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La FIA réfléchit au retour du DRS en complément d'un push-to-pass en 2030",
-   "summary": "Bien que le cadre réglementaire annoncé la semaine dernière définisse les principaux éléments de la prochaine ère de la F1 – un V8 turbo de 2,1 litres avec une composante électrique considérablement réduite –, de nombreux détails doivent encore être précisés…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/fia-reflechit-associer-drs-push-to-pass-2030/10878591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEDe42/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T13:29:41.236Z"
   }
  ]
 }
