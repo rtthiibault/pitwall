@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T09:33:17.901Z",
+ "updated": "2026-11-29T10:03:37.827Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T10:03:17.901Z",
+ "next": "2026-11-29T10:33:37.827Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -11,8 +11,8 @@
   },
   {
    "name": "Nextgen-Auto",
-   "ok": false,
-   "err": "HTTP 415"
+   "ok": true,
+   "n": 127
   },
   {
    "name": "F1i",
@@ -40,6 +40,19 @@
    "firstSeen": "2026-11-29T09:33:17.901Z"
   },
   {
+   "id": "news_drqtf4",
+   "timestamp": "2026-11-29T09:24:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Ben Sulayem provoque un tollé avec une question controversée à Russell et Norris",
+   "summary": "Mohammed Ben Sulayem a suscité une polémique en marge du Grand Prix du Qatar en interrogeant George Russell et Lando Norris sur les risques sécuritaires auxquels la Formule 1 est confrontée dans les différents pays qu'elle visite. Le président de la FIA a…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ben-sulayem-provoque-un-tolle-avec-une-question-controversee-a-russell-et,213874.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457735_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
    "id": "news_10sv6bk",
    "timestamp": "2026-11-29T09:00:00.000Z",
    "category": "PADDOCK",
@@ -51,6 +64,46 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1565.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T09:03:12.279Z"
+  },
+  {
+   "id": "news_sdibzh",
+   "timestamp": "2026-11-29T08:47:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Hamilton lâche un constat alarmant : 'un an de retard sur tout le monde côté moteur'",
+   "summary": "Lewis Hamilton estime que Ferrari accuse un an de retard sur ses principaux adversaires en matière de développement de son groupe propulseur, après une nouvelle séance de qualifications particulièrement difficile au Grand Prix du Qatar. Neuvième à Losail, le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-lache-un-constat-alarmant-un-an-de-retard-sur-tout-le-monde-cote,213869.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457647_hires.jpg",
+   "impact": {
+    "targetType": "engine",
+    "targetIds": [
+     "ferrari",
+     "haas",
+     "cadillac"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
+   "id": "news_1nm3bzu",
+   "timestamp": "2026-11-29T08:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin F1 aurait approché Leclerc, Vasseur dénonce des rumeurs 'absurdes'",
+   "summary": "L'avenir de Charles Leclerc chez Ferrari fait l'objet de nouvelles spéculations après la révélation de supposés contacts entre son manager, Nicolas Todt, et Aston Martin F1. Alors que Frédéric Vasseur balaie catégoriquement ces rumeurs, les tensions entre le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-aurait-approche-leclerc-vasseur-denonce-des-rumeurs-absurdes,213876.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457316_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
   },
   {
    "id": "news_hmxsus",
@@ -105,6 +158,19 @@
    "firstSeen": "2026-11-29T08:03:03.569Z"
   },
   {
+   "id": "news_pwq7zh",
+   "timestamp": "2026-11-29T07:30:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Un tour pour rendre la position ou une pénalité : la F1 prépare une règle drastique",
+   "summary": "Les pilotes de Formule 1 pourraient prochainement recevoir des instructions directes des commissaires sportifs leur imposant de restituer une position obtenue irrégulièrement en dehors des limites de la piste. Cette évolution réglementaire figure parmi les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/un-tour-pour-rendre-la-position-ou-une-penalite-la-f1-prepare-une-regle,213848.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_108_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
    "id": "news_1w7hp23",
    "timestamp": "2026-11-29T07:12:57.000Z",
    "category": "PADDOCK",
@@ -116,6 +182,31 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2eZxe53Y/s6/george-russell-mercedes.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T07:32:59.662Z"
+  },
+  {
+   "id": "news_1amocrv",
+   "timestamp": "2026-11-29T06:52:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari à court d'énergie et d'adhérence : l'ampleur du désastre expliqué par Leclerc et Hamilton",
+   "summary": "Charles Leclerc estime que les importantes difficultés rencontrées par Ferrari lors du Grand Prix du Qatar ont mis en évidence une faiblesse de la Scuderia sur les circuits dont le revêtement est particulièrement lisse. Le Monégasque considère que son équipe…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-a-court-d-energie-et-d-adherence-l-ampleur-du-desastre-explique-par,213865.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457759_hires.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "ferrari"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": -1,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.04,
+    "impactLabel": "Aéro -1 pts | Cotes +4%"
+   },
+   "firstSeen": "2026-11-29T10:03:37.827Z"
   },
   {
    "id": "news_eih95m",
@@ -155,6 +246,45 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-11-28T22:01:13.041Z"
+  },
+  {
+   "id": "news_vrskl7",
+   "timestamp": "2026-11-28T21:26:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP du Qatar de F1 2026 - Samedi",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-du-qatar-de-f1-2026-samedi,213846.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457573_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
+   "id": "news_13dmfxj",
+   "timestamp": "2026-11-28T21:20:00.000Z",
+   "category": "PADDOCK",
+   "title": "Cadillac F1 ferme la marche en qualif, Pérez pointe encore des lacunes opérationnelles",
+   "summary": "Cadillac F1 occupera la dernière ligne de la grille de départ du Grand Prix du Qatar, à l'issue d'une séance de qualifications durant laquelle l'écurie américaine a dû composer avec les caractéristiques exigeantes du circuit de Losail et plusieurs compromis en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-ferme-la-marche-en-qualif-perez-pointe-encore-des-lacunes,213851.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457502_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
+   "id": "news_u3fnzb",
+   "timestamp": "2026-11-28T21:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "Audi F1 n'atteint pas la Q3, Bortoleto relativise la gêne de Câmara",
+   "summary": "Audi F1 n'aura pas fait de miracle dans les qualifications du Grand Prix du Qatar ce samedi. Les R26 semblaient en mesure de lutter pour la Q3 après la dernière séance d'essais libres, mais les progrès affichés en début de journée ne se sont pas confirmés au…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-n-atteint-pas-la-q3-bortoleto-relativise-la-gene-de-camara,213855.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457573_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
   },
   {
    "id": "news_17j2f3i",
@@ -208,6 +338,19 @@
    "firstSeen": "2026-11-29T00:31:52.718Z"
   },
   {
+   "id": "news_1uppb8q",
+   "timestamp": "2026-11-28T20:56:00.000Z",
+   "category": "PADDOCK",
+   "title": "Williams F1 atteint ses limites au Qatar mais conserve un atout stratégique",
+   "summary": "Williams F1 n'a pas réussi à franchir le cap de la Q1 lors des qualifications du Grand Prix du Qatar, Carlos Sainz et Alex Albon devant se contenter des 17e et 18e places. Si l'Espagnol regrette d'avoir été gêné par le trafic dans la préparation de sa dernière…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-atteint-ses-limites-au-qatar-mais-conserve-un-atout-strategique,213853.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457539_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
    "id": "news_1h9h56g",
    "timestamp": "2026-11-28T20:47:08.000Z",
    "category": "RÈGLEMENT",
@@ -219,6 +362,32 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6VyKNewY/s6/rafael-camara-haas-f1.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T21:01:03.201Z"
+  },
+  {
+   "id": "news_ri58zd",
+   "timestamp": "2026-11-28T20:44:37.000Z",
+   "category": "PADDOCK",
+   "title": "Lindblad a battu une Ferrari, Lawson vit un week-end 'difficile'",
+   "summary": "Racing Bulls a connu une qualification solide au Grand Prix du Qatar, avec les deux voitures en Q3 à Losail, et même une des deux VCARB 03 qui s'élancera entre les Ferrari au départ de la course. Arvid Linbdlad est satisfait de son week-end jusqu'ici et il est…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lindblad-a-battu-une-ferrari-lawson-vit-un-week-end-difficile,213857.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457548_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
+   "id": "news_11372jk",
+   "timestamp": "2026-11-28T20:36:54.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton, 9e sur la grille, ne se dit même plus frustré par les performances de Ferrari",
+   "summary": "Lewis Hamilton ne se montre guère optimiste concernant ses perspectives de remontée lors du Grand Prix du Qatar, après avoir décroché la neuvième place des qualifications à Losail. Le septuple champion du monde estime que Ferrari a fait du mieux possible avec…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-9e-sur-la-grille-ne-se-dit-meme-plus-frustre-par-les-performances-de,213858.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457451_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
   },
   {
    "id": "news_19rudpy",
@@ -247,6 +416,32 @@
    "firstSeen": "2026-11-28T21:01:03.201Z"
   },
   {
+   "id": "news_1qhj9b",
+   "timestamp": "2026-11-28T20:26:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Hadjar pense que Red Bull 'aurait pu faire mieux', Verstappen veut 'jouer sa chance' pour le podium",
+   "summary": "Red Bull a monopolisé la troisième ligne en qualifications du Grand Prix du Qatar, alors que la Q1 semblait montrer une RB22 capable de rivaliser avec la W17 de Mercedes F1. Dans cette première partie de qualification, Isack Hadjar et Max Verstappen s'étaient…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-pense-que-red-bull-aurait-pu-faire-mieux-verstappen-veut-jouer-sa-chance,213860.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457649_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
+   "id": "news_1i40tsh",
+   "timestamp": "2026-11-28T20:17:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bearman célèbre sa 11e place comme une pole au Qatar, Câmara se prend une pénalité sur la grille",
+   "summary": "Haas F1 a réalisé des progrès particulièrement encourageants au fil du week-end du Grand Prix du Qatar, au point de permettre à Oliver Bearman de décrocher une 11e place inespérée lors des qualifications à Losail. Le Britannique a célébré son dernier tour…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-celebre-sa-11e-place-comme-une-pole-au-qatar-camara-se-prend-une,213854.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457454_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
    "id": "news_sq9j4s",
    "timestamp": "2026-11-28T20:13:45.000Z",
    "category": "PADDOCK",
@@ -271,6 +466,32 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1381.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T20:30:57.980Z"
+  },
+  {
+   "id": "news_u26i3g",
+   "timestamp": "2026-11-28T20:10:00.000Z",
+   "category": "PADDOCK",
+   "title": "Piastri est 'satisfait' d'être 4e, McLaren F1 a fait 'le mieux possible'",
+   "summary": "Oscar Piastri a terminé quatrième de la séance qualificative du Grand Prix du Qatar, juste derrière son équipier et devant les pilotes Red Bull. Le pilote McLaren F1 ne cache pas qu'il aurait voulu mieux avant le week-end mais qu'il a vite été clair qu'il…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-est-satisfait-d-etre-4e-mclaren-f1-a-fait-le-mieux-possible,213862.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457453_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
+   "id": "news_1y8njig",
+   "timestamp": "2026-11-28T19:58:00.000Z",
+   "category": "PADDOCK",
+   "title": "Les deux pilotes Alpine F1 calent en Q2 et expriment leur 'déception'",
+   "summary": "Alpine F1 n'a pas réussi à atteindre la Q3, une déception pour ses pilotes après les bons résultats de Las Vegas. Au Grand Prix du Qatar, Pierre Gasly était le meilleur du duo avec la 12e place, et il ne cache pas sa frustration de n'avoir pas pu faire mieux…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-deux-pilotes-alpine-f1-calent-en-q2-et-expriment-leur-deception,213856.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457660_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
   },
   {
    "id": "news_102ky9i",
@@ -299,6 +520,19 @@
    "firstSeen": "2026-11-28T20:00:53.166Z"
   },
   {
+   "id": "news_1w8gnm4",
+   "timestamp": "2026-11-28T19:46:40.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari sombre au Qatar, Leclerc et Vasseur cherchent l'origine du problème",
+   "summary": "Ferrari a connu sa pire séance de qualifications de la saison en matière de rythme pur au Grand Prix du Qatar, selon les propres mots de Frédéric Vasseur. Charles Leclerc et Lewis Hamilton n'ont pu faire mieux que septième et neuvième sur le circuit de Losail…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-sombre-au-qatar-leclerc-et-vasseur-cherchent-l-origine-du-probleme,213859.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457576_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
    "id": "news_o6nb3y",
    "timestamp": "2026-11-28T19:35:09.000Z",
    "category": "PADDOCK",
@@ -310,6 +544,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1196-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T20:00:53.166Z"
+  },
+  {
+   "id": "news_1g1nid4",
+   "timestamp": "2026-11-28T19:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin F1 ne parvient pas à quitter le fond de grille à Losail",
+   "summary": "Aston Martin F1 n'est pas parvenue à quitter le fond du classement lors des qualifications du Grand Prix du Qatar, Fernando Alonso et Lance Stroll devant se contenter des 19e et 20e places sur la grille de départ devant les Cadillac. Malgré des tours dont il…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-ne-parvient-pas-a-quitter-le-fond-de-grille-a-losail,213852.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457509_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
   },
   {
    "id": "news_ixputv",
@@ -338,6 +585,19 @@
    "firstSeen": "2026-11-28T19:30:48.307Z"
   },
   {
+   "id": "news_7dt7mm",
+   "timestamp": "2026-11-28T19:23:00.000Z",
+   "category": "PADDOCK",
+   "title": "Norris est satisfait de sa troisième place derrière des Mercedes 'trop rapides'",
+   "summary": "Lando Norris a remporté la bataille pour la troisième place ce samedi à Losail, lors des qualifications du Grand Prix du Qatar. Le pilote McLaren F1 a terminé loin des Mercedes, mais il a battu son équipier et les Red Bull pour obtenir une troisième position…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-est-satisfait-de-sa-troisieme-place-derriere-des-mercedes-trop-rapides,213863.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457627_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
    "id": "news_1hw4ldw",
    "timestamp": "2026-11-28T19:20:25.000Z",
    "category": "PADDOCK",
@@ -364,6 +624,32 @@
    "firstSeen": "2026-11-28T19:30:48.307Z"
   },
   {
+   "id": "news_12wscj9",
+   "timestamp": "2026-11-28T19:17:00.000Z",
+   "category": "PADDOCK",
+   "title": "Russell avait 'un super feeling' et signe la pole, Antonelli s'en prend à Mercedes F1",
+   "summary": "Comme attendu, Mercedes F1 a dominé les qualifications du Grand Prix du Qatar à Losail, avec la pole position pour George Russell devant Kimi Antonelli. La seule surprise est finalement l'ordre des pilotes, puisque le tout nouveau champion du monde avait…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-avait-un-super-feeling-et-signe-la-pole-antonelli-s-en-prend-a-mercedes,213861.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457655_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
+   "id": "news_1ob5qkr",
+   "timestamp": "2026-11-28T19:07:00.000Z",
+   "category": "PADDOCK",
+   "title": "F1 - GP du Qatar 2026 - Grille de départ",
+   "summary": "Pos.PiloteVoitureTemps Q1Temps Q2Temps Q3Pénalité 1 George Russell Mercedes W17 1:22.557 1:22.079 1:21.695 --- 2 Kimi Antonelli Mercedes W17 1:22.708 1:22.373 1:21.823 --- 3 Lando Norris McLaren Mercedes MCL40 1:22.993 1:22.540 1:22.175 --- 4 Oscar Piastri…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-du-qatar-2026-grille-de-depart,213850.html",
+   "image": "",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
    "id": "news_1x8xzjh",
    "timestamp": "2026-11-28T19:02:41.000Z",
    "category": "PADDOCK",
@@ -375,6 +661,32 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1500.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T19:30:48.307Z"
+  },
+  {
+   "id": "news_14a7ers",
+   "timestamp": "2026-11-28T19:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Russell signe la pole au GP du Qatar devant un Antonelli énervé, Ferrari s'effondre",
+   "summary": "Le Grand Prix du Qatar arrive à son premier verdict avec la séance de qualifications qui se déroule à Losail, en guise de conclusion de cette deuxième journée. L'avant-dernière manche de la saison 2026 a pour l'instant vu une domination totale de Mercedes F1…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-signe-la-pole-au-gp-du-qatar-devant-un-antonelli-enerve-ferrari-s,213844.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457567_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
+   "id": "news_akvl2t",
+   "timestamp": "2026-11-28T18:19:51.000Z",
+   "category": "PADDOCK",
+   "title": "F1 - GP du Qatar 2026 - Qualifications",
+   "summary": "Pos.PiloteVoitureTemps Q1Temps Q2Temps Q3 1 George Russell Mercedes W17 1:22.557 1:22.079 1:21.695 2 Kimi Antonelli Mercedes W17 1:22.708 1:22.373 1:21.823 3 Lando Norris McLaren Mercedes MCL40 1:22.993 1:22.540 1:22.175 4 Oscar Piastri McLaren Mercedes MCL40…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-du-qatar-2026-qualifications,213849.html",
+   "image": "",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
   },
   {
    "id": "news_natuoo",
@@ -390,6 +702,19 @@
    "firstSeen": "2026-11-28T18:00:32.413Z"
   },
   {
+   "id": "news_1pk4fq3",
+   "timestamp": "2026-11-28T16:53:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes F1 teste un nouvel ingénieur de course pour Russell",
+   "summary": "Les observateurs les plus attentifs auront remarqué un changement du côté du garage de George Russell chez Mercedes F1 à l'occasion du Grand Prix du Qatar. Le Britannique dispose en effet d'un nouvel ingénieur de course pour le week-end de Losail, Stéphane…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-teste-un-nouvel-ingenieur-de-course-pour-russell,213845.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457497_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
+  },
+  {
    "id": "news_1hiomgu",
    "timestamp": "2026-11-28T16:14:00.000Z",
    "category": "PADDOCK",
@@ -401,6 +726,19 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456644_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T17:00:08.894Z"
+  },
+  {
+   "id": "news_1sltkb4",
+   "timestamp": "2026-11-28T16:14:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lawson pense que l'incident entre Russell et Verstappen révèle 'un passif plus profond'",
+   "summary": "Liam Lawson estime que la dernière guerre des mots entre Max Verstappen et George Russell, survenue au Grand Prix de Las Vegas après des manœuvres particulièrement douteuses du pilote Red Bull, trouve son origine dans une rivalité bien plus ancienne. Les deux…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lawson-pense-que-l-incident-entre-russell-et-verstappen-revele-un-passif-plus,213840.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456644_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:03:37.827Z"
   },
   {
    "id": "news_sdn9gc",
@@ -544,331 +882,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456001_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T11:59:31.672Z"
-  },
-  {
-   "id": "news_essq2z",
-   "timestamp": "2026-11-28T11:44:00.000Z",
-   "category": "PADDOCK",
-   "title": "Première en F2, première pole pour Ugochukwu : seuls deux pilotes de F1 y étaient parvenus",
-   "summary": "L’on s’attendait légitimement à ce que Freddie Slater (protégé de la filière Audi) et Ugo Ugochukwu (champion de Formule 3) soient les deux attractions principales du week-end en Formule 2, mais de là à jouer les premiers rôles de la sorte, cela a de quoi…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/monoplace/formule-2/premiere-en-f2-premiere-pole-pour-ugochukwu-seuls-deux-pilotes-de-f1-y-etaient-parvenus.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/09/DPPI_03326025_144.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T11:59:31.672Z"
-  },
-  {
-   "id": "news_hnqpsr",
-   "timestamp": "2026-11-28T11:27:51.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Pourquoi Williams a dépassé le plafond budgétaire en 2025",
-   "summary": "L'infraction de Williams au règlement du plafond budgétaire de la Formule 1 pour la saison 2025 est due à une divergence d'interprétation entre le département financier de l'écurie et la FIA. Elle concerne la restructuration de l'entreprise, qui a transféré…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-williams-depasse-plafond-budgetaire-2025/10878571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T11:29:13.507Z"
-  },
-  {
-   "id": "news_t9g167",
-   "timestamp": "2026-11-28T11:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aucun plan B chez Haas F1 : Komatsu balaie les doutes autour de Bearman",
-   "summary": "La prolongation de contrat d'Oliver Bearman chez Haas F1, a pris beaucoup plus de temps que prévu. Désaccords sur le salaire, volonté de Bearman de se sécuriser une place chez Ferrari à moyen terme…. Les négociations semblent avoir été rudes, au point de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aucun-plan-b-chez-haas-f1-komatsu-balaie-les-doutes-autour-de-bearman,213817.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas1_3_-10.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T11:29:13.507Z"
-  },
-  {
-   "id": "news_asi2j8",
-   "timestamp": "2026-11-28T10:21:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le Qatar minimise les inquiétudes après les révélations de Sainz sur les plans d'évacuation",
-   "summary": "Les organisateurs du Grand Prix du Qatar continuent de défendre la tenue de leur épreuve de Formule 1 malgré les tensions persistantes au Moyen-Orient. Abdul Rahman Al Mannai, président de la Fédération qatarie de motocyclisme et de sport automobile, assure…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-qatar-minimise-les-inquietudes-apres-les-revelations-de-sainz-sur-les-plans,213832.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456872_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T10:29:06.252Z"
-  },
-  {
-   "id": "news_h3rur2",
-   "timestamp": "2026-11-28T09:49:45.000Z",
-   "category": "PADDOCK",
-   "title": "Kimi Antonelli et Max Verstappen se projettent sur 2027 : « La fin de saison nous offre un aperçu de ce qui se passera l’an prochain »",
-   "summary": "Et si le duel Antonelli – Verstappen était déjà écrit en vue de la saison 2027 de F1 ? À ce jour, rien n’est moins sûr bien entendu. Si Red Bull demeure incontestablement l’équipe qui termine le mieux cet exercice 2026 en dépit d’un début de saison difficile…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/kimi-antonelli-et-max-verstappen-se-projettent-sur-2027-la-fin-de-saison-nous-offre-un-apercu-de-ce-qui-se-passera-lan-prochain.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_076.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T09:59:02.587Z"
-  },
-  {
-   "id": "news_4b09p9",
-   "timestamp": "2026-11-28T09:45:45.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen pris à son propre jeu par Hamilton au Qatar, la riposte s'organise",
-   "summary": "Juan Pablo Montoya s'est amusé de l'incident impliquant Max Verstappen et Lewis Hamilton lors de la deuxième séance d'essais libres du Grand Prix du Qatar. Alors que les deux multiples champions du monde se préparaient à effectuer un tour rapide, le pilote…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-pris-a-son-propre-jeu-par-hamilton-au-qatar-la-riposte-s-organise,213837.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457073_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T09:59:02.587Z"
-  },
-  {
-   "id": "news_1yj2tis",
-   "timestamp": "2026-11-28T09:19:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Hankook prépare en secret son arrivée en F1 et a déjà effectué deux séances d'essais",
-   "summary": "La bataille pour devenir le prochain fournisseur officiel de pneumatiques de la Formule 1 à partir de 2029 pourrait opposer trois manufacturiers. Alors que Pirelli et Bridgestone sont susceptibles de se porter candidats au prochain appel d'offres de la FIA…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hankook-prepare-en-secret-son-arrivee-en-f1-et-a-deja-effectue-deux-seances-d,213836.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli0_19_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T09:28:59.197Z"
-  },
-  {
-   "id": "news_5av0g5",
-   "timestamp": "2026-11-28T08:52:29.000Z",
-   "category": "TECHNIQUE",
-   "title": "Des pneus usés à 100% en 15 tours : nouveau casse-tête pour Pirelli à Losail",
-   "summary": "Chaque année, le circuit de Losail représente le plus grand défi de la saison de Formule 1 pour Pirelli. C'est précisément pour cette raison qu'une durée maximale de relais est de nouveau imposée cette saison, avec une limite fixée cette fois à 27 tours par…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/usure-totale-pneus-pirelli-casse-tete-losail/10878507/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6O7z5j56/s6/pierre-gasly-alpine.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T08:58:55.864Z"
-  },
-  {
-   "id": "news_1ignm8k",
-   "timestamp": "2026-11-28T08:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pirelli F1 en mode alerte au Qatar : des pneus usés à 100% après seulement 15 tours",
-   "summary": "Malgré des pressions minimales imposées aux pneumatiques avant déjà inédites à l'entame d'un week-end cette saison et une limitation à 27 tours de la distance pouvant être parcourue avec chaque train de pneus, Pirelli envisage de prendre des mesures de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pirelli-f1-en-mode-alerte-au-qatar-des-pneus-uses-a-100-apres-seulement-15,213830.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457146_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T09:28:59.197Z"
-  },
-  {
-   "id": "news_18qzqor",
-   "timestamp": "2026-11-28T08:14:00.000Z",
-   "category": "PADDOCK",
-   "title": "Stroll s'est blessé au dos au Qatar, Crawford pourrait faire ses débuts en F1",
-   "summary": "Lance Stroll a révélé avoir souffert de douleurs lombaires apparues soudainement lors de la deuxième séance d'essais libres du Grand Prix du Qatar. Le pilote Aston Martin F1, dernier du classement lors des deux séances disputées vendredi à Losail, s'est blessé…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stroll-s-est-blesse-au-dos-au-qatar-crawford-pourrait-faire-ses-debuts-en-f1,213829.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456930_hires.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "stroll"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.25,
-    "impactLabel": "Cotes +25%",
-    "teamId": "aston_martin"
-   },
-   "firstSeen": "2026-11-28T08:28:52.158Z"
-  },
-  {
-   "id": "news_187y9jb",
-   "timestamp": "2026-11-28T08:00:41.000Z",
-   "category": "PADDOCK",
-   "title": "Hankook devrait concurrencer Pirelli pour le prochain appel d'offres en F1",
-   "summary": "C'est une nouvelle illustration éclatante de la portée mondiale et de la popularité croissante de la Formule 1 : un nouveau candidat sérieux s'apprête à briguer le contrat exclusif de fourniture des pneus du championnat. Pirelli a succédé à Bridgestone en tant…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/hankook-concurrencer-pirelli-manufacturier-unique-f1/10878495/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T08:28:52.158Z"
-  },
-  {
-   "id": "news_tnhxtx",
-   "timestamp": "2026-11-28T07:31:34.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari : Vasseur se mure dans le silence, Hamilton veut prendre le pouvoir",
-   "summary": "Frédéric Vasseur se fait inhabituellement discret dans le paddock du Grand Prix du Qatar, alors que les critiques se multiplient concernant sa gestion de la rivalité entre Lewis Hamilton et Charles Leclerc chez Ferrari. Le directeur de la Scuderia aurait…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-vasseur-se-mure-dans-le-silence-hamilton-veut-prendre-le-pouvoir,213825.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456978_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T07:58:48.775Z"
-  },
-  {
-   "id": "news_3gkb7s",
-   "timestamp": "2026-11-28T07:07:30.000Z",
-   "category": "PADDOCK",
-   "title": "Lando Norris : \"Mercedes est à un autre niveau\" au Qatar",
-   "summary": "Les deux séances d'essais libres de vendredi au Grand Prix du Qatar se sont achevées sur un doublé des Mercedes du nouveau champion du monde Kimi Antonelli et de son coéquipier George Russell. Mais aucune autre écurie n'a été en mesure de rivaliser avec leur…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lando-norris-mercedes-autre-niveau-qatar/10878485/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T07:28:45.268Z"
-  },
-  {
-   "id": "news_f3rdq9",
-   "timestamp": "2026-11-28T06:54:00.000Z",
-   "category": "PADDOCK",
-   "title": "La vente de parts de Cadillac F1 se complique",
-   "summary": "Les négociations concernant une éventuelle cession de la participation de Mark Walter dans l'écurie Cadillac F1 auraient rencontré plusieurs obstacles ces derniers jours. Le groupe américain Fenway Sports Group, notamment propriétaire du Liverpool FC et des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-vente-de-parts-de-cadillac-f1-se-complique,213738.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_32_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T07:28:45.268Z"
-  },
-  {
-   "id": "news_1o7ausl",
-   "timestamp": "2026-11-28T06:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mekies impressionné par Hadjar, proche de 'l'une des meilleures versions de Verstappen'",
-   "summary": "Laurent Mekies se montre particulièrement impressionné par la progression d'Isack Hadjar au cours de sa première saison chez Red Bull Racing. Le directeur de l'écurie de Milton Keynes estime que les performances du Français lors du Grand Prix de Las Vegas sont…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mekies-impressionne-par-hadjar-proche-de-l-une-des-meilleures-versions-de,213821.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1421453_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_1v1drre",
-   "timestamp": "2026-11-27T21:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 se prépare à un week-end 'difficile' mais l'équipe le 'savait' en arrivant au Qatar",
-   "summary": "Cadillac F1 a connu une journée très difficile pour débuter le Grand Prix du Qatar, sur un circuit de Losail qui ne convient pas du tout aux caractéristiques de sa monoplace. La MAC-26 a en effet de grosses lacunes en matière d'appui aérodynamique, ce qui est…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-se-prepare-a-un-week-end-difficile-mais-l-equipe-le-savait-en,213805.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456973_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_paoyqi",
-   "timestamp": "2026-11-27T21:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Williams F1 s'inquiète du graining malgré une journée 'relativement simple'",
-   "summary": "Williams F1 a connu une première journée plutôt délicate au Grand Prix du Qatar, et l'équipe est dans la lutte avec Haas, devant Aston Martin et Cadillac, et c'est donc avec un espoir de passer en Q2 que le team va aborder la deuxième journée, même si les…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-s-inquiete-du-graining-malgre-une-journee-relativement-simple,213810.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457220_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_1cantke",
-   "timestamp": "2026-11-27T21:03:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Haas F1 valide son aileron 'Macarena' pour 2027, Câmara se paie Bearman deux fois !",
-   "summary": "Haas F1 a connu une première journée d'essais libres compliquée au Grand Prix du Qatar, Rafael Câmara et Oliver Bearman terminant respectivement 17e et 18e des EL2 sur le circuit de Losail. L'écurie américaine a notamment éprouvé des difficultés à trouver un…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/haas-f1-valide-son-aileron-macarena-pour-2027-camara-se-paie-bearman-deux-fois,213807.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456791_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_1291huy",
-   "timestamp": "2026-11-27T20:51:00.000Z",
-   "category": "PADDOCK",
-   "title": "Racing Bulls a vécu 'une journée solide' et pointe dans le top 10 au Qatar",
-   "summary": "Racing Bulls a bouclé la première journée du Grand Prix du Qatar de F1 dans le top 10, avec une bataille déjà ouverte contre Alpine et Audi, qui suivaient de près aux portes des dix premiers. Du côté de l'équipe de Faenza, des progrès ont été visibles entre…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/racing-bulls-a-vecu-une-journee-solide-et-pointe-dans-le-top-10-au-qatar,213809.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456977_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_anzx0x",
-   "timestamp": "2026-11-27T20:40:03.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari signe des Libres 2 cauchemardesques au Qatar avec Leclerc et Hamilton",
-   "summary": "Ferrari a vécu une deuxième séance d'essais libres particulièrement difficile au Grand Prix du Qatar, marquée par des incidents impliquant ses deux pilotes et un manque de compétitivité préoccupant. Alors que Charles Leclerc a provoqué un premier drapeau rouge…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-signe-des-libres-2-cauchemardesques-au-qatar-avec-leclerc-et-hamilton,213812.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457190_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_1hr9dor",
-   "timestamp": "2026-11-27T20:28:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Gasly explique sa spectaculaire sortie de piste, Alpine F1 perd un fond plat",
-   "summary": "Alpine F1 a connu une première journée d'essais libres difficile au Grand Prix du Qatar, sur un circuit de Losail dont les nombreux enchaînements rapides mettent en évidence certaines faiblesses de l'A526. Douzième des EL2, Pierre Gasly a notamment été victime…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gasly-explique-sa-spectaculaire-sortie-de-piste-alpine-f1-perd-un-fond-plat,213811.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457147_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_1xloahz",
-   "timestamp": "2026-11-27T20:15:00.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull loin du compte au Qatar, Verstappen réclame 'un gros bond' face à Mercedes F1",
-   "summary": "Max Verstappen attend des progrès significatifs de la part de Red Bull Racing durant la nuit pour espérer rivaliser avec Mercedes lors de la suite du week-end du Grand Prix du Qatar. Cinquième des EL2 à quatre dixièmes de seconde du meilleur temps établi par…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-loin-du-compte-au-qatar-verstappen-reclame-un-gros-bond-face-a,213814.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456814_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_145d9b1",
-   "timestamp": "2026-11-27T20:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 'doit trouver un peu plus de rythme' mais a vécu une journée 'propre'",
-   "summary": "Audi F1 a affiché un rythme encourageant lors de la première journée du Grand Prix du Qatar, sur le circuit de Losail. Les deux pilotes se sont approchés du top 10 toute la journée, et la R26 semble en mesure de viser les points et la Q3, puisque Gabriel…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-doit-trouver-un-peu-plus-de-rythme-mais-a-vecu-une-journee-propre,213808.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456919_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_1uitq3p",
-   "timestamp": "2026-11-27T19:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 signe deux doublés au Qatar mais se méfie de McLaren et Red Bull",
-   "summary": "Mercedes F1 a parfaitement entamé son week-end au Qatar en signant un doublé lors de chacune des deux premières séances d'essais libres sur le circuit de Losail. Kimi Antonelli a systématiquement devancé George Russell, les deux pilotes n'étant séparés que de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-signe-deux-doubles-au-qatar-mais-se-mefie-de-mclaren-et-red-bull,213815.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456948_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
   }
  ]
 }
