@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T14:34:21.514Z",
+ "updated": "2026-11-29T15:04:26.288Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T15:04:21.514Z",
+ "next": "2026-11-29T15:34:26.288Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 123
+   "n": 124
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1rx46a9",
+   "timestamp": "2026-11-29T15:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "EN DIRECT – Suivez le Grand Prix du Qatar de F1 2026 en live texte",
+   "summary": "The post EN DIRECT – Suivez le Grand Prix du Qatar de F1 2026 en live texte appeared first on AutoHebdo .",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/live-texte-grand-prix-qatar-2.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1709-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T15:04:26.288Z"
+  },
+  {
+   "id": "news_yktfel",
+   "timestamp": "2026-11-29T14:36:55.000Z",
+   "category": "PADDOCK",
+   "title": "Retraite de Marc Márquez : Fernando Alonso a d'abord cru à une fake news",
+   "summary": "Le double champion du monde de Formule 1 Fernando Alonso a été tellement surpris par l'annonce soudaine de la retraite de Marc Márquez en MotoGP qu'il a d'abord cru à une fausse information générée par l'intelligence artificielle. Vendredi, Márquez a créé la…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/retraite-marc-marquez-fernando-alonso-cru-fake-news-ia/10879057/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgZoOY/s6/gettyimages-494870501.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T15:04:26.288Z"
+  },
+  {
+   "id": "news_zd58v9",
+   "timestamp": "2026-11-29T14:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Sainz a cinq Ferrari dans sa collection mais ce n'est pas seulement par passion",
+   "summary": "Carlos Sainz a beau avoir quitté Ferrari pour laisser sa place à Lewis Hamilton, son attachement aux voitures de la marque italienne reste intact. Le pilote Williams, qui traverse une saison 2026 difficile, a révélé posséder quatre Ferrari exclusives et en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-a-cinq-ferrari-dans-sa-collection-mais-ce-n-est-pas-seulement-par-passion,213433.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/sainz_812_competizione.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T15:04:26.288Z"
+  },
   {
    "id": "news_12abl3",
    "timestamp": "2026-11-29T13:43:00.000Z",
@@ -856,45 +895,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456644_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T17:00:08.894Z"
-  },
-  {
-   "id": "news_1sltkb4",
-   "timestamp": "2026-11-28T16:14:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lawson pense que l'incident entre Russell et Verstappen révèle 'un passif plus profond'",
-   "summary": "Liam Lawson estime que la dernière guerre des mots entre Max Verstappen et George Russell, survenue au Grand Prix de Las Vegas après des manœuvres particulièrement douteuses du pilote Red Bull, trouve son origine dans une rivalité bien plus ancienne. Les deux…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lawson-pense-que-l-incident-entre-russell-et-verstappen-revele-un-passif-plus,213840.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456644_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_sdn9gc",
-   "timestamp": "2026-11-28T15:43:47.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli signe un sans-faute en essais, Mercedes domine",
-   "summary": "Kimi Antonelli a permis à Mercedes de signer le meilleur temps des trois séances d'essais du GP du Qatar. Les Flèches d'argent abordent les qualifications avec une avance considérable. George Russell a pris les commandes avant la mi-séance, alors que les…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/kimi-antonelli-signe-sans-faute-essais-mercedes-domine/10878660/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKBMrY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T16:00:02.064Z"
-  },
-  {
-   "id": "news_1yf6s87",
-   "timestamp": "2026-11-28T15:34:37.000Z",
-   "category": "PADDOCK",
-   "title": "GP du Qatar – EL3 : Les Mercedes encore au sommet avant les qualifications",
-   "summary": "À Doha, il y a Mercedes et les autres. Les Flèches d’argent ont brillé dans la nuit de Losail en dominant pour la troisième fois de suite les Essais Libres du Grand Prix du Qatar. Comme lors des Essais Libres 1 et 2, le champion du monde Kimi Antonelli a été…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/gp-du-qatar-el3-les-mercedes-encore-au-sommet-avant-les-qualifications.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1196.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T16:00:02.064Z"
   }
  ]
 }
