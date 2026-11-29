@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T20:05:22.427Z",
+ "updated": "2026-11-29T20:35:29.290Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T20:35:22.427Z",
+ "next": "2026-11-29T21:05:29.290Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 125
+   "n": 126
   },
   {
    "name": "F1i",
@@ -26,6 +26,71 @@
   }
  ],
  "items": [
+  {
+   "id": "news_wv065b",
+   "timestamp": "2026-11-29T20:29:23.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull révèle l'ampleur des dégâts subis par Verstappen au GP du Qatar",
+   "summary": "Max Verstappen a réussi à limiter considérablement les dégâts en terminant quatrième du Grand Prix du Qatar , mais il a révélé avoir roulé avec des dégâts importants tout au long de la course sur le circuit de Losail. \"Le problème a commencé dès le premier…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/red-bull-revele-ampleur-degats-verstappen-losail/10879244/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgZOVY/s6/max-verstappen-red-bull-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:35:29.290Z"
+  },
+  {
+   "id": "news_xp9acu",
+   "timestamp": "2026-11-29T20:20:36.000Z",
+   "category": "PADDOCK",
+   "title": "Les tops et les flops d'un Grand Prix du Qatar décevant",
+   "summary": "Une semaine après le festival de dépassements de Las Vegas, le contraste avec le Grand Prix du Qatar à Losail était saisissant. L'édition 2026 a une nouvelle fois démontré que le circuit, aussi adapté soit-il aux motos, n'est pas un véritable tracé de Grand…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/tops-flops-grand-prix-qatar-2026-decevant/10879240/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:35:29.290Z"
+  },
+  {
+   "id": "news_j0m19j",
+   "timestamp": "2026-11-29T20:19:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Nous faisons un bien meilleur travail' : méthode Coué chez Williams F1 au Qatar",
+   "summary": "Williams F1 a signé un résultat peu probant au Grand Prix du Qatar, mais sans surprise tant le circuit de Losail n'était pas favorables aux caractéristiques, et surtout aux lacunes de la FW48. Les pilotes ont fait ce qu'ils ont pu et ont arraché la 15e place…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/nous-faisons-un-bien-meilleur-travail-methode-coue-chez-williams-f1-au-qatar,213883.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/sainz-11.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:35:29.290Z"
+  },
+  {
+   "id": "news_g7g22h",
+   "timestamp": "2026-11-29T20:15:00.000Z",
+   "category": "PADDOCK",
+   "title": "« Sorti plusieurs fois à cause de douleurs » au dos, Lance Stroll n’est pas sûr de piloter à Abou Dhabi",
+   "summary": "Souffrant du dos depuis les Essais Libres 2 du Grand Prix du Qatar, Lance Stroll a serré les dents durant la course de ce dimanche, mais le jeu n’en valait finalement pas la chandelle. Relégué en fond de peloton après un mauvais arrêt aux stands en début de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/sorti-plusieurs-fois-a-cause-de-douleurs-au-dos-lance-stroll-nest-pas-sur-de-piloter-a-abou-dhabi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_068-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:35:29.290Z"
+  },
+  {
+   "id": "news_1f1a22h",
+   "timestamp": "2026-11-29T20:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Norris déplore un 'problème' au départ qui lui coûte un podium et critique le circuit de Losail",
+   "summary": "Lando Norris n'a pas pu faire mieux que cinquième au Grand Prix du Qatar, alors qu'il s'élançait en troisième place. Malheureusement pour le pilote McLaren F1, un mauvais départ lui a fait perdre trois positions, et il n'a pu en reprendre qu'une face à Isack…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-deplore-un-probleme-au-depart-qui-lui-coute-un-podium-et-critique-le,213891.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458180_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T20:35:29.290Z"
+  },
   {
    "id": "news_lxun50",
    "timestamp": "2026-11-29T20:02:00.000Z",
@@ -856,83 +921,6 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-11-28T22:01:13.041Z"
-  },
-  {
-   "id": "news_vrskl7",
-   "timestamp": "2026-11-28T21:26:00.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP du Qatar de F1 2026 - Samedi",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-du-qatar-de-f1-2026-samedi,213846.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457573_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_13dmfxj",
-   "timestamp": "2026-11-28T21:20:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 ferme la marche en qualif, Pérez pointe encore des lacunes opérationnelles",
-   "summary": "Cadillac F1 occupera la dernière ligne de la grille de départ du Grand Prix du Qatar, à l'issue d'une séance de qualifications durant laquelle l'écurie américaine a dû composer avec les caractéristiques exigeantes du circuit de Losail et plusieurs compromis en…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-ferme-la-marche-en-qualif-perez-pointe-encore-des-lacunes,213851.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457502_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_u3fnzb",
-   "timestamp": "2026-11-28T21:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 n'atteint pas la Q3, Bortoleto relativise la gêne de Câmara",
-   "summary": "Audi F1 n'aura pas fait de miracle dans les qualifications du Grand Prix du Qatar ce samedi. Les R26 semblaient en mesure de lutter pour la Q3 après la dernière séance d'essais libres, mais les progrès affichés en début de journée ne se sont pas confirmés au…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-n-atteint-pas-la-q3-bortoleto-relativise-la-gene-de-camara,213855.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457573_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_17j2f3i",
-   "timestamp": "2026-11-28T21:04:37.000Z",
-   "category": "PADDOCK",
-   "title": "Norris \"choqué\" par la domination de Mercedes au Qatar",
-   "summary": "Lando Norris s'est dit \"choqué\" par le rythme de Mercedes au Grand Prix du Qatar. Il estime que cela donne à McLaren une \"bonne indication\" du niveau qu'elle devra atteindre lors de la saison 2027 de Formule 1. Les Flèches d'argent ont signé des doublés dans…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lando-norris-choque-domination-mercedes-qatar/10878829/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dL1ZQ0/s6/lando-norris-mclaren.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "mercedes"
-    ],
-    "managerModifiers": {
-     "powerUnit": 1,
-     "aero": 1,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.92,
-    "impactLabel": "Moteur +1 pts | Aéro +1 pts | Cotes -8%"
-   },
-   "firstSeen": "2026-11-28T21:31:08.161Z"
-  },
-  {
-   "id": "news_13og400",
-   "timestamp": "2026-11-28T21:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "« Celle-là, elle fait un peu mal » : Battu par les McLaren, Isack Hadjar envisage toujours le podium au Qatar",
-   "summary": "Après un vendredi difficile à Losail, les Red Bull semblaient bien plus dans le coup lors des deux premières phases des qualifications, Isack Hadjar s’offrant même le luxe de se placer entre les Mercedes de George Russell et Kimi Antonelli en fin de Q2. Le…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/actu-auto/celle-la-elle-fait-un-peu-mal-battu-par-les-mclaren-isack-hadjar-envisage-toujours-le-podium-au-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1426-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T21:31:08.161Z"
   }
  ]
 }
