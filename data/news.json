@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T11:33:52.351Z",
+ "updated": "2026-11-29T12:03:56.889Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T12:03:52.351Z",
+ "next": "2026-11-29T12:33:56.889Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 124
+   "n": 125
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_grb58w",
+   "timestamp": "2026-11-29T11:42:00.000Z",
+   "category": "PADDOCK",
+   "title": "Retraite de Márquez : la F1 salue l'Espagnol, Alonso a cru à une vidéo IA !",
+   "summary": "Les pilotes de F1 présents au Qatar ont rendu hommage à la légende Marc Márquez, suite à l'annonce surprise de sa retraite du MotoGP, qui a pris de court le monde des sports mécanique. Max Verstappen a notamment salué son retour remarquable après ses…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/retraite-de-marquez-la-f1-salue-l-espagnol-alonso-a-cru-a-une-video-ia,213872.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456677_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T12:03:56.889Z"
+  },
+  {
+   "id": "news_12tv3jg",
+   "timestamp": "2026-11-29T11:29:14.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren réclame des \"consignes claires\" à Pirelli pour le Grand Prix du Qatar",
+   "summary": "Le directeur de McLaren, Andrea Stella, a réclamé des \"consignes claires\" de la part de Pirelli, le manufacturier pneumatique de la Formule 1, après que celui-ci a confirmé qu'il ne réduirait pas la limite de tours par relais imposée au Grand Prix du Qatar…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mclaren-reclame-consignes-claires-pirelli-qatar/10878975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxXL2/s6/lando-norris-mclaren-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T12:03:56.889Z"
+  },
   {
    "id": "news_15njs1i",
    "timestamp": "2026-11-29T11:16:00.000Z",
@@ -869,32 +895,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456694_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T14:59:54.011Z"
-  },
-  {
-   "id": "news_x88spa",
-   "timestamp": "2026-11-28T14:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "LIVE F1 - Grand Prix du Qatar : les essais libres 3 en direct",
-   "summary": "Le Grand Prix du Qatar se poursuit à Losail avec la dernière heure d'essais libres avant les qualifications. Les 22 pilotes vont pouvoir préparer la séance qualificative après avoir travaillé sur les longs relais hier, mais les pneus seront encore au centre du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-grand-prix-du-qatar-les-essais-libres-3-en-direct,213842.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456940_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T14:29:49.360Z"
-  },
-  {
-   "id": "news_4zdaz7",
-   "timestamp": "2026-11-28T13:40:00.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull « pas très confiant » sur sa capacité à rattraper Mercedes au Qatar",
-   "summary": "Alors que la Red Bull RB22 semble être devenue l’une des voitures de référence en cette fin de saison 2026, la première journée de roulage à Losail, au Qatar, ne s’est pas passée comme escompté pour l’écurie autrichienne. En cause, un sous-virage…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/red-bull-pas-tres-confiant-sur-sa-capacite-a-rattraper-mercedes-au-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_755-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T13:59:44.467Z"
   }
  ]
 }
