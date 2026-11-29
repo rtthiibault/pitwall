@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T00:01:50.027Z",
+ "updated": "2026-11-29T00:31:52.718Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T00:31:50.027Z",
+ "next": "2026-11-29T01:01:52.718Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -102,6 +102,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1426-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T21:31:08.161Z"
+  },
+  {
+   "id": "news_100c51u",
+   "timestamp": "2026-11-28T21:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "« Celle-là, elle fait un peu mal » : Battu par les McLaren, Isack Hadjar envisage toujours le podium au Qatar",
+   "summary": "Après un vendredi difficile à Losail, les Red Bull semblaient bien plus dans le coup lors des deux premières phases des qualifications, Isack Hadjar s’offrant même le luxe de se placer entre les Mercedes de George Russell et Kimi Antonelli en fin de Q2. Le…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/celle-la-elle-fait-un-peu-mal-battu-par-les-mclaren-isack-hadjar-envisage-toujours-le-podium-au-qatar.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1426-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T00:31:52.718Z"
   },
   {
    "id": "news_1h9h56g",
@@ -856,19 +869,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456970_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_14felzw",
-   "timestamp": "2026-11-27T18:14:45.000Z",
-   "category": "PADDOCK",
-   "title": "GP du Qatar – EL2 : Antonelli encore en tête, Leclerc et Gasly provoquent des drapeaux rouges",
-   "summary": "Large leader des Essais Libres 1, Kimi Antonelli n’a pas tardé à imposer sa loi ce vendredi au Qatar. Auteur d’un meilleur temps en 1:23.077, c’est pour légèrement plus d’un dixième de seconde que l’Italien s’est classé devant George Russell sur pneumatiques…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/gp-du-qatar-el2-antonelli-encore-en-tete-leclerc-et-gasly-provoquent-des-drapeaux-rouges.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_695.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-27T18:26:18.206Z"
   }
  ]
 }
