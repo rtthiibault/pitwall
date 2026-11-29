@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T10:33:42.062Z",
+ "updated": "2026-11-29T11:03:47.597Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T11:03:42.062Z",
+ "next": "2026-11-29T11:33:47.597Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 126
+   "n": 124
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1nb5go2",
+   "timestamp": "2026-11-29T10:47:04.000Z",
+   "category": "PADDOCK",
+   "title": "Russell doit transformer sa pole en victoire après des courses \"plutôt médiocres\"",
+   "summary": "George Russell le sait, il doit transformer sa pole position au Grand Prix du Qatar en victoire pour retrouver une dynamique positive, après plusieurs performances \"plutôt médiocres\" en course en cette fin de saison. Le pilote Mercedes a décroché sa première…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/george-russell-transformer-pole-victoire-qatar-courses-mediocres/10878957/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7La8rY/s6/george-russell-mercedes.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "russell"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mercedes"
+   },
+   "firstSeen": "2026-11-29T11:03:47.597Z"
+  },
   {
    "id": "news_hiyfet",
    "timestamp": "2026-11-29T10:05:00.000Z",
@@ -869,19 +895,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0arEDe42/s6/isack-hadjar-red-bull-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T13:29:41.236Z"
-  },
-  {
-   "id": "news_3pl0u2",
-   "timestamp": "2026-11-28T12:34:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hülkenberg a vu cette année des raisons de croire au projet Audi F1 à long terme",
-   "summary": "Nico Hülkenberg dresse un bilan plutôt positif de la première saison d'Audi en Formule 1, malgré les nombreuses occasions manquées d'inscrire des points au championnat. À deux Grands Prix de la fin de la saison 2026, le pilote allemand estime que le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hulkenberg-a-vu-cette-annee-des-raisons-de-croire-au-projet-audi-f1-a-long,213834.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457182_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T12:59:38.000Z"
   }
  ]
 }
