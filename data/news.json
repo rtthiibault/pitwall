@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T17:35:02.569Z",
+ "updated": "2026-11-29T18:05:06.310Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T18:05:02.569Z",
+ "next": "2026-11-29T18:35:06.310Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,110 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1i0nu4a",
+   "timestamp": "2026-11-29T17:53:32.000Z",
+   "category": "PADDOCK",
+   "title": "George Russell fataliste après le GP du Qatar : « J’attends l’année prochaine avec impatience »",
+   "summary": "La 144e victoire de Mercedes en F1 aurait certainement dû être synonyme de God Save the King sur le podium du GP du Qatar. Poleman et auteur d’un bel envol, George Russell a une nouvelle fois manqué de réussite au moment d’entamer le deuxième tour de course…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/george-russell-fataliste-apres-le-gp-du-qatar-jattends-lannee-prochaine-avec-impatience.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1729.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T18:05:06.310Z"
+  },
+  {
+   "id": "news_yxqw90",
+   "timestamp": "2026-11-29T17:51:29.000Z",
+   "category": "PADDOCK",
+   "title": "Vainqueur au Qatar, Kimi Antonelli a bénéficié d’une Mercedes « irréelle »",
+   "summary": "S’il a dû laisser la pole position à son équipier George Russell après avoir dominé les trois séances d’essais libres, Kimi Antonelli a finalement prévalu lors du Grand Prix du Qatar, où il s’est imposé avec plus de trente secondes d’avance sur son équipier…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/vainqueur-au-qatar-kimi-antonelli-a-beneficie-dune-mercedes-irree.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2103-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "antonelli"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mercedes"
+   },
+   "firstSeen": "2026-11-29T18:05:06.310Z"
+  },
+  {
+   "id": "news_i2ypef",
+   "timestamp": "2026-11-29T17:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP du Qatar de F1 2026 - Course",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-du-qatar-de-f1-2026-course,213895.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458172_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T18:05:06.310Z"
+  },
+  {
+   "id": "news_1gj7898",
+   "timestamp": "2026-11-29T17:46:11.000Z",
+   "category": "PADDOCK",
+   "title": "5 choses à retenir du Grand Prix du Qatar",
+   "summary": "Antonelli envoie un message pour 2027 Si remporter le titre mondial signifie que la mission est accomplie pour Kimi Antonelli en 2026, l'Italien pense déjà à la suite. Soucieux d'éviter toute inversion de dynamique face à George Russell façon 2015-2016 avec…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/cinq-choses-retenir-grand-prix-qatar-2026/10879122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5AakbY/s6/george-russell-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T18:05:06.310Z"
+  },
+  {
+   "id": "news_1jwky19",
+   "timestamp": "2026-11-29T17:44:14.000Z",
+   "category": "PADDOCK",
+   "title": "Tous les résultats et classements du Grand Prix du Qatar F1 2026",
+   "summary": "Championnat Pilotes Pos. Pilote Points 1 K ... Continuez de lire",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/grand-prix-qatar-2026-resultats-classement/10879073/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7vOjJ6/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T18:05:06.310Z"
+  },
+  {
+   "id": "news_fvgoqz",
+   "timestamp": "2026-11-29T17:39:49.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli vainqueur en champion à Losail, Russell encore maudit",
+   "summary": "Le futur champion du monde Kimi Antonelli a remporté sa 10e victoire de la saison en Formule 1 au Qatar, devançant son coéquipier chez Mercedes, George Russell, diminué par des dégâts sur sa monoplace. Max Verstappen a quant à lui assuré la deuxième place du…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/antonelli-vainqueur-gp-qatar-russell-maudit/10879130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dL19D0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T18:05:06.310Z"
+  },
+  {
+   "id": "news_7nvhpk",
+   "timestamp": "2026-11-29T17:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "F1 - GP du Qatar 2026 - Course",
+   "summary": "Pos.PiloteVoitureEcartArrêts 1 Kimi Antonelli Mercedes W17 57 tours - 1h23m58.209s 2 2 George Russell Mercedes W17 +31.476 2 3 Oscar Piastri McLaren Mercedes MCL40 +33.017 2 4 Max Verstappen Red Bull RBPT Ford RB22 +34.254 2 5 Lando Norris McLaren Mercedes…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-du-qatar-2026-course,213894.html",
+   "image": "",
+   "impact": null,
+   "firstSeen": "2026-11-29T18:05:06.310Z"
+  },
   {
    "id": "news_s02qbv",
    "timestamp": "2026-11-29T17:28:59.000Z",
@@ -804,97 +908,6 @@
     "teamId": "mercedes"
    },
    "firstSeen": "2026-11-28T19:30:48.307Z"
-  },
-  {
-   "id": "news_7dt7mm",
-   "timestamp": "2026-11-28T19:23:00.000Z",
-   "category": "PADDOCK",
-   "title": "Norris est satisfait de sa troisième place derrière des Mercedes 'trop rapides'",
-   "summary": "Lando Norris a remporté la bataille pour la troisième place ce samedi à Losail, lors des qualifications du Grand Prix du Qatar. Le pilote McLaren F1 a terminé loin des Mercedes, mais il a battu son équipier et les Red Bull pour obtenir une troisième position…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-est-satisfait-de-sa-troisieme-place-derriere-des-mercedes-trop-rapides,213863.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457627_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_1hw4ldw",
-   "timestamp": "2026-11-28T19:20:25.000Z",
-   "category": "PADDOCK",
-   "title": "La grille de départ du Grand Prix du Qatar de F1 2026",
-   "summary": "George Russell a pris le meilleur sur son équipier Kimi Antonelli, les deux Flèches d’Argent s’élanceront en première ligne ce dimanche à 17h (heure de Paris) pour l’avant-dernier Grand Prix de la saison 2026 de Formule 1. Les deux McLaren de Lando Norris et…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/la-grille-de-depart-du-grand-prix-du-qatar-de-f1-2026.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1364-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T19:30:48.307Z"
-  },
-  {
-   "id": "news_6oko00",
-   "timestamp": "2026-11-28T19:17:29.000Z",
-   "category": "PADDOCK",
-   "title": "Russell devance Antonelli et décroche la pole à Lusail",
-   "summary": "George Russell a décroché une pole position éclatante pour le Grand Prix de Formule 1 du Qatar, devançant son coéquipier Kimi Antonelli alors que Mercedes a survolé la concurrence à Doha. Sur le circuit exigeant de Lusail, qui sollicite fortement l'appui…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/george-russell-devance-kimi-antonelli-decroche-pole-lusail/10878741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlKJ5MY/s6/george-russell-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T19:30:48.307Z"
-  },
-  {
-   "id": "news_12wscj9",
-   "timestamp": "2026-11-28T19:17:00.000Z",
-   "category": "PADDOCK",
-   "title": "Russell avait 'un super feeling' et signe la pole, Antonelli s'en prend à Mercedes F1",
-   "summary": "Comme attendu, Mercedes F1 a dominé les qualifications du Grand Prix du Qatar à Losail, avec la pole position pour George Russell devant Kimi Antonelli. La seule surprise est finalement l'ordre des pilotes, puisque le tout nouveau champion du monde avait…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-avait-un-super-feeling-et-signe-la-pole-antonelli-s-en-prend-a-mercedes,213861.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457655_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_1ob5qkr",
-   "timestamp": "2026-11-28T19:07:00.000Z",
-   "category": "PADDOCK",
-   "title": "F1 - GP du Qatar 2026 - Grille de départ",
-   "summary": "Pos.PiloteVoitureTemps Q1Temps Q2Temps Q3Pénalité 1 George Russell Mercedes W17 1:22.557 1:22.079 1:21.695 --- 2 Kimi Antonelli Mercedes W17 1:22.708 1:22.373 1:21.823 --- 3 Lando Norris McLaren Mercedes MCL40 1:22.993 1:22.540 1:22.175 --- 4 Oscar Piastri…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-du-qatar-2026-grille-de-depart,213850.html",
-   "image": "",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_1x8xzjh",
-   "timestamp": "2026-11-28T19:02:41.000Z",
-   "category": "PADDOCK",
-   "title": "GP du Qatar – Qualifications : Une première ligne 100% Mercedes, Isack Hadjar 5e",
-   "summary": "Après avoir subi un deuxième week-end consécutif sans podium à Las Vegas, Mercedes veut reprendre sa marche en avant au Qatar. Et visiblement, le tracé de Losail sied à merveille à la monoplace de Brackley ! Car Kimi Antonelli a largement dominé les trois…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/gp-du-qatar-qualifications-une-premiere-ligne-100-mercedes-isack-hadjar-4e.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1500.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T19:30:48.307Z"
-  },
-  {
-   "id": "news_14a7ers",
-   "timestamp": "2026-11-28T19:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Russell signe la pole au GP du Qatar devant un Antonelli énervé, Ferrari s'effondre",
-   "summary": "Le Grand Prix du Qatar arrive à son premier verdict avec la séance de qualifications qui se déroule à Losail, en guise de conclusion de cette deuxième journée. L'avant-dernière manche de la saison 2026 a pour l'instant vu une domination totale de Mercedes F1…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-signe-la-pole-au-gp-du-qatar-devant-un-antonelli-enerve-ferrari-s,213844.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457567_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
   }
  ]
 }
