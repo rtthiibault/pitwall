@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T08:33:07.964Z",
+ "updated": "2026-11-29T09:03:12.279Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T09:03:07.964Z",
+ "next": "2026-11-29T09:33:12.279Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_10sv6bk",
+   "timestamp": "2026-11-29T09:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Derrière les intouchables Mercedes, McLaren domine le reste du monde : « Une bonne journée pour nous »",
+   "summary": "La deuxième ligne du Grand Prix du Qatar va revêtir sa plus belle tenue papaye pour accueillir les pilotes McLaren, dimanche 29 novembre. Derrière les fusées Mercedes, un cran au-dessus de la mêlée, Lando Norris et Oscar Piastri sont sortis du bois en Q3 pour…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/derriere-les-intouchables-mercedes-mclaren-domine-le-reste-du-monde-une-bonne-journee-pour-nous.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1565.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T09:03:12.279Z"
+  },
   {
    "id": "news_hmxsus",
    "timestamp": "2026-11-29T08:00:00.000Z",
@@ -854,19 +867,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-s-avoue-deja-vaincu-par-une-ecurie-mercedes-f1-qui-evolue-dans-une,213813.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456940_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_1mipft9",
-   "timestamp": "2026-11-27T19:24:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 ferme la marche devant Cadillac au Qatar avec Alonso et Stroll",
-   "summary": "Aston Martin F1 a connu une première journée d'essais particulièrement difficile au Grand Prix du Qatar, Fernando Alonso et Lance Stroll occupant les deux dernières places du classement à l'issue des EL2 à Losail. Toujours diminué par une infection virale…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-ferme-la-marche-devant-cadillac-au-qatar-avec-alonso-et-stroll,213806.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457217_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T06:28:38.080Z"
   }
