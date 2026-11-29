@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T15:34:45.253Z",
+ "updated": "2026-11-29T16:04:50.261Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T16:04:45.253Z",
+ "next": "2026-11-29T16:34:50.261Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1io3usi",
+   "timestamp": "2026-11-29T15:34:51.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP du Qatar de F1 2026 - Avant-course",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-du-qatar-de-f1-2026-avant-course,213880.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458082_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T16:04:50.261Z"
+  },
   {
    "id": "news_1rx46a9",
    "timestamp": "2026-11-29T15:00:00.000Z",
@@ -882,19 +895,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1226-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T18:00:32.413Z"
-  },
-  {
-   "id": "news_1pk4fq3",
-   "timestamp": "2026-11-28T16:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 teste un nouvel ingénieur de course pour Russell",
-   "summary": "Les observateurs les plus attentifs auront remarqué un changement du côté du garage de George Russell chez Mercedes F1 à l'occasion du Grand Prix du Qatar. Le Britannique dispose en effet d'un nouvel ingénieur de course pour le week-end de Losail, Stéphane…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-teste-un-nouvel-ingenieur-de-course-pour-russell,213845.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457497_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
   }
  ]
 }
