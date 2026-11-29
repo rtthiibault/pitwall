@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T07:32:59.662Z",
+ "updated": "2026-11-29T08:03:03.569Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T08:02:59.662Z",
+ "next": "2026-11-29T08:33:03.569Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_hmxsus",
+   "timestamp": "2026-11-29T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen toujours en difficulté au Qatar : « C’est la même chose que vendredi honnêtement »",
+   "summary": "En difficulté avec une voiture très sous-vireuse vendredi, Max Verstappen n’a pas trouvé une RB22 qui lui plaît plus ce samedi en qualifications. Le Néerlandais a pourtant travaillé avec ses ingénieurs et ses mécaniciens pour faire en sorte de profondément…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/?p=712591",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1765-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T08:03:03.569Z"
+  },
+  {
+   "id": "news_9pxvnc",
+   "timestamp": "2026-11-29T07:49:14.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes impressionne au Qatar : \"Un message adressé au paddock\" selon McLaren",
+   "summary": "Même s'il était déjà évident avant le début du week-end que le circuit de Losail conviendrait à Mercedes, nombre de ses concurrents ont tout de même été impressionnés par l'ampleur de sa domination. Kimi Antonelli a signé un sans-faute lors des séances…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mercedes-impressionne-qatar-message-adresse-paddock-selon-mclaren/10878897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgZd4Y/s6/george-russell-mercedes-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T08:03:03.569Z"
+  },
+  {
+   "id": "news_77fi35",
+   "timestamp": "2026-11-29T07:34:11.000Z",
+   "category": "PADDOCK",
+   "title": "Qualifications F1 2026 : les face-à-face entre équipiers - GP du Qatar",
+   "summary": "Après chaque séance de qualifications de Formule 1, Motorsport.com publie le bilan interne de chaque écurie entre ses deux pilotes. Lire aussi : Formule 1Russell devance Antonelli et décroche la pole à Lusail Ces chiffres reposent exclusivement sur les…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/face-a-face-qualifications-2026-gp-qatar/10878890/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKapBY/s6/pierre-gasly-alpine-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T08:03:03.569Z"
+  },
   {
    "id": "news_1w7hp23",
    "timestamp": "2026-11-29T07:12:57.000Z",
@@ -828,45 +867,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-du-qatar-de-f1-2026-vendredi,213802.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456865_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_1fvqw3e",
-   "timestamp": "2026-11-27T18:43:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La F1 va geler ses V6 courant 2028, le plan de transition vers les V8 révélé",
-   "summary": "Le cadre réglementaire devant permettre à la Formule 1 d'introduire de nouveaux moteurs V8 à partir de 2030 prévoit bien un gel du développement des actuels V6 hybrides pour la saison 2029, comme l'ont confirmé la FIA et Laurent Mekies ce vendredi au Grand…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-va-geler-ses-v6-courant-2028-le-plan-de-transition-vers-les-v8-revele,213820.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1402127_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T06:28:38.080Z"
-  },
-  {
-   "id": "news_198s6zc",
-   "timestamp": "2026-11-27T18:20:13.000Z",
-   "category": "PADDOCK",
-   "title": "EL2 - Mercedes toujours devant, Gasly provoque un drapeau rouge",
-   "summary": "Kimi Antonelli a dominé l'intégralité de la journée de vendredi au Grand Prix du Qatar, à Losail, en signant le meilleur temps d'une deuxième séance d'essais libres interrompue par deux drapeaux rouges. Disputée dans des conditions plus fraîches en soirée…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/el2-gp-qatar-gasly-drapeau-rouge-mercedes-devant/10878373/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXbRqG2/s6/pierre-gasly-alpine-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-27T18:26:18.206Z"
-  },
-  {
-   "id": "news_e9d8m",
-   "timestamp": "2026-11-27T18:17:13.000Z",
-   "category": "PADDOCK",
-   "title": "F1 - GP du Qatar 2026 - Essais Libres 2",
-   "summary": "Pos.PiloteVoitureTempsTours 1 Kimi Antonelli Mercedes W17 1:23.077 31 2 George Russell Mercedes W17 1:23.204 33 3 Lando Norris McLaren Mercedes MCL40 1:23.522 31 4 Oscar Piastri McLaren Mercedes MCL40 1:23.549 32 5 Max Verstappen Red Bull RBPT Ford RB22…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-du-qatar-2026-essais-libres-2,213816.html",
-   "image": "",
    "impact": null,
    "firstSeen": "2026-11-28T06:28:38.080Z"
   }
