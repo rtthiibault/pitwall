@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T10:03:37.827Z",
+ "updated": "2026-11-29T10:33:42.062Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-29T10:33:37.827Z",
+ "next": "2026-11-29T11:03:42.062Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 127
+   "n": 126
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_hiyfet",
+   "timestamp": "2026-11-29T10:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bras de fer entre Pirelli et les équipes de F1 avant le départ du GP du Qatar",
+   "summary": "Les équipes de Formule 1 et Pirelli sont en désaccord concernant la limitation à 27 tours de la distance pouvant être parcourue avec chaque train de pneumatiques lors du Grand Prix du Qatar, alors que des taux d'usure localisés de 100% ont été constatés après…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bras-de-fer-entre-pirelli-et-les-equipes-de-f1-avant-le-depart-du-gp-du-qatar,213878.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457817_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-29T10:33:42.062Z"
+  },
   {
    "id": "news_s6kd53",
    "timestamp": "2026-11-29T09:30:00.000Z",
@@ -869,19 +882,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457182_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-28T12:59:38.000Z"
-  },
-  {
-   "id": "news_1lpyzp8",
-   "timestamp": "2026-11-28T11:50:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mekies ne calmera pas 'Mad Max' Verstappen face à Russell",
-   "summary": "Si le titre 2026 se jouait sur la deuxième moitié de saison, alors Max Verstappen serait leader du championnat… Le pilote Red Bull est en effet sur une incroyable série : 9 podiums d'affilée, dont 4 victoires. Un come-back qui sera certes insuffisant pour…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mekies-ne-calmera-pas-mad-max-verstappen-face-a-russell,213819.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456001_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-28T11:59:31.672Z"
   }
  ]
 }
