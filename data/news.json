@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T21:40:09.473Z",
+ "updated": "2026-11-30T22:10:13.890Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T22:10:09.473Z",
+ "next": "2026-11-30T22:40:13.890Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1eo366u",
+   "timestamp": "2026-11-30T22:04:25.000Z",
+   "category": "PADDOCK",
+   "title": "Vidéo - Grand Prix, le Talk de la F1 - Débriefing du Grand Prix du Qatar 2026",
+   "summary": "Rediffusion de l'émission 'Grand Prix', le talk de la F1, du 30 novembre 2026, qui revient sur le GP du Qatar avec la victoire de Kimi Antonelli et la malchance de George Russell ! On est revenu sur les tensions chez Ferrari et Racing Bulls, les difficultés…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/videos/video-grand-prix-le-talk-de-la-f1-debriefing-du-grand-prix-du-qatar-2026,213931.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/grandprixqatar.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T22:10:13.890Z"
+  },
   {
    "id": "news_1vc1nof",
    "timestamp": "2026-11-30T18:35:00.000Z",
@@ -904,19 +917,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-signe-le-meilleur-resultat-possible-au-qatar-apres-une-fin-de-course,213892.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458203_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T18:35:10.333Z"
-  },
-  {
-   "id": "news_1roo9qe",
-   "timestamp": "2026-11-29T17:57:25.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli voulait rendre la victoire à Russell, le Britannique l'aurait refusé",
-   "summary": "Mercedes F1 a gagné un Grand Prix du Qatar durant lequel les deux W17 ont dominé, Kimi Antonelli signant sa dixième victoire de la saison, et George Russell complétant le doublé. Mais la course n'a pas été de tout repos avec une bataille intense entre les deux…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-voulait-rendre-la-victoire-a-russell-le-britannique-l-aurait-refuse,213893.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458271_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T18:35:10.333Z"
   }
