@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T09:08:02.128Z",
+ "updated": "2026-11-30T09:38:05.706Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T09:38:02.128Z",
+ "next": "2026-11-30T10:08:05.706Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 129
+   "n": 128
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_i6uzu7",
+   "timestamp": "2026-11-30T09:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le programme du Grand Prix d’Abou Dhabi de F1 2026",
+   "summary": "Nous y sommes. Conclusion de cette saison 2026 de F1, le Grand Prix d’Abou Dhabi marque la fin d’un exercice haut en couleurs, ayant vu Kimi Antonelli accumuler 10 victoires à ce jour, et glaner son premier titre mondial dans la catégorie reine. Un an après la…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/le-programme-du-grand-prix-dabou-dhabi-de-f1-2026.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00125028_218.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T09:38:05.706Z"
+  },
   {
    "id": "news_5kuu80",
    "timestamp": "2026-11-30T08:42:00.000Z",
@@ -907,19 +920,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457817_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T10:33:42.062Z"
-  },
-  {
-   "id": "news_s6kd53",
-   "timestamp": "2026-11-29T09:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi Ferrari est-elle aussi loin du compte au Qatar ?",
-   "summary": "Septième pour Charles Leclerc, neuvième pour Lewis Hamilton : sur le papier, le résultat des Ferrari en qualifications n’est pas brillant, certes, mais il n’est en rien un désastre absolu. Sauf que le chronomètre raconte une tout autre histoire et se montre…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/pourquoi-ferrari-est-elle-aussi-loin-du-compte-au-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1247.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T09:33:17.901Z"
   }
  ]
 }
