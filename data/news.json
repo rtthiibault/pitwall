@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T11:08:19.265Z",
+ "updated": "2026-11-30T11:38:23.047Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T11:38:19.265Z",
+ "next": "2026-11-30T12:08:23.047Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 125
+   "n": 124
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1pkpca3",
+   "timestamp": "2026-11-30T11:07:06.000Z",
+   "category": "PADDOCK",
+   "title": "Lance Stroll incertain pour le Grand Prix d'Abu Dhabi",
+   "summary": "Lance Stroll pourrait ne pas être suffisamment en forme pour participer au dernier Grand Prix de la saison, à Abu Dhabi, après avoir abandonné à Losail en raison de douleurs au dos. Âgé de 28 ans, le pilote Aston Martin n'a bouclé que 25 des 57 tours prévus…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/lance-stroll-incertain-grand-prix-abu-dhabi-2026/10879388/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaDxq2/s6/lance-stroll-aston-martin-raci-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T11:38:23.047Z"
+  },
   {
    "id": "news_h1x6sh",
    "timestamp": "2026-11-30T11:01:00.000Z",
@@ -904,19 +917,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/retraite-de-marquez-la-f1-salue-l-espagnol-alonso-a-cru-a-une-video-ia,213872.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456677_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T12:03:56.889Z"
-  },
-  {
-   "id": "news_12tv3jg",
-   "timestamp": "2026-11-29T11:29:14.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren réclame des \"consignes claires\" à Pirelli pour le Grand Prix du Qatar",
-   "summary": "Le directeur de McLaren, Andrea Stella, a réclamé des \"consignes claires\" de la part de Pirelli, le manufacturier pneumatique de la Formule 1, après que celui-ci a confirmé qu'il ne réduirait pas la limite de tours par relais imposée au Grand Prix du Qatar…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mclaren-reclame-consignes-claires-pirelli-qatar/10878975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxXL2/s6/lando-norris-mclaren-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T12:03:56.889Z"
   }
