@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T16:09:10.339Z",
+ "updated": "2026-11-30T16:39:14.583Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T16:39:10.339Z",
+ "next": "2026-11-30T17:09:14.583Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 121
+   "n": 119
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_36k1t0",
+   "timestamp": "2026-11-30T16:26:00.000Z",
+   "category": "PADDOCK",
+   "title": "Une semaine après Las Vegas, la F1 a fait le grand écart au Qatar",
+   "summary": "La Formule 1 est une terre de contrastes, capable de tenir en haleine son auditoire pendant quatre-vingt-dix minutes dans la jungle urbaine de Las Vegas et, le week-end suivant, de provoquer le grand sommeil après deux tours seulement à Doha. Entre la…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/une-semaine-apres-las-vegas-la-f1-a-fait-le-grand-ecart-au-qatar.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2241-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T16:39:14.583Z"
+  },
   {
    "id": "news_6e1e8o",
    "timestamp": "2026-11-30T16:00:05.000Z",
@@ -917,19 +930,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/antonelli-vainqueur-gp-qatar-russell-maudit/10879130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/25dL19D0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T18:05:06.310Z"
-  },
-  {
-   "id": "news_7nvhpk",
-   "timestamp": "2026-11-29T17:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "F1 - GP du Qatar 2026 - Course",
-   "summary": "Pos.PiloteVoitureEcartArrêts 1 Kimi Antonelli Mercedes W17 57 tours - 1h23m58.209s 2 2 George Russell Mercedes W17 +31.476 2 3 Oscar Piastri McLaren Mercedes MCL40 +33.017 2 4 Max Verstappen Red Bull RBPT Ford RB22 +34.254 2 5 Lando Norris McLaren Mercedes…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-du-qatar-2026-course,213894.html",
-   "image": "",
    "impact": null,
    "firstSeen": "2026-11-29T18:05:06.310Z"
   }
