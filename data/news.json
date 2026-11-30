@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T08:37:58.051Z",
+ "updated": "2026-11-30T09:08:02.128Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T09:07:58.051Z",
+ "next": "2026-11-30T09:38:02.128Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5kuu80",
+   "timestamp": "2026-11-30T08:42:00.000Z",
+   "category": "PADDOCK",
+   "title": "« Je me compare toujours au vainqueur, et aujourd’hui, il était très loin » : Verstappen au pied du podium au Qatar",
+   "summary": "En délicatesse au volant d’une Red Bull particulièrement sous-vireuse depuis le début du week-end au Qatar, Max Verstappen a rencontré les mêmes difficultés lors des 57 tours du Grand Prix de ce dimanche. Le quadruple champion du monde a en plus dû composer…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/je-me-compare-toujours-au-vainqueur-et-aujourdhui-il-etait-tres-loin-verstappen-au-pied-du-podium-au-qatar.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-11-30T09:08:02.128Z"
+  },
+  {
+   "id": "news_6pohyq",
+   "timestamp": "2026-11-30T08:40:06.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Aston Martin F1 prend une forte amende, Alonso ironise encore sur la fiabilité de Honda",
+   "summary": "Aston Martin F1 a écopé d'une très grosse amende infligée par les commissaires sportifs du Grand Prix du Qatar à la suite d'un incident survenu lors du premier arrêt aux stands de Lance Stroll. Une défaillance du pistolet pneumatique de la roue arrière droite…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-prend-une-forte-amende-alonso-ironise-encore-sur-la-fiabilite,213914.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1395524_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T09:08:02.128Z"
+  },
   {
    "id": "news_15lej4a",
    "timestamp": "2026-11-30T08:07:32.000Z",
@@ -881,32 +920,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1247.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T09:33:17.901Z"
-  },
-  {
-   "id": "news_drqtf4",
-   "timestamp": "2026-11-29T09:24:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Ben Sulayem provoque un tollé avec une question controversée à Russell et Norris",
-   "summary": "Mohammed Ben Sulayem a suscité une polémique en marge du Grand Prix du Qatar en interrogeant George Russell et Lando Norris sur les risques sécuritaires auxquels la Formule 1 est confrontée dans les différents pays qu'elle visite. Le président de la FIA a…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ben-sulayem-provoque-un-tolle-avec-une-question-controversee-a-russell-et,213874.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457735_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_10sv6bk",
-   "timestamp": "2026-11-29T09:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Derrière les intouchables Mercedes, McLaren domine le reste du monde : « Une bonne journée pour nous »",
-   "summary": "La deuxième ligne du Grand Prix du Qatar va revêtir sa plus belle tenue papaye pour accueillir les pilotes McLaren, dimanche 29 novembre. Derrière les fusées Mercedes, un cran au-dessus de la mêlée, Lando Norris et Oscar Piastri sont sortis du bois en Q3 pour…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/derriere-les-intouchables-mercedes-mclaren-domine-le-reste-du-monde-une-bonne-journee-pour-nous.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1565.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T09:03:12.279Z"
   }
  ]
 }
