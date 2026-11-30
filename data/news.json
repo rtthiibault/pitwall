@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T11:38:23.047Z",
+ "updated": "2026-11-30T12:08:27.290Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T12:08:23.047Z",
+ "next": "2026-11-30T12:38:27.290Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 124
+   "n": 125
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_15gnaou",
+   "timestamp": "2026-11-30T11:32:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes F1 'veut comprendre' sa compétitivité impressionnante au Qatar",
+   "summary": "Mercedes F1 a réalisé un doublé solide au Grand Prix du Qatar 2026 grâce à la supériorité de sa W17 et à un travail impeccable de ses pilotes. Ce succès est toutefois marqué par une lutte interne intense en début de course entre Kimi Antonelli et George…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-veut-comprendre-sa-competitivite-impressionnante-au-qatar,213900.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/m659764_f1_qatar_grand_prix_2026.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T12:08:27.290Z"
+  },
   {
    "id": "news_1pkpca3",
    "timestamp": "2026-11-30T11:07:06.000Z",
@@ -906,19 +919,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457655_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T13:04:06.291Z"
-  },
-  {
-   "id": "news_grb58w",
-   "timestamp": "2026-11-29T11:42:00.000Z",
-   "category": "PADDOCK",
-   "title": "Retraite de Márquez : la F1 salue l'Espagnol, Alonso a cru à une vidéo IA !",
-   "summary": "Les pilotes de F1 présents au Qatar ont rendu hommage à la légende Marc Márquez, suite à l'annonce surprise de sa retraite du MotoGP, qui a pris de court le monde des sports mécanique. Max Verstappen a notamment salué son retour remarquable après ses…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/retraite-de-marquez-la-f1-salue-l-espagnol-alonso-a-cru-a-une-video-ia,213872.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456677_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T12:03:56.889Z"
   }
  ]
 }
