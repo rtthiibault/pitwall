@@ -3254,19 +3254,20 @@
       if (!F1.social.state.ready || !F1.social.leaderboard) { board.innerHTML = local(); return; }
       F1.social.leaderboard().then((res) => {
         if (!res) { board.innerHTML = local() + '<div class="muted" style="font-size:12px;margin-top:6px">(Le propriétaire du site doit exécuter <code>supabase/migration-manager.sql</code>.)</div>'; return; }
-        const rows = res.rows, MK = S.mk || MG().market(S.f1 || S.season), myId = F1.social.state.me && F1.social.state.me.id;
+        const rows = res.rows.slice().sort((a, b) => (b.lp || 0) - (a.lp || 0) || (b.mgr_points || 0) - (a.mgr_points || 0)), MK = S.mk || MG().market(S.f1 || S.season), myId = F1.social.state.me && F1.social.state.me.id;
         const dn = (id) => { const d = id && MK.byDriver.get(id); return d ? d.short || d.name : '—'; };
         const tn = (id) => (id ? MG().TEAM_NAME[id] || id : '—');
         if (!rows.length) { board.innerHTML = '<div class="muted">Aucun manager classé pour l\'instant.</div>'; return; }
-        board.innerHTML = `<div class="table-wrap"><table class="mb-tbl"><thead><tr><th>Pos</th><th>Manager</th><th>Équipe</th><th>Coéquipier</th><th class="r">Victoires</th><th class="r">Podiums</th><th class="r">Meilleure</th><th class="r">Courses</th><th class="r">Points</th><th>Ligue</th></tr></thead><tbody>
+        board.innerHTML = `<div class="table-wrap"><table class="mb-tbl"><thead><tr><th>Pos</th><th>Manager</th><th>Équipe</th><th>Coéquipier</th><th class="r">LP</th><th class="r">Victoires</th><th class="r">Podiums</th><th class="r">Meilleure</th><th class="r">Courses</th><th class="r">Points</th></tr></thead><tbody>
           ${rows.map((p, i) => { const L = (p.league && LG_BY()[p.league]) || MG().leagueOf(p.lp || 0), isMe = p.id === myId, col = p.mgr_team ? F1.teamColor(p.mgr_team) : 'var(--line2)';
             return `<tr class="${isMe ? 'me' : ''} ${i < 3 ? 'top' + (i + 1) : ''}" style="--tc:${col}"><td class="mb-pos"><b>${i + 1}</b></td>
               <td><span class="mb-who">${uava(p, 'sm')}<b>${esc(p.username)}</b>${isMe ? '<small>vous</small>' : ''}</span></td>
               <td><span class="mb-team"><i></i>${esc(tn(p.mgr_team))}</span><small class="mb-sub">${esc(dn(p.mgr_driver))}</small></td>
               <td>${res.detailed ? esc(dn(p.mgr_mate)) : '<span class="muted">—</span>'}</td>
+              <td class="r num mb-lp"><span class="mb-lpc">${leagueBadge(L)}<b>${fmt(p.lp || 0)}</b></span></td>
               <td class="r num mb-w">${res.detailed ? p.mgr_wins || 0 : '—'}</td><td class="r num">${res.detailed ? p.mgr_podiums || 0 : '—'}</td>
               <td class="r num">${res.detailed && p.mgr_best ? 'P' + p.mgr_best : '—'}</td><td class="r num muted">${res.detailed ? p.mgr_races || 0 : '—'}</td>
-              <td class="r num mb-pts">${res.detailed ? fmt(p.mgr_points || 0) : '—'}</td><td>${leagueBadge(L)} <small class="muted num">${p.lp || 0} LP</small></td></tr>`; }).join('')}</tbody></table></div>
+              <td class="r num muted">${res.detailed ? fmt(p.mgr_points || 0) : '—'}</td></tr>`; }).join('')}</tbody></table></div>
           ${res.detailed ? '' : '<div class="muted" style="font-size:12px;margin-top:8px">Victoires, podiums, meilleure position et points apparaîtront dès que le propriétaire du site aura exécuté <code>supabase/migration-profile-v2.sql</code>.</div>'}`;
       }).catch(() => { board.innerHTML = local(); });
       void me;

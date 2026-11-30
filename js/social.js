@@ -263,7 +263,7 @@
   // Classement mondial des managers (null si la migration n'a pas été appliquée)
   // Classement des managers : statistiques détaillées si la migration v2 est passée, sinon ligue et LP seulement
   async function leaderboard() {
-    let r = await S.client.from('profiles').select('id,username,team,lp,league,mgr_team,mgr_driver,mgr_mate,mgr_wins,mgr_podiums,mgr_best,mgr_points,mgr_races,avatar').order('mgr_points', { ascending: false }).order('lp', { ascending: false }).limit(50);
+    let r = await S.client.from('profiles').select('id,username,team,lp,league,mgr_team,mgr_driver,mgr_mate,mgr_wins,mgr_podiums,mgr_best,mgr_points,mgr_races,avatar').order('lp', { ascending: false }).order('mgr_points', { ascending: false }).limit(50);
     if (!r.error) return { rows: r.data || [], detailed: true };
     r = await S.client.from('profiles').select('id,username,team,lp,league').order('lp', { ascending: false }).limit(50);
     if (r.error) return null;

@@ -730,3 +730,5 @@ body.on-home .hx-rail li::before { display: none; }
 .pr-rev-stage { width: 120px; } .pr-rev h3 { margin: 0; font-size: 22px; }
 .pr-l { display: flex; align-items: baseline; gap: 8px; } .pr-l b { font-size: 22px; font-weight: 900; color: #2ee59d; } .pr-l span { color: #c9ced6; } .pr-l.liv b { color: inherit; }
 @media (max-width: 900px) { .pp-hero { grid-template-columns: 1fr; padding: 20px; } .pp-cd b { font-size: 26px; } }
+.mb-tbl .mb-lpc { display: inline-flex; align-items: center; gap: 8px; justify-content: flex-end; }
+.mb-tbl .mb-lp b { font-size: 16px; font-weight: 900; font-variant-numeric: tabular-nums; }
