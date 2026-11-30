@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T19:09:47.545Z",
+ "updated": "2026-11-30T19:39:51.947Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T19:39:47.545Z",
+ "next": "2026-11-30T20:09:51.947Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 118
+   "n": 115
   },
   {
    "name": "F1i",
