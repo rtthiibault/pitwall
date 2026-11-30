@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T08:07:54.355Z",
+ "updated": "2026-11-30T08:37:58.051Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T08:37:54.355Z",
+ "next": "2026-11-30T09:07:58.051Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 128
+   "n": 129
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_15lej4a",
+   "timestamp": "2026-11-30T08:07:32.000Z",
+   "category": "PADDOCK",
+   "title": "\"Je vais devoir payer beaucoup de pizzas\" : le pari perdu du patron de McLaren",
+   "summary": "McLaren a certes repris des points à Red Bull dans la lutte pour la troisième place du championnat constructeurs, et abordera la finale de la saison à Abu Dhabi à égalité avec son rival, mais le week-end au Qatar aurait pu être encore meilleur. Red Bull était…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pari-perdu-stella-mclaren-losail-pizzas/10879302/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAeON0/s6/max-verstappen-red-bull-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T08:37:58.051Z"
+  },
+  {
+   "id": "news_xtdbhq",
+   "timestamp": "2026-11-30T07:53:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin F1 prête à faire débuter Crawford, le forfait de Stroll en question",
+   "summary": "Aston Martin F1 ne dispose encore d'aucune certitude concernant la participation de Lance Stroll au Grand Prix d'Abu Dhabi, après l'abandon du Canadien au Qatar en raison notamment de douleurs au dos. Mike Krack reconnaît que l'évolution de l'état de santé de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-prete-a-faire-debuter-crawford-le-forfait-de-stroll-en-question,213907.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hythme3wwaa5rn4.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "stroll"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.25,
+    "impactLabel": "Cotes +25%",
+    "teamId": "aston_martin"
+   },
+   "firstSeen": "2026-11-30T08:37:58.051Z"
+  },
   {
    "id": "news_1wqj6bs",
    "timestamp": "2026-11-30T07:40:49.000Z",
@@ -868,46 +907,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1565.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T09:03:12.279Z"
-  },
-  {
-   "id": "news_sdibzh",
-   "timestamp": "2026-11-29T08:47:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Hamilton lâche un constat alarmant : 'un an de retard sur tout le monde côté moteur'",
-   "summary": "Lewis Hamilton estime que Ferrari accuse un an de retard sur ses principaux adversaires en matière de développement de son groupe propulseur, après une nouvelle séance de qualifications particulièrement difficile au Grand Prix du Qatar. Neuvième à Losail, le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-lache-un-constat-alarmant-un-an-de-retard-sur-tout-le-monde-cote,213869.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457647_hires.jpg",
-   "impact": {
-    "targetType": "engine",
-    "targetIds": [
-     "ferrari",
-     "haas",
-     "cadillac"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
-   },
-   "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_1nm3bzu",
-   "timestamp": "2026-11-29T08:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 aurait approché Leclerc, Vasseur dénonce des rumeurs 'absurdes'",
-   "summary": "L'avenir de Charles Leclerc chez Ferrari fait l'objet de nouvelles spéculations après la révélation de supposés contacts entre son manager, Nicolas Todt, et Aston Martin F1. Alors que Frédéric Vasseur balaie catégoriquement ces rumeurs, les tensions entre le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-aurait-approche-leclerc-vasseur-denonce-des-rumeurs-absurdes,213876.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457316_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T10:03:37.827Z"
   }
  ]
 }
