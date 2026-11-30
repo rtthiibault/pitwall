@@ -147,7 +147,8 @@
   const LICENCE = [0, 250, 600, 1500, 3000, 5000];   // PitCoins : Bronze (offerte), Argent, Or, Platine, Diamant, Légende
   // la Carrière n'a pas de licences : on y monte de ligue avec les LP seuls
   const inCareer = () => !!(F1.store && F1.store.getMode && F1.store.getMode() === 'career');
-  const licOf = (m) => (inCareer() ? LEAGUES.length - 1 : m && m.lic != null ? m.lic : LEAGUES.indexOf(leagueOf((m && m.lp) || 0)));
+  // la sauvegarde de Carrière (qui a un calendrier « cal ») n'a pas de licences ; celle du F1 Manager oui, quel que soit le mode affiché
+  const licOf = (m) => (m && m.cal ? LEAGUES.length - 1 : m && m.lic != null ? m.lic : LEAGUES.indexOf(leagueOf((m && m.lp) || 0)));
   const leagueFor = (m) => LEAGUES[Math.min(licOf(m), LEAGUES.indexOf(leagueOf((m && m.lp) || 0)))];
   // licence à payer (ligue suivante déjà atteinte en LP), sinon null
   const licenceDue = (m) => { const i = licOf(m) + 1, L = LEAGUES[i]; return L && ((m && m.lp) || 0) >= L.min ? { league: L, index: i, cost: LICENCE[i] } : null; };

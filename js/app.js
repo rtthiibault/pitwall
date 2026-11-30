@@ -52,7 +52,7 @@
     F1.store.onChange(updateWallet);
     F1.store.onChange(() => F1.social.sync());
     F1.social.onChange(() => { friendsBadge(); avatarBadge(); if (/^#\/amis/.test(location.hash) && !document.activeElement.closest('#friendSearch')) route(); if (/^#\/ligues/.test(location.hash) && !$('#lgList') && !document.activeElement.closest('.lg-form')) route(); });
-    F1.social.init().then((so) => { if (so.incoming.length) toast('👋', `${so.incoming.length} demande${so.incoming.length > 1 ? 's' : ''} d'ami en attente`, 'win', 5000); });
+    F1.social.init().then((so) => { const mm = F1.store.get().manager; if (mm.needSync) { delete mm.needSync; F1.store.save(); F1.social.sync(true); } if (so.incoming.length) toast('👋', `${so.incoming.length} demande${so.incoming.length > 1 ? 's' : ''} d'ami en attente`, 'win', 5000); });
     updateWallet();
     route();
     if (F1.fx && F1.fx.skidMarks) F1.fx.skidMarks();

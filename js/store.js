@@ -86,13 +86,13 @@
      Les LP sont plafonnés au seuil de la ligue dont la licence n'est pas encore payée (le surplus est perdu). */
   function migrateLic(m) {
     const MG = F1.manager; if (!MG || !MG.LEAGUES) return;
-    if (m.licV !== 2) {
-      m.licV = 2;
+    if (m.licV !== 3) {
+      m.licV = 3; m.needSync = true;
       const paid = (m.log || []).filter((x) => /^Licence /.test(x.reason || '')).map((x) => MG.LEAGUES.findIndex((L) => `Licence ${L.name}` === x.reason)).filter((i) => i >= 0);
       const maxPaid = paid.length ? Math.max(...paid) : -1;
       if ((m.lic || 0) > 3 && maxPaid < m.lic) m.lic = Math.max(3, maxPaid);
     }
-    capLp(m);
+    const before = m.lp; capLp(m); if (m.lp !== before) m.needSync = true;
   }
   function capLp(m) { const MG = F1.manager; const nx = MG && MG.LEAGUES[MG.licOf(m) + 1]; if (nx && m.lp > nx.min) m.lp = nx.min; }
   function normMgr(m) {
