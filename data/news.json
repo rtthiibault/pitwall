@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T14:38:59.423Z",
+ "updated": "2026-11-30T15:09:03.083Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T15:08:59.423Z",
+ "next": "2026-11-30T15:39:03.083Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 121
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_93o5r6",
+   "timestamp": "2026-11-30T15:07:14.000Z",
+   "category": "PADDOCK",
+   "title": "Wolff a \"peu de sympathie\" pour Cadillac : \"Du spectacle sans aucun fond\"",
+   "summary": "Patron de Mercedes en Formule 1, Toto Wolff estime qu'une vente rapide des parts de TWG Global dans Cadillac, à peine un an après son arrivée dans le championnat, serait \"exactement ce que nous ne voulions pas\" lorsque la discipline a accepté l'arrivée d'une…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/wolff-peu-sympathie-pour-cadillac-critique-spectacle-sans-fond/10879409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNxRv0/s6/valtteri-bottas-cadillac-racin-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T15:09:03.083Z"
+  },
+  {
+   "id": "news_17jq9dy",
+   "timestamp": "2026-11-30T14:46:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren F1 voit déjà Verstappen et Red Bull en 'favoris' pour le titre 2027",
+   "summary": "Andrea Stella estime que Max Verstappen et Red Bull se sont déjà placés parmi les favoris pour les titres mondiaux de Formule 1 de 2027 après une deuxième saison consécutive qui a vu une énorme remontée de leur part. Le directeur d'équipe de McLaren F1 voit…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-voit-deja-verstappen-et-red-bull-en-favoris-pour-le-titre-2027,213919.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren0_59_.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T15:09:03.083Z"
+  },
   {
    "id": "news_7xfj2q",
    "timestamp": "2026-11-30T14:26:33.000Z",
@@ -906,32 +932,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458164_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T17:35:02.569Z"
-  },
-  {
-   "id": "news_1io3usi",
-   "timestamp": "2026-11-29T15:34:51.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP du Qatar de F1 2026 - Avant-course",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-du-qatar-de-f1-2026-avant-course,213880.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458082_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T16:04:50.261Z"
-  },
-  {
-   "id": "news_1rx46a9",
-   "timestamp": "2026-11-29T15:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "EN DIRECT – Suivez le Grand Prix du Qatar de F1 2026 en live texte",
-   "summary": "The post EN DIRECT – Suivez le Grand Prix du Qatar de F1 2026 en live texte appeared first on AutoHebdo .",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/live-texte-grand-prix-qatar-2.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1709-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T15:04:26.288Z"
   }
  ]
 }
