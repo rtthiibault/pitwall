@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T10:38:14.046Z",
+ "updated": "2026-11-30T11:08:19.265Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T11:08:14.046Z",
+ "next": "2026-11-30T11:38:19.265Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 126
+   "n": 125
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_h1x6sh",
+   "timestamp": "2026-11-30T11:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "EN IMAGES – Le débris ramassé par George Russell qui lui a coûté le Grand Prix du Qatar",
+   "summary": "En découvrant l’ampleur des dégâts, George Russell a rapidement compris pourquoi la victoire lui était impossible. Poleman, leader du Grand Prix du Qatar dans les premiers tours, le Britannique était parvenu à contenir son coéquipier en dépit des assauts de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/en-images-le-debris-ramasse-par-george-russell-qui-lui-a-coute-le-grand-prix-du-qatar.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2373.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T11:08:19.265Z"
+  },
+  {
+   "id": "news_1cz6e9y",
+   "timestamp": "2026-11-30T10:49:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari a 'tiré le meilleur' de la course, Vasseur révèle avoir été 'assez dur' avec Hamilton et Leclerc",
+   "summary": "Ferrari a connu un week-end compliqué au Grand Prix du Qatar, sur un circuit de Losail qui a étonnamment posé des problèmes à la SF-26. La monoplace de Maranello était bien moins performante que prévu sur une piste qui ne mettait pourtant pas en avant la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-a-tire-le-meilleur-de-la-course-vasseur-revele-avoir-ete-assez-dur-avec,213906.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458379_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T11:08:19.265Z"
+  },
   {
    "id": "news_12lheq2",
    "timestamp": "2026-11-30T10:06:00.000Z",
@@ -893,32 +919,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxXL2/s6/lando-norris-mclaren-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T12:03:56.889Z"
-  },
-  {
-   "id": "news_15njs1i",
-   "timestamp": "2026-11-29T11:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Arvid Lindblad a hâte de défier les Ferrari au Qatar : « Voyons si nous sommes capables de les challenger »",
-   "summary": "Particulièrement honnête sur la déception qui l’a traversé après son erreur commise à Las Vegas, Arvid Lindblad fait face à l’opportunité de rebondir à Losail. Coupable d’avoir perdu le contrôle de sa monoplace derrière la Voiture de sécurité dans le Nevada…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/arvid-lindblad-a-hate-de-defier-les-ferrari-au-qatar-voyons-si-nous-sommes-capables-de-les-challenger.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_03326029_191.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T11:33:52.351Z"
-  },
-  {
-   "id": "news_1yflw6q",
-   "timestamp": "2026-11-29T10:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Russell a retrouvé le plaisir de piloter, Antonelli analyse son déficit de performance",
-   "summary": "Comment analyser ces qualifications dominées par Mercedes F1 au Qatar ? George Russell affirme avoir retrouvé au volant de sa Mercedes W17 des sensations qui lui manquaient depuis plusieurs semaines, décrochant la pole position devant son équipier Kimi…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-a-retrouve-le-plaisir-de-piloter-antonelli-analyse-son-deficit-de,213877.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457722_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T11:33:52.351Z"
   }
  ]
 }
