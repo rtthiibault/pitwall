@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T16:39:14.583Z",
+ "updated": "2026-11-30T17:09:18.440Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T17:09:14.583Z",
+ "next": "2026-11-30T17:39:18.440Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -38,6 +38,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2241-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T16:39:14.583Z"
+  },
+  {
+   "id": "news_1alam9e",
+   "timestamp": "2026-11-30T16:19:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes s'insurge contre une possible revente spéculative de Cadillac F1",
+   "summary": "Toto Wolff a vivement réagi aux informations faisant état d'une possible vente de la participation majoritaire de Mark Walter dans Cadillac F1, estimant qu'une reprise de l'écurie américaine par des fonds d'investissement privés irait à l'encontre des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-s-insurge-contre-une-possible-revente-speculative-de-cadillac-f1,213923.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_71_.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T17:09:18.440Z"
   },
   {
    "id": "news_6e1e8o",
@@ -917,19 +930,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/grand-prix-qatar-2026-resultats-classement/10879073/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/YN7vOjJ6/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T18:05:06.310Z"
-  },
-  {
-   "id": "news_fvgoqz",
-   "timestamp": "2026-11-29T17:39:49.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli vainqueur en champion à Losail, Russell encore maudit",
-   "summary": "Le futur champion du monde Kimi Antonelli a remporté sa 10e victoire de la saison en Formule 1 au Qatar, devançant son coéquipier chez Mercedes, George Russell, diminué par des dégâts sur sa monoplace. Max Verstappen a quant à lui assuré la deuxième place du…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/antonelli-vainqueur-gp-qatar-russell-maudit/10879130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dL19D0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T18:05:06.310Z"
   }
