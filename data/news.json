@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T07:37:34.450Z",
+ "updated": "2026-11-30T08:07:54.355Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T08:07:34.450Z",
+ "next": "2026-11-30T08:37:54.355Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 127
+   "n": 128
   },
   {
    "name": "F1i",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_1wqj6bs",
+   "timestamp": "2026-11-30T07:40:49.000Z",
+   "category": "PADDOCK",
+   "title": "\"Il aurait fallu une tronçonneuse\" pour retirer le débris sous la Mercedes de Russell",
+   "summary": "L'accrochage survenu au premier tour entre les pilotes Racing Bulls, Liam Lawson et Arvid Lindblad, a eu des conséquences plutôt inattendues sur le résultat du Grand Prix du Qatar. George Russell a conservé la tête de la course après s'être élancé en pole…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mercedes-besoin-tronconneuse-retirer-debris-russell-qatar/10879297/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T08:07:54.355Z"
+  },
+  {
    "id": "news_di189c",
    "timestamp": "2026-11-30T07:16:37.000Z",
    "category": "PADDOCK",
@@ -38,6 +51,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6lmAeKL0/s6/lewis-hamilton-ferrari.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T07:37:34.450Z"
+  },
+  {
+   "id": "news_h2si3n",
+   "timestamp": "2026-11-30T07:15:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Russell victime de malchance... ou de l'incompétence de la FIA au Qatar ?",
+   "summary": "George Russell a certes bien des reproches à se faire en cette saison 2026. Mais qu'il est malchanceux ! Pour la onzième fois de l'année, le pilote Mercedes F1 a été victime de circonstances indépendantes de sa volonté, qui ont compromis son résultat final…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-victime-de-malchance-ou-de-l-incompetence-de-la-fia-au-qatar,213901.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458307_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T08:07:54.355Z"
   },
   {
    "id": "news_11ael0y",
@@ -882,32 +908,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457316_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T10:03:37.827Z"
-  },
-  {
-   "id": "news_hmxsus",
-   "timestamp": "2026-11-29T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen toujours en difficulté au Qatar : « C’est la même chose que vendredi honnêtement »",
-   "summary": "En difficulté avec une voiture très sous-vireuse vendredi, Max Verstappen n’a pas trouvé une RB22 qui lui plaît plus ce samedi en qualifications. Le Néerlandais a pourtant travaillé avec ses ingénieurs et ses mécaniciens pour faire en sorte de profondément…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/?p=712591",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1765-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T08:03:03.569Z"
-  },
-  {
-   "id": "news_er7hb",
-   "timestamp": "2026-11-29T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen toujours en difficulté au Qatar : « C’est la même chose que vendredi honnêtement »",
-   "summary": "En difficulté avec une voiture très sous-vireuse vendredi, Max Verstappen n’a pas trouvé une RB22 qui lui plaît plus ce samedi en qualifications. Le Néerlandais a pourtant travaillé avec ses ingénieurs et ses mécaniciens pour faire en sorte de profondément…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/verstappen-toujours-en-difficulte-au-qatar-cest-la-meme-chose-que-vendredi-honnetement.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1765-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T08:33:07.964Z"
   }
  ]
 }
