@@ -427,7 +427,93 @@
       R('#f6f4ee', GRAD('#e7e2d6', 'v', 0.2, 0.8)),
     ],
   };
+  /* ---------- Livrées des Pass PitWall : une par Grand Prix, inspirée du pays (couleurs, motifs, liserés) ----------
+     Peintes sur la monoplace générique. Motifs : boîtes en (u : arrière→nez, v : hauteur, s : écart à l'axe), premier trouvé l'emporte. */
+  const NOSE = { u: [0.6, X], ny: [0.35, X], v: [0.2, X] };                          // dessus du nez et du capot
+  const POD = (u0, u1, v0, v1) => ({ u: [u0, u1], v: [v0, v1], s: [0.35, X] });     // flanc de ponton
+  const DOT = (u, v, d = 0.035) => POD(u, u + d, v, v + d * 1.6);
+  const MK = (c, ...b) => R(c, ...b);
+  const MKF = (c, ...b) => R(c, ...b, FILL);
+  function themed(o, dark) {
+    const base = dark ? '#121317' : o.base, base2 = dark ? '#24272d' : (o.base2 || o.base);
+    const marks = (o.marks || []).map(([c, ...b]) => (dark && c === o.base ? null : MK(c, ...b))).filter(Boolean);
+    return {
+      line: o.line || o.accent, finish: o.finish || { rough: 0.22, clear: 1 },
+      rules: [
+        R(o.wing || o.accent, C, RW, { v: [0.82, X] }), R(o.wing2 || o.wing || o.accent, C, FW, { s: [0.7, X] }), R(o.carbon || '#111216', C, FILL),
+        ...marks.slice(0, 13),
+        R(o.accent, A, FILL), R(o.low || '#0d0e11', LOW), R(o.low || '#0d0e11', { v: [-X, 0.17] }),
+        R(base, GRAD(base2, o.g || 'v', o.ga == null ? 0.2 : o.ga, o.gb == null ? 0.8 : o.gb)),
+      ],
+    };
+  }
+  const GP_SKINS = {
+    outback: { name: 'Outback', gp: 'Australie', desc: 'Ocre rouge et sable, points façon art du désert, liseré blanc', base: '#b5502a', base2: '#e0a35a', accent: '#f2e6cf', wing: '#f2e6cf', line: '#f7efe2', svg: ['#c0592c', '#f2e6cf', '#5a2614', '#f2e6cf'],
+      marks: [['#f7efe2', BAND(0.3, 0.32), { u: [0.25, 0.85] }], ['#f7efe2', DOT(0.32, 0.36)], ['#f7efe2', DOT(0.4, 0.4)], ['#f7efe2', DOT(0.48, 0.36)], ['#5a2614', DOT(0.36, 0.42)], ['#5a2614', DOT(0.44, 0.44)], ['#5a2614', DOT(0.52, 0.42)], ['#f7efe2', NOSE, { s: [-X, 0.06] }]] },
+    jade: { name: 'Dragon de jade', gp: 'Chine', desc: 'Rouge laque, vert jade, écailles dorées sur les pontons', base: '#b3121b', base2: '#7d0a12', accent: '#1f8f6a', wing: '#d6a531', line: '#e5b94a', svg: ['#b3121b', '#1f8f6a', '#d6a531', '#d6a531'],
+      marks: [['#d6a531', POD(0.3, 0.34, 0.32, 0.46)], ['#d6a531', POD(0.38, 0.42, 0.34, 0.48)], ['#d6a531', POD(0.46, 0.5, 0.32, 0.46)], ['#1f8f6a', BAND(0.24, 0.29), { u: [0.2, 0.9] }], ['#d6a531', NOSE, { s: [-X, 0.07] }]] },
+    sakura: { name: 'Sakura', gp: 'Japon', desc: 'Blanc nacré, dégradé rose cerisier, pétales sur les pontons, filet noir', base: '#f8f3f1', base2: '#f2b8c9', g: 'u', ga: 0.15, gb: 0.85, accent: '#e66f96', wing: '#1b1b1f', wing2: '#e66f96', line: '#1b1b1f', finish: { rough: 0.16, clear: 1 }, svg: ['#f8f3f1', '#e66f96', '#1b1b1f', '#f2b8c9'],
+      marks: [['#e66f96', DOT(0.3, 0.38, 0.03)], ['#f2a0ba', DOT(0.35, 0.44, 0.025)], ['#e66f96', DOT(0.41, 0.36, 0.03)], ['#f2a0ba', DOT(0.47, 0.43, 0.025)], ['#e66f96', DOT(0.53, 0.38, 0.03)], ['#1b1b1f', BAND(0.27, 0.285), { u: [0.2, 0.92] }], ['#e66f96', NOSE, { s: [-X, 0.05] }]] },
+    corniche: { name: 'Corniche', gp: 'Arabie saoudite', desc: 'Vert profond, sable blanc, filets or façon arabesque', base: '#0b5d3b', base2: '#06402a', accent: '#f4f1e8', wing: '#c9a24b', line: '#c9a24b', svg: ['#0b5d3b', '#f4f1e8', '#c9a24b', '#c9a24b'],
+      marks: [['#c9a24b', BAND(0.31, 0.33), { u: [0.2, 0.9] }], ['#f4f1e8', BAND(0.26, 0.3), { u: [0.2, 0.9] }], ['#c9a24b', NOSE, { s: [-X, 0.05] }]] },
+    vice: { name: 'Vice', gp: 'Miami', desc: 'Turquoise et rose flamant en dégradé coucher de soleil', base: '#18c3c9', base2: '#ff6fa8', g: 'u', ga: 0.2, gb: 0.85, accent: '#0e1630', wing: '#ff6fa8', wing2: '#18c3c9', line: '#ffffff', svg: ['#18c3c9', '#ff6fa8', '#0e1630', '#ff6fa8'],
+      marks: [['#ffffff', BAND(0.3, 0.315), { u: [0.25, 0.9] }], ['#0e1630', BAND(0.22, 0.26), { u: [0.2, 0.9] }], ['#ffffff', NOSE, { s: [-X, 0.04] }]] },
+    erable: { name: 'Érable', gp: 'Canada', desc: 'Blanc glacier, rouge érable, feuille stylisée sur le ponton', base: '#f4f6f8', base2: '#dfe6ec', accent: '#d52b1e', wing: '#d52b1e', line: '#d52b1e', svg: ['#f4f6f8', '#d52b1e', '#d52b1e', '#d52b1e'],
+      marks: [['#d52b1e', POD(0.38, 0.5, 0.32, 0.46), { h: [1, -0.8, -0.05] }], ['#d52b1e', POD(0.36, 0.52, 0.25, 0.3)], ['#d52b1e', { u: [0.75, X], v: [0.2, X] }], ['#d52b1e', { u: [-X, 0.2] }]] },
+    riviera: { name: 'Riviera Prestige', gp: 'Monaco', desc: 'Blanc cassé, rouge monégasque, liserés or et chrome', base: '#f5f1ea', base2: '#e9e3d8', accent: '#ce1126', wing: '#ce1126', wing2: '#c8a24a', line: '#c8a24a', finish: { rough: 0.14, clear: 1 }, svg: ['#f5f1ea', '#ce1126', '#c8a24a', '#c8a24a'],
+      marks: [['#ce1126', { v: [0.42, X], s: [0.3, X] }], ['#c8a24a', BAND(0.4, 0.42), { u: [0.15, 0.95] }], ['#b9bec6', BAND(0.37, 0.385), { u: [0.15, 0.95] }], ['#ce1126', NOSE, { s: [-X, 0.08] }], ['#c8a24a', NOSE, { s: [0.08, 0.1] }]] },
+    flamenco: { name: 'Flamenco', gp: 'Espagne', desc: 'Rouge sang, jaune safran, volants en vagues', base: '#b5121b', base2: '#8a0d14', accent: '#f6b81a', wing: '#f6b81a', line: '#f6b81a', svg: ['#b5121b', '#f6b81a', '#111', '#f6b81a'],
+      marks: [['#f6b81a', POD(0.3, 0.6, 0.28, 0.4), { h: [0.6, -1, 0.15] }], ['#f6b81a', BAND(0.24, 0.27), { u: [0.2, 0.9] }], ['#111111', BAND(0.42, 0.44), { u: [0.3, 0.6] }], ['#f6b81a', NOSE, { s: [-X, 0.06] }]] },
+    madrilena: { name: 'Madrileña', gp: 'Madrid', desc: 'Rouge carmin et or royal, blason stylisé sur le capot', base: '#9e1b2c', base2: '#6d1020', accent: '#d9a93a', wing: '#d9a93a', line: '#d9a93a', svg: ['#9e1b2c', '#d9a93a', '#2b0a10', '#d9a93a'],
+      marks: [['#d9a93a', BAND(0.3, 0.34), { u: [0.2, 0.9] }], ['#d9a93a', NOSE, { u: [0.45, 0.6], s: [-X, 0.12] }], ['#2b0a10', NOSE, { s: [-X, 0.05] }]] },
+    alpenglow: { name: 'Alpenglow', gp: 'Autriche', desc: 'Rouge et blanc autrichiens, crêtes de montagnes en dégradé', base: '#ed2939', base2: '#b51b28', accent: '#ffffff', wing: '#ffffff', line: '#ffffff', svg: ['#ed2939', '#ffffff', '#4a5563', '#ffffff'],
+      marks: [['#ffffff', POD(0.25, 0.4, 0.2, 0.45), { h: [1.5, -1, -0.15] }], ['#ffffff', POD(0.38, 0.55, 0.2, 0.45), { h: [-1.5, -1, 1.02] }], ['#ffffff', BAND(0.2, 0.24), { u: [0.2, 0.95] }], ['#ffffff', NOSE, { s: [-X, 0.06] }]] },
+    racing_green: { name: 'Racing Green', gp: 'Grande-Bretagne', desc: 'Vert anglais profond, bandes crème, filet or', base: '#0f3b2a', base2: '#0a2a1e', accent: '#efe6cf', wing: '#efe6cf', line: '#c9a24b', finish: { rough: 0.24, clear: 1 }, svg: ['#0f3b2a', '#efe6cf', '#c9a24b', '#efe6cf'],
+      marks: [['#efe6cf', NOSE, { s: [-X, 0.07] }], ['#c9a24b', NOSE, { s: [0.07, 0.085] }], ['#c9a24b', BAND(0.3, 0.315), { u: [0.2, 0.9] }], ['#efe6cf', BAND(0.32, 0.35), { u: [0.2, 0.9] }]] },
+    ardennes: { name: 'Ardennes', gp: 'Belgique', desc: 'Noir forêt, jaune et rouge belges, sapins sur les pontons', base: '#141414', base2: '#1e2a22', accent: '#fdda24', wing: '#ef3340', line: '#fdda24', svg: ['#141414', '#fdda24', '#ef3340', '#fdda24'],
+      marks: [['#fdda24', BAND(0.3, 0.33), { u: [0.2, 0.9] }], ['#ef3340', BAND(0.26, 0.29), { u: [0.2, 0.9] }], ['#2f6b45', POD(0.34, 0.4, 0.36, 0.5), { h: [2, 1, -1.1] }], ['#2f6b45', POD(0.44, 0.5, 0.36, 0.5), { h: [2, 1, -1.3] }], ['#fdda24', NOSE, { s: [-X, 0.05] }]] },
+    danube: { name: 'Danube', gp: 'Hongrie', desc: 'Bleu Danube, vert tokaj, rubans rouge-blanc-vert', base: '#1d4f91', base2: '#0f2f5c', accent: '#3a8f4f', wing: '#ce2939', line: '#ffffff', svg: ['#1d4f91', '#3a8f4f', '#ce2939', '#ffffff'],
+      marks: [['#ce2939', BAND(0.34, 0.36), { u: [0.2, 0.9] }], ['#ffffff', BAND(0.32, 0.34), { u: [0.2, 0.9] }], ['#3a8f4f', BAND(0.3, 0.32), { u: [0.2, 0.9] }], ['#ffffff', NOSE, { s: [-X, 0.05] }]] },
+    oranje: { name: 'Oranje', gp: 'Pays-Bas', desc: 'Orange vif, bleu de Delft, carreaux de faïence', base: '#ff6a00', base2: '#e55300', accent: '#1f3f8f', wing: '#1f3f8f', line: '#ffffff', svg: ['#ff6a00', '#1f3f8f', '#ffffff', '#1f3f8f'],
+      marks: [['#ffffff', POD(0.32, 0.37, 0.34, 0.42)], ['#1f3f8f', POD(0.37, 0.42, 0.34, 0.42)], ['#ffffff', POD(0.42, 0.47, 0.34, 0.42)], ['#1f3f8f', POD(0.32, 0.37, 0.42, 0.5)], ['#ffffff', POD(0.37, 0.42, 0.42, 0.5)], ['#1f3f8f', POD(0.42, 0.47, 0.42, 0.5)], ['#1f3f8f', NOSE, { s: [-X, 0.06] }]] },
+    tricolore: { name: 'Tricolore Corsa', gp: 'Italie', desc: 'Rouge profond, bande vert-blanc-rouge, touches dorées', base: '#a50d12', base2: '#7a080c', accent: '#d4a52a', wing: '#d4a52a', line: '#d4a52a', svg: ['#a50d12', '#d4a52a', '#009246', '#d4a52a'],
+      marks: [['#009246', NOSE, { s: [-X, 0.035] }], ['#ffffff', NOSE, { s: [0.035, 0.07] }], ['#009246', BAND(0.36, 0.38), { u: [0.2, 0.9] }], ['#ffffff', BAND(0.33, 0.36), { u: [0.2, 0.9] }], ['#ce2b37', BAND(0.31, 0.33), { u: [0.2, 0.9] }], ['#d4a52a', BAND(0.29, 0.305), { u: [0.2, 0.9] }]] },
+    caspienne: { name: 'Flamme de la Caspienne', gp: 'Azerbaïdjan', desc: 'Bleu Caspienne, flammes rouge et orange, motif de tapis', base: '#0f6fa8', base2: '#0a4a73', accent: '#ef3340', wing: '#ff8a1e', line: '#ffffff', svg: ['#0f6fa8', '#ef3340', '#ff8a1e', '#ff8a1e'],
+      marks: [['#ff8a1e', POD(0.3, 0.6, 0.2, 0.46), { h: [-1.2, -1, 0.85] }], ['#ef3340', POD(0.3, 0.6, 0.2, 0.5), { h: [-1.2, -1, 0.95] }], ['#3fae49', BAND(0.48, 0.5), { u: [0.2, 0.9] }], ['#ffffff', NOSE, { s: [-X, 0.05] }]] },
+    lonestar: { name: 'Lone Star', gp: 'États-Unis', desc: 'Bleu nuit, étoile blanche, rouge texan', base: '#0b1f4d', base2: '#081538', accent: '#bf0a30', wing: '#bf0a30', line: '#ffffff', svg: ['#0b1f4d', '#bf0a30', '#ffffff', '#ffffff'],
+      marks: [['#ffffff', POD(0.4, 0.48, 0.34, 0.48), { h: [1, 1, -0.82] }], ['#ffffff', POD(0.4, 0.48, 0.34, 0.48), { h: [-1, 1, 0.08] }], ['#bf0a30', BAND(0.26, 0.3), { u: [0.2, 0.95] }], ['#ffffff', BAND(0.3, 0.32), { u: [0.2, 0.95] }], ['#ffffff', NOSE, { s: [-X, 0.05] }]] },
+    muertos: { name: 'Día de Muertos', gp: 'Mexique', desc: 'Noir, orange cempasúchil, fleurs et motifs de calavera', base: '#121212', base2: '#24151a', accent: '#ff8c1a', wing: '#ff8c1a', wing2: '#c2187a', line: '#ff8c1a', svg: ['#121212', '#ff8c1a', '#c2187a', '#ff8c1a'],
+      marks: [['#ff8c1a', DOT(0.32, 0.36, 0.04)], ['#c2187a', DOT(0.38, 0.42, 0.035)], ['#ff8c1a', DOT(0.44, 0.35, 0.04)], ['#29b5c4', DOT(0.5, 0.42, 0.035)], ['#ff8c1a', DOT(0.56, 0.36, 0.04)], ['#f4f1e8', BAND(0.28, 0.295), { u: [0.2, 0.92] }], ['#ff8c1a', NOSE, { s: [-X, 0.05] }]] },
+    carnaval: { name: 'Carnaval / Seleção', gp: 'Brésil', desc: 'Vert émeraude, jaune or, bleu nuit, confettis en mouvement', base: '#009b3a', base2: '#00703c', accent: '#fedf00', wing: '#fedf00', wing2: '#002776', line: '#fedf00', svg: ['#009b3a', '#fedf00', '#002776', '#fedf00'],
+      marks: [['#fedf00', POD(0.3, 0.6, 0.24, 0.48), { h: [0.9, 1, -0.95] }, { h: [-0.9, 1, 0.12] }], ['#002776', DOT(0.42, 0.36, 0.05)], ['#fedf00', DOT(0.28, 0.44, 0.02)], ['#ffffff', DOT(0.56, 0.3, 0.02)], ['#ff4fa0', DOT(0.62, 0.42, 0.02)], ['#fedf00', NOSE, { s: [-X, 0.05] }]] },
+    dunes: { name: 'Dunes de Lusail', gp: 'Qatar', desc: 'Bordeaux qatari, sable doré, dentelure blanche', base: '#8a1538', base2: '#5e0e27', accent: '#e8c98a', wing: '#e8c98a', line: '#ffffff', svg: ['#8a1538', '#e8c98a', '#ffffff', '#e8c98a'],
+      marks: [['#ffffff', POD(0.2, 0.26, 0.2, 0.6)], ['#ffffff', POD(0.26, 0.29, 0.25, 0.35)], ['#ffffff', POD(0.26, 0.29, 0.42, 0.52)], ['#e8c98a', POD(0.35, 0.65, 0.2, 0.36), { h: [0.5, -1, 0.15] }], ['#e8c98a', NOSE, { s: [-X, 0.05] }]] },
+    azulejo: { name: 'Azulejo', gp: 'Portugal', desc: 'Blanc faïence, bleu cobalt, carreaux peints', base: '#f4f6f9', base2: '#dfe7f1', accent: '#1d4fa0', wing: '#1d4fa0', line: '#1d4fa0', svg: ['#f4f6f9', '#1d4fa0', '#c8102e', '#1d4fa0'],
+      marks: [['#1d4fa0', POD(0.32, 0.38, 0.34, 0.44)], ['#1d4fa0', POD(0.44, 0.5, 0.34, 0.44)], ['#1d4fa0', POD(0.38, 0.44, 0.44, 0.54)], ['#1d4fa0', POD(0.5, 0.56, 0.44, 0.54)], ['#c8102e', BAND(0.26, 0.28), { u: [0.2, 0.92] }], ['#1d4fa0', NOSE, { s: [-X, 0.06] }]] },
+    bosphore: { name: 'Bosphore', gp: 'Turquie', desc: 'Rouge turc, croissant blanc, bleu d\'Iznik', base: '#c8102e', base2: '#8f0b21', accent: '#ffffff', wing: '#1f6fb2', line: '#ffffff', svg: ['#c8102e', '#ffffff', '#1f6fb2', '#ffffff'],
+      marks: [['#ffffff', POD(0.4, 0.5, 0.32, 0.5)], ['#c8102e', POD(0.43, 0.51, 0.34, 0.48)], ['#1f6fb2', BAND(0.26, 0.29), { u: [0.2, 0.92] }], ['#ffffff', NOSE, { s: [-X, 0.05] }]] },
+    neon_sg: { name: 'Night Neon · Marina', gp: 'Singapour', desc: 'Carbone noir, liserés lumineux cyan et rouge, orchidée', base: '#08090c', base2: '#141823', accent: '#ef3340', wing: '#22e5ff', line: '#22e5ff', finish: { rough: 0.3, clear: 1 }, svg: ['#0b0c10', '#ef3340', '#22e5ff', '#22e5ff'],
+      marks: [['#22e5ff', BAND(0.3, 0.315), { u: [0.15, 0.95] }], ['#ef3340', BAND(0.26, 0.272), { u: [0.15, 0.95] }], ['#c86dd7', DOT(0.42, 0.38, 0.05)], ['#22e5ff', NOSE, { s: [-X, 0.03] }]] },
+    neon_lv: { name: 'Night Neon · Strip', gp: 'Las Vegas', desc: 'Carbone noir, néons magenta et or du Strip', base: '#08090c', base2: '#1a0f24', accent: '#ff2bd6', wing: '#f5c518', line: '#ff2bd6', finish: { rough: 0.3, clear: 1 }, svg: ['#0b0c10', '#ff2bd6', '#f5c518', '#f5c518'],
+      marks: [['#ff2bd6', BAND(0.3, 0.315), { u: [0.15, 0.95] }], ['#f5c518', BAND(0.27, 0.282), { u: [0.15, 0.95] }], ['#f5c518', DOT(0.32, 0.4, 0.02)], ['#f5c518', DOT(0.38, 0.4, 0.02)], ['#f5c518', DOT(0.44, 0.4, 0.02)], ['#ff2bd6', NOSE, { s: [-X, 0.03] }]] },
+    neon_bh: { name: 'Night Neon · Perle', gp: 'Bahreïn', desc: 'Carbone noir, liserés or et rouge, perle nacrée', base: '#08090c', base2: '#1d1414', accent: '#ce1126', wing: '#d4a52a', line: '#d4a52a', finish: { rough: 0.3, clear: 1 }, svg: ['#0b0c10', '#ce1126', '#d4a52a', '#d4a52a'],
+      marks: [['#d4a52a', BAND(0.3, 0.315), { u: [0.15, 0.95] }], ['#ce1126', BAND(0.26, 0.272), { u: [0.15, 0.95] }], ['#efe9e0', DOT(0.44, 0.38, 0.045)], ['#d4a52a', NOSE, { s: [-X, 0.03] }]] },
+    neon_ad: { name: 'Night Neon · Yas', gp: 'Abou Dabi', desc: 'Carbone noir, vague cyan et violette du Yas Hotel', base: '#08090c', base2: '#120f26', accent: '#8b3dff', wing: '#22e5ff', line: '#22e5ff', finish: { rough: 0.3, clear: 1 }, svg: ['#0b0c10', '#8b3dff', '#22e5ff', '#22e5ff'],
+      marks: [['#22e5ff', POD(0.25, 0.7, 0.3, 0.38), { h: [0.4, -1, 0.2] }], ['#8b3dff', POD(0.25, 0.7, 0.3, 0.42), { h: [0.4, -1, 0.26] }], ['#22e5ff', NOSE, { s: [-X, 0.03] }]] },
+  };
+  // circuit -> livrée
+  const GP_SKIN_OF = { albert_park: 'outback', shanghai: 'jade', suzuka: 'sakura', bahrain: 'neon_bh', jeddah: 'corniche', miami: 'vice', villeneuve: 'erable', monaco: 'riviera', catalunya: 'flamenco', madring: 'madrilena',
+    red_bull_ring: 'alpenglow', silverstone: 'racing_green', spa: 'ardennes', hungaroring: 'danube', zandvoort: 'oranje', monza: 'tricolore', imola: 'tricolore', baku: 'caspienne', marina_bay: 'neon_sg',
+    americas: 'lonestar', rodriguez: 'muertos', interlagos: 'carnaval', vegas: 'neon_lv', losail: 'dunes', yas_marina: 'neon_ad', portimao: 'azulejo', istanbul: 'bosphore' };
+  Object.entries(GP_SKINS).forEach(([k, o]) => {
+    LIVERY_RULES['skin_gp_' + k] = themed(o, false);
+    LIVERY_RULES['skin_gp_' + k + '_c'] = themed(o, true);   // variante « Édition carbone » (2e skin des Pass longs)
+    SKIN_SVG['gp_' + k] = { body: o.svg[0], accent: o.svg[1], detail: o.svg[2], helmet: o.svg[3] };
+    SKIN_SVG['gp_' + k + '_c'] = { body: '#141519', accent: o.svg[1], detail: o.svg[2], helmet: o.svg[3] };
+  });
+  const gpSkin = (circuitId) => { const k = GP_SKIN_OF[circuitId]; if (!k) return null; const o = GP_SKINS[k]; return { key: k, id: 'gp_' + k, alt: 'gp_' + k + '_c', name: o.name, gp: o.gp, desc: o.desc, colors: o.svg }; };
+  const skinInfo = (id) => { const m = /^gp_(.+?)(_c)?$/.exec(id || ''); if (!m || !GP_SKINS[m[1]]) return null; const o = GP_SKINS[m[1]]; return { id, name: m[2] ? `${o.name} · Édition carbone` : o.name, desc: m[2] ? `${o.desc} — version carbone` : o.desc, gp: o.gp, colors: o.svg }; };
   const liveryRules = (id) => LIVERY_RULES[id] || null;
 
-  F1.visuals = { car, svgCar, hydrate, livery, liveryRules, loadPortraits, portrait, allPortraits };
+  F1.visuals = { car, svgCar, hydrate, livery, liveryRules, loadPortraits, portrait, allPortraits, gpSkin, skinInfo, GP_SKINS, GP_SKIN_OF };
 })(globalThis.F1 = globalThis.F1 || {});

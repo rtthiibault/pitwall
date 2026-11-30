@@ -1373,30 +1373,34 @@
   const TUNNEL_SLOT2_PC = 1500;
   const TUNNEL_BET_CD = 2 * 3600e3;   // délai entre deux paris en soufflerie (on ne peut pas les enchaîner)
 
-  /* ---------- Passe de saison : 24 paliers ----------
-     +100 XP par course de campagne, +150 XP par tentative au GP Hebdomadaire, 125 XP par palier (≈ un palier toutes les 1 à 1,5 courses). */
-  const PASS_TIERS = 24, PASS_XP_RACE = 100, PASS_XP_WEEKLY = 150;
-  /* Paliers progressifs : 250 XP pour le 1er, +19 XP à chaque palier (687 XP pour le 24e), 11 244 XP au total.
-     Joueur régulier (6 courses par jour, ~640 XP/jour) : Pass terminé vers le 17e-18e jour ; occasionnel (3/jour) : ~22 paliers sur le mois. */
-  const passCost = (t) => 250 + 19 * (t - 1);
+  /* ---------- Pass PitWall : un Pass par Grand Prix réel, 12 paliers, ≈ 4 jours de jeu régulier ----------
+     XP : course F1 Manager ou Carrière 100, GP Hebdo 150, point presse / qualifs Carrière 30, grille de pronos complète 80,
+     bonne réponse de grille 25, objectif du jour 40. Joueur régulier ≈ 800 XP par jour. */
+  const PASS_TIERS = 12, PASS_XP_RACE = 100, PASS_XP_WEEKLY = 150, PASS_XP_CAREER_ACT = 30, PASS_XP_GRILLE = 80, PASS_XP_GOOD = 25, PASS_XP_OBJ = 40;
+  // 150 XP pour le 1er palier, jusqu'à 400 pour le 12e : 3 300 XP au total
+  const passCost = (t) => Math.round(150 + ((t - 1) * 250) / 11);
   const passCum = (t) => { let s = 0; for (let i = 1; i <= t; i++) s += passCost(i); return s; };
   const PASS_XP_MAX = passCum(PASS_TIERS);
-  // progression dans le palier en cours : { tier atteint, xp dans le palier suivant, xp nécessaire }
   function passProgress(xp) { const t = passTier(xp); return t >= PASS_TIERS ? { tier: t, cur: passCost(PASS_TIERS), need: passCost(PASS_TIERS) } : { tier: t, cur: (xp || 0) - passCum(t), need: passCost(t + 1) }; }
-  // coffres mystères : contenu tiré au hasard à l'ouverture (fourchette de PitCoins selon le coffre)
-  const PASS_CHEST = { s: { name: 'Coffre Standard', pc: 15, min: 8, max: 22 }, m: { name: 'Coffre Avancé', pc: 35, min: 22, max: 48 }, l: { name: 'Coffre Prestige', pc: 80, min: 55, max: 105 } };
+  // coffres sobres : PitCoins du F1 Manager, PitCoins de la Carrière ou jetons de paris, montant tiré à l'ouverture
+  const PASS_CHEST = { s: { name: 'Petit coffre', k: 1 }, m: { name: 'Coffre', k: 2.2 }, l: { name: 'Grand coffre', k: 4.5 } };
+  const CHEST_CUR = { pc: { label: 'PitCoins F1 Manager', min: 10, max: 20 }, cpc: { label: 'PitCoins Carrière', min: 10, max: 20 }, jt: { label: 'Jetons de paris', min: 30, max: 60 } };
+  // anciennes livrées du Pass de saison (toujours équipables)
   const PASS_LIVERIES = [
-    { id: 'carbon', tier: 8, name: 'Carbone Nu', desc: 'Fibre de carbone brute, finition mate, filet argent', c: ['#141518', '#c9ccd2'] },
-    { id: 'neon', tier: 16, name: 'Nuit / Néon', desc: 'Bleu nuit profond, néons magenta et cyan', c: ['#0b0b1e', '#ff2bd6', '#22f0ff'] },
-    { id: 'gold', tier: 24, name: 'Championne Or & Blanc', desc: 'Blanc nacré, ailerons et filets or', c: ['#f6f4ee', '#d4a52a'] },
+    { id: 'carbon', name: 'Carbone Nu', desc: 'Fibre de carbone brute, finition mate, filet argent', c: ['#141518', '#c9ccd2'] },
+    { id: 'neon', name: 'Nuit / Néon', desc: 'Bleu nuit profond, néons magenta et cyan', c: ['#0b0b1e', '#ff2bd6', '#22f0ff'] },
+    { id: 'gold', name: 'Championne Or & Blanc', desc: 'Blanc nacré, ailerons et filets or', c: ['#f6f4ee', '#d4a52a'] },
   ];
   const PASS_LIVERY_BY = new Map(PASS_LIVERIES.map((l) => [l.id, l]));
-  function passReward(tier) {
-    const liv = PASS_LIVERIES.find((l) => l.tier === tier);
-    if (liv) return { kind: 'livery', id: liv.id, name: `Livrée ${liv.name}` };
-    if (tier % 6 === 0) return { kind: 'token', name: 'Jeton de tentative GP Hebdo' };
-    const size = tier % 5 === 0 ? 'l' : tier % 2 === 0 ? 'm' : 's';
-    return { kind: 'chest', size, pc: PASS_CHEST[size].pc, min: PASS_CHEST[size].min, max: PASS_CHEST[size].max, name: PASS_CHEST[size].name };
+  const liveryInfo = (id) => PASS_LIVERY_BY.get(id) || (F1.visuals && F1.visuals.skinInfo && F1.visuals.skinInfo(id)) || { id, name: id, desc: '', colors: [] };
+  /* récompense d'un palier, selon le Pass (P.skins = livrées offertes : la livrée du pays au palier 12, sa variante carbone au 6 si le Pass dure 2 semaines ou plus) */
+  function passReward(tier, P) {
+    const skins = (P && P.skins) || [];
+    if (tier === PASS_TIERS && skins[0]) return { kind: 'livery', id: skins[0], name: `Livrée ${liveryInfo(skins[0]).name}` };
+    if (tier === 6 && skins[1]) return { kind: 'livery', id: skins[1], name: `Livrée ${liveryInfo(skins[1]).name}` };
+    if (tier === 4) return { kind: 'token', name: 'Jeton de tentative GP Hebdo' };
+    const size = tier >= 9 ? 'l' : tier >= 5 ? 'm' : 's', cur = ['pc', 'jt', 'cpc'][tier % 3], C = CHEST_CUR[cur], K = PASS_CHEST[size].k;
+    return { kind: 'chest', size, cur, min: Math.round(C.min * K), max: Math.round(C.max * K), name: `${PASS_CHEST[size].name} · ${C.label}` };
   }
   const passTier = (xp) => { let t = 0; while (t < PASS_TIERS && passCum(t + 1) <= (xp || 0)) t++; return t; };
 
@@ -1426,7 +1430,7 @@
     forecastLaps, trend, ruleOk, RULE_PENALTY, tyreStatus, MODES, redoLap, dryFor, FUEL_LOAD, MIX, ERS, ENG_CRIT, TYRE_LO, TYRE_HI, fuelDelta, KG,
     CLIMATE, climateOf, trackState, forecast, TYRES, isSlick, tyreDelta, DILEMMA_LAPS, dilemmaLaps, lapsOf, RACE_LAPS, planFor, REFILL_H, createRace, stepLap, dilemmaFor, applyChoice, RADIO, neutralStart,
     WEEKLY_ATTEMPTS, WEEKLY_FIRST_PRIME, isoWeek, weeklyEvent, weeklyBots, fmtRaceTime, fmtGap, weeklyPrize, CIRCUIT_NAME,
-    passCost, passCum, passProgress, PASS_XP_MAX, SEASON_PRIZE, SEASON_KEEP, monthKey, TUNNEL_BET_CD, aiLineup, driverPrice, driverLeagueReq, driverValueV1, valueOfDriverV1, PRICE_PTS, SPONSOR_COOLDOWN, rdBuildMs, rushCost, TUNNEL_SLOT2_PC, PASS_TIERS, PASS_XP_RACE, PASS_XP_WEEKLY, PASS_CHEST, PASS_LIVERIES, PASS_LIVERY_BY, passReward, passTier,
+    passCost, passCum, passProgress, PASS_XP_MAX, PASS_XP_CAREER_ACT, PASS_XP_GRILLE, PASS_XP_GOOD, PASS_XP_OBJ, CHEST_CUR, liveryInfo, SEASON_PRIZE, SEASON_KEEP, monthKey, TUNNEL_BET_CD, aiLineup, driverPrice, driverLeagueReq, driverValueV1, valueOfDriverV1, PRICE_PTS, SPONSOR_COOLDOWN, rdBuildMs, rushCost, TUNNEL_SLOT2_PC, PASS_TIERS, PASS_XP_RACE, PASS_XP_WEEKLY, PASS_CHEST, PASS_LIVERIES, PASS_LIVERY_BY, passReward, passTier,
     SPONSORS, SPONSOR_BY_ID, goalText, sponsorTerms, sponsorAfterRace, SUB_K,
     MATE_PC_CAP, LV_COST_K, TEAM_NAME, TEAM_CODE, GRID, GRID_BY, shortName, newsForm, mateValue, MATE_K, matePC, MATE_PC_K, F1_POINTS, mateEntry, START_PC, RACES_PER_DAY, FIELD, LAPS, STATS, UP_STEP, UP_MAX, upCost, LEAGUES, leagueOf, nextLeague, LICENCE, leagueFor, licenceDue, licOf, LP_TABLE, lpScale, AGE_PRICE, driverValue, valueOfDriver, RESALE_K, XP_DIV, PC_TABLE,
     RD_CATS, RD_PARTS, RD_BY_ID, rdBranches, partState, partsBonus,

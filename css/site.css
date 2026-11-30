@@ -691,3 +691,42 @@ body.on-home .hx-rail li::before { display: none; }
 .rc-sc .rc-lap span, .rc-sc .rc-lap b, .rc-sc .rc-lap small, .rc-vsc .rc-lap span, .rc-vsc .rc-lap b, .rc-vsc .rc-lap small { color: #f5c518; }
 .rc-green .rc-lap span, .rc-green .rc-lap b, .rc-green .rc-lap small { color: #2fd85a; }
 @media (prefers-reduced-motion: reduce) { .rc-band { animation: none; } }
+/* =====================================================================================
+   Pass PitWall (onglet du haut, un Pass par Grand Prix)
+   ===================================================================================== */
+.pass-btn { position: relative; display: inline-flex; align-items: center; gap: 6px; }
+.pass-btn .pass-ico { width: 18px; height: 18px; }
+.pass-nb { position: absolute; top: -6px; right: -6px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: #e10600; color: #fff; font-style: normal; font-size: 11px; font-weight: 800; line-height: 18px; text-align: center; box-shadow: 0 0 0 2px var(--bg, #13171c); }
+.pp-hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px; margin-top: 8px; padding: 28px; border-radius: 16px; overflow: hidden;
+  background: linear-gradient(120deg, color-mix(in srgb, var(--k1) 30%, #111318) 0%, #111318 55%, color-mix(in srgb, var(--k2) 18%, #111318) 100%); border: 1px solid color-mix(in srgb, var(--k2) 35%, rgba(255,255,255,.08)); }
+.pp-hero::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: linear-gradient(90deg, var(--k1), var(--k2), var(--k3)); }
+.pp-l { display: grid; align-content: center; gap: 18px; min-width: 0; }
+.pp-l > small { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #c9ced6; }
+.pp-l h1 { margin: 0; font-size: clamp(36px, 5vw, 68px); font-weight: 900; font-variation-settings: 'wdth' 116; line-height: .92; letter-spacing: -.02em; }
+.pp-end > span { font-size: 13px; color: #aab2bd; }
+.pp-cd { display: flex; gap: 14px; margin-top: 4px; }
+.pp-cd span { display: flex; align-items: baseline; gap: 3px; } .pp-cd b { font-size: 34px; font-weight: 900; font-variation-settings: 'wdth' 116; font-variant-numeric: tabular-nums; line-height: 1; } .pp-cd small { font-size: 13px; color: #aab2bd; }
+.pp-lvl { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.pp-ring { display: grid; place-items: center; width: 74px; height: 74px; border-radius: 50%; border: 3px solid var(--k2); background: rgba(0,0,0,.25); align-content: center; }
+.pp-ring b { font-size: 30px; font-weight: 900; line-height: 1; } .pp-ring small { font-size: 12px; color: #aab2bd; }
+.pp-prog { flex: 1; min-width: 200px; display: grid; gap: 6px; } .pp-prog span { font-size: 12.5px; color: #c3c9d2; }
+.pp-bar { height: 8px; border-radius: 999px; background: rgba(255,255,255,.1); overflow: hidden; } .pp-bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--k1), var(--k2)); }
+.pp-r { display: grid; align-content: center; justify-items: center; gap: 4px; text-align: center; }
+.pp-show { width: 100%; max-width: 460px; filter: drop-shadow(0 18px 22px rgba(0,0,0,.5)); } .pp-show svg, .pp-show img, .pp-show canvas { width: 100%; height: auto; display: block; }
+.pp-r b { font-size: 20px; font-weight: 900; font-variation-settings: 'wdth' 116; } .pp-r small { font-size: 13px; color: #c3c9d2; max-width: 44ch; }
+.pp-tag { margin-top: 6px; padding: 4px 12px; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); font-size: 12px; font-weight: 700; }
+.pp-earn { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 18px 0; }
+.pp-earn b { font-size: 14px; margin-right: 6px; }
+.pp-earn span { padding: 6px 12px; border-radius: 999px; background: var(--l1, #1a1e25); border: 1px solid var(--hair, #272b32); font-size: 12.5px; color: #c9ced6; }
+.pp-earn span i { font-style: normal; font-weight: 800; color: #2ee59d; margin-left: 4px; }
+.pp-grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)) !important; }
+.pp-car { width: 100%; } .pp-car svg, .pp-car img, .pp-car canvas { width: 100%; height: auto; display: block; }
+.pp-foot { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 18px; }
+.pp-foot > div { display: grid; gap: 4px; padding: 14px 16px; border-radius: 10px; background: var(--l1, #1a1e25); border: 1px solid var(--hair, #272b32); }
+.pp-foot small { font-size: 12px; color: var(--muted); } .pp-foot b { font-size: 22px; font-weight: 900; }
+.pp-hist { display: flex !important; flex-wrap: wrap; gap: 6px; align-content: start; } .pp-hist small { width: 100%; }
+.pp-h { padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,.06); font-size: 12px; } .pp-h b { font-size: 12px; margin-left: 4px; }
+.pr-rev { display: grid; gap: 10px; justify-items: center; text-align: center; min-width: min(380px, 80vw); }
+.pr-rev-stage { width: 120px; } .pr-rev h3 { margin: 0; font-size: 22px; }
+.pr-l { display: flex; align-items: baseline; gap: 8px; } .pr-l b { font-size: 22px; font-weight: 900; color: #2ee59d; } .pr-l span { color: #c9ced6; } .pr-l.liv b { color: inherit; }
+@media (max-width: 900px) { .pp-hero { grid-template-columns: 1fr; padding: 20px; } .pp-cd b { font-size: 26px; } }

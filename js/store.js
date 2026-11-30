@@ -75,12 +75,26 @@
     if (!state || state.v !== 1) state = blank();
     if (!state.manager) state.manager = blankManager();
     normMgr(state.manager);
+    migrateLic(state.manager);
     if (state.career) normMgr(state.career);
     if (!state.stats) state.stats = { tokensEarned: 0, newsWins: 0, leagueJoined: false, pwVisits: 0, podiumPicks: 0 };
     if (!state.achClaimed) state.achClaimed = {};
     if (state.avatar === undefined) state.avatar = null;
     return state;
   }
+  /* Licences v2 : Bronze à Platine restent acquis ; Diamant et Légende ne le sont que s'ils ont été payés.
+     Les LP sont plafonnés au seuil de la ligue dont la licence n'est pas encore payée (le surplus est perdu). */
+  function migrateLic(m) {
+    const MG = F1.manager; if (!MG || !MG.LEAGUES) return;
+    if (m.licV !== 2) {
+      m.licV = 2;
+      const paid = (m.log || []).filter((x) => /^Licence /.test(x.reason || '')).map((x) => MG.LEAGUES.findIndex((L) => `Licence ${L.name}` === x.reason)).filter((i) => i >= 0);
+      const maxPaid = paid.length ? Math.max(...paid) : -1;
+      if ((m.lic || 0) > 3 && maxPaid < m.lic) m.lic = Math.max(3, maxPaid);
+    }
+    capLp(m);
+  }
+  function capLp(m) { const MG = F1.manager; const nx = MG && MG.LEAGUES[MG.licOf(m) + 1]; if (nx && m.lp > nx.min) m.lp = nx.min; }
   function normMgr(m) {
     if (!m.parts) m.parts = {};
     // licences : les ligues déjà atteintes avant leur arrivée restent acquises
@@ -275,12 +289,14 @@
     const c = career().cal, pop = answers.reduce((a, x) => a + (x.pop || 0), 0), form = answers.reduce((a, x) => a + (x.form || 0), 0);
     c.pop = Math.max(0, Math.min(100, (c.pop || 40) + pop)); c.form = Math.max(-3, Math.min(3, form)); c.mediaGp = c.gp;
     c.media.unshift({ season: c.season, gp: c.gp, pop, form }); if (c.media.length > 30) c.media.pop();
+    addPassXp(F1.manager ? F1.manager.PASS_XP_CAREER_ACT : 0);
     save(); return { pop, form, total: c.pop };
   }
   // qualifications : grille de la prochaine course, et duel en qualifs face au coéquipier
   function careerSetQuali(q) {
     const c = career().cal; c.quali = { ...q, key: `${c.season}-${c.gp}-${c.run}` };
     if (q.matePos) { if (q.myPos < q.matePos) c.duel.q[0]++; else c.duel.q[1]++; }
+    addPassXp(F1.manager ? F1.manager.PASS_XP_CAREER_ACT : 0);
     save(); return c.quali;
   }
   // actualités fictives de la Carrière (les 80 plus récentes)
@@ -410,6 +426,7 @@
     const pc = Math.round(o.pc * mult);
     daily().claimed[id] = Date.now();
     addPC(pc, `Objectif : ${o.txt}`);
+    addPassXp(F1.manager ? F1.manager.PASS_XP_OBJ : 0);
     if (objectives().every((x) => x.claimed)) unlock('mgr_obj');
     save();
     return pc;
@@ -489,25 +506,65 @@
   }
 
   /* ---------- Pass de saison ---------- */
-  const pass = () => { const m = mgr(); if (!m.pass) m.pass = blankPass(); return m.pass; };
-  function addPassXp(n) { const MG = F1.manager; if (!MG) return 0; const p = pass(); p.xp = Math.min(MG.PASS_XP_MAX, (p.xp || 0) + n); return n; }
+  const pass = () => { const m = get().manager; if (!m.pass) m.pass = blankPass(); return m.pass; };
+  // crédite un coffre : PitCoins F1 Manager, PitCoins Carrière ou jetons de paris
+  function creditChest(cur, n, reason) {
+    if (cur === 'jt') { state.balance = Math.round((state.balance + n) * 100) / 100; track(); return; }
+    const m = cur === 'cpc' ? career() : get().manager;
+    m.pc = Math.round((m.pc + n) * 100) / 100; m.log.unshift({ t: Date.now(), n, reason }); if (m.log.length > 40) m.log.pop();
+  }
+  /* Le Pass suit le calendrier réel : cur = { id, name, circuitId, end, skins } (Grand Prix en cours).
+     Quand le Grand Prix change, le Pass est clos : les paliers atteints mais pas réclamés sont crédités, puis le nouveau Pass démarre. */
+  function passSync(cur) {
+    if (!cur || !F1.manager) return null;
+    const p = pass();
+    if (p.gp === cur.id) { p.end = cur.end; p.name = cur.name; p.skins = p.skins || cur.skins; return null; }
+    const got = closePass(p);
+    const done = [...(p.done || [])];
+    if (p.gp) done.push({ gp: p.gp, name: p.name, tier: F1.manager.passTier(p.xp), at: Date.now() });
+    else if (p.season) done.push({ name: `Pass de saison ${p.season}`, at: Date.now() });
+    get().manager.pass = { gp: cur.id, name: cur.name, circuitId: cur.circuitId, end: cur.end, skins: cur.skins || [], xp: 0, claimed: {}, got: {}, tokens: p.tokens || 0, liveries: p.liveries || [], skin: p.skin || null, done: done.slice(-40) };
+    save();
+    return got && (got.n || got.liveries.length) ? { ...got, from: p.gp ? p.name : 'Pass de saison' } : null;
+  }
+  // clôture : tout ce qui a été atteint est crédité
+  function closePass(p) {
+    const MG = F1.manager, out = { n: 0, pc: 0, cpc: 0, jt: 0, tokens: 0, liveries: [] };
+    if (p.gp) {
+      const t = MG.passTier(p.xp);
+      for (let i = 1; i <= t; i++) if (!p.claimed[i]) { const r = claimTier(p, i); out.n++; if (r.kind === 'chest') out[r.cur] += r.amount; else if (r.kind === 'token') out.tokens++; else out.liveries.push(r.id); }
+    } else if (p.xp) {
+      // ancien Pass de saison mensuel (24 paliers) : paliers atteints non réclamés
+      const oldCost = (k) => 250 + 19 * (k - 1); let cum = 0;
+      for (let i = 1; i <= 24; i++) { cum += oldCost(i); if (cum > p.xp) break; if (p.claimed && p.claimed[i]) continue; out.n++;
+        const liv = { 8: 'carbon', 16: 'neon', 24: 'gold' }[i];
+        if (liv) { if (!p.liveries.includes(liv)) p.liveries.push(liv); out.liveries.push(liv); }
+        else if (i % 6 === 0) { p.tokens = (p.tokens || 0) + 1; out.tokens++; }
+        else { creditChest('pc', 30, `Pass de saison ${p.season} : palier ${i} crédité`); out.pc += 30; } }
+    }
+    return out;
+  }
+  function claimTier(p, tier) {
+    const MG = F1.manager, r = MG.passReward(tier, p);
+    if (r.kind === 'chest') {
+      r.amount = r.min + Math.round(Math.random() * (r.max - r.min));
+      if (!p.got) p.got = {};
+      p.got[tier] = { cur: r.cur, n: r.amount };
+      creditChest(r.cur, r.amount, `Pass ${p.name || 'PitWall'} : ${r.name} (palier ${tier})`);
+    } else if (r.kind === 'token') p.tokens = (p.tokens || 0) + 1;
+    else if (r.kind === 'livery' && !p.liveries.includes(r.id)) p.liveries.push(r.id);
+    p.claimed[tier] = Date.now();
+    return r;
+  }
+  const passReady = () => { const p = pass(); if (!p.gp || !F1.manager) return 0; const t = F1.manager.passTier(p.xp); let n = 0; for (let i = 1; i <= t; i++) if (!p.claimed[i]) n++; return n; };
+  function addPassXp(n) { const MG = F1.manager; if (!MG) return 0; const p = pass(); if (!p.gp) return 0; p.xp = Math.min(MG.PASS_XP_MAX, (p.xp || 0) + n); return n; }
   function claimPass(tier) {
     const MG = F1.manager, p = pass();
     tier = +tier;
     if (!(tier >= 1 && tier <= MG.PASS_TIERS)) throw new Error('Palier inconnu');
     if (MG.passTier(p.xp) < tier) throw new Error('Palier pas encore atteint');
     if (p.claimed[tier]) throw new Error('Récompense déjà réclamée');
-    const r = MG.passReward(tier);
-    if (r.kind === 'chest') {
-      // coffre mystère : contenu tiré à l'ouverture
-      r.pc = r.min + Math.round(Math.random() * (r.max - r.min));
-      if (!p.got) p.got = {};
-      p.got[tier] = r.pc;
-      addPC(r.pc, `Pass de saison ${p.season} : ${r.name} (palier ${tier})`);
-    }
-    else if (r.kind === 'token') p.tokens = (p.tokens || 0) + 1;
-    else if (r.kind === 'livery' && !p.liveries.includes(r.id)) p.liveries.push(r.id);
-    p.claimed[tier] = Date.now();
+    const r = claimTier(p, tier);
     save();
     return r;
   }
@@ -549,6 +606,8 @@
     save();
     return rec;
   }
+  // XP du Pass une seule fois par clé (ex. grille complète d'un GP, bonnes réponses corrigées)
+  function passXpOnce(key, n) { const p = pass(), m = get().manager; if (!p.gp) return 0; m.xpOnce = m.xpOnce || {}; if (m.xpOnce[key]) return 0; m.xpOnce[key] = Date.now(); const ks = Object.keys(m.xpOnce); if (ks.length > 300) delete m.xpOnce[ks[0]]; addPassXp(n); save(); return n; }
   function setSkin(id) {
     const p = pass();
     if (id && !p.liveries.includes(id)) throw new Error('Livrée pas encore débloquée');
@@ -625,8 +684,8 @@
     m.next = { seed: (Math.random() * 4294967296) >>> 0, tyre: m.next.tyre, plan: m.next.plan };   // nouvelle météo pour la course suivante
     const before = m.lp;
     m.lp = Math.max(0, m.lp + r.lp);
-    // licence pas encore payée : les LP ne redescendent pas sous le seuil de la ligue suivante
-    { const due = F1.manager.LEAGUES[F1.manager.licOf(m) + 1]; if (due && before >= due.min) m.lp = Math.max(m.lp, due.min); }
+    // licence pas encore payée : les LP restent bloqués au seuil de la ligue suivante (ni au-dessus, ni en dessous)
+    { const due = F1.manager.LEAGUES[F1.manager.licOf(m) + 1]; if (due && before >= due.min) m.lp = Math.max(m.lp, due.min); if (due && m.lp > due.min) { r.lpLost = m.lp - due.min; m.lp = due.min; } }
     m.best = Math.max(m.best, m.lp);
     addPC(r.pc, `Course : P${r.pos}${r.dnf ? ' (abandon)' : ''}`);
     m.races.unshift({ ...r, t: Date.now(), lpBefore: before, lpAfter: m.lp }); if (m.races.length > 30) m.races.pop();
@@ -770,5 +829,5 @@
   function reset() { const n = get().name; state = blank(); state.name = n; save(); }
   const popUnlocked = () => unlocked.splice(0);
 
-  F1.store = { buyLicence, careerNewsAdd, careerOpen, careerMedia, careerSetQuali, careerQualiFor, setMode, getMode, career, careerStandings, careerNewSeason, careerReset, RUNS_PER_GP, seasonRoll, passNextOpen, curMonth, betWait, mateLocked, setNumber, installPart, rushJob, unlockSlot2, jobOf, tunnel, pass, claimPass, passComplete, nextSeason, setSkin, weeklyMax, sponsorCooldown, achProgress, claimAch, achClaimable, noteStat, setAvatar, ACH_BY, buyMate, releaseMate, weeklyGP, useWeeklyAttempt, recordWeekly, claimWeeklyGP, signSponsor, load, get, save, onChange, mgr, addPC, hireStaff, upgradeGarage, racesPerDay, extraCost, refillIn, canPayExtra, setTyre, setPlan, consumeRace, objectives, claimObjective, buyDriver, buyChassis, upgrade, research, setSetup, racesLeft, recordRace, dayKey, placeBet, settleAll, claimWeekly, claimSeason, canClaimSeason, SEASON_BONUS, canClaim, rescue, canRescue, stats, setName, exportCode, importCode, reset, popUnlocked, ACH, START, WEEKLY, RESCUE, MAX_ODDS };
+  F1.store = { passSync, passReady, passXpOnce, buyLicence, careerNewsAdd, careerOpen, careerMedia, careerSetQuali, careerQualiFor, setMode, getMode, career, careerStandings, careerNewSeason, careerReset, RUNS_PER_GP, seasonRoll, passNextOpen, curMonth, betWait, mateLocked, setNumber, installPart, rushJob, unlockSlot2, jobOf, tunnel, pass, claimPass, passComplete, nextSeason, setSkin, weeklyMax, sponsorCooldown, achProgress, claimAch, achClaimable, noteStat, setAvatar, ACH_BY, buyMate, releaseMate, weeklyGP, useWeeklyAttempt, recordWeekly, claimWeeklyGP, signSponsor, load, get, save, onChange, mgr, addPC, hireStaff, upgradeGarage, racesPerDay, extraCost, refillIn, canPayExtra, setTyre, setPlan, consumeRace, objectives, claimObjective, buyDriver, buyChassis, upgrade, research, setSetup, racesLeft, recordRace, dayKey, placeBet, settleAll, claimWeekly, claimSeason, canClaimSeason, SEASON_BONUS, canClaim, rescue, canRescue, stats, setName, exportCode, importCode, reset, popUnlocked, ACH, START, WEEKLY, RESCUE, MAX_ODDS };
 })(globalThis.F1 = globalThis.F1 || {});
