@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T10:08:09.737Z",
+ "updated": "2026-11-30T10:38:14.046Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T10:38:09.737Z",
+ "next": "2026-11-30T11:08:14.046Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 127
+   "n": 126
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_12lheq2",
+   "timestamp": "2026-11-30T10:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "2e podium d'affilée pour Piastri... malgré une McLaren F1 pas si rapide !",
+   "summary": "Après une saison 2026 difficile, Oscar Piastri relève la tête : il vient de finir les deux derniers Grands Prix sur le podium. 3e à Las Vegas comme ce dimanche au Qatar, le pilote McLaren F1 poursuit ainsi sa série de 100 % de podiums dans l'émirat ! De…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/2e-podium-d-affilee-pour-piastri-malgre-une-mclaren-f1-pas-si-rapide,213903.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458308_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T10:38:14.046Z"
+  },
   {
    "id": "news_i6uzu7",
    "timestamp": "2026-11-30T09:31:00.000Z",
@@ -906,32 +919,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457722_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T11:33:52.351Z"
-  },
-  {
-   "id": "news_1nb5go2",
-   "timestamp": "2026-11-29T10:47:04.000Z",
-   "category": "PADDOCK",
-   "title": "Russell doit transformer sa pole en victoire après des courses \"plutôt médiocres\"",
-   "summary": "George Russell le sait, il doit transformer sa pole position au Grand Prix du Qatar en victoire pour retrouver une dynamique positive, après plusieurs performances \"plutôt médiocres\" en course en cette fin de saison. Le pilote Mercedes a décroché sa première…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/george-russell-transformer-pole-victoire-qatar-courses-mediocres/10878957/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7La8rY/s6/george-russell-mercedes.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "russell"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mercedes"
-   },
-   "firstSeen": "2026-11-29T11:03:47.597Z"
   }
  ]
 }
