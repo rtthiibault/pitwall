@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T18:39:30.516Z",
+ "updated": "2026-11-30T19:09:47.545Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-11-30T19:09:30.516Z",
+ "next": "2026-11-30T19:39:47.545Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1vc1nof",
+   "timestamp": "2026-11-30T18:35:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton prévient le Qatar : modifier le circuit ou ne plus y courir",
+   "summary": "Lewis Hamilton rejoint Lando Norris dans ses critiques à l'égard du tracé du circuit de Losail, où les caractéristiques des nombreux virages rapides rendent les dépassements particulièrement difficiles en Formule 1. Le septuple champion du monde estime que le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-previent-le-qatar-modifier-le-circuit-ou-ne-plus-y-courir,213913.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458386_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T19:09:47.545Z"
+  },
   {
    "id": "news_9m3xr8",
    "timestamp": "2026-11-30T18:00:00.000Z",
@@ -493,6 +506,19 @@
    "firstSeen": "2026-11-30T06:37:24.636Z"
   },
   {
+   "id": "news_i2ypef",
+   "timestamp": "2026-11-29T22:32:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP du Qatar de F1 2026 - Course",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-du-qatar-de-f1-2026-course,213895.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458172_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-11-30T19:09:47.545Z"
+  },
+  {
    "id": "news_1io3usi",
    "timestamp": "2026-11-29T22:31:00.000Z",
    "category": "PADDOCK",
@@ -893,45 +919,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458271_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T18:35:10.333Z"
-  },
-  {
-   "id": "news_1i0nu4a",
-   "timestamp": "2026-11-29T17:53:32.000Z",
-   "category": "PADDOCK",
-   "title": "George Russell fataliste après le GP du Qatar : « J’attends l’année prochaine avec impatience »",
-   "summary": "La 144e victoire de Mercedes en F1 aurait certainement dû être synonyme de God Save the King sur le podium du GP du Qatar. Poleman et auteur d’un bel envol, George Russell a une nouvelle fois manqué de réussite au moment d’entamer le deuxième tour de course…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/george-russell-fataliste-apres-le-gp-du-qatar-jattends-lannee-prochaine-avec-impatience.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1729.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T18:05:06.310Z"
-  },
-  {
-   "id": "news_yxqw90",
-   "timestamp": "2026-11-29T17:51:29.000Z",
-   "category": "PADDOCK",
-   "title": "Vainqueur au Qatar, Kimi Antonelli a bénéficié d’une Mercedes « irréelle »",
-   "summary": "S’il a dû laisser la pole position à son équipier George Russell après avoir dominé les trois séances d’essais libres, Kimi Antonelli a finalement prévalu lors du Grand Prix du Qatar, où il s’est imposé avec plus de trente secondes d’avance sur son équipier…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/vainqueur-au-qatar-kimi-antonelli-a-beneficie-dune-mercedes-irree.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2103-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "antonelli"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mercedes"
-   },
-   "firstSeen": "2026-11-29T18:05:06.310Z"
   }
  ]
 }
