@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T06:11:44.322Z",
+ "updated": "2026-12-01T06:41:48.563Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T06:41:44.322Z",
+ "next": "2026-12-01T07:11:48.563Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_14cxo3i",
+   "timestamp": "2026-12-01T06:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "1\"91 : Racing Bulls établit la nouvelle référence dans les stands, le top 10 révélé",
+   "summary": "Racing Bulls a réalisé l'arrêt aux stands le plus rapide de la saison 2026 de Formule 1 lors du Grand Prix du Qatar, en changeant les quatre roues de la monoplace de Liam Lawson en seulement 1\"91. L'écurie de Faenza confirme ainsi son excellente maîtrise des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/1-91-racing-bulls-etablit-la-nouvelle-reference-dans-les-stands-le-top-10,213929.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1455923_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T06:41:48.563Z"
+  },
   {
    "id": "news_27z782",
    "timestamp": "2026-12-01T05:30:00.000Z",
@@ -892,31 +905,6 @@
     "bettingOddsMultiplier": 1.06,
     "impactLabel": "Cotes +6%",
     "teamId": "ferrari"
-   },
-   "firstSeen": "2026-11-29T18:35:10.333Z"
-  },
-  {
-   "id": "news_kydv00",
-   "timestamp": "2026-11-29T18:17:22.000Z",
-   "category": "TECHNIQUE",
-   "title": "Oscar Piastri de retour au premier plan au Qatar : « Heureux d’avoir pu dépasser Max »",
-   "summary": "Troisième à Las Vegas, troisième au Qatar… Oscar Piastri revit quelque peu au cours de ces deux derniers Grands Prix en date. En lutte pour la couronne mondiale de F1 en 2025, le pilote McLaren n’était plus monté sur la boîte depuis Miami cette saison, et…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/oscar-piastri-de-retour-au-premier-plan-au-qatar-heureux-davoir-pu-depasser-max.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_321.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "mclaren"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
    },
    "firstSeen": "2026-11-29T18:35:10.333Z"
   }
