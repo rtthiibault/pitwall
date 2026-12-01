@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T16:13:24.013Z",
+ "updated": "2026-12-01T16:43:28.112Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T16:43:24.013Z",
+ "next": "2026-12-01T17:13:28.112Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1c52zfd",
+   "timestamp": "2026-12-01T16:39:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin annonce ses équipages pour l’IMSA 2027",
+   "summary": "Une nouvelle fois, la marque britannique confiera à Heart of Racing deux machines pour la saison 2027 du championnat américain d’Endurance, avec une unique Valkyrie engagée en GTP et une unique Vantage GT3 Evo en GTD. Du côté de la catégorie reine, pas de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/endurance/aston-martin-annonce-ses-equipages-pour-limsa-2027.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_02526005_587-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T16:43:28.112Z"
+  },
+  {
+   "id": "news_1lm8fl",
+   "timestamp": "2026-12-01T16:14:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Un moment d'émotion' : Lawson révèle pourquoi il a pleuré à Zandvoort",
+   "summary": "Liam Lawson a révélé que c'est au Grand Prix des Pays-Bas qu'il a pleuré pour la dernière fois, après de solides performances pour son retour chez Red Bull, qui lui ont donné un moment d'émotion inattendu. Remplaçant un Isack Hadjar blessé, le Néo-Zélandais a…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/un-moment-d-emotion-lawson-revele-pourquoi-il-a-pleure-a-zandvoort,213841.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_78_-6.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "lawson"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.25,
+    "impactLabel": "Cotes +25%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-01T16:43:28.112Z"
+  },
   {
    "id": "news_cms3y9",
    "timestamp": "2026-12-01T16:00:00.000Z",
@@ -856,32 +895,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/perez-11.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T21:05:47.439Z"
-  },
-  {
-   "id": "news_d3g3b5",
-   "timestamp": "2026-11-29T20:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 s'est trompée sur ce qui était réellement coincé sous la W17 de Russell",
-   "summary": "Mercedes F1 a révélé la véritable nature du débris qui est resté coincé sous la W17 de George Russell durant le Grand Prix du Qatar, compromettant ses chances de victoire dès le deuxième tour de course. Alors que l'écurie allemande pensait initialement qu'il…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-s-est-trompee-sur-ce-qui-etait-reellement-coince-sous-la-w17-de,213902.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458266_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T21:05:47.439Z"
-  },
-  {
-   "id": "news_wv065b",
-   "timestamp": "2026-11-29T20:29:23.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull révèle l'ampleur des dégâts subis par Verstappen au GP du Qatar",
-   "summary": "Max Verstappen a réussi à limiter considérablement les dégâts en terminant quatrième du Grand Prix du Qatar , mais il a révélé avoir roulé avec des dégâts importants tout au long de la course sur le circuit de Losail. \"Le problème a commencé dès le premier…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/red-bull-revele-ampleur-degats-verstappen-losail/10879244/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgZOVY/s6/max-verstappen-red-bull-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T20:35:29.290Z"
   }
  ]
 }
