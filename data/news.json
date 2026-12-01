@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T12:42:52.294Z",
+ "updated": "2026-12-01T13:12:57.148Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T13:12:52.294Z",
+ "next": "2026-12-01T13:42:57.148Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 103
+   "n": 106
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_12lxfbr",
+   "timestamp": "2026-12-01T13:04:05.000Z",
+   "category": "PADDOCK",
+   "title": "Que s'est-il passé avec le volant de Hamilton au Qatar ?",
+   "summary": "Un chiffre suffit à illustrer l'ampleur des difficultés de Ferrari au Grand Prix du Qatar de Formule 1 : Kimi Antonelli a terminé avec une minute d'avance sur Lewis Hamilton et Charles Leclerc. Mais cet écart ne raconte pas toute l'histoire. Malgré les…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/que-s-est-il-passe-avec-volent-hamilton-qatar/10879631/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNj9q0/s6/il-problema-accusato-da-hamilt.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T13:12:57.148Z"
+  },
+  {
+   "id": "news_6j4s96",
+   "timestamp": "2026-12-01T12:39:00.000Z",
+   "category": "PADDOCK",
+   "title": "Piastri se confie sur ses regrets, ses difficultés et sa rupture avec Mark Webber",
+   "summary": "Oscar Piastri semble enfin sortir de la longue période de difficultés qu'il a traversée durant la saison 2026 de Formule 1, comme en témoigne son deuxième podium consécutif décroché lors du Grand Prix du Qatar. L'Australien a toutefois reconnu avoir éprouvé…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-se-confie-sur-ses-regrets-ses-difficultes-et-sa-rupture-avec-mark,213922.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren0_15_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T13:12:57.148Z"
+  },
   {
    "id": "news_1spldyi",
    "timestamp": "2026-12-01T12:32:00.000Z",
@@ -854,32 +880,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-estime-que-haas-f1-a-gache-une-occasion-komatsu-defend-l-equipe,213884.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/bearman-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T20:05:22.427Z"
-  },
-  {
-   "id": "news_1qev6ko",
-   "timestamp": "2026-11-29T19:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 a piégé Haas au Qatar et remonte à deux points de sa rivale",
-   "summary": "Audi F1 a réduit à deux points son retard sur Haas au championnat des constructeurs grâce à la dixième place décrochée par Gabriel Bortoleto lors du Grand Prix du Qatar. Le Brésilien a parfaitement exploité une stratégie agressive reposant sur un premier arrêt…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-a-piege-haas-au-qatar-et-remonte-a-deux-points-de-sa-rivale,213885.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/bortoleto-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T20:05:22.427Z"
-  },
-  {
-   "id": "news_1ac0f45",
-   "timestamp": "2026-11-29T19:39:17.000Z",
-   "category": "PADDOCK",
-   "title": "Russell méritait mieux, Stroll en souffrance : les notes du Grand Prix du Qatar",
-   "summary": "George Russell : 8/10 Depuis la pole, il avait tout bien fait, jusqu’à rouler sur un bout de carbone, resté accroché sous sa Mercedes, qui l’a privé de la victoire. Kimi Antonelli : 8/10 Une dixième victoire chanceuse, comme à Madrid, mais non moins méritée…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/russell-meritait-mieux-stroll-en-souffrance-les-notes-du-grand-prix-du-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/Notes-Qatar.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T20:05:22.427Z"
   }
