@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T07:41:56.549Z",
+ "updated": "2026-12-01T08:12:00.320Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T08:11:56.549Z",
+ "next": "2026-12-01T08:42:00.320Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 106
+   "n": 107
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ucr1v2",
+   "timestamp": "2026-12-01T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "L’avance abyssale de Kimi Antonelli au Qatar : une première pour Mercedes depuis Lewis Hamilton",
+   "summary": "Qui de George Russell ou Kimi Antonelli aurait remporté le Grand Prix du Qatar sans le débris ramassé très tôt par le Britannique ? S’il semble presque impossible de se projeter dans ce cas de figure tant l’incident est survenu tôt dans ce Grand Prix du Qatar…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/lavance-abyssale-de-kimi-antonelli-au-qatar-une-premiere-pour-mercedes-depuis-lewis-hamilton.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2177.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T08:12:00.320Z"
+  },
+  {
+   "id": "news_uu308k",
+   "timestamp": "2026-12-01T07:56:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi Sainz et Hamilton ont autant hâte que la saison de F1 se termine",
+   "summary": "Carlos Sainz et Lewis Hamilton ne cachent plus leur impatience de voir la saison 2026 de Formule 1 prendre fin. Alors que le pilote Ferrari a évoqué les conséquences physiques d'un calendrier particulièrement éprouvant, son prédécesseur à Maranello peine à…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-sainz-et-hamilton-ont-autant-hate-que-la-saison-de-f1-se-termine,213917.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458427_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T08:12:00.320Z"
+  },
   {
    "id": "news_1aih9ds",
    "timestamp": "2026-12-01T07:02:00.000Z",
@@ -854,45 +880,6 @@
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-ne-voulait-pas-voler-une-victoire-a-antonelli-pour-aider-russell,213896.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458360_hires.jpg",
    "impact": null,
-   "firstSeen": "2026-11-29T19:05:14.308Z"
-  },
-  {
-   "id": "news_1f5rm94",
-   "timestamp": "2026-11-29T18:39:29.000Z",
-   "category": "PADDOCK",
-   "title": "F1 2026 – Le classement du Championnat du Monde de F1 après le Grand Prix du Qatar",
-   "summary": "Cela aura été un week-end dominé de la tête et des épaules par Mercedes, en tête de bout en bout. Si George Russell semblait être le plus à même de remporter le Grand Prix du Qatar, le champion du monde de F1 a été le plus en réussite, évitant les débris du…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/f1-2026-le-classement-du-championnat-du-monde-de-f1-apres-le-grand-prix-du-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2177.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T19:05:14.308Z"
-  },
-  {
-   "id": "news_38rowr",
-   "timestamp": "2026-11-29T18:31:04.000Z",
-   "category": "PADDOCK",
-   "title": "Stroll, blessé au dos, se dit incertain pour Abu Dhabi après avoir égalé un triste record en F1",
-   "summary": "La participation de Lance Stroll au Grand Prix d'Abu Dhabi, dernière manche de la saison 2026 de Formule 1, est incertaine après son abandon au Qatar en raison notamment de douleurs au dos. Blessé lors de la deuxième séance d'essais libres vendredi à Losail…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stroll-blesse-au-dos-se-dit-incertain-pour-abu-dhabi-apres-avoir-egale-un,213882.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458140_hires.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "stroll"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.25,
-    "impactLabel": "Cotes +25%",
-    "teamId": "aston_martin"
-   },
    "firstSeen": "2026-11-29T19:05:14.308Z"
   }
  ]
