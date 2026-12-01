@@ -596,7 +596,8 @@
     if (!m.mseason) m.mseason = { key: curMonth(), peak: m.lp || 0 };
     if (m.mseason.key === curMonth()) return null;
     const L = MG.leagueFor(m), li = MG.LEAGUES.indexOf(L), prize = MG.SEASON_PRIZE[li] || 0;
-    const lpAfter = Math.round(m.lp * MG.SEASON_KEEP);
+    // jusqu'à l'Or, on ne redescend jamais de ligue ; dès le Platine, les LP repartent à 60 % (on peut redescendre)
+    const lpAfter = li <= 2 ? Math.max(L.min, Math.round(m.lp * MG.SEASON_KEEP)) : Math.round(m.lp * MG.SEASON_KEEP);
     const rec = { key: m.mseason.key, lp: m.lp, peak: Math.max(m.mseason.peak || 0, m.lp), league: L.id, prize, lpAfter, races: (m.stats && m.stats.races) || 0, t: Date.now() };
     if (prize) addPC(prize, `Fin de saison ${m.mseason.key} : ligue ${L.name}`);
     m.lp = lpAfter;
@@ -652,6 +653,17 @@
   function setAero(cid, vals) { const m = mgr(); m.aeroSet = m.aeroSet || {}; m.aeroSet[cid] = vals.map((v) => Math.round(Math.max(0, Math.min(1, +v)) * 100) / 100); save(); }
   const circXp = (cid) => ((mgr().circXp || {})[cid] || 0);
   function addCircXp(cid) { if (!cid) return; const m = mgr(); m.circXp = m.circXp || {}; m.circXp[cid] = (m.circXp[cid] || 0) + 1; save(); }
+  // Boutique Légende : achat d'une livrée pays avec les PitCoins du F1 Manager (sauvegarde classique uniquement)
+  function buyPrestige(id) {
+    const m = get().manager, MG = F1.manager, p = pass();
+    if (MG.leagueFor(m).id !== 'legende') throw new Error('Réservé à la ligue Légende');
+    if (!F1.visuals || !F1.visuals.skinInfo || !F1.visuals.skinInfo(id)) throw new Error('Livrée inconnue');
+    if (p.liveries.includes(id)) throw new Error('Livrée déjà dans votre garage');
+    const cost = MG.prestigePrice(id);
+    if (m.pc < cost) throw new Error(`Il vous manque ${Math.ceil(cost - m.pc)} PitCoins`);
+    m.pc = Math.round((m.pc - cost) * 100) / 100; m.log.unshift({ t: Date.now(), n: -cost, reason: `Boutique Légende : livrée ${F1.visuals.skinInfo(id).name}` }); if (m.log.length > 40) m.log.pop();
+    p.liveries.push(id); save(); return cost;
+  }
   // Garage : améliorer un équipement d'un niveau
   function upgradeGarage(id) {
     const m = mgr(), MG = F1.manager;
@@ -852,5 +864,5 @@
   function reset() { const n = get().name; state = blank(); state.name = n; save(); }
   const popUnlocked = () => unlocked.splice(0);
 
-  F1.store = { hireAero, trainAero, aeroVals, setAero, circXp, addCircXp, passSync, passReady, passXpOnce, buyLicence, careerNewsAdd, careerOpen, careerMedia, careerSetQuali, careerQualiFor, setMode, getMode, career, careerStandings, careerNewSeason, careerReset, RUNS_PER_GP, seasonRoll, passNextOpen, curMonth, betWait, mateLocked, setNumber, installPart, rushJob, unlockSlot2, jobOf, tunnel, pass, claimPass, passComplete, nextSeason, setSkin, weeklyMax, sponsorCooldown, achProgress, claimAch, achClaimable, noteStat, setAvatar, ACH_BY, buyMate, releaseMate, weeklyGP, useWeeklyAttempt, recordWeekly, claimWeeklyGP, signSponsor, load, get, save, onChange, mgr, addPC, hireStaff, upgradeGarage, racesPerDay, extraCost, refillIn, canPayExtra, setTyre, setPlan, consumeRace, objectives, claimObjective, buyDriver, buyChassis, upgrade, research, setSetup, racesLeft, recordRace, dayKey, placeBet, settleAll, claimWeekly, claimSeason, canClaimSeason, SEASON_BONUS, canClaim, rescue, canRescue, stats, setName, exportCode, importCode, reset, popUnlocked, ACH, START, WEEKLY, RESCUE, MAX_ODDS };
+  F1.store = { buyPrestige, hireAero, trainAero, aeroVals, setAero, circXp, addCircXp, passSync, passReady, passXpOnce, buyLicence, careerNewsAdd, careerOpen, careerMedia, careerSetQuali, careerQualiFor, setMode, getMode, career, careerStandings, careerNewSeason, careerReset, RUNS_PER_GP, seasonRoll, passNextOpen, curMonth, betWait, mateLocked, setNumber, installPart, rushJob, unlockSlot2, jobOf, tunnel, pass, claimPass, passComplete, nextSeason, setSkin, weeklyMax, sponsorCooldown, achProgress, claimAch, achClaimable, noteStat, setAvatar, ACH_BY, buyMate, releaseMate, weeklyGP, useWeeklyAttempt, recordWeekly, claimWeeklyGP, signSponsor, load, get, save, onChange, mgr, addPC, hireStaff, upgradeGarage, racesPerDay, extraCost, refillIn, canPayExtra, setTyre, setPlan, consumeRace, objectives, claimObjective, buyDriver, buyChassis, upgrade, research, setSetup, racesLeft, recordRace, dayKey, placeBet, settleAll, claimWeekly, claimSeason, canClaimSeason, SEASON_BONUS, canClaim, rescue, canRescue, stats, setName, exportCode, importCode, reset, popUnlocked, ACH, START, WEEKLY, RESCUE, MAX_ODDS };
 })(globalThis.F1 = globalThis.F1 || {});

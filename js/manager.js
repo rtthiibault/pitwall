@@ -1,7 +1,7 @@
 /* PITWALL Manager : PitCoins, marché des pilotes et châssis, R&D, moteur de course, ligues.
    Logique pure (sans DOM) : utilisable et testable hors navigateur. */
 (function (F1) {
-  const START_PC = 300;
+  const START_PC = 450;
   const RACES_PER_DAY = 3;          // courses gratuites par fenêtre de recharge
   const REFILL_H = 5;               // durée d'une fenêtre : 3 courses toutes les 5 heures
   const FIELD = 22; // 22 voitures : le joueur + 21 pilotes IA
@@ -162,7 +162,7 @@
   // Barème par ligue : Bronze ne fait jamais perdre de points ; Argent et Or réintroduisent les pertes peu à peu ;
   // à partir de Platine, le barème complet s'applique
   const LP_BY_LEAGUE = [
-    { t: [30, 22, 16, 12, 9, 7, 5, 4, 3, 2, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0], dnf: 0 },
+    { t: [36, 28, 22, 18, 15, 12, 10, 8, 6, 5, 4, 3, 0, 0, 0, 0, 0, 0, 0, 0], dnf: 0 },   // Bronze : le top 12 fait vraiment avancer
     { t: [30, 22, 16, 12, 8, 5, 3, 2, 1, 0, 0, 0, -1, -1, -2, -2, -3, -3, -4, -4], dnf: -3 },
     { t: [30, 22, 16, 12, 8, 5, 3, 1, 0, -1, -2, -3, -4, -4, -5, -5, -6, -6, -7, -7], dnf: -5 },
   ];
@@ -1428,6 +1428,9 @@
   // terminer immédiatement : 1 jeton par minute restante (arrondi aux 5 jetons supérieurs), 10 jetons minimum
   const rushCost = (msLeft) => Math.max(10, Math.ceil(Math.max(0, msLeft) / 60e3 / 5) * 5);
   const TUNNEL_SLOT2_PC = 1500;
+  // Boutique Légende : les livrées pays (et leurs variantes carbone) s'achètent en PitCoins une fois en ligue Légende
+  const PRESTIGE_PC = 3000, PRESTIGE_PC_C = 4000;
+  const prestigePrice = (id) => (/_c$/.test(id) ? PRESTIGE_PC_C : PRESTIGE_PC);
   const TUNNEL_BET_CD = 2 * 3600e3;   // délai entre deux paris en soufflerie (on ne peut pas les enchaîner)
 
   /* ---------- Pass PitWall : un Pass par Grand Prix réel, 12 paliers, ≈ 4 jours de jeu régulier ----------
@@ -1489,6 +1492,7 @@
     CLIMATE, climateOf, trackState, forecast, TYRES, isSlick, tyreDelta, DILEMMA_LAPS, dilemmaLaps, lapsOf, RACE_LAPS, planFor, REFILL_H, createRace, stepLap, dilemmaFor, applyChoice, RADIO, neutralStart,
     WEEKLY_ATTEMPTS, WEEKLY_FIRST_PRIME, isoWeek, weeklyEvent, weeklyBots, fmtRaceTime, fmtGap, weeklyPrize, CIRCUIT_NAME,
     passCost, passCum, passProgress, PASS_XP_MAX, PASS_XP_CAREER_ACT, PASS_XP_GRILLE, PASS_XP_GOOD, PASS_XP_OBJ, CHEST_CUR, liveryInfo, SEASON_PRIZE, SEASON_KEEP, monthKey, TUNNEL_BET_CD, aiLineup, driverPrice, driverLeagueReq, driverValueV1, valueOfDriverV1, PRICE_PTS, SPONSOR_COOLDOWN, rdBuildMs, rushCost, TUNNEL_SLOT2_PC, PASS_TIERS, PASS_XP_RACE, PASS_XP_WEEKLY, PASS_CHEST, PASS_LIVERIES, PASS_LIVERY_BY, passReward, passTier,
+    PRESTIGE_PC, PRESTIGE_PC_C, prestigePrice,
     SPONSORS, SPONSOR_BY_ID, goalText, sponsorTerms, sponsorAfterRace, SUB_K,
     MATE_PC_CAP, LV_COST_K, TEAM_NAME, TEAM_CODE, GRID, GRID_BY, shortName, newsForm, mateValue, MATE_K, matePC, MATE_PC_K, F1_POINTS, mateEntry, START_PC, RACES_PER_DAY, FIELD, LAPS, STATS, UP_STEP, UP_MAX, upCost, LEAGUES, leagueOf, nextLeague, LICENCE, leagueFor, licenceDue, licOf, LP_TABLE, lpScale, AGE_PRICE, driverValue, valueOfDriver, RESALE_K, XP_DIV, PC_TABLE,
     RD_CATS, RD_PARTS, RD_BY_ID, rdBranches, partState, partsBonus,

@@ -3066,7 +3066,18 @@
         return `<button class="lv-opt ${on ? 'on' : ''} ${own ? '' : 'locked'}" ${own && !on ? `data-action="lv-set" data-id="${o.id || ''}"` : 'disabled'}>
           <div class="lv-car">${F1.visuals.car(ch.id, { view: 'side', shadow: false, sponsor: { main: sp.main || null, sub: sp.sub || null, skin: o.id } })}</div>
           <b>${esc(o.name)}</b><small>${on ? '✓ Équipée' : own ? esc(o.desc || '') : `🔒 Palier ${o.tier} du ${esc(P.name || 'Pass')}`}</small></button>`;
-      }).join('')}</div></section>`;
+      }).join('')}</div>${prestigeShop(ctx, ids)}</section>`;
+  }
+  // Boutique Légende : toutes les livrées pays (et leurs variantes carbone) contre des PitCoins, en ligue Légende uniquement
+  function prestigeShop(ctx, shown) {
+    if (isCareer() || !F1.visuals.GP_SKINS) return '';
+    const base = F1.store.get().manager, isLeg = MG().leagueFor(base).id === 'legende', P = F1.store.pass(), sp = livery(ctx.m) || {};
+    const all = Object.keys(F1.visuals.GP_SKINS).flatMap((k) => ['gp_' + k, 'gp_' + k + '_c']).filter((id) => !P.liveries.includes(id) && !shown.includes(id));
+    if (!isLeg) return `<div class="lv-pres lock"><b>👑 Boutique Légende</b><span class="muted">En ligue Légende, toutes les livrées pays s'achètent en PitCoins : ${fmtPC(MG().PRESTIGE_PC)} la livrée, ${fmtPC(MG().PRESTIGE_PC_C)} l'édition carbone.</span></div>`;
+    if (!all.length) return '<div class="lv-pres lock"><b>👑 Boutique Légende</b><span class="muted">Collection complète : toutes les livrées pays sont dans votre garage.</span></div>';
+    return `<div class="lv-pres"><div class="lv-h"><div><h3>👑 Boutique Légende</h3><small class="muted">Réservée à la ligue Légende : chaque livrée pays, et son édition carbone, contre des PitCoins du F1 Manager. ${all.length} à collectionner.</small></div></div>
+      <div class="lv-grid">${all.map((id) => { const o = MG().liveryInfo(id), cost = MG().prestigePrice(id);
+        return `<button class="lv-opt" data-action="lv-buy" data-id="${id}" ${base.pc < cost ? 'disabled' : ''}><div class="lv-car">${F1.visuals.car(ctx.ch.id, { view: 'side', shadow: false, sponsor: { main: sp.main || null, sub: sp.sub || null, skin: id } })}</div><b>${esc(o.name)}</b><small>${fmtPC(cost)}</small></button>`; }).join('')}</div></div>`;
   }
   const passChip = (xp) => { const P = F1.store.pass(), pg = MG().passProgress(P.xp), t = pg.tier, XT = pg.need, inT = pg.cur; return `<a class="db-pass" href="#/pass"><span>🎟️ Pass de saison <b>+${xp} XP</b></span><div class="bar"><i style="width:${(inT / XT) * 100}%"></i></div><small class="muted">Palier ${t} / ${MG().PASS_TIERS}${t < MG().PASS_TIERS ? ` · ${inT}/${XT} XP vers le palier ${t + 1}` : ''}</small></a>`; };
 
@@ -4661,6 +4672,7 @@
         break;
       }
       case 'ps-next': { try { const np = F1.store.nextSeason(); toast('🎟️', `Saison ${np.season - 1} complétée : le badge est sur votre profil. Bienvenue dans la saison ${np.season} !`, 'win', 5000); confetti(220); showAchievements(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
+      case 'lv-buy': { try { const c = F1.store.buyPrestige(a.dataset.id); F1.store.setSkin(a.dataset.id); toast('👑', `Livrée <b>${esc(MG().liveryInfo(a.dataset.id).name)}</b> achetée (−${fmtPC(c)}) et équipée`, 'win'); confetti(80); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'lv-set': { try { F1.store.setSkin(a.dataset.id || null); toast('🎨', a.dataset.id ? `Livrée <b>${esc(MG().liveryInfo(a.dataset.id).name)}</b> équipée` : 'Livrée d\'équipe rétablie', 'win'); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'obj-claim': { try { const pc = F1.store.claimObjective(a.dataset.id, mgrCtx().league.mult); toast('🎯', `Objectif rempli : +${fmtPC(pc)}`, 'win'); confetti(60); showAchievements(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'm-up': { const k = a.dataset.k; const lvl = F1.store.mgr().ups[k] || 0; try { F1.store.upgrade(k, MG().upCost(lvl)); const st = MG().STATS.find((x) => x.k === k); toast('🔬', `${st.icon} ${esc(st.label)} : niveau ${lvl + 1} !`, 'win'); showAchievements(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
