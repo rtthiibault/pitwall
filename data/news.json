@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T11:12:26.096Z",
+ "updated": "2026-12-01T11:42:44.511Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T11:42:26.096Z",
+ "next": "2026-12-01T12:12:44.511Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 103
+   "n": 105
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ghz04a",
+   "timestamp": "2026-12-01T11:13:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Honda F1 ne comprend toujours pas pourquoi ses batteries lâchent et s'inquiète pour 2027",
+   "summary": "Honda a reconnu que les problèmes récurrents de fiabilité de sa batterie pourraient continuer à handicaper Aston Martin F1 en 2027, malgré une nouvelle conception de cet élément du groupe propulseur prévue pour la saison prochaine. Fernando Alonso a été…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/honda-f1-ne-comprend-toujours-pas-pourquoi-ses-batteries-lachent-et-s-inquiete,213939.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_90_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T11:42:44.511Z"
+  },
   {
    "id": "news_ay4548",
    "timestamp": "2026-12-01T10:26:00.000Z",
@@ -867,19 +880,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/lewis-hamilton-sans-solution-au-qatar-on-a-ete-plus-lents-ce-week-end-que-sur-le-reste-de-la-saison.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1382.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T19:35:18.491Z"
-  },
-  {
-   "id": "news_1farzho",
-   "timestamp": "2026-11-29T19:21:02.000Z",
-   "category": "PADDOCK",
-   "title": "Russell juge \"inacceptable\" l'absence de VSC pour les débris à Losail",
-   "summary": "La saison 2026 de George Russell, marquée par la malchance, s'est poursuivie dans la même lignée au Grand Prix du Qatar. Des dégâts sur sa monoplace l'ont empêché de convertir sa pole position en victoire, laissant son coéquipier et champion du monde Kimi…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/russell-juge-inacceptable-absence-vsc-debris-qatar/10879205/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7LaBmY/s6/george-russell-mercedes-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T19:35:18.491Z"
   }
