@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T15:13:15.002Z",
+ "updated": "2026-12-01T15:43:19.301Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T15:43:15.002Z",
+ "next": "2026-12-01T16:13:19.301Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 106
+   "n": 105
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_9wveyd",
+   "timestamp": "2026-12-01T15:34:37.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi Toto Wolff a mis fin à la lutte entre Antonelli et Russell au GP du Qatar",
+   "summary": "Le patron de Mercedes en Formule 1, Toto Wolff, a demandé à Kimi Antonelli de cesser d'attaquer son coéquipier George Russell au Grand Prix du Qatar, car la situation lui a rappelé la rivalité entre Lewis Hamilton et Nico Rosberg, restée tristement célèbre…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pourquoi-toto-wolff-mis-fin-lutte-entre-antonelli-russell-qatar/10879694/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T15:43:19.301Z"
+  },
+  {
+   "id": "news_1oiwa24",
+   "timestamp": "2026-12-01T15:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Champion de F3, en pole dès ses débuts en F2, Ugochukwu attise les convoitises en F1",
+   "summary": "Sacré champion de Formule 3 cette saison, Ugo Ugochukwu n'a pas tardé à attirer l'attention lors de ses débuts en Formule 2 au Qatar, où il a décroché la pole position dès sa première participation à une séance de qualifications dans la discipline. Le jeune…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/champion-de-f3-en-pole-des-ses-debuts-en-f2-ugochukwu-attise-les-convoitises-en,213944.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457248_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T15:43:19.301Z"
+  },
   {
    "id": "news_1uibpf7",
    "timestamp": "2026-12-01T14:35:00.000Z",
@@ -854,32 +880,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/tops-flops-grand-prix-qatar-2026-decevant/10879240/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T20:35:29.290Z"
-  },
-  {
-   "id": "news_j0m19j",
-   "timestamp": "2026-11-29T20:19:00.000Z",
-   "category": "PADDOCK",
-   "title": "'Nous faisons un bien meilleur travail' : méthode Coué chez Williams F1 au Qatar",
-   "summary": "Williams F1 a signé un résultat peu probant au Grand Prix du Qatar, mais sans surprise tant le circuit de Losail n'était pas favorables aux caractéristiques, et surtout aux lacunes de la FW48. Les pilotes ont fait ce qu'ils ont pu et ont arraché la 15e place…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/nous-faisons-un-bien-meilleur-travail-methode-coue-chez-williams-f1-au-qatar,213883.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/sainz-11.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T20:35:29.290Z"
-  },
-  {
-   "id": "news_g7g22h",
-   "timestamp": "2026-11-29T20:15:00.000Z",
-   "category": "PADDOCK",
-   "title": "« Sorti plusieurs fois à cause de douleurs » au dos, Lance Stroll n’est pas sûr de piloter à Abou Dhabi",
-   "summary": "Souffrant du dos depuis les Essais Libres 2 du Grand Prix du Qatar, Lance Stroll a serré les dents durant la course de ce dimanche, mais le jeu n’en valait finalement pas la chandelle. Relégué en fond de peloton après un mauvais arrêt aux stands en début de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/sorti-plusieurs-fois-a-cause-de-douleurs-au-dos-lance-stroll-nest-pas-sur-de-piloter-a-abou-dhabi.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_068-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T20:35:29.290Z"
   }
