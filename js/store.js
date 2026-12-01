@@ -642,7 +642,8 @@
     save();
     return l + 1;
   }
-  function setSetup(v) { mgr().setup = v; save(); }
+  // réglage aéro : un par épreuve (course classique / Carrière = setup, GP Hebdomadaire = wkSetup)
+  function setSetup(v, kind) { const m = mgr(); if (kind === 'weekly') m.wkSetup = v; else m.setup = v; save(); }
   const dayKey = () => new Date().toLocaleDateString('fr-CA');
   /* Courses du manager : 3 gratuites par fenêtre de 5 heures (plus les bonus du garage et du personnel).
      Au-delà, des courses supplémentaires se paient en jetons (la monnaie des paris) : 100, puis 150, 200…

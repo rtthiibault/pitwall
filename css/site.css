@@ -735,3 +735,12 @@ body.on-home .hx-rail li::before { display: none; }
 /* Primes de jetons sur l'accueil (prime du week-end, ravitaillement) */
 body.on-home main > .notice { margin: 16px 0 0 !important; padding: 14px 18px; border-radius: 12px; border: 1px solid rgba(233,190,62,.45); background: linear-gradient(90deg, rgba(233,190,62,.12), transparent 70%); font-size: 14.5px; }
 body.on-home main > .notice.red { border-color: rgba(225,6,0,.5); background: linear-gradient(90deg, rgba(225,6,0,.12), transparent 70%); }
+
+/* Réglage aéro avant le départ */
+.ae { display: grid; gap: 12px; max-width: 520px; }
+.ae h2 { margin: 0; font-size: 22px; display: flex; align-items: center; gap: 8px; }
+.ae-k { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.ae-tip { margin: 0; font-size: 13.5px; }
+.ae-s { display: grid; gap: 8px; padding: 14px; border: 1px solid var(--hair-2, #343943); border-radius: 12px; }
+.ae-fit { font-size: 13px; color: var(--muted); }
+.ae-act { gap: 8px; justify-content: flex-end; flex-wrap: nowrap; }

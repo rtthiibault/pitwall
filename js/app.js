@@ -3299,6 +3299,26 @@
   let raceTimer = null;
   // Pastille d'un composé de pneus (couleur officielle)
   const tyreDot = (t, cls = '') => `<span class="tyre2 ${cls}" style="--ty:${MG().TYRES[t].color}" title="${MG().TYRES[t].name}">${t}</span>`;
+
+  /* ---------- Réglage aéro juste avant le départ : un réglage par épreuve (course / Carrière, GP Hebdomadaire) ---------- */
+  function aeroOpen(kind, go) {
+    const ctx = mgrCtx(); if (!ctx.drvM || !ctx.car) return go();
+    const race = kind === 'weekly' ? MG().weeklyEvent().race : ctx.race, w = MG().circuitProfile(race);
+    const cur = kind === 'weekly' ? (ctx.m.wkSetup != null ? ctx.m.wkSetup : ctx.m.setup || 0) : ctx.m.setup || 0;
+    const lbl = (v) => (v <= -0.35 ? 'Faible appui · vitesse' : v >= 0.35 ? 'Fort appui · virages' : 'Réglage médian');
+    S.aeGo = go; S.aeKind = kind;
+    modal(`<div class="ae"><small class="ae-k">${kind === 'weekly' ? 'Grand Prix Hebdomadaire' : isCareer() ? 'Carrière' : 'F1 Manager'} · avant le départ</small>
+      <h2>${flag(race.iso, 'sm')} Réglage aéro · ${esc(race.nameFr)}</h2>
+      <p class="muted ae-tip">${esc(w.kind)} · ${MG().lapsOf(race)} tours. À vous de trouver le bon compromis entre vitesse de pointe et appui.</p>
+      <div class="ctraits">${w.traits.map(([l, v]) => `<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
+      <div class="ae-s"><div class="row" style="justify-content:space-between"><b id="aeLbl">${lbl(cur)}</b><span class="ae-fit num" id="aeVal"></span></div>
+        <input type="range" id="aeIn" min="-1" max="1" step="0.05" value="${cur}" class="slider" aria-label="Réglage aéro">
+        <div class="row" style="justify-content:space-between;font-size:12px"><span class="muted">⚡ Faible appui</span><span class="muted">🌀 Fort appui</span></div></div>
+      <p class="muted" style="font-size:12px;margin:0">Ce réglage est gardé pour ${kind === 'weekly' ? 'le GP Hebdomadaire' : 'vos courses ' + (isCareer() ? 'de Carrière' : 'F1 Manager')} : il ne touche pas ${kind === 'weekly' ? 'à celui de vos courses classiques' : 'au GP Hebdomadaire'}.</p>
+      <div class="row ae-act"><button class="btn ghost" data-action="modal-close">Annuler</button><button class="btn" data-action="ae-go">🚦 Valider et partir</button></div></div>`);
+    const i = $('#aeIn'), up = () => { const v = +i.value; $('#aeLbl').textContent = lbl(v); $('#aeVal').textContent = (v > 0 ? '+' : '') + v.toFixed(2).replace('.', ','); };
+    i.addEventListener('input', up); up();
+  }
   function startRace() {
     const ctx = mgrCtx();
     if (!ctx.drvM || !ctx.car) return;
@@ -3856,7 +3876,7 @@
     const ev = MG().weeklyEvent();
     try { F1.store.useWeeklyAttempt(ev.id, useToken); } catch (e) { return toast('⏳', esc(e.message), 'err'); }
     const meName = (F1.social.state.me && F1.social.state.me.username) || F1.store.get().name || 'Mon écurie';
-    const player = { name: meName, driver: ctx.drvM, car: ctx.car, setup: ctx.m.setup, chassisId: ctx.ch.id };
+    const player = { name: meName, driver: ctx.drvM, car: ctx.car, setup: ctx.m.wkSetup != null ? ctx.m.wkSetup : ctx.m.setup, chassisId: ctx.ch.id };
     const R = MG().createRace({ player, bots: (() => { const me2 = MG().mateEntry(ctx.mate, ctx.car, ctx.ch.id, ctx.ch.name), b2 = MG().weeklyBots(ev.seed, ctx.drvM && ctx.drvM.id, ctx.mate && ctx.mate.id, ctx.ch && ctx.ch.id); return me2 ? [me2, ...b2] : b2; })(), race: ev.race, seed: ev.seed, wxSeed: ev.seed, startTyre: ctx.m.next.tyre, plan: ctx.m.next.plan, manual: true });
     R.weekly = ev;
     showRace(R, { ...ctx, race: ev.race });
@@ -4593,9 +4613,10 @@
       case 'lv-set': { try { F1.store.setSkin(a.dataset.id || null); toast('🎨', a.dataset.id ? `Livrée <b>${esc(MG().liveryInfo(a.dataset.id).name)}</b> équipée` : 'Livrée d\'équipe rétablie', 'win'); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'obj-claim': { try { const pc = F1.store.claimObjective(a.dataset.id, mgrCtx().league.mult); toast('🎯', `Objectif rempli : +${fmtPC(pc)}`, 'win'); confetti(60); showAchievements(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'm-up': { const k = a.dataset.k; const lvl = F1.store.mgr().ups[k] || 0; try { F1.store.upgrade(k, MG().upCost(lvl)); const st = MG().STATS.find((x) => x.k === k); toast('🔬', `${st.icon} ${esc(st.label)} : niveau ${lvl + 1} !`, 'win'); showAchievements(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
-      case 'm-race': startRace(); break;
+      case 'm-race': aeroOpen('race', startRace); break;
+      case 'ae-go': { const go = S.aeGo; S.aeGo = null; const v = $('#aeIn'); if (v) F1.store.setSetup(+v.value, S.aeKind); closeModal(); if (go) setTimeout(go, 50); break; }
       case 'm-licence': try { const d = F1.store.buyLicence(); toast(d.league.icon, `Licence ${esc(d.league.name)} payée : bienvenue en ligue ${esc(d.league.name)} !`, 'win'); confetti(80); route(); } catch (e) { toast('⚠️', esc(e.message), 'err'); } break;
-      case 'm-again': closeModal(); setTimeout(startRace, 50); break;
+      case 'm-again': closeModal(); setTimeout(() => aeroOpen('race', startRace), 60); break;
       case 'm-qg': closeModal(); if (location.hash !== MB()) location.hash = MB(); else route(); break;
       case 'cr-media': crMediaOpen(); break;
       case 'cr-quali': crQualiOpen(); break;
@@ -4608,7 +4629,7 @@
       case 'f-refresh': socialAct(() => F1.social.refresh()); break;
       case 'lg-sel': S.lgSel = a.dataset.id; mountLeagues(); break;
       case 'lg-open': openLeague(a.dataset.id); break;
-      case 'wk-go': { const tk = a.dataset.token === '1'; closeModal(); setTimeout(() => startWeekly(tk), 50); break; }
+      case 'wk-go': { const tk = a.dataset.token === '1'; closeModal(); setTimeout(() => aeroOpen('weekly', () => startWeekly(tk)), 60); break; }
       case 'wk-back': closeModal(); if (location.hash !== '#/manager/hebdo') location.hash = '#/manager/hebdo'; else route(); break;
       case 'wk-board': S.wkBoard = a.dataset.v; mountWeekly(); break;
       case 'pd-pick': { const d = S.pdDraft[a.dataset.s], id = a.dataset.d; const j = d.indexOf(id); if (j >= 0) d[j] = null; else { const i = d.indexOf(null); d[i >= 0 ? i : 2] = id; } pdRefresh(); break; }
