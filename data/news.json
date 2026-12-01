@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T08:42:04.417Z",
+ "updated": "2026-12-01T09:12:08.611Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T09:12:04.417Z",
+ "next": "2026-12-01T09:42:08.611Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_pltzx0",
+   "timestamp": "2026-12-01T08:43:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren attaque en justice Gordon Murray, le créateur de sa mythique F1",
+   "summary": "McLaren a engagé une action en justice contre Gordon Murray, son ancien directeur technique en Formule 1 et concepteur de la mythique McLaren F1, en raison des similitudes entre cette dernière et la nouvelle S1 de Gordon Murray Automotive (GMA). Le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-attaque-en-justice-gordon-murray-le-createur-de-sa-mythique-f1,213930.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/gma-s1-front-three-quarter-sunset.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T09:12:08.611Z"
+  },
   {
    "id": "news_ucr1v2",
    "timestamp": "2026-12-01T08:00:00.000Z",
@@ -866,19 +879,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lindblad-tres-enerve-par-lawson-apres-un-incident-qui-a-coute-la-victoire-a,213887.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458173_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T19:05:14.308Z"
-  },
-  {
-   "id": "news_13g4a1d",
-   "timestamp": "2026-11-29T18:46:00.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff ne voulait pas 'voler une victoire' à Antonelli pour aider Russell",
-   "summary": "Toto Wolff a révélé l'ampleur des dégâts subis par George Russell lors du Grand Prix du Qatar, estimant que le fond plat endommagé de sa Mercedes W17 pourrait lui avoir coûté près d'une seconde au tour. Malgré le doublé signé par l'écurie allemande à Losail…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-ne-voulait-pas-voler-une-victoire-a-antonelli-pour-aider-russell,213896.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458360_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T19:05:14.308Z"
   }
