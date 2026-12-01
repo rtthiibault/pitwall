@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T15:43:19.301Z",
+ "updated": "2026-12-01T16:13:24.013Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T16:13:19.301Z",
+ "next": "2026-12-01T16:43:24.013Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_cms3y9",
+   "timestamp": "2026-12-01T16:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari a assuré l’essentiel au Qatar",
+   "summary": "Oubliés les actions fratricides et autres dérapages verbaux des dernières semaines. Les portes du conflit sont restées closes à Doha, après une ultime mise au point entre Charles Leclerc, le sanguin, et Lewis Hamilton, le politique, sous l’arbitrage de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/ferrari-a-assure-lessentiel-au-qatar.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126025_2516-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T16:13:24.013Z"
+  },
   {
    "id": "news_9wveyd",
    "timestamp": "2026-12-01T15:34:37.000Z",
@@ -867,19 +880,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/red-bull-revele-ampleur-degats-verstappen-losail/10879244/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgZOVY/s6/max-verstappen-red-bull-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T20:35:29.290Z"
-  },
-  {
-   "id": "news_xp9acu",
-   "timestamp": "2026-11-29T20:20:36.000Z",
-   "category": "PADDOCK",
-   "title": "Les tops et les flops d'un Grand Prix du Qatar décevant",
-   "summary": "Une semaine après le festival de dépassements de Las Vegas, le contraste avec le Grand Prix du Qatar à Losail était saisissant. L'édition 2026 a une nouvelle fois démontré que le circuit, aussi adapté soit-il aux motos, n'est pas un véritable tracé de Grand…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/tops-flops-grand-prix-qatar-2026-decevant/10879240/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T20:35:29.290Z"
   }
