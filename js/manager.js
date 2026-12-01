@@ -217,9 +217,9 @@
     return Math.max(10, Math.round((base * MATE_K * newsForm(d).priceK) / 5) * 5);
   }
   // Prime du coéquipier : la moitié du barème de PitCoins de la ligue, selon sa position d'arrivée
-  const MATE_PC_K = 0.5;
+  const MATE_PC_K = 0.35;
   // prime plafonnée : le coéquipier ne doit pas devenir une source de revenus à part entière en ligues hautes
-  const MATE_PC_CAP = 45;
+  const MATE_PC_CAP = 30;
   const matePC = (pos, dnf, league) => (dnf ? 0 : Math.min(MATE_PC_CAP, Math.round((PC_TABLE[pos - 1] ?? 2) * (league ? league.mult : 1) * MATE_PC_K)));
   // Points « championnat » d'une course (barème officiel) pour les statistiques du profil
   const F1_POINTS = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1];
@@ -229,6 +229,11 @@
   const driverPrice = (x) => Math.max(30, Math.round((valueOfDriver(x) * newsForm(x).priceK) / 5) * 5);
   /* Accès au marché selon la ligue : les meilleurs pilotes (classés par note) ne signent qu'avec un manager confirmé.
      1er à 3e : ligue Platine · 4e à 6e : Or · 7e à 10e : Argent · les autres dès Bronze. Vaut aussi pour le coéquipier. */
+  // Écuries de pointe réservées : Red Bull et McLaren dès l'Or, Ferrari et Mercedes dès le Platine (F1 Manager classique)
+  const TEAM_REQ = { red_bull: 2, mclaren: 2, ferrari: 3, mercedes: 3 };
+  const teamLeagueReq = (id) => TEAM_REQ[id] || 0;
+  // objectifs du jour : le multiplicateur de ligue est plafonné à ×1,5
+  const objMult = (league) => Math.min(1.5, (league && league.mult) || 1);
   function driverLeagueReq(mk, id) {
     const rank = mk.drivers.filter((d) => !d.reserve).findIndex((d) => d.id === id);
     return rank < 0 ? 0 : rank < 3 ? 3 : rank < 6 ? 2 : rank < 10 ? 1 : 0;
@@ -1387,20 +1392,20 @@
   // Contrats rééquilibrés : la prime par course disputée grimpe avec la difficulté de l'objectif, et chaque palier
   // compte assez de partenaires pour faire tourner deux emplacements malgré le délai de 9 courses avant une nouvelle signature.
   const SPONSORS = [
-    { id: 'voltrush', name: 'VoltRush', kind: 'Boisson énergisante', tier: 1, league: 0, color: '#c6ff00', ink: '#10140a', goal: { top: 12, count: 2, races: 5 }, sign: 10, reward: 45, penalty: 20 },
-    { id: 'pixelforge', name: 'PixelForge', kind: 'Accessoires gaming', tier: 1, league: 0, color: '#8b5cf6', ink: '#ffffff', goal: { top: 10, count: 2, races: 6 }, sign: 10, reward: 60, penalty: 25 },
-    { id: 'dumas', name: 'Garage Dumas', kind: 'Pièces auto, marque locale', tier: 1, league: 0, color: '#1f6feb', ink: '#ffffff', goal: { top: 15, count: 4, races: 6 }, sign: 5, reward: 40, penalty: 15 },
-    { id: 'lumen', name: 'Brûlerie Lumen', kind: 'Torréfacteur de café', tier: 1, league: 0, color: '#6b3f1d', ink: '#ffe7c2', goal: { top: 12, count: 1, races: 4 }, sign: 5, reward: 30, penalty: 10 },
-    { id: 'rivio', name: 'Rivio', kind: 'Vélos électriques', tier: 1, league: 0, color: '#14b8a6', ink: '#03201c', goal: { top: 14, count: 3, races: 6 }, sign: 5, reward: 40, penalty: 20 },
-    { id: 'nexa', name: 'Nexa Telecom', kind: 'Télécoms et tech', tier: 2, league: 1, color: '#00b3a4', ink: '#ffffff', goal: { top: 8, count: 3, races: 8 }, sign: 20, reward: 125, penalty: 55 },
-    { id: 'blockvault', name: 'Blockvault', kind: 'Crypto-actifs', tier: 2, league: 1, color: '#f7931a', ink: '#1a1000', goal: { top: 5, count: 1, races: 5 }, sign: 30, reward: 140, penalty: 85 },
-    { id: 'torq', name: 'TORQ Parts', kind: 'Pièces auto internationales', tier: 2, league: 1, color: '#e11d48', ink: '#ffffff', goal: { top: 10, count: 4, races: 8 }, sign: 20, reward: 110, penalty: 50 },
-    { id: 'aeris', name: 'Aeris Airways', kind: 'Compagnie aérienne', tier: 2, league: 1, color: '#0ea5e9', ink: '#ffffff', goal: { top: 6, count: 2, races: 8 }, sign: 25, reward: 135, penalty: 65 },
-    { id: 'stratos', name: 'Stratos Énergie', kind: 'Énergies renouvelables', tier: 2, league: 1, color: '#facc15', ink: '#1c1600', goal: { top: 7, count: 2, races: 6 }, sign: 20, reward: 130, penalty: 60 },
-    { id: 'valcourt', name: 'Valcourt Genève', kind: 'Haute horlogerie', tier: 3, league: 2, color: '#0f3d2e', ink: '#e8d9a8', goal: { top: 3, count: 2, races: 10 }, sign: 50, reward: 325, penalty: 150 },
-    { id: 'meridian', name: 'Meridian Bank', kind: 'Banque privée', tier: 3, league: 2, color: '#1e293b', ink: '#fbbf24', goal: { top: 4, count: 4, races: 10 }, sign: 55, reward: 360, penalty: 170 },
-    { id: 'orbital', name: 'Orbital Dynamics', kind: 'Aérospatiale', tier: 3, league: 2, color: '#e5e7eb', ink: '#0b0d10', goal: { top: 3, count: 3, races: 10 }, sign: 70, reward: 450, penalty: 190 },
-    { id: 'synapse', name: 'Synapse AI', kind: 'Intelligence artificielle mondiale', tier: 3, league: 2, color: '#111827', ink: '#7dd3fc', goal: { top: 1, count: 1, races: 8 }, sign: 80, reward: 500, penalty: 240 },
+    { id: 'voltrush', name: 'VoltRush', kind: 'Boisson énergisante', tier: 1, league: 0, color: '#c6ff00', ink: '#10140a', goal: { top: 12, count: 2, races: 5 }, sign: 10, reward: 30, penalty: 20 },
+    { id: 'pixelforge', name: 'PixelForge', kind: 'Accessoires gaming', tier: 1, league: 0, color: '#8b5cf6', ink: '#ffffff', goal: { top: 10, count: 2, races: 6 }, sign: 10, reward: 40, penalty: 25 },
+    { id: 'dumas', name: 'Garage Dumas', kind: 'Pièces auto, marque locale', tier: 1, league: 0, color: '#1f6feb', ink: '#ffffff', goal: { top: 15, count: 4, races: 6 }, sign: 5, reward: 25, penalty: 15 },
+    { id: 'lumen', name: 'Brûlerie Lumen', kind: 'Torréfacteur de café', tier: 1, league: 0, color: '#6b3f1d', ink: '#ffe7c2', goal: { top: 12, count: 1, races: 4 }, sign: 5, reward: 20, penalty: 10 },
+    { id: 'rivio', name: 'Rivio', kind: 'Vélos électriques', tier: 1, league: 0, color: '#14b8a6', ink: '#03201c', goal: { top: 14, count: 3, races: 6 }, sign: 5, reward: 25, penalty: 20 },
+    { id: 'nexa', name: 'Nexa Telecom', kind: 'Télécoms et tech', tier: 2, league: 1, color: '#00b3a4', ink: '#ffffff', goal: { top: 8, count: 3, races: 8 }, sign: 20, reward: 80, penalty: 55 },
+    { id: 'blockvault', name: 'Blockvault', kind: 'Crypto-actifs', tier: 2, league: 1, color: '#f7931a', ink: '#1a1000', goal: { top: 5, count: 1, races: 5 }, sign: 30, reward: 90, penalty: 85 },
+    { id: 'torq', name: 'TORQ Parts', kind: 'Pièces auto internationales', tier: 2, league: 1, color: '#e11d48', ink: '#ffffff', goal: { top: 10, count: 4, races: 8 }, sign: 20, reward: 70, penalty: 50 },
+    { id: 'aeris', name: 'Aeris Airways', kind: 'Compagnie aérienne', tier: 2, league: 1, color: '#0ea5e9', ink: '#ffffff', goal: { top: 6, count: 2, races: 8 }, sign: 25, reward: 90, penalty: 65 },
+    { id: 'stratos', name: 'Stratos Énergie', kind: 'Énergies renouvelables', tier: 2, league: 1, color: '#facc15', ink: '#1c1600', goal: { top: 7, count: 2, races: 6 }, sign: 20, reward: 85, penalty: 60 },
+    { id: 'valcourt', name: 'Valcourt Genève', kind: 'Haute horlogerie', tier: 3, league: 2, color: '#0f3d2e', ink: '#e8d9a8', goal: { top: 3, count: 2, races: 10 }, sign: 50, reward: 210, penalty: 150 },
+    { id: 'meridian', name: 'Meridian Bank', kind: 'Banque privée', tier: 3, league: 2, color: '#1e293b', ink: '#fbbf24', goal: { top: 4, count: 4, races: 10 }, sign: 55, reward: 235, penalty: 170 },
+    { id: 'orbital', name: 'Orbital Dynamics', kind: 'Aérospatiale', tier: 3, league: 2, color: '#e5e7eb', ink: '#0b0d10', goal: { top: 3, count: 3, races: 10 }, sign: 70, reward: 290, penalty: 190 },
+    { id: 'synapse', name: 'Synapse AI', kind: 'Intelligence artificielle mondiale', tier: 3, league: 2, color: '#111827', ink: '#7dd3fc', goal: { top: 1, count: 1, races: 8 }, sign: 80, reward: 325, penalty: 240 },
   ];
   const SPONSOR_COOLDOWN = 9; // courses à attendre, une fois le contrat terminé, avant de pouvoir re-signer le même sponsor
   const SPONSOR_BY_ID = new Map(SPONSORS.map((s) => [s.id, s]));
@@ -1492,7 +1497,7 @@
     CLIMATE, climateOf, trackState, forecast, TYRES, isSlick, tyreDelta, DILEMMA_LAPS, dilemmaLaps, lapsOf, RACE_LAPS, planFor, REFILL_H, createRace, stepLap, dilemmaFor, applyChoice, RADIO, neutralStart,
     WEEKLY_ATTEMPTS, WEEKLY_FIRST_PRIME, isoWeek, weeklyEvent, weeklyBots, fmtRaceTime, fmtGap, weeklyPrize, CIRCUIT_NAME,
     passCost, passCum, passProgress, PASS_XP_MAX, PASS_XP_CAREER_ACT, PASS_XP_GRILLE, PASS_XP_GOOD, PASS_XP_OBJ, CHEST_CUR, liveryInfo, SEASON_PRIZE, SEASON_KEEP, monthKey, TUNNEL_BET_CD, aiLineup, driverPrice, driverLeagueReq, driverValueV1, valueOfDriverV1, PRICE_PTS, SPONSOR_COOLDOWN, rdBuildMs, rushCost, TUNNEL_SLOT2_PC, PASS_TIERS, PASS_XP_RACE, PASS_XP_WEEKLY, PASS_CHEST, PASS_LIVERIES, PASS_LIVERY_BY, passReward, passTier,
-    PRESTIGE_PC, PRESTIGE_PC_C, prestigePrice,
+    PRESTIGE_PC, PRESTIGE_PC_C, prestigePrice, TEAM_REQ, teamLeagueReq, objMult,
     SPONSORS, SPONSOR_BY_ID, goalText, sponsorTerms, sponsorAfterRace, SUB_K,
     MATE_PC_CAP, LV_COST_K, TEAM_NAME, TEAM_CODE, GRID, GRID_BY, shortName, newsForm, mateValue, MATE_K, matePC, MATE_PC_K, F1_POINTS, mateEntry, START_PC, RACES_PER_DAY, FIELD, LAPS, STATS, UP_STEP, UP_MAX, upCost, LEAGUES, leagueOf, nextLeague, LICENCE, leagueFor, licenceDue, licOf, LP_TABLE, lpScale, AGE_PRICE, driverValue, valueOfDriver, RESALE_K, XP_DIV, PC_TABLE,
     RD_CATS, RD_PARTS, RD_BY_ID, rdBranches, partState, partsBonus,

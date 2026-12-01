@@ -896,7 +896,7 @@
     // défis du jour (objectifs du F1 Manager) et Pass
     const obs = mgrOn ? F1.store.objectives() : [];
     const P = F1.store.pass(), pg = MGx.passProgress(P.xp);
-    const goals = `<section class="gh-goals"><header><h3>Défis du jour</h3><a href="#/manager">F1 Manager</a></header>${obs.length ? obs.map((o) => `<div class="gh-goal ${o.done ? 'done' : ''}"><span class="gh-goal-i">${o.done ? '✓' : ''}</span><div><b>${esc(o.txt)}</b><div class="gh-goal-bar"><i style="width:${(o.val / o.goal) * 100}%"></i></div></div><span class="gh-goal-r">${o.claimed ? 'Récupéré' : fmtPC(o.pc * L.mult)}</span>${o.done && !o.claimed ? `<button class="btn sm gold" data-action="obj-claim" data-id="${o.id}">Récupérer</button>` : ''}</div>`).join('') : '<p class="muted">Montez votre écurie dans le F1 Manager pour débloquer trois défis par jour.</p>'}</section>`;
+    const goals = `<section class="gh-goals"><header><h3>Défis du jour</h3><a href="#/manager">F1 Manager</a></header>${obs.length ? obs.map((o) => `<div class="gh-goal ${o.done ? 'done' : ''}"><span class="gh-goal-i">${o.done ? '✓' : ''}</span><div><b>${esc(o.txt)}</b><div class="gh-goal-bar"><i style="width:${(o.val / o.goal) * 100}%"></i></div></div><span class="gh-goal-r">${o.claimed ? 'Récupéré' : fmtPC(o.pc * MG().objMult(L))}</span>${o.done && !o.claimed ? `<button class="btn sm gold" data-action="obj-claim" data-id="${o.id}">Récupérer</button>` : ''}</div>`).join('') : '<p class="muted">Montez votre écurie dans le F1 Manager pour débloquer trois défis par jour.</p>'}</section>`;
     const pass = `<a class="gh-pass" href="#/pass"><small>${esc(P.name || 'Pass PitWall')}</small><b>Palier ${pg.tier}<i>/${MGx.PASS_TIERS}</i></b><div class="gh-pass-bar"><i style="width:${(pg.cur / pg.need) * 100}%"></i></div><span>${pg.tier < MGx.PASS_TIERS ? `${pg.cur}/${pg.need} XP vers le palier ${pg.tier + 1}` : 'Pass complété'}</span></a>`;
     return `<section class="section gh"><div class="gh-top">${player}${pass}</div>
       <div class="section-h"><h2>Choisis ton mode de jeu</h2></div>${modes}${goals}</section>`;
@@ -1966,6 +1966,7 @@
   const RESALE_FLOOR = 0.9;
   const resaleD = (ctx) => (ctx.m.driver && ctx.drvM ? Math.max(Math.round(((ctx.m.driver.price || 0) * RESALE_FLOOR) / 5) * 5, MG().driverPrice(ctx.drvM)) : 0);
   // ligue requise pour signer un pilote (titulaire ou coéquipier) ; null si accessible
+  const tLock = (ctx, id) => { if (isCareer()) return null; const req = MG().teamLeagueReq(id), cur = MG().LEAGUES.findIndex((l) => l.id === ctx.league.id); return req > cur ? MG().LEAGUES[req] : null; };
   const lockOf = (ctx, id) => { const req = MG().driverLeagueReq(ctx.mk, id), cur = MG().LEAGUES.findIndex((l) => l.id === ctx.league.id); return req > cur ? MG().LEAGUES[req] : null; };
   // revente : 70 % du prix (le plus bas entre le prix payé et le prix actuel, pour éviter tout bénéfice quand les prix montent) + 50 % de la R&D investie
   // départ d'une écurie : 70 % de son prix (la R&D, elle, suit le manager à 50 %)
@@ -2564,7 +2565,7 @@
     const staff = MG().STAFF_ROLES.map((r) => { const x = MG().staffOf(m, r.id); return `<div class="stf ${x ? 'on' : ''}"><span>${r.icon}</span><div><small>${esc(r.name)}</small><b>${x ? esc(x.name) : 'Poste vacant'}</b></div>${x ? stars(x.tier) : ''}</div>`; }).join('');
     const gTot = MG().GARAGE.reduce((a, g) => a + MG().garageLevel(m, g.id), 0);
     const crew = `${staff}<a class="stf on" href="#/manager/garage"><span>🧰</span><div><small>Garage</small><b>${gTot} / ${MG().GARAGE.length * MG().MAX_LV} niveaux · ${2 + MG().garageLevel(m, 'crew') * 2} mécaniciens</b></div></a>`;
-    const obs = F1.store.objectives(), mult = league.mult;
+    const obs = F1.store.objectives(), mult = MG().objMult(league);
     const objs = obs.map((o) => `<div class="obj2 ${o.done ? 'done' : ''} ${o.claimed ? 'claimed' : ''}"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><b>${esc(o.txt)}</b><span class="chip gold">${fmtPC(o.pc * mult)}</span></div>
       <div class="ptsbar" style="height:6px;margin-top:8px"><i style="width:${(o.val / o.goal) * 100}%;background:${o.done ? 'var(--win)' : 'linear-gradient(90deg,#a259ff,#ff4fa3)'}"></i></div>
       <div class="row" style="justify-content:space-between;margin-top:6px"><span class="muted num" style="font-size:12px">${o.val} / ${o.goal}</span>${o.claimed ? '<span class="chip green">✓ Récupéré</span>' : o.done ? `<button class="btn sm gold" data-action="obj-claim" data-id="${o.id}">Récupérer</button>` : ''}</div></div>`).join('');
@@ -2670,7 +2671,7 @@
           <div style="margin:4px -6px">${F1.visuals.car(c.id, { view: '34', shadow: false, sponsor: own ? livery(m) : null })}</div>
           <div style="display:grid;gap:6px;margin-bottom:10px">${MG().STATS.map((st) => statBar(st.short, c[st.k] + ((nm && nm[st.k]) || 0), c[st.k], F1.teamColor(c.id), st.icon)).join('')}</div>
           <div class="tm-pws">${pw ? `<small>📰 Paddock Wire</small>${pw}` : '<small class="muted">📰 Aucune actualité ne pèse sur cette équipe en ce moment</small>'}</div>
-          <div class="row" style="justify-content:space-between;margin-top:10px"><b style="font-size:18px">${fmtPC(c.price)}</b>${own ? '' : `<button class="btn sm" data-action="m-buy-c" data-id="${esc(c.id)}" ${net > m.pc + 1e-9 ? 'disabled' : ''}>${m.chassis ? `Changer d'équipe (${net >= 0 ? '−' : '+'}${Math.abs(net)})` : 'Prendre la direction'}</button>`}</div></div>`;
+          <div class="row" style="justify-content:space-between;margin-top:10px"><b style="font-size:18px">${fmtPC(c.price)}</b>${own ? '' : tLock(ctx, c.id) ? `<span class="chip" title="Écurie de pointe : réservée aux managers confirmés">🔒 Dès la ligue ${esc(tLock(ctx, c.id).name)}</span>` : `<button class="btn sm" data-action="m-buy-c" data-id="${esc(c.id)}" ${net > m.pc + 1e-9 ? 'disabled' : ''}>${m.chassis ? `Changer d'équipe (${net >= 0 ? '−' : '+'}${Math.abs(net)})` : 'Prendre la direction'}</button>`}</div></div>`;
       }).join('')}</div>`;
   }
 

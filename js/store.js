@@ -390,6 +390,7 @@
     const m = mgr();
     mercato();
     if (m.chassis && m.chassis.id === c.id) throw new Error('Vous possédez déjà ce châssis');
+    { const MG = F1.manager, req = MG.teamLeagueReq(c.id); if (!m.cal && req > MG.LEAGUES.indexOf(MG.leagueFor(m))) throw new Error(`${c.name} ne s'ouvre qu'à partir de la ligue ${MG.LEAGUES[req].name}`); }
     const net = c.price - (resale || 0);
     if (m.pc + 1e-9 < net) throw new Error(`Il vous manque ${Math.ceil(net - m.pc)} PitCoins`);
     if (resale) addPC(resale, `Revente du châssis ${m.chassis.name}`);
@@ -423,7 +424,7 @@
   function claimObjective(id, mult = 1) {
     const o = objectives().find((x) => x.id === id);
     if (!o || !o.done || o.claimed) throw new Error('Objectif non disponible');
-    const pc = Math.round(o.pc * mult);
+    const pc = Math.round(o.pc * Math.min(1.5, mult));
     daily().claimed[id] = Date.now();
     addPC(pc, `Objectif : ${o.txt}`);
     addPassXp(F1.manager ? F1.manager.PASS_XP_OBJ : 0);
