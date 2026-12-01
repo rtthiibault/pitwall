@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T13:43:02.511Z",
+ "updated": "2026-12-01T14:13:06.759Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T14:13:02.511Z",
+ "next": "2026-12-01T14:43:06.759Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 105
+   "n": 106
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_k1aepl",
+   "timestamp": "2026-12-01T13:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen ne tire 'aucune consolation' d'être vice-champion du monde",
+   "summary": "Max Verstappen n'accorde pas une grande importance à sa deuxième place au championnat du monde 2026 de Formule 1, définitivement acquise à l'issue du Grand Prix du Qatar. Le quadruple champion du monde préfère retenir l'ampleur des progrès réalisés par Red…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-ne-tire-aucune-consolation-d-etre-vice-champion-du-monde,213942.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_93_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T14:13:06.759Z"
+  },
   {
    "id": "news_12lxfbr",
    "timestamp": "2026-12-01T13:04:05.000Z",
@@ -867,19 +880,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/handicape-par-des-degats-hadjar-se-satisfait-de-sa-performance-au-qatar-jetais-la.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1944-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T20:05:22.427Z"
-  },
-  {
-   "id": "news_1yz2nqm",
-   "timestamp": "2026-11-29T19:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bearman estime que Haas F1 a gâché une occasion, Komatsu défend l'équipe",
-   "summary": "Oliver Bearman estime que Haas F1 a laissé échapper une belle occasion de marquer des points lors du Grand Prix du Qatar, après avoir subi l'undercut de Gabriel Bortoleto. Onzième à l'arrivée, le Britannique considère pourtant avoir réalisé l'un de ses…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-estime-que-haas-f1-a-gache-une-occasion-komatsu-defend-l-equipe,213884.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/bearman-3.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T20:05:22.427Z"
   }
