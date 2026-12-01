@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T16:43:28.112Z",
+ "updated": "2026-12-01T17:13:47.531Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T17:13:28.112Z",
+ "next": "2026-12-01T17:43:47.531Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_6oreh9",
+   "timestamp": "2026-12-01T17:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le yo-yo racing ne va pas disparaître avec les F1 2027… et c'est tant mieux ?",
+   "summary": "Avec 352 dépassements et 35 changements de leader, le Grand Prix de Las Vegas aura autant ravi les téléspectateurs, que consterné certains observateurs de la F1 : Max Verstappen en personne a même qualifié la course de « course de Mario Kart ». Ce ‘yo-yo…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-yo-yo-racing-ne-va-pas-disparaitre-avec-les-f1-2027-et-c-est-tant-mieux,213818.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_6_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T17:13:47.531Z"
+  },
   {
    "id": "news_1c52zfd",
    "timestamp": "2026-12-01T16:39:00.000Z",
@@ -880,19 +893,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/desaccord-sur-les-consignes-chez-ferrari-leclerc-surpris-par-le-deroulement-de,213905.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458211_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T21:05:47.439Z"
-  },
-  {
-   "id": "news_1f34ulx",
-   "timestamp": "2026-11-29T20:40:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 retrouve enfin ses deux voitures à l'arrivée après cinq courses",
-   "summary": "Cadillac F1 a terminé le Grand Prix du Qatar aux 18e et 19e places avec Sergio Pérez et Valtteri Bottas, au terme d'une course dont l'écurie américaine redoutait les caractéristiques particulièrement exigeantes pour sa monoplace. Malgré un manque de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-retrouve-enfin-ses-deux-voitures-a-l-arrivee-apres-cinq-courses,213881.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/perez-11.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T21:05:47.439Z"
   }
