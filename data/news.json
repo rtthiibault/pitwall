@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T11:42:44.511Z",
+ "updated": "2026-12-01T12:12:48.447Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T12:12:44.511Z",
+ "next": "2026-12-01T12:42:48.447Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1s41yva",
+   "timestamp": "2026-12-01T12:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes F1 a demandé à Russell de ne plus 'jeter de l'huile sur le feu' avec Verstappen",
+   "summary": "Mercedes F1 a confirmé avoir discuté avec George Russell à la suite du nouvel épisode de tensions entre le Britannique et Max Verstappen lors du Grand Prix de Las Vegas. Bradley Lord, directeur adjoint de l'écurie allemande, a expliqué que les responsables de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-a-demande-a-russell-de-ne-plus-jeter-de-l-huile-sur-le-feu-avec,213941.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458397_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T12:12:48.447Z"
+  },
   {
    "id": "news_1ghz04a",
    "timestamp": "2026-12-01T11:13:00.000Z",
@@ -869,19 +882,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458261_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T20:05:22.427Z"
-  },
-  {
-   "id": "news_1do8nie",
-   "timestamp": "2026-11-29T19:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lewis Hamilton sans solution au Qatar : « On a été plus lents ce week-end que sur le reste de la saison »",
-   "summary": "Si George Russell attend 2027 avec impatience pour conjurer le sort, Lewis Hamilton ne semble pas très nostalgique non plus à l’idée de tirer un trait sur cet exercice 2026. Bien que le septuple champion du monde soit bien loin de la mine maussade qu’il…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/lewis-hamilton-sans-solution-au-qatar-on-a-ete-plus-lents-ce-week-end-que-sur-le-reste-de-la-saison.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1382.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T19:35:18.491Z"
   }
  ]
 }
