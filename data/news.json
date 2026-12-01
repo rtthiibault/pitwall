@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T14:13:06.759Z",
+ "updated": "2026-12-01T14:43:10.824Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T14:43:06.759Z",
+ "next": "2026-12-01T15:13:10.824Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 106
+   "n": 107
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1uibpf7",
+   "timestamp": "2026-12-01T14:35:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "La F1 avait 'une raison' de changer de moteurs mais elle se résout à 's'éloigner' de l'industrie auto avec le V8",
+   "summary": "Stefano Domenicali affirme que la F1 ne s'éloignera jamais des motorisations hybrides, malgré la décision prise pour réduire la part de puissance électrique à l'horizon 2030, qui marquera un retour à une motorisation proche de celle qui était en vigueur entre…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-avait-une-raison-de-changer-de-moteurs-mais-elle-se-resout-a-s-eloigner,213921.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_2_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T14:43:10.824Z"
+  },
+  {
+   "id": "news_1lxp11a",
+   "timestamp": "2026-12-01T14:28:00.000Z",
+   "category": "PADDOCK",
+   "title": "Chez Red Bull, Hadjar poursuit son ascension",
+   "summary": "Isack Hadjar vole sur la piste en cette fin de campagne. Le problème, c’est que des morceaux de sa monoplace ont eux aussi pris la fâcheuse habitude de s’envoler ! Quelques jours après l’explosion de son aileron avant à Las Vegas, le Parisien a de nouveau été…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/chez-red-bull-hadjar-poursuit-son-ascension.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126025_1947-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T14:43:10.824Z"
+  },
   {
    "id": "news_k1aepl",
    "timestamp": "2026-12-01T13:48:00.000Z",
@@ -856,32 +882,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_068-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T20:35:29.290Z"
-  },
-  {
-   "id": "news_1f1a22h",
-   "timestamp": "2026-11-29T20:06:00.000Z",
-   "category": "PADDOCK",
-   "title": "Norris déplore un 'problème' au départ qui lui coûte un podium et critique le circuit de Losail",
-   "summary": "Lando Norris n'a pas pu faire mieux que cinquième au Grand Prix du Qatar, alors qu'il s'élançait en troisième place. Malheureusement pour le pilote McLaren F1, un mauvais départ lui a fait perdre trois positions, et il n'a pu en reprendre qu'une face à Isack…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-deplore-un-probleme-au-depart-qui-lui-coute-un-podium-et-critique-le,213891.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458180_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T20:35:29.290Z"
-  },
-  {
-   "id": "news_lxun50",
-   "timestamp": "2026-11-29T20:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Handicapé par des dégâts, Hadjar se satisfait de sa performance au Qatar : « J’étais là »",
-   "summary": "Qualifié au cinquième rang, juste devant son équipier Max Verstappen, Isack Hadjar avait de quoi espérer une belle course au Qatar, malgré une Red Bull assez délicate à piloter, se montrant particulièrement sous-vireuse à Losail. Le Français aura rapidement…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/handicape-par-des-degats-hadjar-se-satisfait-de-sa-performance-au-qatar-jetais-la.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1944-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T20:05:22.427Z"
   }
  ]
 }
