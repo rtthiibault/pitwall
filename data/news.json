@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T05:11:22.238Z",
+ "updated": "2026-12-01T05:41:26.107Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T05:41:22.238Z",
+ "next": "2026-12-01T06:11:26.107Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 107
+   "n": 108
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_27z782",
+   "timestamp": "2026-12-01T05:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "Présentation et horaires du Grand Prix d'Abu Dhabi 2026 de F1",
+   "summary": "Le Grand Prix d'Abu Dhabi se déroulera ce week-end en clôture de la saison 2026 de Formule 1, sur un circuit qui a accueilli l'année dernière une finale à trois candidats pour le titre. Cette année, les deux titres sont déjà attribués, mais il restera quelques…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/presentation-et-horaires-du-grand-prix-d-abu-dhabi-2026-de-f1,213925.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_32_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T05:41:26.107Z"
+  },
   {
    "id": "news_1eo366u",
    "timestamp": "2026-11-30T22:04:25.000Z",
@@ -905,19 +918,6 @@
     "bettingOddsMultiplier": 1.08,
     "impactLabel": "Moteur -2 pts | Cotes +8%"
    },
-   "firstSeen": "2026-11-29T18:35:10.333Z"
-  },
-  {
-   "id": "news_160zsq8",
-   "timestamp": "2026-11-29T18:10:49.000Z",
-   "category": "PADDOCK",
-   "title": "Piastri signe 'le meilleur résultat possible' au Qatar après une fin de course 'stressante'",
-   "summary": "Oscar Piastri confirme son retour en forme avec un nouveau podium au Grand Prix du Qatar. Une troisième place qui fait suite à celle de Las Vegas la semaine dernière et qui confirme de bons progrès pour le pilote McLaren F1. Il se félicite d'un tel résultat et…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-signe-le-meilleur-resultat-possible-au-qatar-apres-une-fin-de-course,213892.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458203_hires.jpg",
-   "impact": null,
    "firstSeen": "2026-11-29T18:35:10.333Z"
   }
  ]
