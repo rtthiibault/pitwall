@@ -597,12 +597,13 @@
     const s = S.season;
     const nx = s.next;
     const f1Home = S.series !== 'wec' && nx;
-    let h = f1Home ? heroTrack(nx) : seriesTabs() + hero(nx);
+    let gifts = '';
+    if (S.series !== 'wec' && nx && F1.store.canClaim(s, nx)) gifts += `<div class="notice" style="margin-top:18px">🎁 Prime du week-end disponible : <b>+${jt(F1.store.WEEKLY)}</b> pour le ${esc(nx.nameFr)}. <span class="sp"></span><button class="btn sm gold" data-action="claim">Récupérer</button></div>`;
+    if (S.series !== 'wec' && nx && F1.store.canRescue(s, nx)) gifts += `<div class="notice red" style="margin-top:18px">💸 Réservoir vide ? Le stand vous ravitaille : <b>+${jt(F1.store.RESCUE)}</b>. <span class="sp"></span><button class="btn sm" data-action="rescue">Ravitailler</button></div>`;
+    let h = gifts + (f1Home ? heroTrack(nx) : seriesTabs() + hero(nx));
     if (s.pending) h += `<div class="notice red" style="margin-top:18px">🏁 <b>${esc(s.pending.nameFr)}</b> : course terminée ou en cours — vos paris seront réglés dès la publication des résultats officiels.</div>`;
     if (S.series !== 'wec' && s.doneCount === 0 && nx && F1.store.canClaimSeason(s)) h += `<div class="notice" style="margin-top:18px">🎆 Nouvelle saison ${s.year} : prime de lancement <b>+${jt(F1.store.SEASON_BONUS)}</b>. <span class="sp"></span><button class="btn sm gold" data-action="claim-season">Récupérer</button></div>`;
     if (s.prev && s.doneCount === 0) { const ch = [...s.prev.drivers.values()].sort((a, b) => b.points - a.points)[0]; if (ch) h += `<div class="notice" style="margin-top:18px">🏆 Saison ${s.prev.year} terminée : <b>${esc(ch.given + ' ' + ch.family)}</b> champion du monde avec ${fmt(ch.points)} points. Les cotes ${s.year} partent de la hiérarchie ${s.prev.year}.</div>`; }
-    if (!f1Home && S.series !== 'wec' && nx && F1.store.canClaim(s, nx)) h += `<div class="notice" style="margin-top:18px">🎁 Prime du week-end disponible : <b>+${jt(F1.store.WEEKLY)}</b> pour le ${esc(nx.nameFr)}. <span class="sp"></span><button class="btn sm gold" data-action="claim">Récupérer</button></div>`;
-    if (!f1Home && S.series !== 'wec' && nx && F1.store.canRescue(s, nx)) h += `<div class="notice red" style="margin-top:18px">💸 Réservoir vide ? Le stand vous ravitaille : <b>+${jt(F1.store.RESCUE)}</b>. <span class="sp"></span><button class="btn sm" data-action="rescue">Ravitailler</button></div>`;
 
     if (f1Home) h += pronoHome(s, nx);
     else if (S.markets.length) {
@@ -4190,6 +4191,7 @@
     (so.incoming || []).forEach((x) => out.push({ ic: '👋', t: `${esc(x.p.username)} veut devenir ton ami`, sub: 'Demande d\'ami', act: `<button class="btn sm" data-action="f-accept" data-id="${x.link.id}">Accepter</button><button class="btn sm ghost" data-action="f-remove" data-id="${x.link.id}">Refuser</button>` }));
     Object.entries(so.unreadBy || {}).forEach(([id, n]) => { const f = (so.friends || []).find((x) => x.p.id === id); out.push({ ic: '💬', t: `${n} nouveau${n > 1 ? 'x' : ''} message${n > 1 ? 's' : ''} de ${esc(f ? f.p.username : 'un ami')}`, sub: 'Messagerie', href: `#/messagerie/${id}` }); });
     const ach = F1.store.achClaimable(); if (ach.length) out.push({ ic: '🏅', t: `${ach.length} succès à récupérer`, sub: `+${fmt(ach.reduce((a, x) => a + x.reward, 0))} jetons`, href: '#/succes' });
+    if (nx && S.series !== 'wec' && F1.store.canRescue(s, nx)) out.push({ ic: '💸', t: 'Ravitaillement disponible', sub: `+${fmt(F1.store.RESCUE)} jetons : votre solde est presque vide`, act: '<button class="btn sm gold" data-action="rescue">Récupérer</button>' });
     if (nx && S.series !== 'wec') { if (F1.store.canClaim(s, nx)) out.push({ ic: '🎁', t: 'Prime du week-end disponible', sub: `+${fmt(F1.store.WEEKLY)} jetons pour le ${esc(nx.nameFr)}`, act: '<button class="btn sm gold" data-action="claim">Récupérer</button>' }); }
     const m = F1.store.mgr();
     if (m.driver && m.chassis) {

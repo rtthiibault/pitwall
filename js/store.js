@@ -49,7 +49,7 @@
     { id: 'mgr_rd', cat: 'manager', icon: '🔬', title: 'Bureau d\'études', desc: 'Développer 5 pièces en R&D', reward: 100, goal: (s) => ({ v: Object.keys((s.manager || {}).parts || {}).length, max: 5 }) },
     { id: 'mgr_mk5', cat: 'manager', icon: '🧬', title: 'Spécification ultime', desc: 'Amener une pièce au niveau Mk V', reward: 200 },
     { id: 'mgr_pkg', cat: 'manager', icon: '📦', title: 'Package complet', desc: 'Développer toutes les pièces d\'une branche de R&D', reward: 200 },
-    { id: 'pass_season', cat: 'manager', icon: '🎟️', title: 'Saison bouclée', desc: 'Réclamer les 24 paliers d\'un Pass de saison', reward: 300, goal: (s) => ({ v: ((s.manager && s.manager.pass && s.manager.pass.done) || []).length, max: 1 }) },
+    { id: 'pass_season', cat: 'manager', icon: '🎟️', title: 'Pass bouclé', desc: 'Atteindre le palier 12 d\'un Pass PitWall', reward: 300, goal: (s) => { const P = (s.manager && s.manager.pass) || {}, MG = F1.manager; return { v: ((P.done || []).filter((d) => d.gp && d.tier >= 12).length + (P.gp && MG && MG.passTier(P.xp) >= 12 ? 1 : 0)) ? 1 : 0, max: 1 }; } },
     { id: 'mgr_tunnel', cat: 'manager', icon: '🎲', title: 'Coup de poker', desc: 'Réussir un pari en soufflerie', reward: 100 },
     { id: 'mgr_staff', cat: 'manager', icon: '🎧', title: 'Muret au complet', desc: 'Pourvoir les 5 postes du muret', reward: 200, goal: (s) => ({ v: Object.values((s.manager || {}).staff || {}).filter(Boolean).length, max: 5 }) },
     { id: 'mgr_garage', cat: 'manager', icon: '🧰', title: 'Garage dernier cri', desc: 'Cumuler 25 niveaux d\'équipements de garage', reward: 250, goal: (s) => ({ v: Object.values((s.manager || {}).garage || {}).reduce((a, x) => a + (+x || 0), 0), max: 25 }) },
@@ -522,7 +522,7 @@
     const got = closePass(p);
     const done = [...(p.done || [])];
     if (p.gp) done.push({ gp: p.gp, name: p.name, tier: F1.manager.passTier(p.xp), at: Date.now() });
-    else if (p.season) done.push({ name: `Pass de saison ${p.season}`, at: Date.now() });
+    else if (p.season && p.xp) done.push({ name: `Pass de saison ${p.season}`, at: Date.now() });
     get().manager.pass = { gp: cur.id, name: cur.name, circuitId: cur.circuitId, end: cur.end, skins: cur.skins || [], xp: 0, claimed: {}, got: {}, tokens: p.tokens || 0, liveries: p.liveries || [], skin: p.skin || null, done: done.slice(-40) };
     save();
     return got && (got.n || got.liveries.length) ? { ...got, from: p.gp ? p.name : 'Pass de saison' } : null;

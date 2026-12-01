@@ -732,3 +732,6 @@ body.on-home .hx-rail li::before { display: none; }
 @media (max-width: 900px) { .pp-hero { grid-template-columns: 1fr; padding: 20px; } .pp-cd b { font-size: 26px; } }
 .mb-tbl .mb-lpc { display: inline-flex; align-items: center; gap: 8px; justify-content: flex-end; }
 .mb-tbl .mb-lp b { font-size: 16px; font-weight: 900; font-variant-numeric: tabular-nums; }
+/* Primes de jetons sur l'accueil (prime du week-end, ravitaillement) */
+body.on-home main > .notice { margin: 16px 0 0 !important; padding: 14px 18px; border-radius: 12px; border: 1px solid rgba(233,190,62,.45); background: linear-gradient(90deg, rgba(233,190,62,.12), transparent 70%); font-size: 14.5px; }
+body.on-home main > .notice.red { border-color: rgba(225,6,0,.5); background: linear-gradient(90deg, rgba(225,6,0,.12), transparent 70%); }
