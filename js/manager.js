@@ -434,7 +434,7 @@
     { id: 'st', name: 'Stratège', icon: '♟️', desc: 'Décide des arrêts : voiture de sécurité et changements de météo.', fx: { sc: 0.35, wx: 0.5 } },
     { id: 'cm', name: 'Chef mécanicien', icon: '🔧', desc: 'Dirige les arrêts au stand et la préparation de la voiture.', fx: { pit: 0.3, rel: 0.8 } },
   ];
-  const STAFF_PRICE = [0, 60, 150, 320, 600];
+  const STAFF_PRICE = [0, 60, 150, 600, 1400];   // 4 et 5 étoiles : achats de Platine / Diamant (Muret complet 7 000 PC)
   const STAFF_NAMES = {
     tp: [['Léo Marchetti', 'Ancien chef de projet, sa première saison à ce poste.', 'it'], ['Hélène Vasseur', 'Gestionnaire rigoureuse venue de l\'endurance.', 'fr'], ['Tobias Lindqvist', 'Ex-pilote reconverti, respecté dans le paddock.', 'se'], ['Amara Okonkwo', 'Négociatrice redoutable, les sponsors l\'adorent.', 'gb'], ['Viktor Albrecht', 'Vingt ans de titres : une légende du muret.', 'at']],
     td: [['Paul Renaudin', 'Jeune aérodynamicien prometteur.', 'fr'], ['Kenji Morimoto', 'Spécialiste des suspensions.', 'jp'], ['Sofia Bellandi', 'A conçu trois voitures victorieuses.', 'it'], ['Ewan MacAllister', 'Maître de l\'effet de sol.', 'gb'], ['Adrián Navarro', 'Génie de l\'aéro, ses concepts sont copiés partout.', 'es']],
