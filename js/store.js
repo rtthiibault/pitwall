@@ -75,8 +75,9 @@
     if (!state || state.v !== 1) state = blank();
     if (!state.manager) state.manager = blankManager();
     normMgr(state.manager);
+    migrateLp(state.manager);
     migrateLic(state.manager);
-    if (state.career) normMgr(state.career);
+    if (state.career) { normMgr(state.career); migrateLp(state.career); }
     if (!state.stats) state.stats = { tokensEarned: 0, newsWins: 0, leagueJoined: false, pwVisits: 0, podiumPicks: 0 };
     if (!state.achClaimed) state.achClaimed = {};
     if (state.avatar === undefined) state.avatar = null;
@@ -94,6 +95,10 @@
     }
     const before = m.lp; capLp(m); if (m.lp !== before) m.needSync = true;
   }
+  /* Seuils relevés (Diamant 700 -> 900 LP, Légende 1000 -> 1400 LP) : les LP déjà acquis sont convertis
+     en proportion, pour que chacun garde sa ligue et sa progression relative. */
+  const remapLp = (v) => (v == null ? v : v <= 450 ? v : v <= 700 ? Math.round(450 + ((v - 450) * 450) / 250) : v <= 1000 ? Math.round(900 + ((v - 700) * 500) / 300) : v + 400);
+  function migrateLp(m) { if (!m || m.lpV === 2) return; m.lpV = 2; m.lp = remapLp(m.lp || 0); if (m.best != null) m.best = remapLp(m.best); if (m.mseason && m.mseason.peak != null) m.mseason.peak = remapLp(m.mseason.peak); m.needSync = true; }
   function capLp(m) { const MG = F1.manager; const nx = MG && MG.LEAGUES[MG.licOf(m) + 1]; if (nx && m.lp > nx.min) m.lp = nx.min; }
   function normMgr(m) {
     if (!m.parts) m.parts = {};

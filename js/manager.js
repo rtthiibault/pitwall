@@ -131,8 +131,8 @@
     { id: 'argent', name: 'Argent', min: 100, mult: 1.3, color: '#c9ced8', icon: '🥈', bot: [1, 3], drv: [77, 85] },
     { id: 'or', name: 'Or', min: 250, mult: 1.7, color: '#ffcc4d', icon: '🥇', bot: [3, 5], drv: [80, 88] },
     { id: 'platine', name: 'Platine', min: 450, mult: 2.2, color: '#7fe3d6', icon: '💠', bot: [5, 7], drv: [83, 91] },
-    { id: 'diamant', name: 'Diamant', min: 700, mult: 2.4, color: '#8ab4ff', icon: '💎', bot: [7, 9], drv: [86, 94] },
-    { id: 'legende', name: 'Légende', min: 1000, mult: 2.8, color: '#ff4d6d', icon: '👑', bot: [9, 10], drv: [89, 97] },
+    { id: 'diamant', name: 'Diamant', min: 900, mult: 2.4, color: '#8ab4ff', icon: '💎', bot: [7, 9], drv: [86, 94] },
+    { id: 'legende', name: 'Légende', min: 1400, mult: 2.8, color: '#ff4d6d', icon: '👑', bot: [9, 10], drv: [89, 97] },
   ];
   /* Saison mensuelle du manager : à chaque nouveau mois, prime selon la ligue atteinte (LP de fin de mois),
      puis redescente partielle (on garde 60 % des LP) pour relancer la course aux points. */
