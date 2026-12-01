@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T09:12:08.611Z",
+ "updated": "2026-12-01T09:42:12.684Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T09:42:08.611Z",
+ "next": "2026-12-01T10:12:12.684Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1pn41ay",
+   "timestamp": "2026-12-01T09:36:07.000Z",
+   "category": "PADDOCK",
+   "title": "Lawson présente ses excuses après son accrochage \"déplacé\" avec Lindblad au Qatar",
+   "summary": "Liam Lawson a présenté ses excuses après son accrochage dans le premier tour avec son coéquipier chez Racing Bulls en Formule 1, Arvid Lindblad, lors du Grand Prix du Qatar. Lindblad s'élançait de la huitième place, tandis que Lawson occupait la dixième…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/lawson-excuses-apres-accrochage-deplace-lindblad-qatar/10879576/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPaOm0/s6/liam-lawson-racing-bulls-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T09:42:12.684Z"
+  },
+  {
+   "id": "news_dhs025",
+   "timestamp": "2026-12-01T09:34:00.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull annonce une prise de risques maximum pour sa F1 de 2027",
+   "summary": "Malgré le spectaculaire redressement opéré par Red Bull Racing au cours de la deuxième moitié de la saison 2026 de Formule 1, l'écurie autrichienne n'entend pas se reposer sur les acquis de sa RB22 pour préparer le prochain championnat. Laurent Mekies, son…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-annonce-une-prise-de-risques-maximum-pour-sa-f1-de-2027,213940.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_94_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T09:42:12.684Z"
+  },
+  {
+   "id": "news_1vttns",
+   "timestamp": "2026-12-01T09:22:01.000Z",
+   "category": "PADDOCK",
+   "title": "Toto Wolff témoigne de son « manque de sympathie » vis-à-vis des actionnaires de Cadillac, qui chercheraient à vendre leurs parts",
+   "summary": "Alors que Cadillac s’apprête à terminer ce week-end à Abou Dhabi sa première saison en Formule 1, les rumeurs se veulent de plus en plus insistantes ces dernières semaines concernant le futur de l’équipe. Co-détenue par General Motors, l’écurie Cadillac…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/toto-wolff-temoigne-de-son-manque-de-sympathie-vis-a-vis-des-actionnaires-de-cadillac-qui-chercheraient-a-vendre-leurs-parts.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126025_1390-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T09:42:12.684Z"
+  },
   {
    "id": "news_pltzx0",
    "timestamp": "2026-12-01T08:43:00.000Z",
@@ -829,58 +868,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458247_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T19:35:18.491Z"
-  },
-  {
-   "id": "news_1pitpsp",
-   "timestamp": "2026-11-29T19:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Gasly désemparé au volant de son Alpine F1 : 'je ne suis vraiment pas certain de ce qui s'est passé'",
-   "summary": "Alpine F1 a connu un retour à la réalité particulièrement difficile au Grand Prix du Qatar, une semaine après avoir placé ses deux monoplaces dans les points à Las Vegas. Franco Colapinto et Pierre Gasly ont terminé respectivement 13e et 14e à Losail, sur un…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gasly-desempare-au-volant-de-son-alpine-f1-je-ne-suis-vraiment-pas-certain-de,213886.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/gasly-8.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T19:35:18.491Z"
-  },
-  {
-   "id": "news_str3yu",
-   "timestamp": "2026-11-29T19:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pour Charles Leclerc, la 2e place de Ferrari chez les Constructeurs est « le point positif » d’un GP du Qatar difficile",
-   "summary": "Septième du Grand Prix du Qatar derrière son équipier Lewis Hamilton, Charles Leclerc n’a pas connu une course des plus faciles sur le circuit de Losail. Le Monégasque se satisfait toutefois d’avoir atteint l’objectif du week-end, à savoir obtenir pour Ferrari…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/pour-charles-leclerc-la-2e-place-de-ferrari-chez-les-constructeurs-est-le-point-positif-dun-gp-du-qatar-difficile.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_1689-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "leclerc"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "ferrari"
-   },
-   "firstSeen": "2026-11-29T19:05:14.308Z"
-  },
-  {
-   "id": "news_f5w9ic",
-   "timestamp": "2026-11-29T18:56:55.000Z",
-   "category": "PADDOCK",
-   "title": "Lindblad très énervé par Lawson après un incident qui a coûté la victoire à Russell",
-   "summary": "Arvid Lindblad n'a guère apprécié le comportement de Liam Lawson lors du premier tour du Grand Prix du Qatar, au cours duquel le jeune Britannique a été contraint de sortir de la piste alors qu'il tentait de dépasser son équipier chez Racing Bulls. L'incident…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lindblad-tres-enerve-par-lawson-apres-un-incident-qui-a-coute-la-victoire-a,213887.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458173_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T19:05:14.308Z"
   }
  ]
 }
