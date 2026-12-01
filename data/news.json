@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T06:41:48.563Z",
+ "updated": "2026-12-01T07:11:52.603Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T07:11:48.563Z",
+ "next": "2026-12-01T07:41:52.603Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 105
+   "n": 104
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1aih9ds",
+   "timestamp": "2026-12-01T07:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli et Verstappen continuent de réécrire le livre des records de la F1",
+   "summary": "Le Grand Prix du Qatar a permis à Kimi Antonelli et Max Verstappen d'inscrire un peu plus leur nom dans le livre des records de la Formule 1. En décrochant sa dixième victoire de la saison à Losail, le champion du monde italien a rejoint un cercle très fermé…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-et-verstappen-continuent-de-reecrire-le-livre-des-records-de-la-f1,213926.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458341_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-01T07:11:52.603Z"
+  },
   {
    "id": "news_14cxo3i",
    "timestamp": "2026-12-01T06:13:00.000Z",
@@ -881,32 +894,6 @@
     "teamId": "aston_martin"
    },
    "firstSeen": "2026-11-29T19:05:14.308Z"
-  },
-  {
-   "id": "news_19qn4jj",
-   "timestamp": "2026-11-29T18:22:00.000Z",
-   "category": "PADDOCK",
-   "title": "Leclerc est heureux pour Ferrari au Qatar après 'un week-end difficile'",
-   "summary": "Charles Leclerc a terminé septième du Grand Prix du Qatar ce dimanche, juste derrière l'autre Ferrari de Lewis Hamilton, avec qui il a été en lutte pendant une partie de la course. Mais la Scuderia a figé les positions, ce qui n'a pas plu au pilote de la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-est-heureux-pour-ferrari-au-qatar-apres-un-week-end-difficile,213889.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/leclerc-9.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "leclerc"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "ferrari"
-   },
-   "firstSeen": "2026-11-29T18:35:10.333Z"
   }
  ]
 }
