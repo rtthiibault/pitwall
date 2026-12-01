@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T10:12:17.069Z",
+ "updated": "2026-12-01T10:42:21.363Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-01T10:42:17.069Z",
+ "next": "2026-12-01T11:12:21.363Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 105
+   "n": 104
   },
   {
    "name": "F1i",
@@ -26,6 +26,33 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ay4548",
+   "timestamp": "2026-12-01T10:26:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Hamilton chiffre le retard moteur de Ferrari, Vasseur nuance l'analyse de son pilote",
+   "summary": "Lewis Hamilton a révélé l'ampleur du déficit de puissance dont souffrirait Ferrari face à Mercedes et Red Bull depuis le début de la saison 2026, estimant que le moteur italien accuse un retard de 30 à 40 chevaux sur les références de la discipline. Le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-chiffre-le-retard-moteur-de-ferrari-vasseur-nuance-l-analyse-de-son,213938.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_16_-8.jpg",
+   "impact": {
+    "targetType": "engine",
+    "targetIds": [
+     "ferrari",
+     "haas",
+     "cadillac"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-12-01T10:42:21.363Z"
+  },
   {
    "id": "news_1pn41ay",
    "timestamp": "2026-12-01T09:36:07.000Z",
@@ -853,19 +880,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/russell-juge-inacceptable-absence-vsc-debris-qatar/10879205/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6x7LaBmY/s6/george-russell-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-29T19:35:18.491Z"
-  },
-  {
-   "id": "news_bikzg",
-   "timestamp": "2026-11-29T19:18:25.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton révèle un étrange problème sur sa Ferrari et ne cache plus son épuisement",
-   "summary": "Lewis Hamilton a révélé avoir perdu au moins sept à huit secondes lors du Grand Prix du Qatar en raison d'un étrange problème d'affichage sur le volant de sa Ferrari durant une période de voiture de sécurité virtuelle. Sixième à l'arrivée après s'être élancé…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-revele-un-etrange-probleme-sur-sa-ferrari-et-ne-cache-plus-son,213888.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458247_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-29T19:35:18.491Z"
   }
