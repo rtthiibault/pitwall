@@ -2017,7 +2017,7 @@
   }
   /* ---------- QG de l'écurie : coque (bandeau, rail de navigation) et tableau de bord ---------- */
   // parcours d'un directeur d'écurie : le QG, l'équipe et ses pilotes, le personnel et la technique, les finances, puis la compétition et les récompenses
-  const MRAIL = [['ecurie', '🏁', 'QG'], ['chassis', '🏎️', 'Équipe'], ['pilotes', '👤', 'Pilotes'], ['transferts', '🤝', 'Transferts'], ['muret', '🎧', 'Muret'], ['rd', '🔬', 'R&D'], ['garage', '🧰', 'Garage'], ['sponsors', '💼', 'Sponsors'], ['hebdo', '🌐', 'GP Hebdo'], ['ligues', '🏆', 'Ligues']];
+  const MRAIL = [['ecurie', '🏁', 'QG'], ['chassis', '🏎️', 'Équipe'], ['pilotes', '👤', 'Pilotes'], ['transferts', '🤝', 'Transferts'], ['muret', '🎧', 'Muret'], ['rd', '🔬', 'R&D'], ['aero', '🌀', 'Bureau aéro'], ['garage', '🧰', 'Garage'], ['sponsors', '💼', 'Sponsors'], ['hebdo', '🌐', 'GP Hebdo'], ['ligues', '🏆', 'Ligues']];
   function pageManager(tab) {
     tab = tab || 'ecurie';
     const ctx = mgrCtx();
@@ -2055,6 +2055,7 @@
     else if (tab === 'transferts') h += mgrTransfers(ctx);
     else if (tab === 'rd') { const tc = ctx.ch ? F1.teamColor(ctx.ch.id) : '#e10600'; h += `<div class="rd-team" style="--tc:${tc};--tc-ink:${inkOn(tc)}">${mgrRD(ctx)}</div>`; }
     else if (tab === 'muret') h += mgrStaff(ctx);
+    else if (tab === 'aero') h += mgrAero(ctx);
     else if (tab === 'garage') h += mgrGarage(ctx);
     else if (tab === 'ligues') h += mgrLeagues(ctx, nl);
     else if (tab === 'sponsors') h += mgrSponsors(ctx);
@@ -2073,6 +2074,7 @@
     pilotes: ['Pilotes', 'Votre titulaire et le marché : note, potentiel et valeur.'],
     transferts: ['Transferts', 'Votre coéquipier et le marché des transferts, au prix du jour.'],
     muret: ['Muret des stands', 'Le personnel qui vous entoure le dimanche.'],
+    aero: ['Bureau aéro', 'Cinq ingénieurs, cinq réglages : plus ils sont bons, plus vous tombez juste sur chaque circuit.'],
     garage: ['Garage', 'Équipements du box, mécaniciens et livrées de la monoplace.'],
     sponsors: ['Sponsors', 'Deux emplacements sur la voiture, des objectifs à tenir course après course.'],
     ligues: ['Ligues', 'Votre saison, l\'échelle des ligues et le classement des managers.'],
@@ -2092,7 +2094,6 @@
   function weekendBody(ctx) {
     const { m, race, w } = ctx, T5 = MG().TYRES, fc = ctx.fc;
     const fl = MG().forecastLaps(m.next.seed, race);
-    const setupLbl = (v) => (v <= -0.35 ? 'Faible appui (vitesse)' : v >= 0.35 ? 'Fort appui (virages)' : 'Réglage médian');
     const picker = (act, cur, extra = '') => `<div class="tyre-pick sm">${Object.values(T5).map((t) => `<button class="${t.id === cur ? 'on' : ''}" data-action="${act}" ${extra} data-t="${t.id}" style="--ty:${t.color}" title="${esc(t.name)} — ${esc(t.desc)}"><span class="tyre2">${t.id}</span>${t.short}</button>`).join('')}</div>`;
     const NL = MG().lapsOf(race), stops = MG().planFor(m.next.plan, NL).stops;
     const plan = stops.map((p, i) => `<div class="plan-row"><div class="plan-h"><b>Arrêt ${i + 1}</b><span class="plan-lap"><button data-action="plan-lap" data-i="${i}" data-d="-5" aria-label="5 tours plus tôt">«</button><button data-action="plan-lap" data-i="${i}" data-d="-1" aria-label="Plus tôt">−</button><span>tour <b>${p.lap}</b><small class="muted"> / ${NL}</small></span><button data-action="plan-lap" data-i="${i}" data-d="1" aria-label="Plus tard">+</button><button data-action="plan-lap" data-i="${i}" data-d="5" aria-label="5 tours plus tard">»</button></span>${stops.length > 1 || i > 0 ? `<button class="plan-x" data-action="plan-del" data-i="${i}" aria-label="Retirer cet arrêt">✕</button>` : ''}</div>${picker('plan-tyre', p.tyre, `data-i="${i}"`)}</div>`).join('');
@@ -2104,9 +2105,9 @@
       <div class="fc-segs">${fl.segs.map((g) => `<span>${g.icon} ${esc(g.txt)}</span>`).join('')}</div>
       <div class="muted" style="font-size:11px">Prévision à ± ${Math.round(NL * 0.15)} tours près : une averse annoncée peut arriver plus tôt, plus tard, ou ne pas venir.</div>
       <div class="ctraits">${w.traits.map(([l, v]) => `<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
-      <div style="margin-top:14px"><div class="row" style="justify-content:space-between"><b style="font-size:13px">Réglage aéro</b><span class="chip" id="setupLbl">${setupLbl(m.setup)}</span></div>
-        <input type="range" id="setupIn" min="-1" max="1" step="0.05" value="${m.setup}" class="slider">
-        <div class="row" style="justify-content:space-between;font-size:12px"><span class="muted">⚡ Faible appui</span><span class="muted">🌀 Fort appui</span></div></div>
+      <div class="ae-mini"><div class="row" style="justify-content:space-between;gap:4px 10px"><b style="font-size:13px">Réglages de la voiture</b><span class="muted num" style="font-size:12px" title="Courses disputées sur ce circuit">Exp. ${Math.min(F1.store.circXp(race.circuitId), 10)}/10</span></div>
+        <div class="ae-bars">${MG().AERO_SLOTS.map((sl, i) => `<span title="${esc(sl.name)}"><small>${esc(sl.name)}</small><i><b style="width:${Math.round(F1.store.aeroVals(race.circuitId)[i] * 100)}%"></b></i></span>`).join('')}</div>
+        <button class="btn sm ghost" data-action="ae-open" style="margin-top:8px">Régler les 5 éléments</button></div>
       <div class="strat"><div class="strat-h"><b>Stratégie de course</b><span class="strat-seq">${seq.map((t) => tyreDot(t, 'sm')).join('<i>→</i>')}</span></div>
         <div class="plan-row"><div class="plan-h"><b>Départ</b><span class="muted" style="font-size:12px">${esc(T5[m.next.tyre].name)}</span></div>${picker('tyre-pick', m.next.tyre)}</div>
         ${plan}
@@ -2139,7 +2140,7 @@
   const CR_TABS = [['weekend', 'Week-end', '<path d="M4 20V5m0 0h11l-2 3 2 3H4"/>'], ['championnat', 'Championnat', '<path d="M8 4h8v5a4 4 0 0 1-8 0Z"/><path d="M12 13v4M8.5 20h7"/>'], ['duel', 'Duel', '<path d="M5 19 19 5M5 5l14 14"/>'],
     ['presse', 'Presse', '<path d="M4 5h13v14H6a2 2 0 0 1-2-2Z"/><path d="M17 8h3v9a2 2 0 0 1-2 2M8 9h5M8 13h5M8 16h3"/>'], ['contrats', 'Contrats', '<path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>'], ['rd', 'Bureau d\'études', '<path d="M9 3v6l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9V3M8 3h8"/>'],
     ['garage', 'Garage', '<path d="M3 21V9l9-6 9 6v12"/><path d="M7 21v-7h10v7"/>'], ['muret', 'Muret', '<path d="M5 14v-2a7 7 0 0 1 14 0v2"/><rect x="3.5" y="13" width="4" height="6" rx="1"/><rect x="16.5" y="13" width="4" height="6" rx="1"/>'],
-    ['sponsors', 'Sponsors', '<path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/>']];
+    ['aero', 'Bureau aéro', '<path d="M3 15h18M5 15l2-5h10l2 5"/><path d="M8 10V7M16 10V7"/>'], ['sponsors', 'Sponsors', '<path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/>']];
   const crIco = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
   // écuries et pilotes accessibles : les plus faibles du plateau en début de carrière, un peu plus chaque saison
   function crAllowed(ctx) {
@@ -2185,6 +2186,7 @@
     else if (tab === 'rd') body = `<div class="rd-team" style="--tc:${col};--tc-ink:${inkOn(col)}">${mgrRD(ctx)}</div>`;
     else if (tab === 'garage') body = mgrGarage(ctx);
     else if (tab === 'muret') body = mgrStaff(ctx);
+    else if (tab === 'aero') body = mgrAero(ctx);
     else if (tab === 'sponsors') body = mgrSponsors(ctx);
     const html = `<div class="hq crx" style="--tc:${col};--tc-ink:${inkOn(col)}">${head}<div class="crx-body">${body}</div></div>`;
     return html.replace(/href="#\/manager/g, 'href="#/carriere');
@@ -2389,7 +2391,7 @@
     const gauss = () => { const u = Math.max(1e-9, rnd()), v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
     const sc = (d, car, setup) => 0.5 * d.pace + 0.5 * MG().carScore(MG().withSetup(car, setup || 0), w);
     const mateE = MG().mateEntry(ctx.mate, ctx.car, ctx.ch.id, ctx.ch.name);
-    const ents = [{ key: 'me', name: ctx.drvM.name, team: ctx.ch.id, s: sc(ctx.drvM, ctx.car, ctx.m.setup), me: true }]
+    const ents = [{ key: 'me', name: ctx.drvM.name, team: ctx.ch.id, s: sc(ctx.drvM, aeroCarFor(ctx, race), 0), me: true }]
       .concat(mateE ? [{ key: mateE.driver.id, name: mateE.driver.name, team: ctx.ch.id, s: sc(mateE.driver, mateE.car, 0), mate: true }] : [])
       .concat(ctx.bots.map((b) => ({ key: b.driver.id, name: b.driver.name || b.name, team: b.chassisId, s: sc(b.driver, b.car, b.setup) })));
     let err = false;
@@ -3300,24 +3302,71 @@
   // Pastille d'un composé de pneus (couleur officielle)
   const tyreDot = (t, cls = '') => `<span class="tyre2 ${cls}" style="--ty:${MG().TYRES[t].color}" title="${MG().TYRES[t].name}">${t}</span>`;
 
-  /* ---------- Réglage aéro juste avant le départ : un réglage par épreuve (course / Carrière, GP Hebdomadaire) ---------- */
+  /* ---------- Réglages aéro (5 éléments) : juste avant le départ, ou depuis le QG ----------
+     Les valeurs sont gardées par circuit. Chaque ingénieur affiche une fenêtre verte qui contient le réglage idéal. */
+  const AE_ICO = {
+    fw: '<path d="M3 15h18M5 15l2-5h10l2 5"/><path d="M8 10V7M16 10V7"/>',
+    rw: '<path d="M4 7h16v3H4zM6 10v8M18 10v8"/><path d="M6 14h12"/>',
+    rh: '<path d="M3 19h18"/><path d="M5 14h14l-1-3H6Z"/><path d="M12 5v4M10 7l2-2 2 2"/>',
+    su: '<path d="M12 3v3M12 18v3"/><path d="M8 6h8l-8 3h8l-8 3h8l-8 3h8"/>',
+    co: '<path d="M4 12h16"/><path d="M6 8c2-2 4 2 6 0s4 2 6 0M6 16c2-2 4 2 6 0s4 2 6 0"/>',
+  };
+  const aeIco = (id) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${AE_ICO[id]}</svg>`;
+  const aeroCarFor = (ctx, race) => MG().aeroCar(ctx.car, race, F1.store.aeroVals(race.circuitId));
   function aeroOpen(kind, go) {
-    const ctx = mgrCtx(); if (!ctx.drvM || !ctx.car) return go();
-    const race = kind === 'weekly' ? MG().weeklyEvent().race : ctx.race, w = MG().circuitProfile(race);
-    const cur = kind === 'weekly' ? (ctx.m.wkSetup != null ? ctx.m.wkSetup : ctx.m.setup || 0) : ctx.m.setup || 0;
-    const lbl = (v) => (v <= -0.35 ? 'Faible appui · vitesse' : v >= 0.35 ? 'Fort appui · virages' : 'Réglage médian');
-    S.aeGo = go; S.aeKind = kind;
-    modal(`<div class="ae"><small class="ae-k">${kind === 'weekly' ? 'Grand Prix Hebdomadaire' : isCareer() ? 'Carrière' : 'F1 Manager'} · avant le départ</small>
-      <h2>${flag(race.iso, 'sm')} Réglage aéro · ${esc(race.nameFr)}</h2>
-      <p class="muted ae-tip">${esc(w.kind)} · ${MG().lapsOf(race)} tours. À vous de trouver le bon compromis entre vitesse de pointe et appui.</p>
-      <div class="ctraits">${w.traits.map(([l, v]) => `<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
-      <div class="ae-s"><div class="row" style="justify-content:space-between"><b id="aeLbl">${lbl(cur)}</b><span class="ae-fit num" id="aeVal"></span></div>
-        <input type="range" id="aeIn" min="-1" max="1" step="0.05" value="${cur}" class="slider" aria-label="Réglage aéro">
-        <div class="row" style="justify-content:space-between;font-size:12px"><span class="muted">⚡ Faible appui</span><span class="muted">🌀 Fort appui</span></div></div>
-      <p class="muted" style="font-size:12px;margin:0">Ce réglage est gardé pour ${kind === 'weekly' ? 'le GP Hebdomadaire' : 'vos courses ' + (isCareer() ? 'de Carrière' : 'F1 Manager')} : il ne touche pas ${kind === 'weekly' ? 'à celui de vos courses classiques' : 'au GP Hebdomadaire'}.</p>
-      <div class="row ae-act"><button class="btn ghost" data-action="modal-close">Annuler</button><button class="btn" data-action="ae-go">🚦 Valider et partir</button></div></div>`);
-    const i = $('#aeIn'), up = () => { const v = +i.value; $('#aeLbl').textContent = lbl(v); $('#aeVal').textContent = (v > 0 ? '+' : '') + v.toFixed(2).replace('.', ','); };
-    i.addEventListener('input', up); up();
+    const ctx = mgrCtx(); if (!ctx.drvM || !ctx.car) return go && go();
+    const race = kind === 'weekly' ? MG().weeklyEvent().race : ctx.race, w = MG().circuitProfile(race), cid = race.circuitId;
+    const vals = F1.store.aeroVals(cid), n = F1.store.circXp(cid), nx = Math.min(n, MG().AERO_XP_MAX);
+    S.aeGo = go || null; S.aeCid = cid;
+    const rows = MG().AERO_SLOTS.map((sl, i) => {
+      const e = MG().aeroEngOf(ctx.m, sl.id), win = MG().aeroWindow(race, i, e && e.tier, n), v = Math.round(vals[i] * 100);
+      const band = win ? `<i class="ae-win" style="left:calc(9px + (100% - 18px) * ${win.lo.toFixed(4)});width:calc((100% - 18px) * ${win.width.toFixed(4)})"></i>` : '';
+      return `<div class="ae-r"><div class="ae-rh"><span class="ae-ic">${aeIco(sl.id)}</span><b>${esc(sl.name)}</b><small>${e ? `${esc(e.name)} ${stars(e.tier)}` : '<a href="#/manager/aero" data-action="modal-close">Sans ingénieur : à l\'aveugle</a>'}</small><span class="num ae-v" id="aeV${i}">${v}</span></div>
+        <div class="ae-tr">${band}<input type="range" class="ae-in" min="0" max="100" step="1" value="${v}" data-ae="${i}" ${win ? `data-c="${Math.round((win.lo + win.width / 2) * 100)}"` : ''} aria-label="${esc(sl.name)}"></div>
+        <div class="ae-lh"><span>${esc(sl.lo)}</span><span>${esc(sl.hi)}</span></div></div>`;
+    }).join('');
+    const kindTxt = kind === 'weekly' ? 'Grand Prix Hebdomadaire' : isCareer() ? 'Carrière' : 'F1 Manager';
+    modal(`<div class="ae"><small class="ae-k">${kindTxt} · ${go ? 'avant le départ' : 'réglages de la voiture'}</small>
+      <h2>${flag(race.iso, 'sm')} Réglages · ${esc(race.nameFr)}</h2>
+      <p class="muted ae-tip">${esc(w.kind)} · ${MG().lapsOf(race)} tours. Les zones vertes sont les fenêtres de vos ingénieurs : le réglage idéal s'y trouve, quelque part.</p>
+      <div class="ae-xp"><span>Expérience sur ce circuit</span><b class="num">${nx} / ${MG().AERO_XP_MAX} courses</b><i><b style="width:${(nx / MG().AERO_XP_MAX) * 100}%"></b></i></div>
+      <div class="ae-rows">${rows}</div>
+      <p class="muted" style="font-size:12px;margin:0">Réglages gardés pour ce circuit, quel que soit le mode de course (classique ou GP Hebdo).</p>
+      <div class="row ae-act">${MG().AERO_SLOTS.some((sl) => MG().aeroEngOf(ctx.m, sl.id)) ? '<button class="btn ghost sm" data-action="ae-center">Centrer dans les fenêtres</button><span class="sp"></span>' : '<span class="sp"></span>'}<button class="btn ghost" data-action="modal-close">Annuler</button><button class="btn" data-action="ae-go">${go ? '🚦 Valider et partir' : 'Enregistrer'}</button></div></div>`);
+    $$('#modal [data-ae]').forEach((i) => i.addEventListener('input', () => { $('#aeV' + i.dataset.ae).textContent = i.value; }));
+  }
+  /* ---------- Bureau aéro : 5 ingénieurs à recruter puis à former ---------- */
+  function mgrAero(ctx) {
+    const { m, race } = ctx, SL = MG().AERO_SLOTS, col = ctx.ch ? F1.teamColor(ctx.ch.id) : '#e10600';
+    const sel = SL.find((x) => x.id === S.aeroSlot) || SL[0], si = SL.indexOf(sel);
+    const n = race ? F1.store.circXp(race.circuitId) : 0;
+    const pct = (wd) => `${Math.round(wd * 100)} %`;
+    const slots = SL.map((sl, i) => { const e = MG().aeroEngOf(m, sl.id), win = race && MG().aeroWindow(race, i, e && e.tier, n);
+      return `<button class="aes ${sl.id === sel.id ? 'sel' : ''} ${e ? 'on' : ''}" data-action="ae-slot" data-s="${sl.id}"><span class="ae-ic">${aeIco(sl.id)}</span><b>${esc(sl.name)}</b><small>${e ? esc(e.name) : 'Poste vacant'}</small>${e ? stars(e.tier) : '<span class="aes-plus">+ Recruter</span>'}<em>${win ? `Fenêtre ${pct(win.width)}` : 'Réglage à l\'aveugle'}</em></button>`; }).join('');
+    const cur = MG().aeroEngOf(m, sel.id);
+    let body;
+    if (cur) {
+      const cost = MG().aeroTrainCost(cur.tier), wNow = MG().AERO_W[cur.tier], wNext = cur.tier < 5 ? MG().AERO_W[cur.tier + 1] : null;
+      body = `<div class="mcard own ae-own" style="--tc:${col}"><div class="row" style="flex-wrap:nowrap;align-items:start"><div class="staff-ava ae-ava">${aeIco(sel.id)}</div>
+        <div style="flex:1;min-width:0"><div class="muted" style="font-size:12px">${flag(cur.iso, 'sm')} Ingénieur ${esc(sel.name.toLowerCase())}</div><div class="ae-nm">${esc(cur.name)}</div>${stars(cur.tier)}</div></div>
+        <div class="ae-stat"><div><small>Fenêtre de base</small><b class="num">${pct(wNow)}</b></div><div><small>Après 10 courses sur un circuit</small><b class="num">${pct(wNow * MG().aeroXpF(10))}</b></div>${wNext ? `<div><small>Formé à ${cur.tier + 1} étoiles</small><b class="num" style="color:var(--win)">${pct(wNext)}</b></div>` : ''}</div>
+        <div class="row" style="justify-content:space-between;margin-top:14px">${cur.tier < 5 ? `<b style="font-size:18px">${fmtPC(cost)}</b><button class="btn sm" data-action="ae-train" data-s="${sel.id}" ${cost > m.pc + 1e-9 ? 'disabled' : ''}>Former : ${cur.tier + 1} étoiles</button>` : '<span class="chip green">Niveau maximal</span><span></span>'}</div></div>`;
+    } else {
+      body = `<div class="mgrid">${MG().AERO_ENG[sel.id].map((x) => `<div class="mcard" style="--tc:${col}"><div class="row" style="flex-wrap:nowrap;align-items:start"><div class="staff-ava ae-ava">${aeIco(sel.id)}</div>
+        <div style="flex:1;min-width:0"><div class="muted" style="font-size:12px">${flag(x.iso, 'sm')} ${esc(sel.name)}</div><div class="ae-nm">${esc(x.name)}</div>${stars(x.tier)}</div></div>
+        <div class="muted" style="font-size:13px;margin:10px 0">${esc(x.bio)}</div><span class="chip">Fenêtre ${pct(MG().AERO_W[x.tier])}</span>
+        <div class="row" style="justify-content:space-between;margin-top:14px"><b style="font-size:18px">${fmtPC(x.price)}</b><button class="btn sm" data-action="ae-hire" data-s="${sel.id}" data-c="${x.c}" ${x.price > m.pc + 1e-9 ? 'disabled' : ''}>Recruter</button></div></div>`).join('')}</div>`;
+    }
+    const xpList = Object.entries(m.circXp || {}).sort((a, b) => b[1] - a[1]).slice(0, 8);
+    const rn = (cid) => { const r = (S.f1 || S.season).races.find((x) => x.circuitId === cid); return r ? `${flag(r.iso, 'sm')} ${esc(r.nameFr.replace('Grand Prix', 'GP'))}` : esc(cid); };
+    const xp = `<div class="ae-xps">${race ? `<div class="ae-xp"><span>Prochain circuit : ${rn(race.circuitId)}</span><b class="num">${Math.min(n, 10)} / 10 courses</b><i><b style="width:${Math.min(n, 10) * 10}%"></b></i></div>` : ''}
+      ${xpList.filter(([c]) => !race || c !== race.circuitId).map(([c, k]) => `<div class="ae-xp sm"><span>${rn(c)}</span><b class="num">${Math.min(k, 10)} / 10</b><i><b style="width:${Math.min(k, 10) * 10}%"></b></i></div>`).join('')}</div>`;
+    return `<div class="mg-tip">Chaque circuit a un réglage idéal caché pour ces 5 éléments. Un ingénieur vous montre une fenêtre qui le contient : plus il a d'étoiles, plus elle est étroite. Chaque course sur un circuit la resserre encore un peu (jusqu'à 10 courses). Un mauvais réglage coûte jusqu'à 6 % de performance.</div>
+      <div class="aes-row">${slots}</div>
+      <div class="section-h" style="margin-top:8px"><h2>${esc(sel.name)}</h2><span class="muted" style="font-size:13px;max-width:560px">${esc(sel.desc)}</span></div>${body}
+      <div class="section-h" style="margin-top:22px"><h2>Expérience des circuits</h2><span class="muted" style="font-size:13px">Courses disputées sur chaque tracé, toutes épreuves confondues</span></div>${xp}
+      ${race ? '<div class="row" style="margin-top:14px"><button class="btn" data-action="ae-open">Régler la voiture pour le prochain Grand Prix</button></div>' : ''}`;
+    void si;
   }
   function startRace() {
     const ctx = mgrCtx();
@@ -3327,7 +3376,7 @@
     if (isCareer() && !F1.store.careerQualiFor()) { toast('⏱️', 'Passez d\'abord par les qualifications : elles fixent la grille.', 'err'); return crQualiOpen(); }
     if (F1.store.racesLeft() <= 0 && !F1.store.canPayExtra()) return toast('⏳', `Courses gratuites épuisées. Une course supplémentaire coûte ${jt(F1.store.extraCost())}.`, 'err');
     const meName = (F1.social.state.me && F1.social.state.me.username) || F1.store.get().name || 'Mon écurie';
-    const player = { name: meName, driver: ctx.drvM, car: ctx.car, setup: ctx.m.setup, chassisId: ctx.ch.id };
+    const player = { name: meName, driver: ctx.drvM, car: aeroCarFor(ctx, ctx.race), setup: 0, chassisId: ctx.ch.id };
     const seed = MG().hash(`${Date.now()}-${Math.random()}`);
     // la météo de la course est celle annoncée par le bulletin ; la course est décomptée dès le départ
     const mateE = MG().mateEntry(ctx.mate, ctx.car, ctx.ch.id, ctx.ch.name);
@@ -3523,6 +3572,7 @@
       const ev = res.weekly, dnf = !!me.out || !!meX.pen;
       const timeMs = dnf ? null : Math.round(meX.time * 1000);
       const xp = Math.max(1, Math.round(MG().xpForRace(me.pos, me.out, MG().ageOf(ctx.drvM.id)) / 3));
+      F1.store.addCircXp(ev.race.circuitId);
       const rec = F1.store.recordWeekly({ weekId: ev.id, timeMs, pos: me.pos, chassis: ctx.ch.name, chassisId: ctx.ch.id, driver: ctx.drvM.name, xp: me.out ? 0 : xp, circuit: ev.race.nameFr });
       const so = SO();
       const sub = so.ready && so.me ? F1.social.submitWeekly(ev.id, timeMs, me.pos, ctx.ch.name, ctx.drvM.name) : Promise.reject(Object.assign(new Error('offline'), { offline: true }));
@@ -3562,6 +3612,7 @@
       const mateRes = mateX && mateR ? { id: mateX.driver.id, name: mateX.driver.name, pos: mateR.pos, dnf: !!mateR.out, pc: Math.round(MG().matePC(mateR.pos, mateR.out, leagueBefore) * (1 + ctx.tb.pc)) } : null;
       const maxEng = Math.max(...res.tele.filter(Boolean).map((t) => t.tEng || 0));
       const cls = res.final.map((r) => { const x = byI.get(r.i); return { id: x.c.me ? 'me' : (x.driver && x.driver.id) || 'ai' + r.i, n: x.c.me ? 'Vous' : (x.driver && (x.driver.name || x.driver.family)) || '', t: x.c.chassisId || (x.driver && (x.driver.seatTeam || x.driver.teamId)) || '', pos: r.pos, out: !!r.out }; });
+      F1.store.addCircXp(ctx.race.circuitId);
       F1.store.recordRace({ cls, nGP: (S.f1 || S.season).races.length, mate: mateRes, maxEng, pos: me.pos, dnf: me.out, grid: meX.grid, fastest: res.fastest.who === meX.i, rain: res.weather.some((x) => x.rain > 0.25), lp: rw.lp, pc: rw.pc, gp: ctx.race.nameFr.replace('Grand Prix', 'GP'), league: leagueBefore.name, driver: ctx.drvM.family, chassis: ctx.ch.name });
       F1.social.sync(true);
       if (isCareer()) { try { crNewsRace(F1.store.mgr().races[0] || {}); } catch (e) { /* presse facultative */ } }
@@ -3876,7 +3927,7 @@
     const ev = MG().weeklyEvent();
     try { F1.store.useWeeklyAttempt(ev.id, useToken); } catch (e) { return toast('⏳', esc(e.message), 'err'); }
     const meName = (F1.social.state.me && F1.social.state.me.username) || F1.store.get().name || 'Mon écurie';
-    const player = { name: meName, driver: ctx.drvM, car: ctx.car, setup: ctx.m.wkSetup != null ? ctx.m.wkSetup : ctx.m.setup, chassisId: ctx.ch.id };
+    const player = { name: meName, driver: ctx.drvM, car: aeroCarFor(ctx, ev.race), setup: 0, chassisId: ctx.ch.id };
     const R = MG().createRace({ player, bots: (() => { const me2 = MG().mateEntry(ctx.mate, ctx.car, ctx.ch.id, ctx.ch.name), b2 = MG().weeklyBots(ev.seed, ctx.drvM && ctx.drvM.id, ctx.mate && ctx.mate.id, ctx.ch && ctx.ch.id); return me2 ? [me2, ...b2] : b2; })(), race: ev.race, seed: ev.seed, wxSeed: ev.seed, startTyre: ctx.m.next.tyre, plan: ctx.m.next.plan, manual: true });
     R.weekly = ev;
     showRace(R, { ...ctx, race: ev.race });
@@ -4614,7 +4665,12 @@
       case 'obj-claim': { try { const pc = F1.store.claimObjective(a.dataset.id, mgrCtx().league.mult); toast('🎯', `Objectif rempli : +${fmtPC(pc)}`, 'win'); confetti(60); showAchievements(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'm-up': { const k = a.dataset.k; const lvl = F1.store.mgr().ups[k] || 0; try { F1.store.upgrade(k, MG().upCost(lvl)); const st = MG().STATS.find((x) => x.k === k); toast('🔬', `${st.icon} ${esc(st.label)} : niveau ${lvl + 1} !`, 'win'); showAchievements(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'm-race': aeroOpen('race', startRace); break;
-      case 'ae-go': { const go = S.aeGo; S.aeGo = null; const v = $('#aeIn'); if (v) F1.store.setSetup(+v.value, S.aeKind); closeModal(); if (go) setTimeout(go, 50); break; }
+      case 'ae-go': { const go = S.aeGo; S.aeGo = null; const ins = $$('#modal [data-ae]'); if (ins.length && S.aeCid) F1.store.setAero(S.aeCid, ins.map((i) => +i.value / 100)); closeModal(); if (go) setTimeout(go, 50); else { toast('🔧', 'Réglages enregistrés', 'win'); route(); } break; }
+      case 'ae-center': $$('#modal [data-ae][data-c]').forEach((i) => { i.value = i.dataset.c; i.dispatchEvent(new Event('input')); }); break;
+      case 'ae-open': aeroOpen('race', null); break;
+      case 'ae-slot': S.aeroSlot = a.dataset.s; route(); break;
+      case 'ae-hire': try { const x = F1.store.hireAero(a.dataset.s, a.dataset.c); toast('🔧', `<b>${esc(x.name)}</b> rejoint votre bureau aéro`, 'win'); confetti(50); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break;
+      case 'ae-train': try { const t = F1.store.trainAero(a.dataset.s); toast('🎓', `Formation terminée : ${t} étoiles`, 'win'); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break;
       case 'm-licence': try { const d = F1.store.buyLicence(); toast(d.league.icon, `Licence ${esc(d.league.name)} payée : bienvenue en ligue ${esc(d.league.name)} !`, 'win'); confetti(80); route(); } catch (e) { toast('⚠️', esc(e.message), 'err'); } break;
       case 'm-again': closeModal(); setTimeout(() => aeroOpen('race', startRace), 60); break;
       case 'm-qg': closeModal(); if (location.hash !== MB()) location.hash = MB(); else route(); break;

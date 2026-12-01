@@ -523,6 +523,62 @@
   // Compatibilité voiture/circuit en % (100 = voiture parfaite partout)
   const compat = (car, w, setup) => Math.round(carScore(withSetup(car, setup), w));
 
+
+  /* ---------- Bureau aéro : 5 réglages par circuit, 5 ingénieurs (noms fictifs) ----------
+     Chaque circuit a un réglage idéal caché pour chaque élément. Un ingénieur montre une « fenêtre » qui contient l'idéal :
+     plus il est bon, plus elle est étroite ; elle se resserre encore un peu à chaque course disputée sur ce circuit (10 au maximum).
+     Ingénieur 5 étoiles + 10 courses sur le circuit : fenêtre de 3 % de la plage, réglage quasi parfait. */
+  const AERO_SLOTS = [
+    { id: 'fw', name: 'Aileron avant', lo: 'Peu chargé', hi: 'Très chargé', desc: 'Incidence des volets avant : appui du train avant et précision en entrée de virage.' },
+    { id: 'rw', name: 'Aileron arrière', lo: 'Faible incidence', hi: 'Forte incidence', desc: 'Appui de l\'arrière contre vitesse de pointe dans les lignes droites.' },
+    { id: 'rh', name: 'Hauteur de caisse', lo: 'Basse', hi: 'Haute', desc: 'Effet de sol contre bosses et vibreurs : trop basse, le fond plat frotte et décroche.' },
+    { id: 'su', name: 'Suspensions', lo: 'Souples', hi: 'Rigides', desc: 'Plateforme aéro stable contre motricité et passage sur les vibreurs.' },
+    { id: 'co', name: 'Refroidissement', lo: 'Fermé', hi: 'Ouvert', desc: 'Ouïes de carrosserie : fermées, moins de traînée ; ouvertes, plus de marge moteur et freins.' },
+  ];
+  const AERO_PRICE = [30, 80, 160, 280, 450];   // prix cumulé pour un ingénieur 1 à 5 étoiles
+  const AERO_W = [1, 0.46, 0.31, 0.2, 0.12, 0.06];   // largeur de la fenêtre (part de la plage) selon les étoiles
+  const AERO_XP_MAX = 10;
+  const aeroXpF = (n) => 1 - 0.045 * Math.min(Math.max(0, n || 0), AERO_XP_MAX);
+  const AERO_BIO = ['Jeune diplômé, ses fenêtres restent larges.', 'Quelques saisons en formule de promotion.', 'Fiable, il lit bien les données de piste.', 'Spécialiste reconnu dans tout le paddock.', 'Une référence : ses réglages tombent juste.'];
+  const AERO_NAMES = {
+    fw: [['Hugo Lambert', 'fr'], ['Mei Nakashima', 'jp'], ['Lorenzo Bassi', 'it'], ['Freya Halvorsen', 'no'], ['Oskar Brandt', 'de']],
+    rw: [['Théo Marchal', 'fr'], ['Ana Ribeiro', 'pt'], ['Callum Reid', 'gb'], ['Ingrid Solberg', 'se'], ['Matteo Vianello', 'it']],
+    rh: [['Lucas Perrin', 'fr'], ['Nadia Haddad', 'lb'], ['Sven Ekström', 'se'], ['Chloé Garnier', 'fr'], ['Kazuo Ishida', 'jp']],
+    su: [['Rémi Caron', 'fr'], ['Diego Salinas', 'mx'], ['Petra Novak', 'cz'], ['Liam O\'Connor', 'ie'], ['Henrik Vogel', 'de']],
+    co: [['Bastien Roux', 'fr'], ['Leila Mansour', 'ma'], ['Pieter Jansen', 'nl'], ['Sara Lindgren', 'se'], ['Arjun Mehta', 'in']],
+  };
+  const AERO_ENG = {};
+  AERO_SLOTS.forEach((s) => { AERO_ENG[s.id] = AERO_NAMES[s.id].map(([name, iso], k) => ({ c: k, slot: s.id, tier: k + 1, name, iso, bio: AERO_BIO[k], price: AERO_PRICE[k] })); });
+  // ingénieur en poste : { c: candidat recruté, t: étoiles actuelles (il progresse avec la formation) }
+  const aeroEngOf = (m, slot) => { const e = m && m.aeroEng && m.aeroEng[slot]; if (!e) return null; const x = AERO_ENG[slot][e.c]; return x ? { ...x, tier: e.t } : null; };
+  const aeroTrainCost = (t) => (t >= 5 ? 0 : AERO_PRICE[t] - AERO_PRICE[t - 1]);
+  const hfrac = (s) => hash(s) / 4294967296;
+  function aeroIdeal(race) {
+    const w = circuitProfile(race), cid = (race && race.circuitId) || 'x';
+    const spN = clamp((w.speed - 0.25) / 0.4, 0, 1), dfN = clamp((w.df - 0.25) / 0.4, 0, 1), rlN = clamp((w.rel - 0.12) / 0.16, 0, 1);
+    const base = { fw: 0.2 + 0.6 * dfN, rw: 0.15 + 0.55 * dfN + 0.15 * (1 - spN), rh: 0.5, su: 0.3 + 0.4 * spN, co: 0.2 + 0.6 * rlN };
+    const amp = { fw: 0.17, rw: 0.17, rh: 0.32, su: 0.22, co: 0.17 };
+    return AERO_SLOTS.map((s) => Math.round(clamp(base[s.id] + (hfrac(`${cid}:${s.id}`) * 2 - 1) * amp[s.id], 0.08, 0.92) * 100) / 100);
+  }
+  // fenêtre conseillée par l'ingénieur (null sans ingénieur) ; l'idéal n'est pas au centre de la fenêtre
+  function aeroWindow(race, i, tier, n) {
+    if (!tier) return null;
+    const cid = (race && race.circuitId) || 'x', ideal = aeroIdeal(race)[i], width = AERO_W[tier] * aeroXpF(n);
+    let lo = ideal - width * (0.15 + 0.7 * hfrac(`${cid}#${AERO_SLOTS[i].id}`));
+    lo = clamp(lo, 0, 1 - width);
+    return { lo, hi: lo + width, width };
+  }
+  // perte de performance (0 à 6 %) selon l'écart moyen à l'idéal
+  function aeroPen(race, vals) {
+    const id = aeroIdeal(race);
+    const e = id.reduce((a, v, i) => a + Math.min(1, Math.abs(((vals && vals[i] != null ? vals[i] : 0.5)) - v) / 0.45), 0) / id.length;
+    return 0.06 * e;
+  }
+  function aeroCar(car, race, vals) {
+    const w = circuitProfile(race), b = withSetup(car, bestSetup(car, w)), k = 1 - aeroPen(race, vals);
+    return { ...car, speed: b.speed * k, df: b.df * k };
+  }
+
   /* ---------- Plateau IA (fixe pour la journée et la ligue) ---------- */
   const BOT_EXTRA = [10, 18, 31, 46, 64, 84]; // développement moyen des managers IA selon la ligue
   const BOT_NAMES = ['Apex Racing', 'Scuderia Lumière', 'Vortex GP', 'Nordic Speed', 'Team Kerb', 'Blue Comet', 'Atlas Motorsport', 'Riviera F1', 'Phoenix Racing', 'Iron Horse GP',
@@ -1426,6 +1482,7 @@
 
   F1.manager = {
     BIRTH, ageOf, growth, xpForRace, driverGrowth, withExperience, XP_PER_POINT,
+    AERO_SLOTS, AERO_ENG, AERO_PRICE, AERO_W, AERO_XP_MAX, aeroXpF, aeroEngOf, aeroTrainCost, aeroIdeal, aeroWindow, aeroPen, aeroCar,
     STAFF_ROLES, STAFF, staffOf, GARAGE, GARAGE_ZONES, GARAGE_BY_ID, garageCost, garageLevel, gCum, G_GAIN, VALUE, valueOf, TARIF, teamBonus, weatherTimeline, wxLabel, wxIcon,
     MAX_LV, LV_GAIN, LV_NAME, lvCum, partLevel, levelCost, MECH, tunnelChance, branchPackage, carRating, OBJECTIVES, dailyObjectives,
     forecastLaps, trend, ruleOk, RULE_PENALTY, tyreStatus, MODES, redoLap, dryFor, FUEL_LOAD, MIX, ERS, ENG_CRIT, TYRE_LO, TYRE_HI, fuelDelta, KG,

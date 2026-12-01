@@ -630,6 +630,28 @@
     save();
     return x;
   }
+
+  // Bureau aéro : recruter un ingénieur (un par élément), puis le former étoile par étoile
+  function hireAero(slot, c) {
+    const m = mgr(), MG = F1.manager, x = MG.AERO_ENG[slot] && MG.AERO_ENG[slot][+c];
+    if (!x) throw new Error('Candidat inconnu');
+    m.aeroEng = m.aeroEng || {};
+    if (m.aeroEng[slot]) throw new Error('Poste déjà occupé : formez votre ingénieur');
+    spendPC(x.price, `Bureau aéro : ${x.name}`);
+    m.aeroEng[slot] = { c: +c, t: x.tier }; save(); return x;
+  }
+  function trainAero(slot) {
+    const m = mgr(), MG = F1.manager, e = m.aeroEng && m.aeroEng[slot];
+    if (!e) throw new Error('Aucun ingénieur à ce poste');
+    if (e.t >= 5) throw new Error('Déjà au niveau maximal');
+    spendPC(MG.aeroTrainCost(e.t), `Bureau aéro : formation ${MG.AERO_ENG[slot][e.c].name}`);
+    e.t++; save(); return e.t;
+  }
+  // réglages gardés par circuit (valeurs 0 à 1) et expérience : nombre de courses disputées sur chaque circuit
+  const aeroVals = (cid) => { const v = mgr().aeroSet && mgr().aeroSet[cid]; return Array.isArray(v) && v.length === 5 ? v.slice() : [0.5, 0.5, 0.5, 0.5, 0.5]; };
+  function setAero(cid, vals) { const m = mgr(); m.aeroSet = m.aeroSet || {}; m.aeroSet[cid] = vals.map((v) => Math.round(Math.max(0, Math.min(1, +v)) * 100) / 100); save(); }
+  const circXp = (cid) => ((mgr().circXp || {})[cid] || 0);
+  function addCircXp(cid) { if (!cid) return; const m = mgr(); m.circXp = m.circXp || {}; m.circXp[cid] = (m.circXp[cid] || 0) + 1; save(); }
   // Garage : améliorer un équipement d'un niveau
   function upgradeGarage(id) {
     const m = mgr(), MG = F1.manager;
@@ -830,5 +852,5 @@
   function reset() { const n = get().name; state = blank(); state.name = n; save(); }
   const popUnlocked = () => unlocked.splice(0);
 
-  F1.store = { passSync, passReady, passXpOnce, buyLicence, careerNewsAdd, careerOpen, careerMedia, careerSetQuali, careerQualiFor, setMode, getMode, career, careerStandings, careerNewSeason, careerReset, RUNS_PER_GP, seasonRoll, passNextOpen, curMonth, betWait, mateLocked, setNumber, installPart, rushJob, unlockSlot2, jobOf, tunnel, pass, claimPass, passComplete, nextSeason, setSkin, weeklyMax, sponsorCooldown, achProgress, claimAch, achClaimable, noteStat, setAvatar, ACH_BY, buyMate, releaseMate, weeklyGP, useWeeklyAttempt, recordWeekly, claimWeeklyGP, signSponsor, load, get, save, onChange, mgr, addPC, hireStaff, upgradeGarage, racesPerDay, extraCost, refillIn, canPayExtra, setTyre, setPlan, consumeRace, objectives, claimObjective, buyDriver, buyChassis, upgrade, research, setSetup, racesLeft, recordRace, dayKey, placeBet, settleAll, claimWeekly, claimSeason, canClaimSeason, SEASON_BONUS, canClaim, rescue, canRescue, stats, setName, exportCode, importCode, reset, popUnlocked, ACH, START, WEEKLY, RESCUE, MAX_ODDS };
+  F1.store = { hireAero, trainAero, aeroVals, setAero, circXp, addCircXp, passSync, passReady, passXpOnce, buyLicence, careerNewsAdd, careerOpen, careerMedia, careerSetQuali, careerQualiFor, setMode, getMode, career, careerStandings, careerNewSeason, careerReset, RUNS_PER_GP, seasonRoll, passNextOpen, curMonth, betWait, mateLocked, setNumber, installPart, rushJob, unlockSlot2, jobOf, tunnel, pass, claimPass, passComplete, nextSeason, setSkin, weeklyMax, sponsorCooldown, achProgress, claimAch, achClaimable, noteStat, setAvatar, ACH_BY, buyMate, releaseMate, weeklyGP, useWeeklyAttempt, recordWeekly, claimWeeklyGP, signSponsor, load, get, save, onChange, mgr, addPC, hireStaff, upgradeGarage, racesPerDay, extraCost, refillIn, canPayExtra, setTyre, setPlan, consumeRace, objectives, claimObjective, buyDriver, buyChassis, upgrade, research, setSetup, racesLeft, recordRace, dayKey, placeBet, settleAll, claimWeekly, claimSeason, canClaimSeason, SEASON_BONUS, canClaim, rescue, canRescue, stats, setName, exportCode, importCode, reset, popUnlocked, ACH, START, WEEKLY, RESCUE, MAX_ODDS };
 })(globalThis.F1 = globalThis.F1 || {});
