@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T15:48:10.852Z",
+ "updated": "2026-12-02T16:18:14.630Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-02T16:18:10.852Z",
+ "next": "2026-12-02T16:48:14.630Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 91
+   "n": 93
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1qktuhb",
+   "timestamp": "2026-12-02T16:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Peter Auto et HVM Racing s’associent pour le développement de la F1 Historique",
+   "summary": "Peter Auto et HVM Racing s’associent pour donner un nouvel élan à la Formule 1 historique. Ce partenariat marque une étape majeure dans le développement de la discipline, avec l’ambition de réunir les monoplaces qui ont marqué l’histoire du sport automobile…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/classic/peter-auto-et-hvm-racing-sassocient-pour-le-developpement-de-la-f1-historique.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/17597_639317048665186467.jpeg",
+   "impact": null,
+   "firstSeen": "2026-12-02T16:18:14.630Z"
+  },
+  {
+   "id": "news_1r4fgv4",
+   "timestamp": "2026-12-02T15:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Je n'avais jamais vu ça' : Alonso explique pourquoi Newey l'impressionne",
+   "summary": "Fernando Alonso a déclaré qu'il a découvert la capacité d'Adrian Newey à anticiper plusieurs étapes à l'avance en matière d'évolutions en Formule 1, ce qu'il n'avait jamais vu dans sa carrière. Le pilote Aston Martin F1 a débuté sa collaboration avec le plus…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/je-n-avais-jamais-vu-ca-alonso-explique-pourquoi-newey-l-impressionne,213974.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin0_29_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T16:18:14.630Z"
+  },
+  {
+   "id": "news_1p3d9ke",
+   "timestamp": "2026-12-02T15:28:00.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : Verstappen disputera les 24 Heures de Daytona avec Gounon et Juncadella",
+   "summary": "C'est désormais officiel : Max Verstappen disputera les 24 Heures de Daytona du 28 au 31 janvier 2027, quelques semaines seulement avant la reprise de ses activités en Formule 1 avec Red Bull Racing. Le quadruple champion du monde partagera le volant de la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-verstappen-disputera-les-24-heures-de-daytona-avec-gounon-et,213976.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612011020.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T16:18:14.630Z"
+  },
   {
    "id": "news_1orc6yq",
    "timestamp": "2026-12-02T15:26:50.000Z",
@@ -167,7 +206,7 @@
    "url": "https://www.autohebdo.fr/actualites/gt-tourisme/jacques-villeneuve-participera-a-temps-plein-a-la-porsche-supercup-en-2027.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125021_15511-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-02T15:48:10.852Z"
+   "firstSeen": "2026-12-02T16:18:14.630Z"
   },
   {
    "id": "news_125k9l0",
@@ -793,45 +832,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2241-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T16:39:14.583Z"
-  },
-  {
-   "id": "news_1alam9e",
-   "timestamp": "2026-11-30T16:19:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes s'insurge contre une possible revente spéculative de Cadillac F1",
-   "summary": "Toto Wolff a vivement réagi aux informations faisant état d'une possible vente de la participation majoritaire de Mark Walter dans Cadillac F1, estimant qu'une reprise de l'écurie américaine par des fonds d'investissement privés irait à l'encontre des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-s-insurge-contre-une-possible-revente-speculative-de-cadillac-f1,213923.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_71_.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T17:09:18.440Z"
-  },
-  {
-   "id": "news_6e1e8o",
-   "timestamp": "2026-11-30T16:00:05.000Z",
-   "category": "PADDOCK",
-   "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
-   "summary": "Le Grand Prix d'Abu Dhabi, disputé sur le circuit de Yas Marina, est la 23e et dernière manche de la saison 2026 de F1. Le décalage horaire entre les Émirats arabes unis et Paris est de trois heures, donc quand il est 9h en France, il est 12h à Abu Dhabi…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2eZxeElY/s6/abu-dhabi.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T16:09:10.339Z"
-  },
-  {
-   "id": "news_93o5r6",
-   "timestamp": "2026-11-30T15:07:14.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff a \"peu de sympathie\" pour Cadillac : \"Du spectacle sans aucun fond\"",
-   "summary": "Patron de Mercedes en Formule 1, Toto Wolff estime qu'une vente rapide des parts de TWG Global dans Cadillac, à peine un an après son arrivée dans le championnat, serait \"exactement ce que nous ne voulions pas\" lorsque la discipline a accepté l'arrivée d'une…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/wolff-peu-sympathie-pour-cadillac-critique-spectacle-sans-fond/10879409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNxRv0/s6/valtteri-bottas-cadillac-racin-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T15:09:03.083Z"
   }
  ]
 }
