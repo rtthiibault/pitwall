@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T09:16:41.024Z",
+ "updated": "2026-12-02T09:47:02.228Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-02T09:46:41.024Z",
+ "next": "2026-12-02T10:17:02.228Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 90
+   "n": 89
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_9q2yid",
+   "timestamp": "2026-12-02T09:32:33.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli et Verstappen formeront-ils un duo de rêve sur la Nordschleife ? \"Pourquoi pas\"",
+   "summary": "Le directeur de l'équipe Mercedes en Formule 1, Toto Wolff, a donné son feu vert à une association entre Kimi Antonelli et Max Verstappen lors des prochaines 24 Heures du Nürburgring. Antonelli a révélé que lui et Verstappen, avec qui il entretient des…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/antonelli-verstappen-formeront-ils-duo-reve-nordeschleife-pourquoi-pas/10879813/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKk9yY/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T09:47:02.228Z"
+  },
+  {
+   "id": "news_18y04ad",
+   "timestamp": "2026-12-02T09:20:54.000Z",
+   "category": "PADDOCK",
+   "title": "Nico Rosberg révèle les réactions de Toto Wolff et Niki Lauda à son départ surprise de la F1",
+   "summary": "Dix ans se sont écoulés depuis que Nico Rosberg a pris sa retraite de la Formule 1, cinq jours après avoir décroché le titre mondial. Le champion 2016 affirme aujourd'hui n'avoir aucun regret. Cette année-là, Rosberg avait dû puiser plus profondément que…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/nico-rosberg-revele-reactions-toto-wolff-niki-lauda-depart-surprise-f1/10879812/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlKJOKY/s6/nico-rosberg-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T09:47:02.228Z"
+  },
+  {
+   "id": "news_oqrvqg",
+   "timestamp": "2026-12-02T09:17:00.000Z",
+   "category": "PADDOCK",
+   "title": "Racing Bulls, friture sur la ligne",
+   "summary": "« Nous nous sommes intercalés entre les Ferrari, voyons si nous sommes capables de les challenger en course. » Arvid Lindblad s’est senti pousser des ailes avant le Grand Prix du Qatar ! Et comment lui en vouloir : le rookie avait faim de revanche après sa fin…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/racing-bulls-friture-sur-la-ligne.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/lawson-lindblad.png",
+   "impact": null,
+   "firstSeen": "2026-12-02T09:47:02.228Z"
+  },
   {
    "id": "news_13dh3mo",
    "timestamp": "2026-12-02T08:48:00.000Z",
@@ -844,45 +883,6 @@
     "teamId": "aston_martin"
    },
    "firstSeen": "2026-11-30T08:37:58.051Z"
-  },
-  {
-   "id": "news_1wqj6bs",
-   "timestamp": "2026-11-30T07:40:49.000Z",
-   "category": "PADDOCK",
-   "title": "\"Il aurait fallu une tronçonneuse\" pour retirer le débris sous la Mercedes de Russell",
-   "summary": "L'accrochage survenu au premier tour entre les pilotes Racing Bulls, Liam Lawson et Arvid Lindblad, a eu des conséquences plutôt inattendues sur le résultat du Grand Prix du Qatar. George Russell a conservé la tête de la course après s'être élancé en pole…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mercedes-besoin-tronconneuse-retirer-debris-russell-qatar/10879297/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T08:07:54.355Z"
-  },
-  {
-   "id": "news_di189c",
-   "timestamp": "2026-11-30T07:16:37.000Z",
-   "category": "PADDOCK",
-   "title": "Un bug \"complètement fou\" a coûté huit secondes à Hamilton au Qatar",
-   "summary": "Ferrari a assuré la deuxième place du championnat constructeurs au Qatar, mais la course en elle-même n'a pas donné beaucoup de motifs de satisfaction à l'écurie de Maranello. Lewis Hamilton et Charles Leclerc ont franchi la ligne d'arrivée aux sixième et…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/bug-volant-hamilton-coute-huit-secondes-qatar-ferrari/10879294/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmAeKL0/s6/lewis-hamilton-ferrari.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T07:37:34.450Z"
-  },
-  {
-   "id": "news_h2si3n",
-   "timestamp": "2026-11-30T07:15:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Russell victime de malchance... ou de l'incompétence de la FIA au Qatar ?",
-   "summary": "George Russell a certes bien des reproches à se faire en cette saison 2026. Mais qu'il est malchanceux ! Pour la onzième fois de l'année, le pilote Mercedes F1 a été victime de circonstances indépendantes de sa volonté, qui ont compromis son résultat final…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-victime-de-malchance-ou-de-l-incompetence-de-la-fia-au-qatar,213901.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458307_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T08:07:54.355Z"
   }
  ]
 }
