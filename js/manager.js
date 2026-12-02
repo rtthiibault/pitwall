@@ -906,7 +906,7 @@
     let still = Math.max(1.8, 2.05 + Math.abs(gauss(r)) * 1.1 * (1 - 0.25 * crew) - 0.12 * crew);
     const botched = r() < 0.12 * (1 - 0.3 * crew);
     if (botched) still += 3 + r() * 5;
-    x.tyre = tyre; x.wear = 0; x.wrong = 0; x.pits++; x.pitLaps.push(lap); x.fresh = true; x.tTyre = 80;
+    x.tyre = tyre; x.wear = 0; x.wrong = 0; x.punct = false; x.pits++; x.pitLaps.push(lap); x.fresh = true; x.tTyre = 80;
     if (!x.used.includes(tyre)) x.used.push(tyre);
     if (botched && !x.c.me && !x.c.human) { R.events.push({ lap, type: 'spin', who: x.i, txt: `rate son arrêt au stand (${still.toFixed(1).replace('.', ',')} s)` }); otherRadio(R, x, 'pit', lap); }
     if (x.c.me || x.c.human) R.events.push({ lap, type: botched ? 'loss' : 'pit', who: x.i, txt: `${botched ? 'arrêt au stand raté' : 'arrêt au stand'} (${still.toFixed(1).replace('.', ',')} s) → ${TYRES[tyre].name.toLowerCase()}${why ? ' · ' + why : ''}` });
@@ -962,7 +962,8 @@
         if (v < 0.05 * (d.pace / 88)) { t -= 0.7 + r() * 0.7; if (x.c.me || x.c.human) events.push({ lap, type: 'gain', who: x.i, txt: 'signe un tour canon' }); }
         else if (v < 0.05 * (d.pace / 88) + 0.07 * (1.6 - d.cons / 100)) { t += 1 + r() * 1.8; if (x.c.me || x.c.human) events.push({ lap, type: 'loss', who: x.i, txt: 'bloque une roue et élargit la trajectoire' }); else if ((lap + x.i) % 3 === 0) otherRadio(R, x, 'lock', lap); }
         else if (v > 0.986 && rare) { t += (3 + r() * 4) * K; if (x.c.me || x.c.human) events.push({ lap, type: 'loss', who: x.i, txt: 'perd de la puissance pendant quelques virages (souci électrique)' }); else { events.push({ lap, type: 'spin', who: x.i, txt: 'perd de la puissance (souci électrique)' }); otherRadio(R, x, 'power', lap); } }
-        else if (v > 0.981 && left >= 2 && rare) { t += 6; x.wear = 1; otherRadio(R, x, 'puncture', lap); events.push({ lap, type: x.c.me || x.c.human ? 'loss' : 'spin', who: x.i, txt: 'roule sur un débris : crevaison lente, il faut rentrer au stand' }); }
+        // débris : crevaison lente, rare (environ 2 % des courses par voiture) ; l'arrêt est obligatoire dès la fin du tour
+        else if (v > 0.981 && v < 0.982 && left >= 2 && rare) { t += 6; x.wear = 1; x.punct = true; otherRadio(R, x, 'puncture', lap); events.push({ lap, type: x.c.me || x.c.human ? 'loss' : 'spin', who: x.i, txt: 'roule sur un débris : crevaison lente, il faut rentrer au stand' }); }
       }
       // piste mouillée : tout le monde ralentit, les pilotes combatifs s'en sortent mieux
       t += 7 * wet - (d.craft - 82) * 0.06 * wet;
@@ -1062,11 +1063,13 @@
         else if (R.ctl.box) { pit = R.ctl.tyre; why = 'appel du muret'; }
         else if (ps && ps.lap === lap) { pit = ps.tyre; why = 'arrêt prévu'; }
         if (R.ctl.skip === lap) pit = null;
-        else if (x.wear >= 0.97 && left >= 1 && r() < 0.35) { pit = R.ctl.tyre; why = 'crevaison'; t += 9; }
+        else if (x.punct && left >= 1) { pit = R.ctl.tyre; why = 'crevaison (débris)'; t += 9; }
+        else if (x.wear >= 0.97 && left >= 1 && r() < 0.35) { pit = R.ctl.tyre; why = 'crevaison (pneus usés)'; t += 9; }
         if (pit) { R.ctl.box = false; const nx = R.plan.stops[x.pits + 1]; if (nx && R.ctl.plan) R.ctl.tyre = nx.tyre; }
       } else if (x.c.human && (x.c.plan || []).some((st) => st.lap === lap) && left >= 1 && !(x.pitLaps.length && lap - x.pitLaps[x.pitLaps.length - 1] < 6)) { const st = x.c.plan.find((y) => y.lap === lap); pit = need !== 'dry' && isSlick(st.tyre) ? need : st.tyre; why = 'arrêt prévu'; }
       else if (x.radioPit) { pit = x.radioPit; why = 'consigne radio'; x.radioPit = null; }
-      else if (x.wear >= 0.97 && left >= 1 && r() < 0.35) { pit = need === 'dry' ? dry : need; why = 'crevaison'; t += 9; }
+      else if (x.punct && left >= 1) { pit = need === 'dry' ? dry : need; why = 'crevaison (débris)'; t += 9; }
+      else if (x.wear >= 0.97 && left >= 1 && r() < 0.35) { pit = need === 'dry' ? dry : need; why = 'crevaison (pneus usés)'; t += 9; }
       else if (x.noPit > 0) x.noPit--;
       else if (mismatch && x.wrong >= delay && left >= 2) { pit = need === 'dry' ? dry : need; why = 'changement de météo'; }
       else if (x.wear > x.thr && left >= 3) { pit = need === 'dry' ? dry : need; why = 'pneus usés'; }
