@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T08:46:34.051Z",
+ "updated": "2026-12-02T09:16:41.024Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-02T09:16:34.051Z",
+ "next": "2026-12-02T09:46:41.024Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 89
+   "n": 90
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_13dh3mo",
+   "timestamp": "2026-12-02T08:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "Leclerc voit Ferrari encore 'assez loin' du titre, ses provocations envers Hamilton interrogent",
+   "summary": "Charles Leclerc se félicite de voir Ferrari avoir assuré sa deuxième place au championnat des constructeurs au Qatar, mais le Monégasque reconnaît que la Scuderia est encore loin de disposer des arguments nécessaires pour contester le titre mondial à Mercedes…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-voit-ferrari-encore-assez-loin-du-titre-ses-provocations-envers,213965.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_9_-25.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T09:16:41.024Z"
+  },
   {
    "id": "news_12iku1o",
    "timestamp": "2026-12-02T08:03:00.000Z",
@@ -870,31 +883,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458307_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T08:07:54.355Z"
-  },
-  {
-   "id": "news_11ael0y",
-   "timestamp": "2026-11-30T07:00:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Avec une Alpine « nulle part », Pierre Gasly n’a pas pu faire de miracle au Qatar",
-   "summary": "Si l’écurie d’Enstone s’attendait à un Grand Prix du Qatar plus difficile qu’à Las Vegas, où Pierre Gasly et Franco Colapinto ont lutté en haut de peloton avant de terminer dans les points, le déplacement à Losail fut encore plus difficile qu’imaginé. Après…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/avec-une-alpine-nulle-part-pierre-gasly-na-pas-pu-faire-de-miracle-au-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2272-2.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "alpine"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
-   },
-   "firstSeen": "2026-11-30T07:07:29.591Z"
   }
  ]
 }
