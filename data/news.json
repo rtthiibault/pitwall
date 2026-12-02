@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T10:47:10.217Z",
+ "updated": "2026-12-02T11:17:14.553Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-02T11:17:10.217Z",
+ "next": "2026-12-02T11:47:14.553Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_xmt3vu",
+   "timestamp": "2026-12-02T10:57:00.000Z",
+   "category": "PADDOCK",
+   "title": "Scheckter dénonce l'occasion manquée de revoir la F1 à Kyalami",
+   "summary": "Jody Scheckter regrette que l'Afrique du Sud ait manqué l'occasion de faire son retour au calendrier de la Formule 1, alors que la discipline a annoncé son intention d'organiser un Grand Prix au Rwanda au début des années 2030. Si le champion du monde 1979 se…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/scheckter-denonce-l-occasion-manquee-de-revoir-la-f1-a-kyalami,213955.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/kyalami_3_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T11:17:14.553Z"
+  },
   {
    "id": "news_1e101u9",
    "timestamp": "2026-12-02T10:23:00.000Z",
@@ -844,32 +857,6 @@
     "impactLabel": "Aéro +2 pts | Cotes -8%"
    },
    "firstSeen": "2026-11-30T10:08:09.737Z"
-  },
-  {
-   "id": "news_5kuu80",
-   "timestamp": "2026-11-30T08:42:00.000Z",
-   "category": "PADDOCK",
-   "title": "« Je me compare toujours au vainqueur, et aujourd’hui, il était très loin » : Verstappen au pied du podium au Qatar",
-   "summary": "En délicatesse au volant d’une Red Bull particulièrement sous-vireuse depuis le début du week-end au Qatar, Max Verstappen a rencontré les mêmes difficultés lors des 57 tours du Grand Prix de ce dimanche. Le quadruple champion du monde a en plus dû composer…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/je-me-compare-toujours-au-vainqueur-et-aujourdhui-il-etait-tres-loin-verstappen-au-pied-du-podium-au-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "max_verstappen"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-11-30T09:08:02.128Z"
   }
  ]
 }
