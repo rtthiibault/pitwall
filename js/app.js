@@ -3304,6 +3304,8 @@
   const getPref = (k) => { try { return localStorage.getItem('pitwall:' + k) || ''; } catch (e) { return ''; } };
   const setPref = (k, v) => { try { if (v) localStorage.setItem('pitwall:' + k, v); else localStorage.removeItem('pitwall:' + k); } catch (e) { /* stockage indisponible */ } };
   const mapStyle = () => (getPref('mapStyle') === 'flat' ? 'flat' : 'anim');
+  // remise à zéro unique : la carte « Animée » (décor, pluie animée) redevient le style par défaut sur chaque navigateur
+  if (getPref('mapReset') !== '1') { setPref('mapStyle', ''); setPref('mapReset', '1'); }
   const lowMode = () => getPref('low') === '1';
   const applyLow = () => { document.documentElement.classList.toggle('low', lowMode()); if (F1.fx && F1.fx.setLow) F1.fx.setLow(lowMode()); };
   applyLow();
