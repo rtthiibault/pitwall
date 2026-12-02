@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T12:47:28.405Z",
+ "updated": "2026-12-02T13:17:32.849Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-02T13:17:28.405Z",
+ "next": "2026-12-02T13:47:32.849Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 90
+   "n": 91
   },
   {
    "name": "F1i",
@@ -26,6 +26,58 @@
   }
  ],
  "items": [
+  {
+   "id": "news_hw88ix",
+   "timestamp": "2026-12-02T13:10:00.000Z",
+   "category": "PADDOCK",
+   "title": "Schumacher a toujours eu les mêmes performances mais a eu des difficultés 'd'adaptation'",
+   "summary": "Michael Schumacher n'était plus à son meilleur niveau lors de son retour chez Mercedes F1, selon son équipier d'alors, Nico Rosberg. Après une première retraite en 2006, le septuple champion du monde est revenu sur la grille en 2010 dans l'équipe de Brackley…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/schumacher-a-toujours-eu-les-memes-performances-mais-a-eu-des-difficultes-d,213392.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_392671_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T13:17:32.849Z"
+  },
+  {
+   "id": "news_1bil6ym",
+   "timestamp": "2026-12-02T13:09:33.000Z",
+   "category": "PADDOCK",
+   "title": "La question que se posent Verstappen et Red Bull face à la domination de Mercedes",
+   "summary": "Après avoir remporté quatre des six dernières courses, l'écurie Red Bull de Formule 1 a connu un sérieux retour à la réalité au Grand Prix du Qatar. Max Verstappen l'a reconnu lors de sa rencontre avec les médias néerlandais dans le paddock, mais a expliqué…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/question-se-posent-verstappen-red-bull-face-domination-mercedes/10879880/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T13:17:32.849Z"
+  },
+  {
+   "id": "news_1j7uuva",
+   "timestamp": "2026-12-02T13:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Jacques Villeneuve participera à temps plein à la Porsche Supercup en 2027",
+   "summary": "Après avoir participé à six manches cette saison en tant que pilote VIP, le Canadien va rejoindre Lechner Racing pour participer à l’intégralité de la saison 2027, qui se disputera sur huit circuits, toujours en course support du Championnat du monde de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/gt-tourisme/jacques-villeneuve-participera-a-temps-plein-a-la-porsche-supercup-en-2027.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125021_15511-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T13:17:32.849Z"
+  },
+  {
+   "id": "news_125k9l0",
+   "timestamp": "2026-12-02T12:34:00.000Z",
+   "category": "PADDOCK",
+   "title": "La F1 défend son choix de courir au Moyen-Orient et veut transmettre un message de paix",
+   "summary": "Les dirigeants de la Formule 1 ont défendu leur décision de maintenir les deux dernières manches de la saison 2026 au Moyen-Orient, alors que le Grand Prix du Qatar s'est déroulé sans incident malgré les nombreuses inquiétudes liées à la situation sécuritaire…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-defend-son-choix-de-courir-au-moyen-orient-et-veut-transmettre-un-message,213967.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458033_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T13:17:32.849Z"
+  },
   {
    "id": "news_1s5yc52",
    "timestamp": "2026-12-02T11:49:00.000Z",
@@ -793,58 +845,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/m659764_f1_qatar_grand_prix_2026.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T12:08:27.290Z"
-  },
-  {
-   "id": "news_1pkpca3",
-   "timestamp": "2026-11-30T11:07:06.000Z",
-   "category": "PADDOCK",
-   "title": "Lance Stroll incertain pour le Grand Prix d'Abu Dhabi",
-   "summary": "Lance Stroll pourrait ne pas être suffisamment en forme pour participer au dernier Grand Prix de la saison, à Abu Dhabi, après avoir abandonné à Losail en raison de douleurs au dos. Âgé de 28 ans, le pilote Aston Martin n'a bouclé que 25 des 57 tours prévus…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lance-stroll-incertain-grand-prix-abu-dhabi-2026/10879388/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaDxq2/s6/lance-stroll-aston-martin-raci-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T11:38:23.047Z"
-  },
-  {
-   "id": "news_h1x6sh",
-   "timestamp": "2026-11-30T11:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "EN IMAGES – Le débris ramassé par George Russell qui lui a coûté le Grand Prix du Qatar",
-   "summary": "En découvrant l’ampleur des dégâts, George Russell a rapidement compris pourquoi la victoire lui était impossible. Poleman, leader du Grand Prix du Qatar dans les premiers tours, le Britannique était parvenu à contenir son coéquipier en dépit des assauts de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/en-images-le-debris-ramasse-par-george-russell-qui-lui-a-coute-le-grand-prix-du-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2373.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T11:08:19.265Z"
-  },
-  {
-   "id": "news_1cz6e9y",
-   "timestamp": "2026-11-30T10:49:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari a 'tiré le meilleur' de la course, Vasseur révèle avoir été 'assez dur' avec Hamilton et Leclerc",
-   "summary": "Ferrari a connu un week-end compliqué au Grand Prix du Qatar, sur un circuit de Losail qui a étonnamment posé des problèmes à la SF-26. La monoplace de Maranello était bien moins performante que prévu sur une piste qui ne mettait pourtant pas en avant la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-a-tire-le-meilleur-de-la-course-vasseur-revele-avoir-ete-assez-dur-avec,213906.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458379_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T11:08:19.265Z"
-  },
-  {
-   "id": "news_12lheq2",
-   "timestamp": "2026-11-30T10:06:00.000Z",
-   "category": "PADDOCK",
-   "title": "2e podium d'affilée pour Piastri... malgré une McLaren F1 pas si rapide !",
-   "summary": "Après une saison 2026 difficile, Oscar Piastri relève la tête : il vient de finir les deux derniers Grands Prix sur le podium. 3e à Las Vegas comme ce dimanche au Qatar, le pilote McLaren F1 poursuit ainsi sa série de 100 % de podiums dans l'émirat ! De…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/2e-podium-d-affilee-pour-piastri-malgre-une-mclaren-f1-pas-si-rapide,213903.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458308_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T10:38:14.046Z"
   }
  ]
 }
