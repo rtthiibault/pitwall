@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T13:17:32.849Z",
+ "updated": "2026-12-02T13:47:37.065Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-02T13:47:32.849Z",
+ "next": "2026-12-02T14:17:37.065Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 91
+   "n": 92
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_16nzx1o",
+   "timestamp": "2026-12-02T13:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Cadillac F1 préfère Drugovich à Herta pour ses essais d'après-saison à Abu Dhabi",
+   "summary": "Le divorce semble consommé entre Colton Herta et Cadillac F1. L'équipe a en effet dévoilé son programme pour les essais d'après-saison organisés à Abu Dhabi mardi prochain, avec une petite surprise concernant le choix de ses pilotes. Si le Chinois Guanyu Zhou…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-prefere-drugovich-a-herta-pour-ses-essais-d-apres-saison-a-abu,213975.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ad_test_line-up_website.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T13:47:37.065Z"
+  },
   {
    "id": "news_hw88ix",
    "timestamp": "2026-12-02T13:10:00.000Z",
@@ -63,7 +76,7 @@
    "url": "https://www.autohebdo.fr/actualites/gt-tourisme/jacques-villeneuve-participera-a-temps-plein-a-la-porsche-supercup-en-2027.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125021_15511-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-02T13:17:32.849Z"
+   "firstSeen": "2026-12-02T13:47:37.065Z"
   },
   {
    "id": "news_125k9l0",
@@ -832,19 +845,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T12:38:30.976Z"
-  },
-  {
-   "id": "news_15gnaou",
-   "timestamp": "2026-11-30T11:32:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 'veut comprendre' sa compétitivité impressionnante au Qatar",
-   "summary": "Mercedes F1 a réalisé un doublé solide au Grand Prix du Qatar 2026 grâce à la supériorité de sa W17 et à un travail impeccable de ses pilotes. Ce succès est toutefois marqué par une lutte interne intense en début de course entre Kimi Antonelli et George…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-veut-comprendre-sa-competitivite-impressionnante-au-qatar,213900.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/m659764_f1_qatar_grand_prix_2026.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T12:08:27.290Z"
   }
  ]
 }
