@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T11:47:19.581Z",
+ "updated": "2026-12-02T12:17:23.840Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-02T12:17:19.581Z",
+ "next": "2026-12-02T12:47:23.840Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1s5yc52",
+   "timestamp": "2026-12-02T11:49:00.000Z",
+   "category": "PADDOCK",
+   "title": "Dix ans après sa retraite de la F1, Rosberg révèle avoir passé sa carrière à 'jouer la comédie'",
+   "summary": "Il y a dix ans jour pour jour, le 2 décembre 2016, Nico Rosberg stupéfiait le monde de la Formule 1 en annonçant sa retraite, cinq jours seulement après avoir décroché le titre mondial face à Lewis Hamilton. Depuis reconverti avec succès dans l'investissement…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/dix-ans-apres-sa-retraite-de-la-f1-rosberg-revele-avoir-passe-sa-carriere-a,213970.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/rosberg-2016_1_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T12:17:23.840Z"
+  },
   {
    "id": "news_1lzoo7y",
    "timestamp": "2026-12-02T11:16:16.000Z",
@@ -832,19 +845,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458308_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T10:38:14.046Z"
-  },
-  {
-   "id": "news_i6uzu7",
-   "timestamp": "2026-11-30T09:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le programme du Grand Prix d’Abou Dhabi de F1 2026",
-   "summary": "Nous y sommes. Conclusion de cette saison 2026 de F1, le Grand Prix d’Abou Dhabi marque la fin d’un exercice haut en couleurs, ayant vu Kimi Antonelli accumuler 10 victoires à ce jour, et glaner son premier titre mondial dans la catégorie reine. Un an après la…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/le-programme-du-grand-prix-dabou-dhabi-de-f1-2026.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00125028_218.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T09:38:05.706Z"
   }
  ]
 }
