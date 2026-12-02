@@ -3456,7 +3456,7 @@
     };
     // Choix des pneus au moment de rentrer au stand : chaque composé avec son relais estimé, et une recommandation
     const tyreChoice = (L) => {
-      const wet = res.weather[Math.min(LAPS, Math.max(0, L))].wet, left = Math.max(1, LAPS - L), need = wet < 0.12 ? 'dry' : wet < 0.6 ? 'I' : 'W';
+      const wet = res.weather[Math.min(LAPS, Math.max(0, L))].wet, left = Math.max(1, LAPS - L), need = wet < (MG().isSlick(meX.tyre) ? 0.2 : 0.12) ? 'dry' : wet < 0.6 ? 'I' : 'W';
       const stint = (t) => Math.round(0.75 / (MG().TYRES[t].wear * res.abr));
       const dryBest = MG().dryFor(left, res.abr, meX);
       const reco = need === 'dry' ? dryBest : need;
@@ -3476,7 +3476,7 @@
       const ty = o ? o.ty : meX.tyre, wear = o ? o.wear : 0, c = res.ctl;
       const ts = MG().tyreStatus(ty, wear, res.weather[Math.min(LAPS, L)].wet, c.mode, L > 0 && meX.pitLaps.includes(L));
       const tTy = (res.tele[Math.min(L, res.tele.length - 1)] || res.tele[0]).tTyre;
-      const ps = c.plan && !(c.auto || {}).pits ? res.plan.stops[meX.pits - (meX.pitLaps.includes(res.lap) && res.lap > L ? 1 : 0)] : null;
+      const ps = c.plan && !(c.auto || {}).pits ? res.plan.stops[(meX.planIdx || 0) - (meX.planLap === res.lap && res.lap > L ? 1 : 0)] : null;
       const boxLap = canRedo() || paused || T < 0 ? lap + 1 : lap + 2;
       const pending = res.lap > L && meX.pitLaps.includes(res.lap); // l'arrêt est acquis pour la fin du tour en cours
       const rule = MG().ruleOk(meX);
@@ -3495,6 +3495,18 @@
       if (canRedo()) MG().redoLap(res);
       renderWall(lap);
     });
+    // Crevaison sur débris : la course se fige, le joueur choisit les pneus montés au prochain passage
+    function checkPunct() {
+      const x = res.me; if (!x || !x.punct || x.punct !== res.lap || res.punctAsked === res.lap || done || x.out) return;
+      res.punctAsked = res.lap; paused = true;
+      const box = $('#radio'); let leftS = 15;
+      box.innerHTML = `<div class="radio-box">${RHEAD('Crevaison !', '<b class="radio-cd" id="punctCd">15</b>')}
+        <p><b>Vous avez roulé sur un débris : crevaison lente.</b> Retour au stand obligatoire en fin de tour ${Math.min(LAPS, res.lap + 1)}. Quels pneus monter ? Sans réponse, l'équipe monte les pneus adaptés à la piste.</p>${tyreChoice(res.lap)}</div>`;
+      box.classList.add('on'); renderWall(lap);
+      const close = (t) => { clearInterval(tm); box.classList.remove('on'); box.innerHTML = ''; box.onclick = null; paused = false; if (t) res.ctl.punctTyre = t; toast('🛞', t ? `Crevaison : ${esc(MG().TYRES[t].name.toLowerCase())} au prochain passage` : 'Crevaison : pneus adaptés à la piste au prochain passage'); renderWall(lap); };
+      const tm = setInterval(() => { leftS -= 0.25; const cd = $('#punctCd'); if (cd) cd.textContent = Math.max(0, Math.ceil(leftS)); if (leftS <= 0) close(null); }, 250);
+      box.onclick = (e) => { const t = e.target.closest('[data-tc]'); if (t) close(t.dataset.tc); };
+    }
     // Appel au stand depuis le muret : la course se fige, le joueur choisit ses pneus (ou annule)
     function openBoxChoice() {
       if (done || paused) return;
@@ -3924,7 +3936,7 @@
         if (lap >= LAPS) return finish(false);
         render(lap); renderTele();
         const dil = res.DL.includes(lap) || (MG().neutralStart && MG().neutralStart(res, lap)) ? MG().dilemmaFor(res) : null;
-        if (dil) { T = lap; askRadio(dil, () => MG().stepLap(res)); } else MG().stepLap(res);
+        if (dil) { T = lap; askRadio(dil, () => { MG().stepLap(res); checkPunct(); }); } else { MG().stepLap(res); checkPunct(); }
       }
     }, STEP);
   }

@@ -963,7 +963,7 @@
         else if (v < 0.05 * (d.pace / 88) + 0.07 * (1.6 - d.cons / 100)) { t += 1 + r() * 1.8; if (x.c.me || x.c.human) events.push({ lap, type: 'loss', who: x.i, txt: 'bloque une roue et élargit la trajectoire' }); else if ((lap + x.i) % 3 === 0) otherRadio(R, x, 'lock', lap); }
         else if (v > 0.986 && rare) { t += (3 + r() * 4) * K; if (x.c.me || x.c.human) events.push({ lap, type: 'loss', who: x.i, txt: 'perd de la puissance pendant quelques virages (souci électrique)' }); else { events.push({ lap, type: 'spin', who: x.i, txt: 'perd de la puissance (souci électrique)' }); otherRadio(R, x, 'power', lap); } }
         // débris : crevaison lente, rare (environ 2 % des courses par voiture) ; l'arrêt est obligatoire dès la fin du tour
-        else if (v > 0.981 && v < 0.982 && left >= 2 && rare) { t += 6; x.wear = 1; x.punct = true; otherRadio(R, x, 'puncture', lap); events.push({ lap, type: x.c.me || x.c.human ? 'loss' : 'spin', who: x.i, txt: 'roule sur un débris : crevaison lente, il faut rentrer au stand' }); }
+        else if (v > 0.981 && v < 0.982 && left >= 2 && rare) { t += 6; x.wear = 1; x.punct = lap; otherRadio(R, x, 'puncture', lap); events.push({ lap, type: x.c.me || x.c.human ? 'loss' : 'spin', who: x.i, txt: 'roule sur un débris : crevaison lente, il faut rentrer au stand' }); }
       }
       // piste mouillée : tout le monde ralentit, les pilotes combatifs s'en sortent mieux
       t += 7 * wet - (d.craft - 82) * 0.06 * wet;
@@ -1056,23 +1056,29 @@
       const delay = Math.max(1, Math.round(3.4 - x.M('wx') + (x.i * 7 % 3) * 0.5));
       const dry = dryFor(left, R.abr, x);
       let pit = null, why = '';
-      if (x.c.me && R.manual && !(R.ctl.auto && R.ctl.auto.pits && !R.ctl.box)) {
+      // pneus adaptés à la piste du moment (les slicks restent tant que la piste n'est pas vraiment mouillée)
+      const fit = isSlick(x.tyre) && wet < 0.2 ? dry : need === 'dry' ? dry : need;
+      if (x.c.me && x.punct) {
+        // crevaison du joueur : retour au stand au tour suivant, avec les pneus choisis à la radio (sinon ceux adaptés à la piste)
+        if (lap > x.punct && left >= 1) { pit = R.ctl.punctTyre || fit; why = 'crevaison (débris)'; t += 6; R.ctl.punctTyre = null; R.ctl.box = false; }
+        else if (lap > x.punct) x.punct = false;
+      } else if (x.c.me && R.manual && !(R.ctl.auto && R.ctl.auto.pits && !R.ctl.box)) {
         // le joueur décide : appel au stand, consigne radio acceptée, arrêt prévu au plan (s'il le suit toujours)
-        const ps = R.ctl.plan ? R.plan.stops[x.pits] : null;
+        const ps = R.ctl.plan ? R.plan.stops[x.planIdx || 0] : null;
         if (R.ctl.skip === lap) { /* arrêt de ce tour annulé au muret */ }
         else if (R.ctl.box) { pit = R.ctl.tyre; why = 'appel du muret'; }
         else if (ps && ps.lap === lap) { pit = ps.tyre; why = 'arrêt prévu'; }
         if (R.ctl.skip === lap) pit = null;
-        else if (x.punct && left >= 1) { pit = R.ctl.tyre; why = 'crevaison (débris)'; t += 9; }
-        else if (x.wear >= 0.97 && left >= 1 && r() < 0.35) { pit = R.ctl.tyre; why = 'crevaison (pneus usés)'; t += 9; }
-        if (pit) { R.ctl.box = false; const nx = R.plan.stops[x.pits + 1]; if (nx && R.ctl.plan) R.ctl.tyre = nx.tyre; }
+        else if (x.wear >= 0.97 && left >= 1 && r() < 0.35) { pit = fit; why = 'crevaison (pneus usés)'; t += 9; }
+        // un arrêt prévu (ou l'appel du muret qui le remplace) fait avancer le plan ; une crevaison, non
+        if (pit) { R.ctl.box = false; if (!/^crevaison/.test(why)) { x.planIdx = (x.planIdx || 0) + 1; x.planLap = lap; const nx = R.plan.stops[x.planIdx]; if (nx && R.ctl.plan) R.ctl.tyre = nx.tyre; } }
       } else if (x.c.human && (x.c.plan || []).some((st) => st.lap === lap) && left >= 1 && !(x.pitLaps.length && lap - x.pitLaps[x.pitLaps.length - 1] < 6)) { const st = x.c.plan.find((y) => y.lap === lap); pit = need !== 'dry' && isSlick(st.tyre) ? need : st.tyre; why = 'arrêt prévu'; }
       else if (x.radioPit) { pit = x.radioPit; why = 'consigne radio'; x.radioPit = null; }
-      else if (x.punct && left >= 1) { pit = need === 'dry' ? dry : need; why = 'crevaison (débris)'; t += 9; }
-      else if (x.wear >= 0.97 && left >= 1 && r() < 0.35) { pit = need === 'dry' ? dry : need; why = 'crevaison (pneus usés)'; t += 9; }
+      else if (x.punct && left >= 1) { pit = fit; why = 'crevaison (débris)'; t += 9; }
+      else if (x.wear >= 0.97 && left >= 1 && r() < 0.35) { pit = fit; why = 'crevaison (pneus usés)'; t += 9; }
       else if (x.noPit > 0) x.noPit--;
       else if (mismatch && x.wrong >= delay && left >= 2) { pit = need === 'dry' ? dry : need; why = 'changement de météo'; }
-      else if (x.wear > x.thr && left >= 3) { pit = need === 'dry' ? dry : need; why = 'pneus usés'; }
+      else if (x.wear > x.thr && left >= 3) { pit = fit; why = 'pneus usés'; }
       else if (scIn && (!x.c.me || (R.ctl.auto && R.ctl.auto.pits)) && (x.c.human ? x.c.sc === 'box' && left >= 4 : x.wear > 0.4 && left >= 4 && r() < 0.65)) { pit = need === 'dry' ? dry : need; why = 'sous voiture de sécurité'; }
       else if (need === 'dry' && !ruleOk(x) && left >= 1 && left <= 2 + (x.i % 3)) { pit = dry; why = 'règle des 2 composés'; }
       if (pit) t += pitStop(R, x, lap, pit, sc || x.vsc, why);
