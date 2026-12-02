@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T09:47:02.228Z",
+ "updated": "2026-12-02T10:17:06.339Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-02T10:17:02.228Z",
+ "next": "2026-12-02T10:47:06.339Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1w7xzzh",
+   "timestamp": "2026-12-02T10:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "VIDÉO – Les enjeux du GP d’Abou Dhabi",
+   "summary": "C’est la fin de saison en Formule 1 ! Cap donc sur Abou Dhabi pour la dernière manche du championnat 2026, et si les titres mondiaux ont déjà été distribués, il reste encore quelques enjeux pour ce dernier rendez-vous de l’année. 00:00 – Les Enjeux du Grand…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/video-les-enjeux-du-gp-dabou-dhabi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/maxresdefault.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T10:17:06.339Z"
+  },
+  {
+   "id": "news_1ro9q8q",
+   "timestamp": "2026-12-02T09:36:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren F1 veut offrir une belle sortie à la MCL40 en battant Red Bull pour la 3e place",
+   "summary": "McLaren F1 aborde le Grand Prix d'Abu Dhabi avec un objectif très clair : arracher la troisième place du championnat des constructeurs à Red Bull Racing, alors que les deux écuries se retrouvent à égalité de points avant la dernière manche de la saison 2026…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-veut-offrir-une-belle-sortie-a-la-mcl40-en-battant-red-bull-pour-la,213948.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_54_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T10:17:06.339Z"
+  },
   {
    "id": "news_9q2yid",
    "timestamp": "2026-12-02T09:32:33.000Z",
@@ -844,45 +870,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1395524_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T09:08:02.128Z"
-  },
-  {
-   "id": "news_15lej4a",
-   "timestamp": "2026-11-30T08:07:32.000Z",
-   "category": "PADDOCK",
-   "title": "\"Je vais devoir payer beaucoup de pizzas\" : le pari perdu du patron de McLaren",
-   "summary": "McLaren a certes repris des points à Red Bull dans la lutte pour la troisième place du championnat constructeurs, et abordera la finale de la saison à Abu Dhabi à égalité avec son rival, mais le week-end au Qatar aurait pu être encore meilleur. Red Bull était…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pari-perdu-stella-mclaren-losail-pizzas/10879302/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEAeON0/s6/max-verstappen-red-bull-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T08:37:58.051Z"
-  },
-  {
-   "id": "news_xtdbhq",
-   "timestamp": "2026-11-30T07:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 prête à faire débuter Crawford, le forfait de Stroll en question",
-   "summary": "Aston Martin F1 ne dispose encore d'aucune certitude concernant la participation de Lance Stroll au Grand Prix d'Abu Dhabi, après l'abandon du Canadien au Qatar en raison notamment de douleurs au dos. Mike Krack reconnaît que l'évolution de l'état de santé de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-prete-a-faire-debuter-crawford-le-forfait-de-stroll-en-question,213907.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hythme3wwaa5rn4.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "stroll"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.25,
-    "impactLabel": "Cotes +25%",
-    "teamId": "aston_martin"
-   },
-   "firstSeen": "2026-11-30T08:37:58.051Z"
   }
  ]
 }
