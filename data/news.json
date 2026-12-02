@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02T14:17:42.192Z",
+ "updated": "2026-12-02T14:47:46.145Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-02T14:47:42.192Z",
+ "next": "2026-12-02T15:17:46.145Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1kolro3",
+   "timestamp": "2026-12-02T14:28:00.000Z",
+   "category": "PADDOCK",
+   "title": "Audi F1 est 'déterminée' à battre Haas, Slater va reprendre le volant à Abu Dhabi",
+   "summary": "Audi F1 se rend à Abu Dhabi pour la 23e et dernière manche de la saison 2026, alors que la première année de l'équipe en Formule 1 touche à sa fin sur le circuit de Yas Marina. L'équipe arrive avec encore beaucoup d'enjeux au championnat. Après avoir ajouté un…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-est-determinee-a-battre-haas-slater-va-reprendre-le-volant-a-abu-dhabi,213953.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456029_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-02T14:47:46.145Z"
+  },
   {
    "id": "news_l9tbtx",
    "timestamp": "2026-12-02T13:51:00.000Z",
@@ -102,7 +115,7 @@
    "url": "https://www.autohebdo.fr/actualites/gt-tourisme/jacques-villeneuve-participera-a-temps-plein-a-la-porsche-supercup-en-2027.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125021_15511-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-02T14:17:42.192Z"
+   "firstSeen": "2026-12-02T14:47:46.145Z"
   },
   {
    "id": "news_125k9l0",
@@ -817,19 +830,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/et-si-esteban-ocon-remplacait-lance-stroll-au-grand-prix-dabou-dhabi.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126018_2406.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T13:38:52.191Z"
-  },
-  {
-   "id": "news_yrli1i",
-   "timestamp": "2026-11-30T13:07:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton se targue d'avoir aidé Ferrari en 'réclamant des changements'",
-   "summary": "Ferrari a connu un week-end difficile au Grand Prix du Qatar, mais la sixième place de Lewis Hamilton juste devant Charles Leclerc a permis à la Scuderia de terminer vice-championne du monde des constructeurs. Une performance que l'équipe avait déjà réalisée…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-se-targue-d-avoir-aide-ferrari-en-reclamant-des-changements,213920.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457451_hires.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T13:38:52.191Z"
   }
