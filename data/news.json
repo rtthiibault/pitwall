@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T09:21:47.968Z",
+ "updated": "2026-12-03T09:51:59.002Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T09:51:47.968Z",
+ "next": "2026-12-03T10:21:59.002Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 77
+   "n": 76
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_jnnub7",
+   "timestamp": "2026-12-03T09:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin dévoile un duo de pilotes inédit pour les EL1 à Abou Dhabi, sans Esteban Ocon",
+   "summary": "L’espoir aura duré quelques jours, mais le miracle n’aura pas lieu concernant Esteban Ocon. Tandis que des rumeurs circulaient quant au fait de voir le Français faire son retour sur la grille de F1 dans la peau d’un pilote Aston Martin le temps d’un week-end à…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/aston-martin-devoile-un-duo-de-pilotes-inedit-pour-les-el1-a-abou-dhabi-sans-esteban-ocon.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126025_2408.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T09:51:59.002Z"
+  },
+  {
+   "id": "news_5rcvg1",
+   "timestamp": "2026-12-03T09:23:47.000Z",
+   "category": "PADDOCK",
+   "title": "Colton Herta absent des essais d'Abu Dhabi chez Cadillac",
+   "summary": "Ppilote de réserve de Cadillac en Formule 1, Colton Herta sera absent lors des essais d'après-saison à Abu Dhabi, alors qu'il évalue ses options pour 2027. La F1 se trouve actuellement à Yas Marina pour le dernier Grand Prix de la saison 2026 et restera sur…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/colton-herta-absent-essais-abu-dhabi-cadillac/10880022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8P932/s6/colton-herta-hitech-gp.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T09:51:59.002Z"
+  },
   {
    "id": "news_1ezxvln",
    "timestamp": "2026-12-03T08:57:00.000Z",
@@ -324,19 +350,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T13:17:32.849Z"
-  },
-  {
-   "id": "news_1j7uuva",
-   "timestamp": "2026-12-02T13:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Jacques Villeneuve participera à temps plein à la Porsche Supercup en 2027",
-   "summary": "Après avoir participé à six manches cette saison en tant que pilote VIP, le Canadien va rejoindre Lechner Racing pour participer à l’intégralité de la saison 2027, qui se disputera sur huit circuits, toujours en course support du Championnat du monde de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/gt-tourisme/jacques-villeneuve-participera-a-temps-plein-a-la-porsche-supercup-en-2027.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125021_15511-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T09:21:47.968Z"
   },
   {
    "id": "news_125k9l0",
@@ -819,19 +832,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/gma-s1-front-three-quarter-sunset.jpg",
    "impact": null,
    "firstSeen": "2026-12-01T09:12:08.611Z"
-  },
-  {
-   "id": "news_ucr1v2",
-   "timestamp": "2026-12-01T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "L’avance abyssale de Kimi Antonelli au Qatar : une première pour Mercedes depuis Lewis Hamilton",
-   "summary": "Qui de George Russell ou Kimi Antonelli aurait remporté le Grand Prix du Qatar sans le débris ramassé très tôt par le Britannique ? S’il semble presque impossible de se projeter dans ce cas de figure tant l’incident est survenu tôt dans ce Grand Prix du Qatar…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/lavance-abyssale-de-kimi-antonelli-au-qatar-une-premiere-pour-mercedes-depuis-lewis-hamilton.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2177.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T08:12:00.320Z"
   }
  ]
 }
