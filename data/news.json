@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T15:53:11.460Z",
+ "updated": "2026-12-03T16:23:17.281Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T16:23:11.460Z",
+ "next": "2026-12-03T16:53:17.281Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 90
+   "n": 91
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_cvufgq",
+   "timestamp": "2026-12-03T16:10:00.000Z",
+   "category": "PADDOCK",
+   "title": "Leclerc : 'ma seule priorité est de ramener Ferrari tout en haut'",
+   "summary": "Charles Leclerc refuse de se satisfaire de la deuxième place décrochée par Ferrari au championnat des constructeurs cette saison, même si le Monégasque tient à saluer la réaction de la Scuderia et l'ambitieux programme de développement mis en œuvre depuis le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-ma-seule-priorite-est-de-ramener-ferrari-tout-en-haut,214009.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458732_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T16:23:17.281Z"
+  },
+  {
+   "id": "news_183wn91",
+   "timestamp": "2026-12-03T16:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lewis Hamilton, une saison de reconstruction",
+   "summary": "« Une année positive, une grande amélioration » : voilà comment Sir Lewis Hamilton a qualifié sa saison 2026 en conférence de presse à Abou Dhabi ce jeudi 3 décembre, théâtre du dernier Grand Prix de la saison. « Ce n’est évidemment pas parfait, je ne pense…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/lewis-hamilton-une-saison-de-reconstruction.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/lewis-hamilton-bilan-2026.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T16:23:17.281Z"
+  },
   {
    "id": "news_hd0nx1",
    "timestamp": "2026-12-03T15:52:00.000Z",
@@ -805,32 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ad_test_line-up_website.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T13:47:37.065Z"
-  },
-  {
-   "id": "news_hw88ix",
-   "timestamp": "2026-12-02T13:10:00.000Z",
-   "category": "PADDOCK",
-   "title": "Schumacher a toujours eu les mêmes performances mais a eu des difficultés 'd'adaptation'",
-   "summary": "Michael Schumacher n'était plus à son meilleur niveau lors de son retour chez Mercedes F1, selon son équipier d'alors, Nico Rosberg. Après une première retraite en 2006, le septuple champion du monde est revenu sur la grille en 2010 dans l'équipe de Brackley…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/schumacher-a-toujours-eu-les-memes-performances-mais-a-eu-des-difficultes-d,213392.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_392671_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T13:17:32.849Z"
-  },
-  {
-   "id": "news_1bil6ym",
-   "timestamp": "2026-12-02T13:09:33.000Z",
-   "category": "PADDOCK",
-   "title": "La question que se posent Verstappen et Red Bull face à la domination de Mercedes",
-   "summary": "Après avoir remporté quatre des six dernières courses, l'écurie Red Bull de Formule 1 a connu un sérieux retour à la réalité au Grand Prix du Qatar. Max Verstappen l'a reconnu lors de sa rencontre avec les médias néerlandais dans le paddock, mais a expliqué…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/question-se-posent-verstappen-red-bull-face-domination-mercedes/10879880/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T13:17:32.849Z"
   }
  ]
 }
