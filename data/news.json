@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T02:50:28.410Z",
+ "updated": "2026-12-03T03:20:31.869Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T03:20:28.410Z",
+ "next": "2026-12-03T03:50:31.869Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -232,7 +232,7 @@
    "url": "https://www.autohebdo.fr/actualites/gt-tourisme/jacques-villeneuve-participera-a-temps-plein-a-la-porsche-supercup-en-2027.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125021_15511-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-03T02:50:28.410Z"
+   "firstSeen": "2026-12-03T03:20:31.869Z"
   },
   {
    "id": "news_125k9l0",
