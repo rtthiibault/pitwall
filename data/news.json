@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T11:52:17.497Z",
+ "updated": "2026-12-03T12:22:22.291Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T12:22:17.497Z",
+ "next": "2026-12-03T12:52:22.291Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 80
+   "n": 81
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ih4v8j",
+   "timestamp": "2026-12-03T12:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Norris attend déjà 2030 et ses V8 avec impatience : 'Je déteste les batteries'",
+   "summary": "Lando Norris ne cache plus son impatience de voir la Formule 1 tourner la page de ses groupes propulseurs actuels, dont la gestion de l'énergie électrique continue de susciter de nombreuses critiques parmi les pilotes. Le Britannique accueille favorablement…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-attend-deja-2030-et-ses-v8-avec-impatience-je-deteste-les-batteries,213996.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458666_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T12:22:22.291Z"
+  },
+  {
+   "id": "news_hpq14d",
+   "timestamp": "2026-12-03T11:42:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton révèle avoir présenté un plan à Ferrari pour encadrer sa rivalité avec Leclerc",
+   "summary": "Lewis Hamilton a révélé à Abu Dhabi avoir déjà présenté à Ferrari un plan destiné à mieux encadrer ses affrontements en piste avec Charles Leclerc, afin que leur rivalité ne se fasse plus au détriment des intérêts de la Scuderia. Le septuple champion du monde…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-revele-avoir-presente-un-plan-a-ferrari-pour-encadrer-sa-rivalite-avec,213995.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458676_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T12:22:22.291Z"
+  },
   {
    "id": "news_15wvzad",
    "timestamp": "2026-12-03T11:32:00.000Z",
@@ -818,32 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_2_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-01T14:43:10.824Z"
-  },
-  {
-   "id": "news_1lxp11a",
-   "timestamp": "2026-12-01T14:28:00.000Z",
-   "category": "PADDOCK",
-   "title": "Chez Red Bull, Hadjar poursuit son ascension",
-   "summary": "Isack Hadjar vole sur la piste en cette fin de campagne. Le problème, c’est que des morceaux de sa monoplace ont eux aussi pris la fâcheuse habitude de s’envoler ! Quelques jours après l’explosion de son aileron avant à Las Vegas, le Parisien a de nouveau été…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/chez-red-bull-hadjar-poursuit-son-ascension.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126025_1947-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T14:43:10.824Z"
-  },
-  {
-   "id": "news_k1aepl",
-   "timestamp": "2026-12-01T13:48:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen ne tire 'aucune consolation' d'être vice-champion du monde",
-   "summary": "Max Verstappen n'accorde pas une grande importance à sa deuxième place au championnat du monde 2026 de Formule 1, définitivement acquise à l'issue du Grand Prix du Qatar. Le quadruple champion du monde préfère retenir l'ampleur des progrès réalisés par Red…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-ne-tire-aucune-consolation-d-etre-vice-champion-du-monde,213942.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_93_-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T14:13:06.759Z"
   }
  ]
 }
