@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T05:20:46.355Z",
+ "updated": "2026-12-03T05:50:49.956Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T05:50:46.355Z",
+ "next": "2026-12-03T06:20:49.956Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 75
+   "n": 76
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5hfkc5",
+   "timestamp": "2026-12-03T05:35:00.000Z",
+   "category": "MÉTÉO",
+   "title": "Météo F1 - GP d'Abu Dhabi : le vent pourrait jouer les trouble-fêtes",
+   "summary": "Les conditions météorologiques attendues ce week-end à Abu Dhabi pourraient compliquer la tâche des pilotes de Formule 1 lors de la dernière manche de la saison 2026. Si le Grand Prix devrait se dérouler sous un ciel dégagé, avec un risque de pluie quasiment…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/meteo-f1-gp-d-abu-dhabi-le-vent-pourrait-jouer-les-trouble-fetes,213977.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1391465_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T05:50:49.956Z"
+  },
   {
    "id": "news_1yvrnbw",
    "timestamp": "2026-12-02T17:15:00.000Z",
@@ -232,7 +245,7 @@
    "url": "https://www.autohebdo.fr/actualites/gt-tourisme/jacques-villeneuve-participera-a-temps-plein-a-la-porsche-supercup-en-2027.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125021_15511-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-03T05:20:46.355Z"
+   "firstSeen": "2026-12-03T05:50:49.956Z"
   },
   {
    "id": "news_125k9l0",
@@ -819,19 +832,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/mag_2590.jpg",
    "impact": null,
    "firstSeen": "2026-11-30T18:09:26.936Z"
-  },
-  {
-   "id": "news_jom2li",
-   "timestamp": "2026-11-30T18:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP du Qatar de F1 2026 - La galerie 'bonus' du week-end",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-du-qatar-de-f1-2026-la-galerie-bonus-du-week-end,213927.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_2_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-11-30T18:39:30.516Z"
   }
  ]
 }
