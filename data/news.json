@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T13:52:56.540Z",
+ "updated": "2026-12-03T14:23:00.727Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T14:22:56.540Z",
+ "next": "2026-12-03T14:53:00.727Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 84
+   "n": 85
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_h1172v",
+   "timestamp": "2026-12-03T14:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Racing Bulls termine une saison historique, Lawson veut 'repartir de zéro' avec Lindblad",
+   "summary": "Racing Bulls termine la meilleure saison de son histoire, que ce soit sous ce nom ou sous ceux de Minardi, Toro Rosso, AlphaTauri ou RB F1. En effet, l'équipe atteint la cinquième place du championnat des constructeurs, ce qui ne lui était jamais arrivé dans…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/racing-bulls-termine-une-saison-historique-lawson-veut-repartir-de-zero-avec,214001.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_4_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T14:23:00.727Z"
+  },
+  {
+   "id": "news_2gw6q",
+   "timestamp": "2026-12-03T13:51:00.000Z",
+   "category": "PADDOCK",
+   "title": "Norris estime avoir réalisé sa meilleure saison en F1 malgré la perte de son n°1",
+   "summary": "Lando Norris s'apprête à céder son numéro 1 à Kimi Antonelli au terme d'une saison 2026 qui n'a absolument pas répondu à ses attentes sur le plan des résultats, mais que le Britannique considère paradoxalement comme la meilleure de sa carrière en Formule 1 sur…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-estime-avoir-realise-sa-meilleure-saison-en-f1-malgre-la-perte-de-son,214004.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458667_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T14:23:00.727Z"
+  },
   {
    "id": "news_1oh4dy4",
    "timestamp": "2026-12-03T13:48:25.000Z",
@@ -805,32 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_9_-25.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T09:16:41.024Z"
-  },
-  {
-   "id": "news_12iku1o",
-   "timestamp": "2026-12-02T08:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen va s'attaquer à Daytona, Villeneuve reprend la compétition à temps plein",
-   "summary": "Max Verstappen devrait ajouter une nouvelle épreuve prestigieuse à son programme de compétition en dehors de la Formule 1 en 2027, avec une participation aux 24 Heures de Daytona dès la fin du mois de janvier. Le quadruple champion du monde poursuivrait ainsi…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-va-s-attaquer-a-daytona-villeneuve-reprend-la-competition-a-temps,213964.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_16_-5.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T08:16:27.927Z"
-  },
-  {
-   "id": "news_rtl9qk",
-   "timestamp": "2026-12-02T07:26:56.000Z",
-   "category": "PADDOCK",
-   "title": "Ocon confronté à un obstacle inattendu pour rejoindre Aston Martin F1",
-   "summary": "Lance Stroll devrait finalement être en mesure de disputer le Grand Prix d'Abu Dhabi malgré les douleurs au dos qui l'ont contraint à l'abandon au Qatar. En revanche, la perspective de voir Esteban Ocon prendre le volant d'une Aston Martin F1 semble se heurter…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ocon-confronte-a-un-obstacle-inattendu-pour-rejoindre-aston-martin-f1,213956.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1446519_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T08:16:27.927Z"
   }
  ]
 }
