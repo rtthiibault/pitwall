@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T14:53:04.126Z",
+ "updated": "2026-12-03T15:23:07.663Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T15:23:04.126Z",
+ "next": "2026-12-03T15:53:07.663Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 86
+   "n": 88
   },
   {
    "name": "F1i",
@@ -26,6 +26,58 @@
   }
  ],
  "items": [
+  {
+   "id": "news_oapdw2",
+   "timestamp": "2026-12-03T15:08:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen fixe une condition indispensable à Red Bull pour reconquérir le titre",
+   "summary": "Max Verstappen espère que Red Bull Racing sera en mesure de retrouver un niveau de compétitivité suffisant à Abu Dhabi pour conclure sa saison 2026 de Formule 1 sur une bonne note et décrocher la troisième place du championnat des constructeurs face à McLaren…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-fixe-une-condition-indispensable-a-red-bull-pour-reconquerir-le,214010.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458697_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:23:07.663Z"
+  },
+  {
+   "id": "news_1a7o0t0",
+   "timestamp": "2026-12-03T14:58:37.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli vise le Nürburgring avec Verstappen en 2028... Wolff est d'accord !",
+   "summary": "À l'image de Max Verstappen, qui ajoutera les 24 Heures de Daytona à son programme en janvier après avoir disputé les 24 Heures du Nürburgring cette année, plusieurs pilotes de Formule 1 ont affiché leur ambition d'élargir leur horizon en s'essayant aussi à…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/antonelli-vise-nurburgring-2028-avec-verstappen/10880176/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:23:07.663Z"
+  },
+  {
+   "id": "news_lbmp6e",
+   "timestamp": "2026-12-03T14:54:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Pas très correct' : Pérez n'a pas apprécié la 'mauvaise blague' de Ben Sulayem sur le Mexique",
+   "summary": "Sergio Pérez tire un bilan positif de la première saison de Cadillac F1, même si elle n'a pas été de tout repos. Selon lui, le retard sur la piste de la nouvelle équipe de la grille est plutôt encourageant, car en ayant tout à apprendre et en ayant développé…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pas-tres-correct-perez-n-a-pas-apprecie-la-mauvaise-blague-de-ben-sulayem-sur,213991.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458591_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:23:07.663Z"
+  },
+  {
+   "id": "news_15d6av2",
+   "timestamp": "2026-12-03T14:39:17.000Z",
+   "category": "PADDOCK",
+   "title": "Leclerc fait machine arrière sur ses insinuations contre Hamilton au Qatar",
+   "summary": "Charles Leclerc a quelque peu revu sa position concernant le dépassement de Lewis Hamilton à son encontre dans le premier tour du Grand Prix du Qatar, reconnaissant à Abu Dhabi que son équipier avait finalement agi de manière assez naturelle au regard des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-fait-machine-arriere-sur-ses-insinuations-contre-hamilton-au-qatar,214008.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458103_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:23:07.663Z"
+  },
   {
    "id": "news_1mf0zpk",
    "timestamp": "2026-12-03T14:17:00.000Z",
@@ -779,58 +831,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/maxresdefault.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T10:17:06.339Z"
-  },
-  {
-   "id": "news_1ro9q8q",
-   "timestamp": "2026-12-02T09:36:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren F1 veut offrir une belle sortie à la MCL40 en battant Red Bull pour la 3e place",
-   "summary": "McLaren F1 aborde le Grand Prix d'Abu Dhabi avec un objectif très clair : arracher la troisième place du championnat des constructeurs à Red Bull Racing, alors que les deux écuries se retrouvent à égalité de points avant la dernière manche de la saison 2026…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-veut-offrir-une-belle-sortie-a-la-mcl40-en-battant-red-bull-pour-la,213948.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_54_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T10:17:06.339Z"
-  },
-  {
-   "id": "news_9q2yid",
-   "timestamp": "2026-12-02T09:32:33.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli et Verstappen formeront-ils un duo de rêve sur la Nordschleife ? \"Pourquoi pas\"",
-   "summary": "Le directeur de l'équipe Mercedes en Formule 1, Toto Wolff, a donné son feu vert à une association entre Kimi Antonelli et Max Verstappen lors des prochaines 24 Heures du Nürburgring. Antonelli a révélé que lui et Verstappen, avec qui il entretient des…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/antonelli-verstappen-formeront-ils-duo-reve-nordeschleife-pourquoi-pas/10879813/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgKk9yY/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T09:47:02.228Z"
-  },
-  {
-   "id": "news_18y04ad",
-   "timestamp": "2026-12-02T09:20:54.000Z",
-   "category": "PADDOCK",
-   "title": "Nico Rosberg révèle les réactions de Toto Wolff et Niki Lauda à son départ surprise de la F1",
-   "summary": "Dix ans se sont écoulés depuis que Nico Rosberg a pris sa retraite de la Formule 1, cinq jours après avoir décroché le titre mondial. Le champion 2016 affirme aujourd'hui n'avoir aucun regret. Cette année-là, Rosberg avait dû puiser plus profondément que…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/nico-rosberg-revele-reactions-toto-wolff-niki-lauda-depart-surprise-f1/10879812/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlKJOKY/s6/nico-rosberg-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T09:47:02.228Z"
-  },
-  {
-   "id": "news_oqrvqg",
-   "timestamp": "2026-12-02T09:17:00.000Z",
-   "category": "PADDOCK",
-   "title": "Racing Bulls, friture sur la ligne",
-   "summary": "« Nous nous sommes intercalés entre les Ferrari, voyons si nous sommes capables de les challenger en course. » Arvid Lindblad s’est senti pousser des ailes avant le Grand Prix du Qatar ! Et comment lui en vouloir : le rookie avait faim de revanche après sa fin…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/racing-bulls-friture-sur-la-ligne.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/lawson-lindblad.png",
-   "impact": null,
-   "firstSeen": "2026-12-02T09:47:02.228Z"
   }
  ]
 }
