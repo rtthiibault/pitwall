@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T09:51:59.002Z",
+ "updated": "2026-12-03T10:22:04.037Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T10:21:59.002Z",
+ "next": "2026-12-03T10:52:04.037Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 76
+   "n": 75
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_qywj5j",
+   "timestamp": "2026-12-03T09:33:00.000Z",
+   "category": "PADDOCK",
+   "title": "Cadillac F1 répond sèchement à Wolff après ses accusations de revente spéculative",
+   "summary": "Cadillac F1 a réagi aux critiques formulées par Toto Wolff concernant une éventuelle revente des parts de son actionnaire majoritaire, Mark Walter, quelques mois seulement après les débuts de l'écurie américaine en Formule 1. Marcin Budkowski, directeur de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-repond-sechement-a-wolff-apres-ses-accusations-de-revente,213987.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_20_-5.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T10:22:04.037Z"
+  },
   {
    "id": "news_jnnub7",
    "timestamp": "2026-12-03T09:27:00.000Z",
@@ -819,19 +832,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126025_1390-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-01T09:42:12.684Z"
-  },
-  {
-   "id": "news_pltzx0",
-   "timestamp": "2026-12-01T08:43:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren attaque en justice Gordon Murray, le créateur de sa mythique F1",
-   "summary": "McLaren a engagé une action en justice contre Gordon Murray, son ancien directeur technique en Formule 1 et concepteur de la mythique McLaren F1, en raison des similitudes entre cette dernière et la nouvelle S1 de Gordon Murray Automotive (GMA). Le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-attaque-en-justice-gordon-murray-le-createur-de-sa-mythique-f1,213930.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/gma-s1-front-three-quarter-sunset.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T09:12:08.611Z"
   }
  ]
 }
