@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T12:52:26.963Z",
+ "updated": "2026-12-03T13:22:53.028Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T13:22:26.963Z",
+ "next": "2026-12-03T13:52:53.028Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 80
+   "n": 82
   },
   {
    "name": "F1i",
@@ -27,6 +27,45 @@
  ],
  "items": [
   {
+   "id": "news_1akijwr",
+   "timestamp": "2026-12-03T13:08:32.000Z",
+   "category": "PADDOCK",
+   "title": "Colton Herta ne sera plus pilote de réserve chez Cadillac",
+   "summary": "Cadillac a confirmé que Colton Herta ne serait pas son pilote de réserve lors de la saison 2027 de Formule 1, alors que ses plans restent à définir après avoir refusé ce rôle. L'Américain était devenu réserviste de la nouvelle écurie en 2026, après avoir mis…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/colton-herta-refuse-pilote-reserve-cadillac-2027/10880120/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T13:22:53.028Z"
+  },
+  {
+   "id": "news_1sspp0e",
+   "timestamp": "2026-12-03T13:04:00.000Z",
+   "category": "PADDOCK",
+   "title": "Gasly fête une belle étape, Alpine F1 termine une saison complexe",
+   "summary": "Alpine F1 va terminer la saison à la sixième place du championnat des constructeurs, même si ce n'est pas encore mathématiquement validé, puisqu'il faudrait un double podium ou une victoire à l'équipe d'Enstone pour aller chercher Racing Bulls au classement…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gasly-fete-une-belle-etape-alpine-f1-termine-une-saison-complexe,213994.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456400_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T13:22:53.028Z"
+  },
+  {
+   "id": "news_123hfq1",
+   "timestamp": "2026-12-03T12:49:58.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen et Antonelli visent une association aux 24 Heures du Nürburgring en 2028",
+   "summary": "Kimi Antonelli espère pouvoir faire équipe avec Max Verstappen aux 24 Heures du Nürburgring en 2028, le nouveau champion du monde de Formule 1 ayant l'intention de commencer sa préparation sur la mythique Nordschleife dès l'année prochaine. Les nombreuses…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-et-antonelli-visent-une-association-aux-24-heures-du-nurburgring-en,213999.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458685_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T13:22:53.028Z"
+  },
+  {
    "id": "news_1fad4j9",
    "timestamp": "2026-12-03T12:32:15.000Z",
    "category": "PADDOCK",
@@ -38,6 +77,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T12:52:26.963Z"
+  },
+  {
+   "id": "news_75ry4y",
+   "timestamp": "2026-12-03T12:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Audi F1 prépare déjà un hiver 'acharné', Hülkenberg évoque une 'obligation' de progrès",
+   "summary": "Audi F1 se penche déjà sur la saison prochaine, en dépit du week-end intense qui attend l'équipe pour aller chercher la septième place aux mains de Haas. Après la première année avec son propre moteur, l'équipe veut progresser l'an prochain et les enjeux se…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-prepare-deja-un-hiver-acharne-hulkenberg-evoque-une-obligation-de,213993.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456331_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T13:22:53.028Z"
   },
   {
    "id": "news_1dsewws",
@@ -779,71 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_6_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-01T17:13:47.531Z"
-  },
-  {
-   "id": "news_1c52zfd",
-   "timestamp": "2026-12-01T16:39:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin annonce ses équipages pour l’IMSA 2027",
-   "summary": "Une nouvelle fois, la marque britannique confiera à Heart of Racing deux machines pour la saison 2027 du championnat américain d’Endurance, avec une unique Valkyrie engagée en GTP et une unique Vantage GT3 Evo en GTD. Du côté de la catégorie reine, pas de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/endurance/aston-martin-annonce-ses-equipages-pour-limsa-2027.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_02526005_587-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T16:43:28.112Z"
-  },
-  {
-   "id": "news_1lm8fl",
-   "timestamp": "2026-12-01T16:14:00.000Z",
-   "category": "PADDOCK",
-   "title": "'Un moment d'émotion' : Lawson révèle pourquoi il a pleuré à Zandvoort",
-   "summary": "Liam Lawson a révélé que c'est au Grand Prix des Pays-Bas qu'il a pleuré pour la dernière fois, après de solides performances pour son retour chez Red Bull, qui lui ont donné un moment d'émotion inattendu. Remplaçant un Isack Hadjar blessé, le Néo-Zélandais a…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/un-moment-d-emotion-lawson-revele-pourquoi-il-a-pleure-a-zandvoort,213841.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_78_-6.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "lawson"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.25,
-    "impactLabel": "Cotes +25%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-01T16:43:28.112Z"
-  },
-  {
-   "id": "news_cms3y9",
-   "timestamp": "2026-12-01T16:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari a assuré l’essentiel au Qatar",
-   "summary": "Oubliés les actions fratricides et autres dérapages verbaux des dernières semaines. Les portes du conflit sont restées closes à Doha, après une ultime mise au point entre Charles Leclerc, le sanguin, et Lewis Hamilton, le politique, sous l’arbitrage de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/ferrari-a-assure-lessentiel-au-qatar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126025_2516-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T16:13:24.013Z"
-  },
-  {
-   "id": "news_9wveyd",
-   "timestamp": "2026-12-01T15:34:37.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi Toto Wolff a mis fin à la lutte entre Antonelli et Russell au GP du Qatar",
-   "summary": "Le patron de Mercedes en Formule 1, Toto Wolff, a demandé à Kimi Antonelli de cesser d'attaquer son coéquipier George Russell au Grand Prix du Qatar, car la situation lui a rappelé la rivalité entre Lewis Hamilton et Nico Rosberg, restée tristement célèbre…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-toto-wolff-mis-fin-lutte-entre-antonelli-russell-qatar/10879694/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T15:43:19.301Z"
   }
  ]
 }
