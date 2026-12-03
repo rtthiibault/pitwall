@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T10:52:08.579Z",
+ "updated": "2026-12-03T11:22:13.249Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T11:22:08.579Z",
+ "next": "2026-12-03T11:52:13.249Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_1em8fv8",
+   "timestamp": "2026-12-03T11:13:14.000Z",
+   "category": "PADDOCK",
+   "title": "Lance Stroll devrait disputer le Grand Prix d'Abu Dhabi malgré sa blessure",
+   "summary": "Lance Stroll a indiqué qu'il devrait être en mesure de participer au Grand Prix d'Abu Dhabi ce week-end, après avoir été incertain en raison d'une blessure. La participation du Canadien de 28 ans à la finale de la saison 2026 était compromise après son abandon…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/lance-stroll-devrait-disputer-grand-prix-abu-dhabi/10880053/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5AaXDY/s6/lance-stroll-aston-martin-raci-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "stroll"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.25,
+    "impactLabel": "Cotes +25%",
+    "teamId": "aston_martin"
+   },
+   "firstSeen": "2026-12-03T11:22:13.249Z"
+  },
+  {
    "id": "news_1w5zw83",
    "timestamp": "2026-12-03T10:50:00.000Z",
    "category": "PADDOCK",
@@ -38,6 +64,32 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126023_493.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T10:52:08.579Z"
+  },
+  {
+   "id": "news_1mj3lml",
+   "timestamp": "2026-12-03T10:45:28.000Z",
+   "category": "PADDOCK",
+   "title": "Stroll rassure sur son dos mais 'rien n'est garanti' pour le Grand Prix",
+   "summary": "Lance Stroll se montre rassurant quant à son état de santé à la veille des Libres du Grand Prix d'Abu Dhabi, après avoir été contraint à l'abandon au Qatar en raison d'une blessure au dos contractée lors des essais libres du vendredi. Le pilote Aston Martin F1…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stroll-rassure-sur-son-dos-mais-rien-n-est-garanti-pour-le-grand-prix,213992.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin0_4_-7.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "stroll"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.25,
+    "impactLabel": "Cotes +25%",
+    "teamId": "aston_martin"
+   },
+   "firstSeen": "2026-12-03T11:22:13.249Z"
   },
   {
    "id": "news_6xhymc",
@@ -792,32 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren0_15_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-01T13:12:57.148Z"
-  },
-  {
-   "id": "news_1spldyi",
-   "timestamp": "2026-12-01T12:32:00.000Z",
-   "category": "PADDOCK",
-   "title": "Au Qatar, McLaren a fait primer le sens du collectif",
-   "summary": "Le double podium de Las Vegas semblait un brin opportuniste, au gré de la batterie vide de Kimi Antonelli dans le sprint final et d’un « yo-yo racing » qui aurait pu, à quelques tours près, placer d’autres couleurs au côté de Max Verstappen sur la boîte. Reste…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/au-qatar-mclaren-a-fait-primer-le-sens-du-collectif.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126025_2240-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T12:42:52.294Z"
-  },
-  {
-   "id": "news_1s41yva",
-   "timestamp": "2026-12-01T12:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 a demandé à Russell de ne plus 'jeter de l'huile sur le feu' avec Verstappen",
-   "summary": "Mercedes F1 a confirmé avoir discuté avec George Russell à la suite du nouvel épisode de tensions entre le Britannique et Max Verstappen lors du Grand Prix de Las Vegas. Bradley Lord, directeur adjoint de l'écurie allemande, a expliqué que les responsables de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-a-demande-a-russell-de-ne-plus-jeter-de-l-huile-sur-le-feu-avec,213941.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458397_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T12:12:48.447Z"
   }
  ]
 }
