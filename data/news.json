@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T16:53:20.636Z",
+ "updated": "2026-12-03T17:23:24.631Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T17:23:20.636Z",
+ "next": "2026-12-03T17:53:24.631Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 90
+   "n": 92
   },
   {
    "name": "F1i",
@@ -27,6 +27,45 @@
  ],
  "items": [
   {
+   "id": "news_17mxnb1",
+   "timestamp": "2026-12-03T16:57:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar est patient pour sa première victoire et attend 'un alignement des planètes'",
+   "summary": "Isack Hadjar ne s'inquiète pas de sa malchance récente et préfère se concentrer sur ses progrès en termes de performance pure, alors qu'il a battu Max Verstappen en qualifications au Qatar et qu'il se rapproche globalement de son champion du monde d'équipier…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-est-patient-pour-sa-premiere-victoire-et-attend-un-alignement-des,214016.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_17_-7.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-03T17:23:24.631Z"
+  },
+  {
+   "id": "news_166mpik",
+   "timestamp": "2026-12-03T16:46:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli se propose de payer la note du dîner des pilotes, Verstappen lui promet une sacrée addition !",
+   "summary": "Kimi Antonelli pourrait bien mettre à contribution une partie de sa prime de champion du monde de Formule 1 ce jeudi soir à Abu Dhabi, puisque le jeune pilote Mercedes s'est proposé de régler l'addition du traditionnel dîner de fin de saison réunissant les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-se-propose-de-payer-la-note-du-diner-des-pilotes-verstappen-lui,214015.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458705_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T17:23:24.631Z"
+  },
+  {
    "id": "news_1lsexb7",
    "timestamp": "2026-12-03T16:44:10.000Z",
    "category": "RÈGLEMENT",
@@ -38,6 +77,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/25dL1jJ0/s6/lando-norris-mclaren-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T16:53:20.636Z"
+  },
+  {
+   "id": "news_a22s7c",
+   "timestamp": "2026-12-03T16:29:00.000Z",
+   "category": "PADDOCK",
+   "title": "Russell a 'appris à se relever' au cours d'une 'saison éprouvante'",
+   "summary": "George Russell reconnait qu'il est heureux d'arriver au bout d'une saison frustrante, alors qu'il lutte pour la troisième place du championnat. Le pilote Mercedes F1 a débuté l'année par une victoire à Melbourne et a fait office de favori pendant quelques…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-a-appris-a-se-relever-au-cours-d-une-saison-eprouvante,214012.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458593_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T17:23:24.631Z"
   },
   {
    "id": "news_cvufgq",
@@ -792,45 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_42_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T15:18:06.169Z"
-  },
-  {
-   "id": "news_1kolro3",
-   "timestamp": "2026-12-02T14:28:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 est 'déterminée' à battre Haas, Slater va reprendre le volant à Abu Dhabi",
-   "summary": "Audi F1 se rend à Abu Dhabi pour la 23e et dernière manche de la saison 2026, alors que la première année de l'équipe en Formule 1 touche à sa fin sur le circuit de Yas Marina. L'équipe arrive avec encore beaucoup d'enjeux au championnat. Après avoir ajouté un…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-est-determinee-a-battre-haas-slater-va-reprendre-le-volant-a-abu-dhabi,213953.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456029_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T14:47:46.145Z"
-  },
-  {
-   "id": "news_l9tbtx",
-   "timestamp": "2026-12-02T13:51:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari veut parfaire ses 'enseignements' pour 2027 et dévoile son programme d'Abu Dhabi",
-   "summary": "Ferrari arrive à Abu Dhabi pour la dernière manche de la saison après une série de courses agitées, entre incidents entre les pilotes, tensions en interne et performances en dents de scie. L'équipe a validé le titre honorifique de vice-championne du monde la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-veut-parfaire-ses-enseignements-pour-2027-et-devoile-son-programme-d,213949.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_4_-21.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T14:17:42.192Z"
-  },
-  {
-   "id": "news_117p4mt",
-   "timestamp": "2026-12-02T13:49:00.000Z",
-   "category": "PADDOCK",
-   "title": "Alpine, retour sur Terre",
-   "summary": "C’est sous les néons de Vegas qu’Alpine a pris la lumière en cette fin de saison. Avec Pierre Gasly cinquième, juste devant Franco Colapinto, l’écurie d’Enstone avait signé un sacré coup d’éclat. Mais les paillettes ont vite disparu une semaine plus tard, et…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/alpine-retour-sur-terre.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/pierre-gasly.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T14:17:42.192Z"
   }
  ]
 }
