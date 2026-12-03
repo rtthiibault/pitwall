@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T15:23:07.663Z",
+ "updated": "2026-12-03T15:53:11.460Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T15:53:07.663Z",
+ "next": "2026-12-03T16:23:11.460Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 88
+   "n": 90
   },
   {
    "name": "F1i",
@@ -26,6 +26,84 @@
   }
  ],
  "items": [
+  {
+   "id": "news_hd0nx1",
+   "timestamp": "2026-12-03T15:52:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bearman 'dissocie' ses résultats des performances de Haas F1 en 2026",
+   "summary": "Haas F1 termine une saison délicate qui avait pourtant très bien débuté, mais comme à son habitude, l'équipe a régressé au fil de la saison et a glissé dans la hiérarchie après avoir occupé la quatrième position du classement des constructeurs en début…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-dissocie-ses-resultats-des-performances-de-haas-f1-en-2026,214007.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458526_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:53:11.460Z"
+  },
+  {
+   "id": "news_5lga02",
+   "timestamp": "2026-12-03T15:37:44.000Z",
+   "category": "PADDOCK",
+   "title": "Russell \"au plus bas\" après une saison 2026 très douloureuse",
+   "summary": "George Russell s'est confié sur sa saison 2026 de Formule 1, extrêmement décevante, qui l'a laissé \"au plus bas\" après avoir perdu le titre face à son coéquipier Kimi Antonelli. Le Britannique abordait cette année dans la peau du favori pour le titre, son…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/george-russell-plus-bas-cycle-2026/10880198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6O7zbkJ6/s6/george-russell-mercedes-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:53:11.460Z"
+  },
+  {
+   "id": "news_n9bnj",
+   "timestamp": "2026-12-03T15:37:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli veut se mesurer à Verstappen pour le titre 2027 sur toute une saison de F1",
+   "summary": "Kimi Antonelli ne s'attend pas à retrouver à Abu Dhabi la même supériorité que celle affichée par Mercedes lors du Grand Prix du Qatar, le nouveau champion du monde de Formule 1 anticipant une lutte particulièrement serrée entre les quatre écuries de pointe…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-veut-se-mesurer-a-verstappen-pour-le-titre-2027-sur-toute-une-saison,214011.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458692_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:53:11.460Z"
+  },
+  {
+   "id": "news_1lyam1k",
+   "timestamp": "2026-12-03T15:34:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "2027, dans la lignée de 2026",
+   "summary": "La Formule 1 s’apprête à tirer un trait sur sa saison 2026, tout en ayant déjà les yeux rivés sur 2027, dès la semaine prochaine avec les premiers essais de l’intersaison. Le règlement ne changera qu’à la marge l’an prochain. Les dynamiques de cette fin de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/2027-dans-la-lignee-de-2026.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/hamilton-norris-2027.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:53:11.460Z"
+  },
+  {
+   "id": "news_6iah3m",
+   "timestamp": "2026-12-03T15:26:15.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen évoque son principal défi aux 24 Heures de Daytona",
+   "summary": "Max Verstappen s'est confié sur les défis qui l'attendent pour ses débuts aux 24 Heures de Daytona en janvier, même s'il estime que le principal sera simplement de s'habituer à entendre un spotter lui donner des indications à la radio. Engagé sous la bannière…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/max-verstappen-principal-defi-24h-daytona/10880186/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:53:11.460Z"
+  },
+  {
+   "id": "news_1bzvpvz",
+   "timestamp": "2026-12-03T15:23:00.000Z",
+   "category": "PADDOCK",
+   "title": "Les pilotes Williams F1 en terminent avec une saison 'difficile'",
+   "summary": "Williams F1 va vivre le Grand Prix d'Abu Dhabi comme la fin d'un véritable chemin de croix, au terme d'une saison très décevante durant laquelle l'équipe n'a jamais pu se battre dans la partie haute du peloton. Une véritable régression par rapport à l'année…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-pilotes-williams-f1-en-terminent-avec-une-saison-difficile,214005.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_29_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T15:53:11.460Z"
+  },
   {
    "id": "news_oapdw2",
    "timestamp": "2026-12-03T15:08:00.000Z",
@@ -753,84 +831,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T13:17:32.849Z"
-  },
-  {
-   "id": "news_125k9l0",
-   "timestamp": "2026-12-02T12:34:00.000Z",
-   "category": "PADDOCK",
-   "title": "La F1 défend son choix de courir au Moyen-Orient et veut transmettre un message de paix",
-   "summary": "Les dirigeants de la Formule 1 ont défendu leur décision de maintenir les deux dernières manches de la saison 2026 au Moyen-Orient, alors que le Grand Prix du Qatar s'est déroulé sans incident malgré les nombreuses inquiétudes liées à la situation sécuritaire…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-defend-son-choix-de-courir-au-moyen-orient-et-veut-transmettre-un-message,213967.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458033_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T13:17:32.849Z"
-  },
-  {
-   "id": "news_1s5yc52",
-   "timestamp": "2026-12-02T11:49:00.000Z",
-   "category": "PADDOCK",
-   "title": "Dix ans après sa retraite de la F1, Rosberg révèle avoir passé sa carrière à 'jouer la comédie'",
-   "summary": "Il y a dix ans jour pour jour, le 2 décembre 2016, Nico Rosberg stupéfiait le monde de la Formule 1 en annonçant sa retraite, cinq jours seulement après avoir décroché le titre mondial face à Lewis Hamilton. Depuis reconverti avec succès dans l'investissement…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/dix-ans-apres-sa-retraite-de-la-f1-rosberg-revele-avoir-passe-sa-carriere-a,213970.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/rosberg-2016_1_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T12:17:23.840Z"
-  },
-  {
-   "id": "news_1lzoo7y",
-   "timestamp": "2026-12-02T11:16:16.000Z",
-   "category": "PADDOCK",
-   "title": "Alonso manquera le premier jour du GP d'Abu Dhabi pour 'raisons personnelles'",
-   "summary": "Fernando Alonso ne participera pas à la journée médias du Grand Prix d'Abu Dhabi, qui marquera ce week-end la conclusion de la saison 2026 de Formule 1. Aston Martin a confirmé que le double champion du monde serait absent du paddock de Yas Marina ce jeudi…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alonso-manquera-le-premier-jour-du-gp-d-abu-dhabi-pour-raisons-personnelles,213973.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_26_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T11:47:19.581Z"
-  },
-  {
-   "id": "news_xmt3vu",
-   "timestamp": "2026-12-02T10:57:00.000Z",
-   "category": "PADDOCK",
-   "title": "Scheckter dénonce l'occasion manquée de revoir la F1 à Kyalami",
-   "summary": "Jody Scheckter regrette que l'Afrique du Sud ait manqué l'occasion de faire son retour au calendrier de la Formule 1, alors que la discipline a annoncé son intention d'organiser un Grand Prix au Rwanda au début des années 2030. Si le champion du monde 1979 se…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/scheckter-denonce-l-occasion-manquee-de-revoir-la-f1-a-kyalami,213955.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/kyalami_3_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T11:17:14.553Z"
-  },
-  {
-   "id": "news_1e101u9",
-   "timestamp": "2026-12-02T10:23:00.000Z",
-   "category": "PADDOCK",
-   "title": "Haas F1 et Bearman n'ont qu'un seul objectif à Abu Dhabi : battre Audi",
-   "summary": "Haas F1 aborde le Grand Prix d'Abu Dhabi avec un objectif clairement défini : préserver sa septième place au championnat des constructeurs face à Audi, qui ne compte que deux points de retard avant la dernière manche de la saison 2026. Ollie Bearman souhaite…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/haas-f1-et-bearman-n-ont-qu-un-seul-objectif-a-abu-dhabi-battre-audi,213954.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456012_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T10:47:10.217Z"
-  },
-  {
-   "id": "news_1w7xzzh",
-   "timestamp": "2026-12-02T10:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "VIDÉO – Les enjeux du GP d’Abou Dhabi",
-   "summary": "C’est la fin de saison en Formule 1 ! Cap donc sur Abou Dhabi pour la dernière manche du championnat 2026, et si les titres mondiaux ont déjà été distribués, il reste encore quelques enjeux pour ce dernier rendez-vous de l’année. 00:00 – Les Enjeux du Grand…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/video-les-enjeux-du-gp-dabou-dhabi.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/maxresdefault.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T10:17:06.339Z"
   }
  ]
 }
