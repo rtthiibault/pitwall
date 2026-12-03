@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T08:51:41.743Z",
+ "updated": "2026-12-03T09:21:47.968Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T09:21:41.743Z",
+ "next": "2026-12-03T09:51:47.968Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 76
+   "n": 77
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ezxvln",
+   "timestamp": "2026-12-03T08:57:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton vs Leclerc : Alesi s'inquiète, Schumacher envisage une séparation et Rosberg s'amuse",
+   "summary": "La rivalité entre Charles Leclerc et Lewis Hamilton chez Ferrari continue de susciter de nombreuses réactions parmi les anciens pilotes de Formule 1, alors que Frédéric Vasseur semble devoir faire face à un défi de plus en plus important dans la gestion de ses…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-vs-leclerc-alesi-s-inquiete-schumacher-envisage-une-separation-et,213985.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_3_-25.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T09:21:47.968Z"
+  },
   {
    "id": "news_loqkb",
    "timestamp": "2026-12-03T08:25:00.000Z",
@@ -323,7 +336,7 @@
    "url": "https://www.autohebdo.fr/actualites/gt-tourisme/jacques-villeneuve-participera-a-temps-plein-a-la-porsche-supercup-en-2027.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125021_15511-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-03T08:51:41.743Z"
+   "firstSeen": "2026-12-03T09:21:47.968Z"
   },
   {
    "id": "news_125k9l0",
@@ -817,19 +830,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/lavance-abyssale-de-kimi-antonelli-au-qatar-une-premiere-pour-mercedes-depuis-lewis-hamilton.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2177.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T08:12:00.320Z"
-  },
-  {
-   "id": "news_uu308k",
-   "timestamp": "2026-12-01T07:56:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi Sainz et Hamilton ont autant hâte que la saison de F1 se termine",
-   "summary": "Carlos Sainz et Lewis Hamilton ne cachent plus leur impatience de voir la saison 2026 de Formule 1 prendre fin. Alors que le pilote Ferrari a évoqué les conséquences physiques d'un calendrier particulièrement éprouvant, son prédécesseur à Maranello peine à…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-sainz-et-hamilton-ont-autant-hate-que-la-saison-de-f1-se-termine,213917.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458427_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-01T08:12:00.320Z"
   }
