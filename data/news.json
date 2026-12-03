@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T16:23:17.281Z",
+ "updated": "2026-12-03T16:53:20.636Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T16:53:17.281Z",
+ "next": "2026-12-03T17:23:20.636Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 91
+   "n": 90
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1lsexb7",
+   "timestamp": "2026-12-03T16:44:10.000Z",
+   "category": "RÈGLEMENT",
+   "title": "\"Je déteste les batteries\" : Norris sait déjà que la F1 2027 sera meilleure",
+   "summary": "Après les ajustements présentés par la FIA pour le Grand Prix de Miami, les monoplaces se sont comportées de façon un peu plus naturelle en course, mais les pilotes de Formule 1 attendent toujours les nouvelles évolutions prévues pour 2027. La F1 va modifier…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/lando-norris-deteste-batterie-2027-meilleur/10880221/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dL1jJ0/s6/lando-norris-mclaren-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T16:53:20.636Z"
+  },
   {
    "id": "news_cvufgq",
    "timestamp": "2026-12-03T16:10:00.000Z",
@@ -818,19 +831,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/pierre-gasly.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T14:17:42.192Z"
-  },
-  {
-   "id": "news_16nzx1o",
-   "timestamp": "2026-12-02T13:24:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 préfère Drugovich à Herta pour ses essais d'après-saison à Abu Dhabi",
-   "summary": "Le divorce semble consommé entre Colton Herta et Cadillac F1. L'équipe a en effet dévoilé son programme pour les essais d'après-saison organisés à Abu Dhabi mardi prochain, avec une petite surprise concernant le choix de ses pilotes. Si le Chinois Guanyu Zhou…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-prefere-drugovich-a-herta-pour-ses-essais-d-apres-saison-a-abu,213975.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ad_test_line-up_website.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T13:47:37.065Z"
   }
  ]
 }
