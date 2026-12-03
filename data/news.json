@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T11:22:13.249Z",
+ "updated": "2026-12-03T11:52:17.497Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T11:52:13.249Z",
+ "next": "2026-12-03T12:22:17.497Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 79
+   "n": 80
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_15wvzad",
+   "timestamp": "2026-12-03T11:32:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Honda annonce apporter des évolutions anticipées à Abou Dhabi pour préparer 2027",
+   "summary": "Décidément, le Grand Prix d’Abou Dhabi 2026 de F1 aura tout du week-end expérimental pour Aston Martin. Peu de temps après avoir officialisé que Stofel Vandoorne et Jak Crawford constitueront le duo de pilotes de l’écurie de Silverstone en Essais Libres 1 ce…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/honda-annonce-apporter-des-evolutions-anticipees-a-abou-dhabi-pour-preparer-2027.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/10/c_2026-10-20_002H.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T11:52:17.497Z"
+  },
+  {
+   "id": "news_1uaakwy",
+   "timestamp": "2026-12-03T11:23:01.000Z",
+   "category": "TECHNIQUE",
+   "title": "Mercedes F1 va tester son aileron arrière 'Macarena' et deux W17 différentes !",
+   "summary": "Mercedes F1 va profiter du Grand Prix d'Abu Dhabi pour mener une importante série d'expérimentations techniques en vue de la saison 2027, avec notamment l'introduction de sa propre version de l'aileron arrière dit \"Macarena\" sur la monoplace de George Russell…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-va-tester-son-aileron-arriere-macarena-et-deux-w17-differentes,213990.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_3_-15.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T11:52:17.497Z"
+  },
   {
    "id": "news_1em8fv8",
    "timestamp": "2026-12-03T11:13:14.000Z",
@@ -818,32 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_93_-4.jpg",
    "impact": null,
    "firstSeen": "2026-12-01T14:13:06.759Z"
-  },
-  {
-   "id": "news_12lxfbr",
-   "timestamp": "2026-12-01T13:04:05.000Z",
-   "category": "PADDOCK",
-   "title": "Que s'est-il passé avec le volant de Hamilton au Qatar ?",
-   "summary": "Un chiffre suffit à illustrer l'ampleur des difficultés de Ferrari au Grand Prix du Qatar de Formule 1 : Kimi Antonelli a terminé avec une minute d'avance sur Lewis Hamilton et Charles Leclerc. Mais cet écart ne raconte pas toute l'histoire. Malgré les…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/que-s-est-il-passe-avec-volent-hamilton-qatar/10879631/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNj9q0/s6/il-problema-accusato-da-hamilt.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T13:12:57.148Z"
-  },
-  {
-   "id": "news_6j4s96",
-   "timestamp": "2026-12-01T12:39:00.000Z",
-   "category": "PADDOCK",
-   "title": "Piastri se confie sur ses regrets, ses difficultés et sa rupture avec Mark Webber",
-   "summary": "Oscar Piastri semble enfin sortir de la longue période de difficultés qu'il a traversée durant la saison 2026 de Formule 1, comme en témoigne son deuxième podium consécutif décroché lors du Grand Prix du Qatar. L'Australien a toutefois reconnu avoir éprouvé…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-se-confie-sur-ses-regrets-ses-difficultes-et-sa-rupture-avec-mark,213922.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren0_15_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T13:12:57.148Z"
   }
  ]
 }
