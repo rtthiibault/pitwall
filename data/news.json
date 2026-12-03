@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T17:23:24.631Z",
+ "updated": "2026-12-03T17:53:28.454Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T17:53:24.631Z",
+ "next": "2026-12-03T18:23:28.454Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 92
+   "n": 94
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_19ogrz4",
+   "timestamp": "2026-12-03T17:35:00.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : Colton Herta ne sera plus pilote de réserve de Cadillac F1",
+   "summary": "Cadillac F1 a confirmé que Colton Herta n'occuperait plus le rôle de pilote de réserve de l'écurie américaine en 2027, le principal intéressé ayant lui-même décliné la proposition de poursuivre leur collaboration sous cette forme. Après avoir quitté l'IndyCar…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-colton-herta-ne-sera-plus-pilote-de-reserve-de-cadillac-f1,214013.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_7_-10.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T17:53:28.454Z"
+  },
+  {
+   "id": "news_t67s3i",
+   "timestamp": "2026-12-03T17:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "Piastri est rassuré par la 'dynamique' des dernières courses et veut 'finir en beauté' la saison",
+   "summary": "Oscar Piastri termine une saison difficile de manière positive, ce qui va lui permettre de se rassurer dans l'hiver après avoir connu de gros doutes. Le pilote McLaren F1 a connu une longue série de courses sans podium, et bien qu'il n'ait pas gagné de courses…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-est-rassure-par-la-dynamique-des-dernieres-courses-et-veut-finir-en,214014.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren0_16_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T17:53:28.454Z"
+  },
   {
    "id": "news_17mxnb1",
    "timestamp": "2026-12-03T16:57:00.000Z",
@@ -816,32 +842,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/audi-objectif-p7.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/hulkenberg.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T15:18:06.169Z"
-  },
-  {
-   "id": "news_1ces50p",
-   "timestamp": "2026-12-02T15:05:12.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen confirme sa participation aux 24 Heures de Daytona avec une équipe Mercedes",
-   "summary": "C'était dans les tuyaux depuis quelque temps, mais c'est désormais officiel : Max Verstappen participera aux 24 Heures de Daytona, du 28 au 31 janvier 2027. Le quadruple champion du monde de Formule 1 l'avait déjà laissé entendre dans le paddock de Las Vegas…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/imsa/news/verstappen-confirme-participation-24-heures-daytona-mercedes/10879927/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T15:18:06.169Z"
-  },
-  {
-   "id": "news_szwfcv",
-   "timestamp": "2026-12-02T15:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull veut battre McLaren F1 mais a déjà des 'validations' pour 2027 à faire",
-   "summary": "Le directeur de Red Bull, Laurent Mekies, a souligné l'importance de valider les derniers ajouts sur la RB22 ce week-end au Grand Prix d'Abu Dhabi, alors que l'équipe se tourne vers la saison 2027 avec l'espoir d'aller chercher le titre mondial. L'écurie basée…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-veut-battre-mclaren-f1-mais-a-deja-des-validations-pour-2027-a-faire,213946.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_42_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T15:18:06.169Z"
   }
