@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T12:22:22.291Z",
+ "updated": "2026-12-03T12:52:26.963Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-03T12:52:22.291Z",
+ "next": "2026-12-03T13:22:26.963Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 81
+   "n": 80
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1fad4j9",
+   "timestamp": "2026-12-03T12:32:15.000Z",
+   "category": "PADDOCK",
+   "title": "Cadillac répond aux critiques de Wolff : \"Du bruit pour rien\"",
+   "summary": "Le directeur de l'équipe Cadillac, Marcin Budkowski, estime que les critiques de Toto Wolff, le patron de Mercedes, sur l'actionnariat de son écurie ne sont que du \"bruit pour rien\". TWG Global, actionnaire majoritaire de l'écurie américaine, envisagerait de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/cadillac-repond-critiques-wolff-bruit-pour-rien/10880090/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T12:52:26.963Z"
+  },
+  {
+   "id": "news_1dsewws",
+   "timestamp": "2026-12-03T12:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "Daytona, Nordschleife… L’Endurance s’invite dans le paddock de la F1",
+   "summary": "Ce jeudi 3 décembre, en conférence de presse à Abou Dhabi avant le dernier Grand Prix de la saison, Max Verstappen a logiquement été interrogé sur sa participation aux 24 Heures de Daytona avec Dani Juncadella et Jules Gounon, du 28 au 31 janvier, annoncée…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/daytona-nordschleife-lendurance-sinvite-dans-le-paddock-de-la-f1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/verstappen-antonelli-albon.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-03T12:52:26.963Z"
+  },
   {
    "id": "news_ih4v8j",
    "timestamp": "2026-12-03T12:06:00.000Z",
@@ -818,32 +844,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-01T15:43:19.301Z"
-  },
-  {
-   "id": "news_1oiwa24",
-   "timestamp": "2026-12-01T15:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Champion de F3, en pole dès ses débuts en F2, Ugochukwu attise les convoitises en F1",
-   "summary": "Sacré champion de Formule 3 cette saison, Ugo Ugochukwu n'a pas tardé à attirer l'attention lors de ses débuts en Formule 2 au Qatar, où il a décroché la pole position dès sa première participation à une séance de qualifications dans la discipline. Le jeune…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/champion-de-f3-en-pole-des-ses-debuts-en-f2-ugochukwu-attise-les-convoitises-en,213944.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457248_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T15:43:19.301Z"
-  },
-  {
-   "id": "news_1uibpf7",
-   "timestamp": "2026-12-01T14:35:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "La F1 avait 'une raison' de changer de moteurs mais elle se résout à 's'éloigner' de l'industrie auto avec le V8",
-   "summary": "Stefano Domenicali affirme que la F1 ne s'éloignera jamais des motorisations hybrides, malgré la décision prise pour réduire la part de puissance électrique à l'horizon 2030, qui marquera un retour à une motorisation proche de celle qui était en vigueur entre…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-avait-une-raison-de-changer-de-moteurs-mais-elle-se-resout-a-s-eloigner,213921.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_2_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-01T14:43:10.824Z"
   }
  ]
 }
