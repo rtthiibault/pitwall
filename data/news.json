@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T13:57:50.490Z",
+ "updated": "2026-12-04T14:27:54.795Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T14:27:50.490Z",
+ "next": "2026-12-04T14:57:54.795Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 94
+   "n": 95
   },
   {
    "name": "F1i",
@@ -26,6 +26,58 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1fhgpga",
+   "timestamp": "2026-12-04T14:06:59.000Z",
+   "category": "PADDOCK",
+   "title": "EL2 - Norris devant Verstappen, Mercedes et Ferrari en retrait",
+   "summary": "Lando Norris est allé près d'un dixième et demi plus vite que Max Verstappen lors des essais libres du vendredi au Grand Prix d'Abu Dhabi de Formule 1. Les deux équipes qui se disputent la troisième place du championnat constructeurs, McLaren et Red Bull…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/el2-norris-devant-verstappen-abu-dhabi/10880425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK159v10/s6/lando-norris-mclaren.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T14:27:54.795Z"
+  },
+  {
+   "id": "news_ydstx5",
+   "timestamp": "2026-12-04T14:02:47.000Z",
+   "category": "PADDOCK",
+   "title": "GP d’Abou Dhabi – EL2 : Lando Norris le plus rapide devant Max Verstappen",
+   "summary": "La monoplace papaye de Lando Norris ne sera bientôt plus flanquée du numéro 1, alors le Britannique a décidé d’en profiter. Leader des Essais Libres 2, le champion du monde 2025 a été l’auteur d’un meilleur chrono personnel en 1:25.178, lui permettant de se…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/gp-dabou-dhabi-el2-lando-norris-le-plus-rapide-devant-max-verstappen.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_576.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T14:27:54.795Z"
+  },
+  {
+   "id": "news_1cbnidb",
+   "timestamp": "2026-12-04T14:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "GP d'Abu Dhabi, EL2 : Norris devance Verstappen, le duel entre McLaren F1 et Red Bull est lancé",
+   "summary": "Le Grand Prix d'Abu Dhabi va vivre ses EL2 pour conclure la première journée de roulage, avec au programme des simulations en vue des qualifications et de la course. En effet, c'est la seule séance d'essais libres qui se déroule dans les mêmes conditions que…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gp-d-abu-dhabi-el2-norris-devance-verstappen-le-duel-entre-mclaren-f1-et-red,214039.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459238_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T14:27:54.795Z"
+  },
+  {
+   "id": "news_1kh6go0",
+   "timestamp": "2026-12-04T14:00:19.000Z",
+   "category": "PADDOCK",
+   "title": "F1 - GP d'Abu Dhabi 2026 - Essais Libres 2",
+   "summary": "Pos.PiloteVoitureTempsTours 1 Lando Norris McLaren Mercedes MCL40 1:25.178 30 2 Max Verstappen Red Bull RBPT Ford RB22 1:25.319 30 3 George Russell Mercedes W17 1:25.770 31 4 Charles Leclerc Ferrari SF-26 1:25.854 31 5 Kimi Antonelli Mercedes W17 1:25.990 30 6…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-essais-libres-2,214061.html",
+   "image": "",
+   "impact": null,
+   "firstSeen": "2026-12-04T14:27:54.795Z"
+  },
   {
    "id": "news_1av8ecc",
    "timestamp": "2026-12-04T13:22:00.000Z",
@@ -61,9 +113,9 @@
    "source": "AutoHebdo",
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
-   "image": "",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T13:57:50.490Z"
+   "firstSeen": "2026-12-04T14:27:54.795Z"
   },
   {
    "id": "news_13rje7i",
@@ -792,58 +844,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T12:52:26.963Z"
-  },
-  {
-   "id": "news_75ry4y",
-   "timestamp": "2026-12-03T12:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 prépare déjà un hiver 'acharné', Hülkenberg évoque une 'obligation' de progrès",
-   "summary": "Audi F1 se penche déjà sur la saison prochaine, en dépit du week-end intense qui attend l'équipe pour aller chercher la septième place aux mains de Haas. Après la première année avec son propre moteur, l'équipe veut progresser l'an prochain et les enjeux se…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-prepare-deja-un-hiver-acharne-hulkenberg-evoque-une-obligation-de,213993.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456331_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T13:22:53.028Z"
-  },
-  {
-   "id": "news_1dsewws",
-   "timestamp": "2026-12-03T12:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "Daytona, Nordschleife… L’Endurance s’invite dans le paddock de la F1",
-   "summary": "Ce jeudi 3 décembre, en conférence de presse à Abou Dhabi avant le dernier Grand Prix de la saison, Max Verstappen a logiquement été interrogé sur sa participation aux 24 Heures de Daytona avec Dani Juncadella et Jules Gounon, du 28 au 31 janvier, annoncée…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/daytona-nordschleife-lendurance-sinvite-dans-le-paddock-de-la-f1.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/verstappen-antonelli-albon.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T12:52:26.963Z"
-  },
-  {
-   "id": "news_ih4v8j",
-   "timestamp": "2026-12-03T12:06:00.000Z",
-   "category": "PADDOCK",
-   "title": "Norris attend déjà 2030 et ses V8 avec impatience : 'Je déteste les batteries'",
-   "summary": "Lando Norris ne cache plus son impatience de voir la Formule 1 tourner la page de ses groupes propulseurs actuels, dont la gestion de l'énergie électrique continue de susciter de nombreuses critiques parmi les pilotes. Le Britannique accueille favorablement…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-attend-deja-2030-et-ses-v8-avec-impatience-je-deteste-les-batteries,213996.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458666_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T12:22:22.291Z"
-  },
-  {
-   "id": "news_hpq14d",
-   "timestamp": "2026-12-03T11:42:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton révèle avoir présenté un plan à Ferrari pour encadrer sa rivalité avec Leclerc",
-   "summary": "Lewis Hamilton a révélé à Abu Dhabi avoir déjà présenté à Ferrari un plan destiné à mieux encadrer ses affrontements en piste avec Charles Leclerc, afin que leur rivalité ne se fasse plus au détriment des intérêts de la Scuderia. Le septuple champion du monde…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-revele-avoir-presente-un-plan-a-ferrari-pour-encadrer-sa-rivalite-avec,213995.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458676_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T12:22:22.291Z"
   }
  ]
 }
