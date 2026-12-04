@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T16:58:27.446Z",
+ "updated": "2026-12-04T17:28:31.187Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T17:28:27.446Z",
+ "next": "2026-12-04T17:58:31.187Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 101
+   "n": 103
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1tfobos",
+   "timestamp": "2026-12-04T17:17:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari : Hamilton et Leclerc restent sur leur faim après les Libres à Abu Dhabi",
+   "summary": "Ferrari a connu une première journée d'essais libres relativement mitigée à Abu Dhabi, Charles Leclerc et Lewis Hamilton ayant respectivement signé les quatrième et huitième chronos des EL2. Si le Monégasque a ressenti une amélioration du comportement de sa…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-hamilton-et-leclerc-restent-sur-leur-faim-apres-les-libres-a-abu-dhabi,214057.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459375_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T17:28:31.187Z"
+  },
+  {
+   "id": "news_1ajcgau",
+   "timestamp": "2026-12-04T17:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "Audi F1 affiche une compétitivité prometteuse en Libre 1 et 2 face à Haas",
+   "summary": "Audi F1 a débuté son dernier week-end de Grand Prix de la saison sur des bases encourageantes à Abu Dhabi, avec Nico Hülkenberg et Gabriel Bortoleto respectivement dixième et onzième des EL2. Les deux pilotes se montrent relativement satisfaits du niveau de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-affiche-une-competitivite-prometteuse-en-libre-1-et-2-face-a-haas,214053.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459298_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T17:28:31.187Z"
+  },
+  {
+   "id": "news_ndqd5k",
+   "timestamp": "2026-12-04T16:54:28.000Z",
+   "category": "PADDOCK",
+   "title": "Racing Bulls a vécu son 'vendredi le plus difficile de l'année' à Abu Dhabi",
+   "summary": "Racing Bulls va terminer une saison historique en allant chercher la cinquième place du classement des constructeurs, mais l'équipe pourrait y parvenir en vivant un dernier week-end particulièrement difficile. Les deux pilotes étaient loin du top 10 au terme…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/racing-bulls-a-vecu-son-vendredi-le-plus-difficile-de-l-annee-a-abu-dhabi,214055.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459330_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T17:28:31.187Z"
+  },
   {
    "id": "news_1fk9lju",
    "timestamp": "2026-12-04T16:41:00.000Z",
@@ -282,7 +321,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T16:58:27.446Z"
+   "firstSeen": "2026-12-04T17:28:31.187Z"
   },
   {
    "id": "news_13rje7i",
@@ -827,45 +866,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-fixe-une-condition-indispensable-a-red-bull-pour-reconquerir-le,214010.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458697_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:23:07.663Z"
-  },
-  {
-   "id": "news_1a7o0t0",
-   "timestamp": "2026-12-03T14:58:37.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli vise le Nürburgring avec Verstappen en 2028... Wolff est d'accord !",
-   "summary": "À l'image de Max Verstappen, qui ajoutera les 24 Heures de Daytona à son programme en janvier après avoir disputé les 24 Heures du Nürburgring cette année, plusieurs pilotes de Formule 1 ont affiché leur ambition d'élargir leur horizon en s'essayant aussi à…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/antonelli-vise-nurburgring-2028-avec-verstappen/10880176/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:23:07.663Z"
-  },
-  {
-   "id": "news_lbmp6e",
-   "timestamp": "2026-12-03T14:54:00.000Z",
-   "category": "PADDOCK",
-   "title": "'Pas très correct' : Pérez n'a pas apprécié la 'mauvaise blague' de Ben Sulayem sur le Mexique",
-   "summary": "Sergio Pérez tire un bilan positif de la première saison de Cadillac F1, même si elle n'a pas été de tout repos. Selon lui, le retard sur la piste de la nouvelle équipe de la grille est plutôt encourageant, car en ayant tout à apprendre et en ayant développé…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pas-tres-correct-perez-n-a-pas-apprecie-la-mauvaise-blague-de-ben-sulayem-sur,213991.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458591_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:23:07.663Z"
-  },
-  {
-   "id": "news_15d6av2",
-   "timestamp": "2026-12-03T14:39:17.000Z",
-   "category": "PADDOCK",
-   "title": "Leclerc fait machine arrière sur ses insinuations contre Hamilton au Qatar",
-   "summary": "Charles Leclerc a quelque peu revu sa position concernant le dépassement de Lewis Hamilton à son encontre dans le premier tour du Grand Prix du Qatar, reconnaissant à Abu Dhabi que son équipier avait finalement agi de manière assez naturelle au regard des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-fait-machine-arriere-sur-ses-insinuations-contre-hamilton-au-qatar,214008.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458103_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T15:23:07.663Z"
   }
