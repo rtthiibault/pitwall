@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T08:56:56.021Z",
+ "updated": "2026-12-04T09:27:00.285Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T09:26:56.021Z",
+ "next": "2026-12-04T09:57:00.285Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 93
+   "n": 94
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_10k0hql",
+   "timestamp": "2026-12-04T09:16:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Isack Hadjar souligne son axe d’amélioration pour 2027 : « Je suis un peu trop gentil »",
+   "summary": "Il occupe la 8e place du classement des pilotes cette année, et en dépit de quelques déceptions légitimes, Isack Hadjar réalise une saison 2026 solide au sein de l’écurie Red Bull. Trois fois troisième, sur le podium des Grands Prix de Monaco, d’Azerbaïdjan…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/isack-hadjar-souligne-son-axe-damelioration-pour-2027-je-suis-un-peu-trop-gentil.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/STL86979.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T09:27:00.285Z"
+  },
+  {
+   "id": "news_y0d94x",
+   "timestamp": "2026-12-04T09:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin F1 confirme ses pilotes pour les essais d'Abu Dhabi... sans Esteban Ocon",
+   "summary": "Esteban Ocon ne participera pas aux essais d'après-saison de Formule 1 avec Aston Martin à Abu Dhabi, malgré les spéculations persistantes concernant un éventuel retour du Français au sein de l'écurie de Silverstone. L'équipe britannique a confirmé il y a…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-confirme-ses-pilotes-pour-les-essais-d-abu-dhabi-sans-esteban,214035.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_71_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T09:27:00.285Z"
+  },
+  {
+   "id": "news_1eajgw4",
+   "timestamp": "2026-12-04T09:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "LIVE F1 - GP d'Abu Dhabi - les essais libres 1 en direct à Yas Marina",
+   "summary": "C'est l'heure du dernier week-end de la saison, qui débute ce vendredi matin par les EL1. Le Grand Prix d'Abu Dhabi est au calendrier depuis 2009 et c'est la manche de clôture de la saison sans arrêt depuis 2014, c'est donc une étape devenue classique au…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-gp-d-abu-dhabi-les-essais-libres-1-en-direct-a-yas-marina,214020.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_18_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T09:27:00.285Z"
+  },
   {
    "id": "news_zyn28n",
    "timestamp": "2026-12-04T08:35:38.000Z",
@@ -805,45 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1445230_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T08:21:37.078Z"
-  },
-  {
-   "id": "news_1n9te3w",
-   "timestamp": "2026-12-03T07:51:32.000Z",
-   "category": "PADDOCK",
-   "title": "5 choses à suivre au Grand Prix d'Abu Dhabi de Formule 1",
-   "summary": "L'une des saisons les plus longues de l'histoire de la Formule 1 touche à sa fin ce week-end, avec le Grand Prix d'Abu Dhabi qui constituera la 23e manche du championnat 2026. Il s'agit ainsi de la deuxième saison la plus longue de l'histoire, derrière les…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-f1-2026-5-choses-a-suivre/10879944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T08:21:37.078Z"
-  },
-  {
-   "id": "news_2pb3wr",
-   "timestamp": "2026-12-03T07:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Racing Bulls vise un résultat historique pour la finale de la F1 à Abu Dhabi",
-   "summary": "Racing Bulls s'apprête à disputer le Grand Prix d'Abu Dhabi avec la possibilité de décrocher un résultat historique en terminant à la cinquième place du championnat des constructeurs. Liam Lawson entend récompenser les efforts de l'ensemble de l'écurie au…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/racing-bulls-vise-un-resultat-historique-pour-la-finale-de-la-f1-a-abu-dhabi,213971.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_33_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T07:21:01.482Z"
-  },
-  {
-   "id": "news_1544yt9",
-   "timestamp": "2026-12-03T06:22:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari regrette de ne pas avoir sacrifié plus tôt le développement de sa F1",
-   "summary": "Ferrari regrette désormais de ne pas avoir interrompu plus tôt le développement de sa monoplace de Formule 1 en 2026 afin de consacrer davantage de ressources à la préparation de la saison prochaine. Alors que la Scuderia a définitivement assuré sa deuxième…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-regrette-de-ne-pas-avoir-sacrifie-plus-tot-le-developpement-de-sa-f1,213979.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_8_-22.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T06:50:57.559Z"
   }
  ]
 }
