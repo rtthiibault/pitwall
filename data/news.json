@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T10:27:08.437Z",
+ "updated": "2026-12-04T10:57:12.186Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T10:57:08.437Z",
+ "next": "2026-12-04T11:27:12.186Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,71 @@
   }
  ],
  "items": [
+  {
+   "id": "news_192q24d",
+   "timestamp": "2026-12-04T10:38:18.000Z",
+   "category": "PADDOCK",
+   "title": "EL1 - Max Verstappen devance les Ferrari à Abu Dhabi",
+   "summary": "Une semaine après avoir affronté l'enchaînement de virages rapides du circuit de Losail, les pilotes ont dû relever un défi différent à Abu Dhabi, sur un tracé plus équilibré. La première séance d'essais libres disputée en journée est rarement la plus…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/el1-gp-abu-dhabi-verstappen-devance-ferrari/10880346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T10:57:12.186Z"
+  },
+  {
+   "id": "news_1pe540c",
+   "timestamp": "2026-12-04T10:33:09.000Z",
+   "category": "PADDOCK",
+   "title": "GP d’Abou Dhabi – EL1 : Max Verstappen en forme, les Ferrari aussi",
+   "summary": "Vainqueur à cinq reprises lors des six derniers Grands Prix d’Abou Dhabi, Max Verstappen est chez lui sur le circuit de Yas Marina. Le Néerlandais l’a prouvé une fois de plus en se mettant tout de suite dans le rythme dès la première séance libre. Bien…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/gp-dabou-dhabi-el1-max-verstappen-en-forme-les-ferrari-aussi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_155.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-04T10:57:12.186Z"
+  },
+  {
+   "id": "news_1k8qs3d",
+   "timestamp": "2026-12-04T10:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "GP d'Abu Dhabi, EL1 : Verstappen et Red Bull impressionnent devant les Ferrari",
+   "summary": "C'est l'heure du dernier week-end de la saison, qui débute ce vendredi matin par les EL1. Le Grand Prix d'Abu Dhabi est au calendrier depuis 2009 et c'est la manche de clôture de la saison sans arrêt depuis 2014, c'est donc une étape devenue classique au…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gp-d-abu-dhabi-el1-verstappen-et-red-bull-impressionnent-devant-les-ferrari,214020.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458957_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T10:57:12.186Z"
+  },
+  {
+   "id": "news_jz753o",
+   "timestamp": "2026-12-04T10:30:12.000Z",
+   "category": "PADDOCK",
+   "title": "F1 - GP d'Abu Dhabi 2026 - Essais Libres 1",
+   "summary": "Pos.PiloteVoitureTempsTours 1 Max Verstappen Red Bull RBPT Ford RB22 1:26.381 25 2 Charles Leclerc Ferrari SF-26 1:26.635 22 3 Lewis Hamilton Ferrari SF-26 1:26.673 23 4 Oscar Piastri McLaren Mercedes MCL40 1:26.707 27 5 Ayumu Iwasa Red Bull RBPT Ford RB22…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-essais-libres-1,214037.html",
+   "image": "",
+   "impact": null,
+   "firstSeen": "2026-12-04T10:57:12.186Z"
+  },
   {
    "id": "news_go4i7b",
    "timestamp": "2026-12-04T10:03:34.000Z",
@@ -792,58 +857,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_20_-5.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T10:22:04.037Z"
-  },
-  {
-   "id": "news_jnnub7",
-   "timestamp": "2026-12-03T09:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin dévoile un duo de pilotes inédit pour les EL1 à Abou Dhabi, sans Esteban Ocon",
-   "summary": "L’espoir aura duré quelques jours, mais le miracle n’aura pas lieu concernant Esteban Ocon. Tandis que des rumeurs circulaient quant au fait de voir le Français faire son retour sur la grille de F1 dans la peau d’un pilote Aston Martin le temps d’un week-end à…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/aston-martin-devoile-un-duo-de-pilotes-inedit-pour-les-el1-a-abou-dhabi-sans-esteban-ocon.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126025_2408.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T09:51:59.002Z"
-  },
-  {
-   "id": "news_5rcvg1",
-   "timestamp": "2026-12-03T09:23:47.000Z",
-   "category": "PADDOCK",
-   "title": "Colton Herta absent des essais d'Abu Dhabi chez Cadillac",
-   "summary": "Ppilote de réserve de Cadillac en Formule 1, Colton Herta sera absent lors des essais d'après-saison à Abu Dhabi, alors qu'il évalue ses options pour 2027. La F1 se trouve actuellement à Yas Marina pour le dernier Grand Prix de la saison 2026 et restera sur…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/colton-herta-absent-essais-abu-dhabi-cadillac/10880022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8P932/s6/colton-herta-hitech-gp.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T09:51:59.002Z"
-  },
-  {
-   "id": "news_1ezxvln",
-   "timestamp": "2026-12-03T08:57:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton vs Leclerc : Alesi s'inquiète, Schumacher envisage une séparation et Rosberg s'amuse",
-   "summary": "La rivalité entre Charles Leclerc et Lewis Hamilton chez Ferrari continue de susciter de nombreuses réactions parmi les anciens pilotes de Formule 1, alors que Frédéric Vasseur semble devoir faire face à un défi de plus en plus important dans la gestion de ses…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-vs-leclerc-alesi-s-inquiete-schumacher-envisage-une-separation-et,213985.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_3_-25.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T09:21:47.968Z"
-  },
-  {
-   "id": "news_loqkb",
-   "timestamp": "2026-12-03T08:25:00.000Z",
-   "category": "PADDOCK",
-   "title": "Vandoorne va retrouver le volant d'une F1, Aston Martin remplace Alonso et Stroll en EL1",
-   "summary": "Aston Martin F1 procédera à un double changement de pilotes lors de la première séance d'essais libres du Grand Prix d'Abu Dhabi, puisque ni Fernando Alonso ni Lance Stroll ne prendront le volant de l'AMR26 vendredi après-midi. Jak Crawford disputera sa…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vandoorne-va-retrouver-le-volant-d-une-f1-aston-martin-remplace-alonso-et,213984.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_42_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T08:51:41.743Z"
   }
  ]
 }
