@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T11:57:36.556Z",
+ "updated": "2026-12-04T12:27:40.041Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T12:27:36.556Z",
+ "next": "2026-12-04T12:57:40.041Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_zu7qaa",
+   "timestamp": "2026-12-04T12:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull a donné une seule condition surprenante à Verstappen pour Daytona",
+   "summary": "Red Bull a donné à Max Verstappen l'autorisation de participer aux 24 Heures de Daytona 2027, le directeur de l'équipe, Laurent Mekies, révélant que l'écurie n'a posé qu'une seule condition à sa participation pour éviter de se faire trop de souci. Verstappen…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-a-donne-une-seule-condition-surprenante-a-verstappen-pour-daytona,214030.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1450958_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T12:27:40.041Z"
+  },
   {
    "id": "news_19gjc8f",
    "timestamp": "2026-12-04T11:45:00.000Z",
@@ -415,6 +428,19 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458732_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T16:23:17.281Z"
+  },
+  {
+   "id": "news_1568esp",
+   "timestamp": "2026-12-03T16:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Jeudi",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-jeudi,213988.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458599_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T12:27:40.041Z"
   },
   {
    "id": "news_183wn91",
@@ -844,32 +870,6 @@
     "teamId": "aston_martin"
    },
    "firstSeen": "2026-12-03T11:22:13.249Z"
-  },
-  {
-   "id": "news_6xhymc",
-   "timestamp": "2026-12-03T10:32:14.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes utilisera deux spécifications différentes au Grand Prix d'Abu Dhabi",
-   "summary": "Les deux titres mondiaux étant déjà attribués, Mercedes peut consacrer une partie de son week-end à Abu Dhabi à la préparation de 2027. Kimi Antonelli et George Russell rouleront avec des configurations aérodynamiques différentes à Yas Marina, l'écurie de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mercedes-deux-configurations-differentes-abu-dhabi/10880034/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T10:52:08.579Z"
-  },
-  {
-   "id": "news_1p6fkm9",
-   "timestamp": "2026-12-03T10:20:22.000Z",
-   "category": "PADDOCK",
-   "title": "Max Verstappen et Kelly Piquet annoncent attendre leur deuxième enfant",
-   "summary": "Max Verstappen a annoncé une heureuse nouvelle à quelques heures du début du dernier week-end de Grand Prix de la saison 2026 de Formule 1 à Abu Dhabi. Le quadruple champion du monde et sa compagne Kelly Piquet attendent leur deuxième enfant ensemble, comme…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/max-verstappen-et-kelly-piquet-annoncent-attendre-leur-deuxieme-enfant,213989.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1442829_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T10:52:08.579Z"
   }
  ]
 }
