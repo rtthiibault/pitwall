@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T09:57:04.311Z",
+ "updated": "2026-12-04T10:27:08.437Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T10:27:04.311Z",
+ "next": "2026-12-04T10:57:08.437Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 92
+   "n": 94
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_go4i7b",
+   "timestamp": "2026-12-04T10:03:34.000Z",
+   "category": "PADDOCK",
+   "title": "Colton Herta ne sera plus pilote de réserve pour Cadillac en 2027",
+   "summary": "À l’approche des essais d’après-saison à Abou Dhabi, les effectifs des écuries pour les années à venir se dessinent. Chez Cadillac, alors qu’il était il y a quelques semaines à peine un prétendant probable au baquet de Valtteri Bottas, Colton Herta ne sera…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/colton-herta-ne-sera-plus-pilote-de-reserve-pour-cadillac-en-2027.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126016_132-scaled.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T10:27:08.437Z"
+  },
+  {
+   "id": "news_1xfv1zn",
+   "timestamp": "2026-12-04T09:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bearman n'a aucun doute sur Câmara : c'est 'un rival' pour un futur baquet Ferrari",
+   "summary": "Oliver Bearman et Rafael Câmara ne se font aucune illusion sur la nature de leur future collaboration chez Haas F1 : au-delà de leur volonté commune de faire progresser l'écurie américaine, les deux protégés de Ferrari savent qu'ils seront également rivaux…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-n-a-aucun-doute-sur-camara-c-est-un-rival-pour-un-futur-baquet-ferrari,214029.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_5_-13.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T10:27:08.437Z"
+  },
   {
    "id": "news_10k0hql",
    "timestamp": "2026-12-04T09:16:00.000Z",
@@ -818,32 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_42_.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T08:51:41.743Z"
-  },
-  {
-   "id": "news_195w449",
-   "timestamp": "2026-12-03T08:09:17.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull compte sur Abu Dhabi pour orienter le développement de sa F1 2027",
-   "summary": "Le directeur de Red Bull, Laurent Mekies, estime que le Grand Prix d'Abu Dhabi constituera un indicateur \"important\" pour orienter le développement de la monoplace 2027. La saison 2026 s'achève ce week-end et le bilan est plutôt positif pour Red Bull, en lice…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/red-bull-compte-gp-abu-dhabi-orienter-developpement-2027/10879997/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlKaOpY/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T08:21:37.078Z"
-  },
-  {
-   "id": "news_16ugapo",
-   "timestamp": "2026-12-03T07:56:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari dément une baisse de salaire pour Hamilton, Mercedes F1 veut récompenser Antonelli",
-   "summary": "Ferrari a démenti les informations selon lesquelles Lewis Hamilton serait confronté à une importante diminution de son salaire en 2027, en raison de l'incapacité de la Scuderia à remporter le championnat des constructeurs au cours de ses deux premières saisons…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-dement-une-baisse-de-salaire-pour-hamilton-mercedes-f1-veut-recompenser,213982.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1445230_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T08:21:37.078Z"
   }
  ]
 }
