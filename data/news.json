@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T13:27:47.037Z",
+ "updated": "2026-12-04T13:57:50.490Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T13:57:47.037Z",
+ "next": "2026-12-04T14:27:50.490Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_1av8ecc",
+   "timestamp": "2026-12-04T13:22:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Les pilotes F1 sont comme 'de petits enfants traumatisés' selon Wolff",
+   "summary": "La gestion de deux pilotes particulièrement compétitifs au sein d'une même écurie constitue l'un des défis les plus complexes auxquels sont confrontés les directeurs d'équipe en Formule 1. Lors de la conférence de presse FIA du jour à Abu Dhabi, Toto Wolff et…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-pilotes-f1-sont-comme-de-petits-enfants-traumatises-selon-wolff,214046.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459150_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T13:57:50.490Z"
+  },
+  {
    "id": "news_1ejnrfb",
    "timestamp": "2026-12-04T13:10:23.000Z",
    "category": "PADDOCK",
@@ -50,7 +63,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "",
    "impact": null,
-   "firstSeen": "2026-12-04T13:27:47.037Z"
+   "firstSeen": "2026-12-04T13:57:50.490Z"
   },
   {
    "id": "news_13rje7i",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458676_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T12:22:22.291Z"
-  },
-  {
-   "id": "news_15wvzad",
-   "timestamp": "2026-12-03T11:32:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Honda annonce apporter des évolutions anticipées à Abou Dhabi pour préparer 2027",
-   "summary": "Décidément, le Grand Prix d’Abou Dhabi 2026 de F1 aura tout du week-end expérimental pour Aston Martin. Peu de temps après avoir officialisé que Stofel Vandoorne et Jak Crawford constitueront le duo de pilotes de l’écurie de Silverstone en Essais Libres 1 ce…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/honda-annonce-apporter-des-evolutions-anticipees-a-abou-dhabi-pour-preparer-2027.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/10/c_2026-10-20_002H.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T11:52:17.497Z"
   }
  ]
 }
