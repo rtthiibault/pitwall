@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T14:27:54.795Z",
+ "updated": "2026-12-04T14:57:58.785Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T14:57:54.795Z",
+ "next": "2026-12-04T15:27:58.785Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_x54vma",
+   "timestamp": "2026-12-04T14:34:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Les patrons F1 prêts à dîner ensemble... avec une pensée piquante pour Horner !",
+   "summary": "Toto Wolff n'a visiblement pas perdu son goût pour les petites piques à l'encontre de son ancien rival Christian Horner, même si ce dernier ne dirige plus Red Bull Racing. Interrogé lors de la conférence de presse FIA du Grand Prix d'Abu Dhabi sur l'existence…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-patrons-f1-prets-a-diner-ensemble-avec-une-pensee-piquante-pour-horner,214060.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459143_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T14:57:58.785Z"
+  },
   {
    "id": "news_1fhgpga",
    "timestamp": "2026-12-04T14:06:59.000Z",
@@ -115,7 +128,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T14:27:54.795Z"
+   "firstSeen": "2026-12-04T14:57:58.785Z"
   },
   {
    "id": "news_13rje7i",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458685_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T13:22:53.028Z"
-  },
-  {
-   "id": "news_1fad4j9",
-   "timestamp": "2026-12-03T12:32:15.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac répond aux critiques de Wolff : \"Du bruit pour rien\"",
-   "summary": "Le directeur de l'équipe Cadillac, Marcin Budkowski, estime que les critiques de Toto Wolff, le patron de Mercedes, sur l'actionnariat de son écurie ne sont que du \"bruit pour rien\". TWG Global, actionnaire majoritaire de l'écurie américaine, envisagerait de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/cadillac-repond-critiques-wolff-bruit-pour-rien/10880090/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T12:52:26.963Z"
   }
  ]
 }
