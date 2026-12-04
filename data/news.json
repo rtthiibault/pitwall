@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T11:27:33.195Z",
+ "updated": "2026-12-04T11:57:36.556Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T11:57:33.195Z",
+ "next": "2026-12-04T12:27:36.556Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 92
+   "n": 94
   },
   {
    "name": "F1i",
@@ -26,6 +26,58 @@
   }
  ],
  "items": [
+  {
+   "id": "news_19gjc8f",
+   "timestamp": "2026-12-04T11:45:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pierre Gasly atteint la barre des 200 GP et dépasse Alain Prost : « Un Grand Prix très particulier »",
+   "summary": "Pierre Gasly porte les couleurs de la France en F1 depuis un peu plus de neuf ans et le Normand s’approche d’un cap hautement symbolique. En prenant le départ du Grand Prix d’Abou Dhabi dimanche 6 décembre, le Français va courir son 200e GP, une performance…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-atteint-la-barre-des-200-gp-et-depasse-alain-prost-un-grand-prix-tres-particulier.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_105.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T11:57:36.556Z"
+  },
+  {
+   "id": "news_13a2l9m",
+   "timestamp": "2026-12-04T11:29:53.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Vendredi",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-vendredi,214038.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459014_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T11:57:36.556Z"
+  },
+  {
+   "id": "news_1h48su2",
+   "timestamp": "2026-12-04T11:19:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli pourrait gagner un prix qui n'a été remporté que par deux pilotes de F1",
+   "summary": "Kimi Antonelli a été nommé pour le prix de la personnalité sportive mondiale de l'année de la BBC. Le pilote Mercedes F1 va donc faire partie des candidats à ce prix, dont la remise est organisée dans le cadre de l'emblématique BBC Sports Personality of the…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-pourrait-gagner-un-prix-qui-n-a-ete-remporte-que-par-deux-pilotes-de,214032.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_15_-6.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "antonelli"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mercedes"
+   },
+   "firstSeen": "2026-12-04T11:57:36.556Z"
+  },
   {
    "id": "news_192q24d",
    "timestamp": "2026-12-04T10:38:18.000Z",
@@ -818,45 +870,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1442829_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T10:52:08.579Z"
-  },
-  {
-   "id": "news_1568esp",
-   "timestamp": "2026-12-03T10:14:50.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Jeudi",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-jeudi,213988.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458599_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T10:52:08.579Z"
-  },
-  {
-   "id": "news_7jreu6",
-   "timestamp": "2026-12-03T10:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Williams F1 s'attend à une bataille stratégique entre un et deux arrêts à Abu Dhabi",
-   "summary": "La dernière manche de la saison 2026 de Formule 1 à Abu Dhabi devrait offrir plusieurs possibilités stratégiques aux écuries, alors que les simulations de Williams F1 font état d'écarts particulièrement faibles entre les stratégies à un et deux arrêts aux…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-s-attend-a-une-bataille-strategique-entre-un-et-deux-arrets-a-abu,213978.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_26_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T10:52:08.579Z"
-  },
-  {
-   "id": "news_qywj5j",
-   "timestamp": "2026-12-03T09:33:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 répond sèchement à Wolff après ses accusations de revente spéculative",
-   "summary": "Cadillac F1 a réagi aux critiques formulées par Toto Wolff concernant une éventuelle revente des parts de son actionnaire majoritaire, Mark Walter, quelques mois seulement après les débuts de l'écurie américaine en Formule 1. Marcin Budkowski, directeur de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-repond-sechement-a-wolff-apres-ses-accusations-de-revente,213987.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_20_-5.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T10:22:04.037Z"
   }
  ]
 }
