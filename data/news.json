@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T15:28:02.887Z",
+ "updated": "2026-12-04T15:58:06.032Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T15:58:02.887Z",
+ "next": "2026-12-04T16:28:06.032Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 96
+   "n": 97
   },
   {
    "name": "F1i",
@@ -26,6 +26,44 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1bgoy2l",
+   "timestamp": "2026-12-04T15:40:15.000Z",
+   "category": "PADDOCK",
+   "title": "Alpine F1 retrouve des couleurs à Abu Dhabi et vise une double Q3",
+   "summary": "Alpine F1 a retrouvé des couleurs ce vendredi à Abu Dhabi après un Grand Prix du Qatar particulièrement difficile, Pierre Gasly et Franco Colapinto ayant respectivement terminé aux neuvième et douzième places des EL2. Le Français s'est montré satisfait de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alpine-f1-retrouve-des-couleurs-a-abu-dhabi-et-vise-une-double-q3,214054.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459388_hires.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "alpine"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": -1,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.04,
+    "impactLabel": "Aéro -1 pts | Cotes +4%"
+   },
+   "firstSeen": "2026-12-04T15:58:06.032Z"
+  },
+  {
+   "id": "news_w0mmch",
+   "timestamp": "2026-12-04T15:23:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren et Red Bull ont trouvé un accord pour le transfert de Gianpiero Lambiase",
+   "summary": "Zak Brown a confirmé que McLaren et Red Bull Racing étaient parvenues à un accord concernant les modalités de l'arrivée de Gianpiero Lambiase au sein de l'écurie de Woking, sans toutefois en dévoiler le calendrier précis. Alors que l'ingénieur de course de Max…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-et-red-bull-ont-trouve-un-accord-pour-le-transfert-de-gianpiero,214062.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1423439_hires-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T15:58:06.032Z"
+  },
   {
    "id": "news_667ky",
    "timestamp": "2026-12-04T15:06:00.000Z",
@@ -154,7 +192,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T15:28:02.887Z"
+   "firstSeen": "2026-12-04T15:58:06.032Z"
   },
   {
    "id": "news_13rje7i",
@@ -818,32 +856,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0mXyxbM6/s6/lewis-hamilton-ferrari.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T13:52:56.540Z"
-  },
-  {
-   "id": "news_1eeuwd",
-   "timestamp": "2026-12-03T13:18:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen ému à l'idée de faire ses adieux à Lambiase après dix ans de succès",
-   "summary": "Une page importante de l'histoire de Red Bull Racing va se tourner ce week-end à Abu Dhabi, où Max Verstappen disputera son dernier Grand Prix de Formule 1 avec Gianpiero Lambiase comme ingénieur de course. Après plus de dix années de collaboration, marquées…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-emu-a-l-idee-de-faire-ses-adieux-a-lambiase-apres-dix-ans-de-succes,214000.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1420399_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T13:52:56.540Z"
-  },
-  {
-   "id": "news_1akijwr",
-   "timestamp": "2026-12-03T13:08:32.000Z",
-   "category": "PADDOCK",
-   "title": "Colton Herta ne sera plus pilote de réserve chez Cadillac",
-   "summary": "Cadillac a confirmé que Colton Herta ne serait pas son pilote de réserve lors de la saison 2027 de Formule 1, alors que ses plans restent à définir après avoir refusé ce rôle. L'Américain était devenu réserviste de la nouvelle écurie en 2026, après avoir mis…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/colton-herta-refuse-pilote-reserve-cadillac-2027/10880120/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T13:22:53.028Z"
   }
  ]
 }
