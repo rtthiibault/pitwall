@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T15:58:06.032Z",
+ "updated": "2026-12-04T16:28:09.828Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T16:28:06.032Z",
+ "next": "2026-12-04T16:58:09.828Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 97
+   "n": 98
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_twiccu",
+   "timestamp": "2026-12-04T16:07:00.000Z",
+   "category": "PADDOCK",
+   "title": "Williams F1 espère une Q2 à Abu Dhabi mais pense surtout à 2027",
+   "summary": "Williams F1 a de nouveau connu une journée difficile à Abu Dhabi, pour lancer le dernier week-end de l'année. L'équipe de Grove est encore loin au classement malgré une première séance positive, et elle se retrouve à nouveau dans la lutte lointaine pour un…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-espere-une-q2-a-abu-dhabi-mais-pense-surtout-a-2027,214051.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459380_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T16:28:09.828Z"
+  },
+  {
+   "id": "news_nfniwz",
+   "timestamp": "2026-12-04T15:54:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen retrouve une Red Bull compétitive et s'attend à une belle bataille avec McLaren",
+   "summary": "Red Bull Racing a retrouvé un niveau de compétitivité nettement plus encourageant ce vendredi à Abu Dhabi après les difficultés rencontrées au Qatar le week-end dernier. Auteur du meilleur chrono des EL1 puis deuxième des EL2, Max Verstappen se montre…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-retrouve-une-red-bull-competitive-et-s-attend-a-une-belle-bataille,214056.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459284_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T16:28:09.828Z"
+  },
   {
    "id": "news_1bgoy2l",
    "timestamp": "2026-12-04T15:40:15.000Z",
@@ -192,7 +218,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T15:58:06.032Z"
+   "firstSeen": "2026-12-04T16:28:09.828Z"
   },
   {
    "id": "news_13rje7i",
@@ -828,32 +854,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/max-verstappen-derniere-course-gianpiero-lambiase-amitie/10880143/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/254qaPJ0/s6/max-verstappen-red-bull-racing-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T13:52:56.540Z"
-  },
-  {
-   "id": "news_1wr8741",
-   "timestamp": "2026-12-03T13:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton croit plus que jamais en Ferrari pour 2027 : 'Je ne serais pas ici sinon'",
-   "summary": "Lewis Hamilton dresse un bilan résolument positif de sa deuxième saison avec Ferrari, malgré l'incapacité de la Scuderia à se mêler à la lutte pour les titres mondiaux en 2026. Le septuple champion du monde estime que les progrès réalisés dans le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-croit-plus-que-jamais-en-ferrari-pour-2027-je-ne-serais-pas-ici-sinon,214002.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458675_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T13:52:56.540Z"
-  },
-  {
-   "id": "news_1hot7yb",
-   "timestamp": "2026-12-03T13:26:47.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton a présenté \"un plan\" à Ferrari pour gérer ses duels avec Leclerc",
-   "summary": "Lewis Hamilton a révélé avoir \"présenté un plan\" à Ferrari après le Grand Prix d'Italie, afin de définir la manière dont son coéquipier Charles Leclerc et lui peuvent se battre équitablement en piste. Les deux pilotes Ferrari font régulièrement la une depuis…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-presente-plan-ferrari-duels-leclerc/10880114/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyxbM6/s6/lewis-hamilton-ferrari.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T13:52:56.540Z"
   }
