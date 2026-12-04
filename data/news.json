@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T17:58:34.641Z",
+ "updated": "2026-12-04T18:28:38.006Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T18:28:34.641Z",
+ "next": "2026-12-04T18:58:38.006Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 103
+   "n": 102
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_u5dchq",
+   "timestamp": "2026-12-04T18:00:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Décryptage – Budget 2025 transgressé : coup dur pour Williams ?",
+   "summary": "En amont du Grand Prix du Qatar, la FIA a rendu son verdict suite aux vérifications effectuées auprès des écuries pour déterminer si elles étaient ou non en conformité avec les limites imposées par le budget plafonné, introduit en 2021. Si huit des dix écuries…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/decryptage-budget-2025-transgresse-coup-dur-pour-williams.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/focus-williams-sainz.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T18:28:38.006Z"
+  },
   {
    "id": "news_170xnbz",
    "timestamp": "2026-12-04T17:41:52.000Z",
@@ -347,7 +360,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T17:58:34.641Z"
+   "firstSeen": "2026-12-04T18:28:38.006Z"
   },
   {
    "id": "news_13rje7i",
@@ -853,19 +866,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/2027-dans-la-lignee-de-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/hamilton-norris-2027.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:53:11.460Z"
-  },
-  {
-   "id": "news_6iah3m",
-   "timestamp": "2026-12-03T15:26:15.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen évoque son principal défi aux 24 Heures de Daytona",
-   "summary": "Max Verstappen s'est confié sur les défis qui l'attendent pour ses débuts aux 24 Heures de Daytona en janvier, même s'il estime que le principal sera simplement de s'habituer à entendre un spotter lui donner des indications à la radio. Engagé sous la bannière…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/max-verstappen-principal-defi-24h-daytona/10880186/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T15:53:11.460Z"
   }
