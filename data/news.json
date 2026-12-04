@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T07:56:48.328Z",
+ "updated": "2026-12-04T08:26:52.050Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T08:26:48.328Z",
+ "next": "2026-12-04T08:56:52.050Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1fbb6jo",
+   "timestamp": "2026-12-04T08:14:03.000Z",
+   "category": "PADDOCK",
+   "title": "Isack Hadjar dévoile un casque spécial conçu avec l'astronaute Sophie Adenot",
+   "summary": "Isack Hadjar portera un casque inédit ce week-end à l'occasion du Grand Prix d'Abu Dhabi, fruit d'une collaboration avec Sophie Adenot, astronaute française de l'Agence spatiale européenne (ESA). Le pilote Red Bull et Sophie Adenot ont imaginé ensemble cette…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/isack-hadjar-sophie-adenot-casque-espace-abu-dhabi/6696282/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxKP2/s6/unnamed-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T08:26:52.050Z"
+  },
+  {
+   "id": "news_51tgcr",
+   "timestamp": "2026-12-04T08:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Adélaïde veut récupérer le Grand Prix d'Australie de F1",
+   "summary": "Plus de trois décennies après avoir accueilli son dernier Grand Prix de Formule 1, Adélaïde nourrit l'ambition de retrouver sa place au calendrier de la discipline. Peter Malinauskas, Premier ministre de l'État d'Australie-Méridionale, a révélé avoir déjà…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/adelaide-veut-recuperer-le-grand-prix-d-australie-de-f1,213962.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1033464_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T08:26:52.050Z"
+  },
   {
    "id": "news_1vm2k94",
    "timestamp": "2026-12-04T07:33:00.000Z",
@@ -818,32 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1391465_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T05:50:49.956Z"
-  },
-  {
-   "id": "news_1yvrnbw",
-   "timestamp": "2026-12-02T17:15:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 'ne s'attend pas' à dominer ce week-end à Abu Dhabi",
-   "summary": "Mercedes F1 veut conclure de la meilleure des manières une saison particulièrement solide, alors que la dernière manche de la saison arrive ce week-end avec le Grand Prix d'Abu Dhabi. L'équipe a remporté les deux titres mondiaux et fait son retour au sommet de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-ne-s-attend-pas-a-dominer-ce-week-end-a-abu-dhabi,213945.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_15_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T17:48:27.512Z"
-  },
-  {
-   "id": "news_bfpuz7",
-   "timestamp": "2026-12-02T16:29:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 veut finir positivement 'une saison historique' à Abu Dhabi",
-   "summary": "La première saison en F1 de Cadillac F1 atteint son terme ce week-end, alors que l'année se termine par le Grand Prix d'Abu Dhabi, sur le circuit de Yas Marina. L'occasion de tirer un premier bilan et de préparer déjà la suite, puisque l'équipe fait face à un…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-veut-finir-positivement-une-saison-historique-a-abu-dhabi,213952.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_92_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T16:48:19.813Z"
   }
  ]
 }
