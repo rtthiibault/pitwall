@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T14:57:58.785Z",
+ "updated": "2026-12-04T15:28:02.887Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T15:27:58.785Z",
+ "next": "2026-12-04T15:58:02.887Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 95
+   "n": 96
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_667ky",
+   "timestamp": "2026-12-04T15:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Haas F1 doit encore trouver du rythme de course à Abu Dhabi",
+   "summary": "Haas F1 a connu une première journée d'essais libres relativement contrastée à Abu Dhabi, où Oliver Bearman et Rafael Câmara ont respectivement terminé aux 13e et 16e places des EL2. Si le Britannique s'est montré plutôt satisfait de sa performance avec peu de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/haas-f1-doit-encore-trouver-du-rythme-de-course-a-abu-dhabi,214052.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459290_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T15:28:02.887Z"
+  },
+  {
+   "id": "news_u2v2iv",
+   "timestamp": "2026-12-04T15:00:15.000Z",
+   "category": "PADDOCK",
+   "title": "Vasseur : \"Hamilton n'est ni le chef designer, ni le directeur d'équipe\"",
+   "summary": "Lors du Grand Prix du Qatar, le week-end dernier, Ferrari a clairement demandé à ses pilotes de cesser de se battre entre eux et de conserver leurs positions. Cette intervention très inhabituelle du muret des stands visait à sécuriser la deuxième place du…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/vasseur-hamilton-plan-reponse-consignes-leclerc/10880441/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T15:28:02.887Z"
+  },
   {
    "id": "news_x54vma",
    "timestamp": "2026-12-04T14:34:00.000Z",
@@ -128,7 +154,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T14:57:58.785Z"
+   "firstSeen": "2026-12-04T15:28:02.887Z"
   },
   {
    "id": "news_13rje7i",
@@ -816,32 +842,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/colton-herta-refuse-pilote-reserve-cadillac-2027/10880120/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T13:22:53.028Z"
-  },
-  {
-   "id": "news_1sspp0e",
-   "timestamp": "2026-12-03T13:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Gasly fête une belle étape, Alpine F1 termine une saison complexe",
-   "summary": "Alpine F1 va terminer la saison à la sixième place du championnat des constructeurs, même si ce n'est pas encore mathématiquement validé, puisqu'il faudrait un double podium ou une victoire à l'équipe d'Enstone pour aller chercher Racing Bulls au classement…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gasly-fete-une-belle-etape-alpine-f1-termine-une-saison-complexe,213994.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456400_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T13:22:53.028Z"
-  },
-  {
-   "id": "news_123hfq1",
-   "timestamp": "2026-12-03T12:49:58.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen et Antonelli visent une association aux 24 Heures du Nürburgring en 2028",
-   "summary": "Kimi Antonelli espère pouvoir faire équipe avec Max Verstappen aux 24 Heures du Nürburgring en 2028, le nouveau champion du monde de Formule 1 ayant l'intention de commencer sa préparation sur la mythique Nordschleife dès l'année prochaine. Les nombreuses…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-et-antonelli-visent-une-association-aux-24-heures-du-nurburgring-en,213999.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458685_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T13:22:53.028Z"
   }
