@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T16:28:09.828Z",
+ "updated": "2026-12-04T16:58:27.446Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T16:58:09.828Z",
+ "next": "2026-12-04T17:28:27.446Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 98
+   "n": 101
   },
   {
    "name": "F1i",
@@ -26,6 +26,70 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1fk9lju",
+   "timestamp": "2026-12-04T16:41:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Mercedes F1 déconcertée par son manque de rythme après les comparaisons de ses évolutions",
+   "summary": "Mercedes F1 se retrouve dans une quête assez inhabituelle de réponses après avoir subi une baisse de performance significative lors des essais libres ce vendredi au Grand Prix d'Abu Dhabi. À peine cinq jours après que Kimi Antonelli et George Russell ont…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-deconcertee-par-son-manque-de-rythme-apres-les-comparaisons-de-ses,214059.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459289_hires.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "mercedes"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": -3,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.12,
+    "impactLabel": "Aéro -3 pts | Cotes +12%"
+   },
+   "firstSeen": "2026-12-04T16:58:27.446Z"
+  },
+  {
+   "id": "news_gsbx09",
+   "timestamp": "2026-12-04T16:32:52.000Z",
+   "category": "PADDOCK",
+   "title": "Le rythme de McLaren surprend Red Bull à Abu Dhabi",
+   "summary": "Parmi les quatre écuries de pointe, seules deux abordent le dernier week-end, à Abu Dhabi, avec un enjeu au championnat. Red Bull et McLaren se disputent la troisième place du championnat constructeurs, avec plus de 10 millions de dollars de primes…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/rythme-mclaren-surprend-red-bull-abu-dhabi/10880506/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T16:58:27.446Z"
+  },
+  {
+   "id": "news_1ttoora",
+   "timestamp": "2026-12-04T16:29:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren F1 est dans le bon rythme, mais Verstappen et Red Bull inquiètent",
+   "summary": "McLaren F1 est dans la lutte pour les meilleures positions au terme de la première journée du Grand Prix d'Abu Dhabi, alors que la saison arrive à son terme et que l'équipe est à égalité avec Red Bull Racing. Lando Norris a signé le meilleur temps de la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-est-dans-le-bon-rythme-mais-verstappen-et-red-bull-inquietent,214058.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459449_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T16:58:27.446Z"
+  },
+  {
+   "id": "news_wlpy7c",
+   "timestamp": "2026-12-04T16:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Vandoorne savoure son retour en F1, Stroll puni, Aston Martin défend son choix inhabituel",
+   "summary": "Aston Martin F1 a adopté une approche inhabituelle ce vendredi à Abu Dhabi en faisant l'impasse sur les EL1 avec ses deux pilotes titulaires, Fernando Alonso et Lance Stroll, au profit de Jak Crawford et Stoffel Vandoorne. Le Belge s'est réjoui de retrouver le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vandoorne-savoure-son-retour-en-f1-stroll-puni-aston-martin-defend-son-choix,214049.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459002_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T16:58:27.446Z"
+  },
   {
    "id": "news_twiccu",
    "timestamp": "2026-12-04T16:07:00.000Z",
@@ -218,7 +282,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T16:28:09.828Z"
+   "firstSeen": "2026-12-04T16:58:27.446Z"
   },
   {
    "id": "news_13rje7i",
@@ -804,58 +868,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458103_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T15:23:07.663Z"
-  },
-  {
-   "id": "news_1mf0zpk",
-   "timestamp": "2026-12-03T14:17:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 entretient le suspense autour de l'arrivée d'Esteban Ocon",
-   "summary": "Aston Martin F1 continue d'entretenir le suspense concernant un éventuel retour d'Esteban Ocon au sein de l'écurie de Silverstone, alors que le pilote français se retrouve sans volant de titulaire pour la saison 2027 de Formule 1. De plus en plus régulièrement…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-entretient-le-suspense-autour-de-l-arrivee-d-esteban-ocon,214006.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas0_9_-12.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T14:53:04.126Z"
-  },
-  {
-   "id": "news_h1172v",
-   "timestamp": "2026-12-03T14:06:00.000Z",
-   "category": "PADDOCK",
-   "title": "Racing Bulls termine une saison historique, Lawson veut 'repartir de zéro' avec Lindblad",
-   "summary": "Racing Bulls termine la meilleure saison de son histoire, que ce soit sous ce nom ou sous ceux de Minardi, Toro Rosso, AlphaTauri ou RB F1. En effet, l'équipe atteint la cinquième place du championnat des constructeurs, ce qui ne lui était jamais arrivé dans…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/racing-bulls-termine-une-saison-historique-lawson-veut-repartir-de-zero-avec,214001.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_4_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T14:23:00.727Z"
-  },
-  {
-   "id": "news_2gw6q",
-   "timestamp": "2026-12-03T13:51:00.000Z",
-   "category": "PADDOCK",
-   "title": "Norris estime avoir réalisé sa meilleure saison en F1 malgré la perte de son n°1",
-   "summary": "Lando Norris s'apprête à céder son numéro 1 à Kimi Antonelli au terme d'une saison 2026 qui n'a absolument pas répondu à ses attentes sur le plan des résultats, mais que le Britannique considère paradoxalement comme la meilleure de sa carrière en Formule 1 sur…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-estime-avoir-realise-sa-meilleure-saison-en-f1-malgre-la-perte-de-son,214004.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458667_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T14:23:00.727Z"
-  },
-  {
-   "id": "news_1oh4dy4",
-   "timestamp": "2026-12-03T13:48:25.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen une dernière fois avec Lambiase : \"Notre amitié restera\"",
-   "summary": "Même si Red Bull discute encore avec McLaren de la date exacte de son départ et de la période de préavis avec mise à l'écart qui l'accompagnera, Max Verstappen a confirmé jeudi en conférence de presse que le Grand Prix d'Abu Dhabi serait sa dernière course…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/max-verstappen-derniere-course-gianpiero-lambiase-amitie/10880143/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/254qaPJ0/s6/max-verstappen-red-bull-racing-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T13:52:56.540Z"
   }
  ]
 }
