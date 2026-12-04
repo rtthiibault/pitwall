@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T06:56:40.767Z",
+ "updated": "2026-12-04T07:26:44.568Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T07:26:40.767Z",
+ "next": "2026-12-04T07:56:44.568Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 89
+   "n": 88
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_6e1e8o",
+   "timestamp": "2026-12-04T07:10:09.000Z",
+   "category": "PADDOCK",
+   "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
+   "summary": "Le Grand Prix d'Abu Dhabi, disputé sur le circuit de Yas Marina, est la 23e et dernière manche de la saison 2026 de F1. Le décalage horaire entre les Émirats arabes unis et Paris est de trois heures, donc quand il est 9h en France, il est 12h à Abu Dhabi…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2eZxeElY/s6/abu-dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T07:26:44.568Z"
+  },
+  {
+   "id": "news_hwoiib",
+   "timestamp": "2026-12-04T06:51:00.000Z",
+   "category": "PADDOCK",
+   "title": "Dale Earnhardt Jr adoube Verstappen, qui a 'hâte' de courir à Daytona",
+   "summary": "Max Verstappen a répondu à la grande déclaration de Dale Earnhardt Jr. concernant sa participation aux 24 Heures de Daytona, après que l'ancien pilote de NASCAR a qualifié sa participation de plus grand événement survenu dans cette course depuis un quart de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/dale-earnhardt-jr-adoube-verstappen-qui-a-hate-de-courir-a-daytona,213998.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458689_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T07:26:44.568Z"
+  },
   {
    "id": "news_ducdr6",
    "timestamp": "2026-12-04T06:02:00.000Z",
@@ -816,32 +842,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/classic/peter-auto-et-hvm-racing-sassocient-pour-le-developpement-de-la-f1-historique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/17597_639317048665186467.jpeg",
-   "impact": null,
-   "firstSeen": "2026-12-02T16:18:14.630Z"
-  },
-  {
-   "id": "news_1r4fgv4",
-   "timestamp": "2026-12-02T15:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "'Je n'avais jamais vu ça' : Alonso explique pourquoi Newey l'impressionne",
-   "summary": "Fernando Alonso a déclaré qu'il a découvert la capacité d'Adrian Newey à anticiper plusieurs étapes à l'avance en matière d'évolutions en Formule 1, ce qu'il n'avait jamais vu dans sa carrière. Le pilote Aston Martin F1 a débuté sa collaboration avec le plus…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/je-n-avais-jamais-vu-ca-alonso-explique-pourquoi-newey-l-impressionne,213974.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin0_29_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T16:18:14.630Z"
-  },
-  {
-   "id": "news_1p3d9ke",
-   "timestamp": "2026-12-02T15:28:00.000Z",
-   "category": "PADDOCK",
-   "title": "Officiel : Verstappen disputera les 24 Heures de Daytona avec Gounon et Juncadella",
-   "summary": "C'est désormais officiel : Max Verstappen disputera les 24 Heures de Daytona du 28 au 31 janvier 2027, quelques semaines seulement avant la reprise de ses activités en Formule 1 avec Red Bull Racing. Le quadruple champion du monde partagera le volant de la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-verstappen-disputera-les-24-heures-de-daytona-avec-gounon-et,213976.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612011020.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T16:18:14.630Z"
   }
