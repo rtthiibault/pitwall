@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T17:28:31.187Z",
+ "updated": "2026-12-04T17:58:34.641Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T17:58:31.187Z",
+ "next": "2026-12-04T18:28:34.641Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_170xnbz",
+   "timestamp": "2026-12-04T17:41:52.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes perplexe devant son retard d'une demi-seconde à Abu Dhabi",
+   "summary": "C'était la grande question dans le paddock, dimanche soir au Qatar : quelle part de la démonstration de force de Mercedes à Losail venait des caractéristiques du circuit, et quelle part montrait que les Flèches d'Argent avaient vraiment trouvé quelque chose…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mercedes-perplexe-retard-demi-seconde-abu-dhabi/10880541/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7ba7l0/s6/charles-leclerc-ferrari-george-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T17:58:34.641Z"
+  },
+  {
+   "id": "news_103t6qz",
+   "timestamp": "2026-12-04T17:29:18.000Z",
+   "category": "PADDOCK",
+   "title": "Stroll a frôlé le pire avec Piastri à cause du limiteur de vitesse",
+   "summary": "Dans une deuxième séance d'essais libres jusque-là plutôt calme au Grand Prix d'Abu Dhabi, Lance Stroll a provoqué une belle frayeur vendredi après-midi. Le Canadien s'est plaint à la radio d'un problème avec sa pédale d'accélérateur et avec l'unité de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/lance-stroll-frole-pire-oscar-piastri-limiteur-vitesse/10880520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T17:58:34.641Z"
+  },
   {
    "id": "news_1tfobos",
    "timestamp": "2026-12-04T17:17:00.000Z",
@@ -321,7 +347,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T17:28:31.187Z"
+   "firstSeen": "2026-12-04T17:58:34.641Z"
   },
   {
    "id": "news_13rje7i",
@@ -842,32 +868,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T15:53:11.460Z"
-  },
-  {
-   "id": "news_1bzvpvz",
-   "timestamp": "2026-12-03T15:23:00.000Z",
-   "category": "PADDOCK",
-   "title": "Les pilotes Williams F1 en terminent avec une saison 'difficile'",
-   "summary": "Williams F1 va vivre le Grand Prix d'Abu Dhabi comme la fin d'un véritable chemin de croix, au terme d'une saison très décevante durant laquelle l'équipe n'a jamais pu se battre dans la partie haute du peloton. Une véritable régression par rapport à l'année…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-pilotes-williams-f1-en-terminent-avec-une-saison-difficile,214005.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_29_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:53:11.460Z"
-  },
-  {
-   "id": "news_oapdw2",
-   "timestamp": "2026-12-03T15:08:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen fixe une condition indispensable à Red Bull pour reconquérir le titre",
-   "summary": "Max Verstappen espère que Red Bull Racing sera en mesure de retrouver un niveau de compétitivité suffisant à Abu Dhabi pour conclure sa saison 2026 de Formule 1 sur une bonne note et décrocher la troisième place du championnat des constructeurs face à McLaren…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-fixe-une-condition-indispensable-a-red-bull-pour-reconquerir-le,214010.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458697_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:23:07.663Z"
   }
  ]
 }
