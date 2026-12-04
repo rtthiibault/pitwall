@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T07:26:44.568Z",
+ "updated": "2026-12-04T07:56:48.328Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T07:56:44.568Z",
+ "next": "2026-12-04T08:26:48.328Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 88
+   "n": 93
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1vm2k94",
+   "timestamp": "2026-12-04T07:33:00.000Z",
+   "category": "PADDOCK",
+   "title": "Norris se donne 5 ans pour un 2e titre et évoque déjà son avenir après la F1",
+   "summary": "Lando Norris n'imagine pas nécessairement poursuivre sa carrière en Formule 1 aussi longtemps que Lewis Hamilton, le pilote McLaren souhaitant également se donner le temps d'explorer d'autres horizons. Interrogé à Abu Dhabi sur ses nombreuses activités en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-se-donne-5-ans-pour-un-2e-titre-et-evoque-deja-son-avenir-apres-la-f1,214017.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458607_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T07:56:48.328Z"
+  },
   {
    "id": "news_6e1e8o",
    "timestamp": "2026-12-04T07:10:09.000Z",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_92_.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T16:48:19.813Z"
-  },
-  {
-   "id": "news_1qktuhb",
-   "timestamp": "2026-12-02T16:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Peter Auto et HVM Racing s’associent pour le développement de la F1 Historique",
-   "summary": "Peter Auto et HVM Racing s’associent pour donner un nouvel élan à la Formule 1 historique. Ce partenariat marque une étape majeure dans le développement de la discipline, avec l’ambition de réunir les monoplaces qui ont marqué l’histoire du sport automobile…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/classic/peter-auto-et-hvm-racing-sassocient-pour-le-developpement-de-la-f1-historique.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/17597_639317048665186467.jpeg",
-   "impact": null,
-   "firstSeen": "2026-12-02T16:18:14.630Z"
   }
  ]
 }
