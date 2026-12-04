@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T12:57:43.251Z",
+ "updated": "2026-12-04T13:27:47.037Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T13:27:43.251Z",
+ "next": "2026-12-04T13:57:47.037Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ejnrfb",
+   "timestamp": "2026-12-04T13:10:23.000Z",
+   "category": "PADDOCK",
+   "title": "Toto Wolff : \"Les pilotes sont des enfants traumatisés\"",
+   "summary": "Il s'est dit et écrit énormément de choses ces dernières semaine sur les tensions internes chez Ferrari. Et même trop aux yeux de Charles Leclerc. Frédéric Vasseur, le directeur de l'écurie, a répété à plusieurs reprises que les ambitions personnelles ne…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/toto-wolff-pilotes-sont-enfants-traumatises/10880410/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/68VWP142/s6/lewis-hamilton-ferrari-toto-wo.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T13:27:47.037Z"
+  },
+  {
+   "id": "news_1aqht1j",
+   "timestamp": "2026-12-04T13:04:15.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Analyse technique – Las Vegas, le révélateur du règlement 2026 ; Losail, celui de ses limites",
+   "summary": "352 dépassements, 35 changements de leader et seulement 639 millièmes de seconde entre Max Verstappen et Lando Norris à l’arrivée : le Grand Prix de Las Vegas restera dans les annales. Huit jours plus tard, Kimi Antonelli franchissait la ligne au Qatar avec…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
+   "image": "",
+   "impact": null,
+   "firstSeen": "2026-12-04T13:27:47.037Z"
+  },
+  {
+   "id": "news_13rje7i",
+   "timestamp": "2026-12-04T12:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ce que Vasseur pense du plan présenté par Hamilton à Ferrari",
+   "summary": "Frédéric Vasseur accueille favorablement les propositions formulées par Lewis Hamilton pour mieux encadrer ses affrontements en piste avec Charles Leclerc, sans pour autant garantir que Ferrari adoptera le plan présenté par le septuple champion du monde. Le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ce-que-vasseur-pense-du-plan-presente-par-hamilton-a-ferrari,214040.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459144_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T13:27:47.037Z"
+  },
   {
    "id": "news_jr3u5",
    "timestamp": "2026-12-04T12:30:00.000Z",
@@ -805,58 +844,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/10/c_2026-10-20_002H.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T11:52:17.497Z"
-  },
-  {
-   "id": "news_1uaakwy",
-   "timestamp": "2026-12-03T11:23:01.000Z",
-   "category": "TECHNIQUE",
-   "title": "Mercedes F1 va tester son aileron arrière 'Macarena' et deux W17 différentes !",
-   "summary": "Mercedes F1 va profiter du Grand Prix d'Abu Dhabi pour mener une importante série d'expérimentations techniques en vue de la saison 2027, avec notamment l'introduction de sa propre version de l'aileron arrière dit \"Macarena\" sur la monoplace de George Russell…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-va-tester-son-aileron-arriere-macarena-et-deux-w17-differentes,213990.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_3_-15.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T11:52:17.497Z"
-  },
-  {
-   "id": "news_1em8fv8",
-   "timestamp": "2026-12-03T11:13:14.000Z",
-   "category": "PADDOCK",
-   "title": "Lance Stroll devrait disputer le Grand Prix d'Abu Dhabi malgré sa blessure",
-   "summary": "Lance Stroll a indiqué qu'il devrait être en mesure de participer au Grand Prix d'Abu Dhabi ce week-end, après avoir été incertain en raison d'une blessure. La participation du Canadien de 28 ans à la finale de la saison 2026 était compromise après son abandon…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lance-stroll-devrait-disputer-grand-prix-abu-dhabi/10880053/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5AaXDY/s6/lance-stroll-aston-martin-raci-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "stroll"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.25,
-    "impactLabel": "Cotes +25%",
-    "teamId": "aston_martin"
-   },
-   "firstSeen": "2026-12-03T11:22:13.249Z"
-  },
-  {
-   "id": "news_1w5zw83",
-   "timestamp": "2026-12-03T10:50:00.000Z",
-   "category": "PADDOCK",
-   "title": "Toto Wolff estime que le déplacement au Qatar n’était pas plus risqué « qu’un voyage en France »",
-   "summary": "Après des mois de discussions et de spéculation, la fin de saison 2026 de Formule 1 est bel et bien en train de se dérouler dans les pays du Golfe. En début d’année, l’incertitude régnait pourtant quant à la tenue des derniers Grands Prix de la saison, au…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/toto-wolff-estime-que-le-deplacement-au-qatar-netait-pas-plus-risque-quun-voyage-en-france.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126023_493.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T10:52:08.579Z"
   }
  ]
 }
