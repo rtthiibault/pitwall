@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T05:56:31.061Z",
+ "updated": "2026-12-04T06:26:34.869Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T06:26:31.061Z",
+ "next": "2026-12-04T06:56:34.869Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 90
+   "n": 91
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ducdr6",
+   "timestamp": "2026-12-04T06:02:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Hamilton lance un appel à la communauté internationale depuis Abu Dhabi",
+   "summary": "Lewis Hamilton a livré un témoignage particulièrement poignant lors de la conférence de presse FIA du Grand Prix d'Abu Dhabi, revenant sur son récent déplacement en Égypte, à la frontière avec la bande de Gaza. Profondément marqué par ses rencontres avec des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-lance-un-appel-a-la-communaute-internationale-depuis-abu-dhabi,214018.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458629_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T06:26:34.869Z"
+  },
   {
    "id": "news_1jlpt3v",
    "timestamp": "2026-12-03T22:44:00.000Z",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612011020.jpg",
    "impact": null,
    "firstSeen": "2026-12-02T16:18:14.630Z"
-  },
-  {
-   "id": "news_1orc6yq",
-   "timestamp": "2026-12-02T15:26:50.000Z",
-   "category": "PADDOCK",
-   "title": "Max Verstappen participera aux 24 Heures de Daytona 2027",
-   "summary": "Après les 24 Heures du Nürburgring en 2026, Max Verstappen découvrira donc un autre double tour d’horloge mythique en s’alignant sur les 24 Heures de Daytona en janvier prochain. Le pilote néerlandais fera équipe avec Jules Gounon et Dani Juncadella, au volant…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/endurance/max-verstappen-participera-aux-24-heures-de-daytona-2027.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/SI202612011024-scaled.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-02T15:48:10.852Z"
   }
  ]
 }
