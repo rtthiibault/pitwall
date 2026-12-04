@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T08:26:52.050Z",
+ "updated": "2026-12-04T08:56:56.021Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T08:56:52.050Z",
+ "next": "2026-12-04T09:26:56.021Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_zyn28n",
+   "timestamp": "2026-12-04T08:35:38.000Z",
+   "category": "PADDOCK",
+   "title": "De l'espace à la piste : Hadjar et Adenot imaginent ensemble un casque inédit pour Abu Dhabi",
+   "summary": "À l'occasion du Grand Prix d'Abu Dhabi, Isack Hadjar portera un casque imaginé avec Sophie Adenot, astronaute française de l'Agence spatiale européenne (ESA). Une collaboration née d'une première rencontre pour le moins singulière : alors que Sophie se…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/de-l-espace-a-la-piste-hadjar-et-adenot-imaginent-ensemble-un-casque-inedit,214031.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612030579.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T08:56:56.021Z"
+  },
   {
    "id": "news_1fbb6jo",
    "timestamp": "2026-12-04T08:14:03.000Z",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_8_-22.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T06:50:57.559Z"
-  },
-  {
-   "id": "news_5hfkc5",
-   "timestamp": "2026-12-03T05:35:00.000Z",
-   "category": "MÉTÉO",
-   "title": "Météo F1 - GP d'Abu Dhabi : le vent pourrait jouer les trouble-fêtes",
-   "summary": "Les conditions météorologiques attendues ce week-end à Abu Dhabi pourraient compliquer la tâche des pilotes de Formule 1 lors de la dernière manche de la saison 2026. Si le Grand Prix devrait se dérouler sous un ciel dégagé, avec un risque de pluie quasiment…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/meteo-f1-gp-d-abu-dhabi-le-vent-pourrait-jouer-les-trouble-fetes,213977.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1391465_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T05:50:49.956Z"
   }
  ]
 }
