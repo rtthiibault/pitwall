@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T18:28:38.006Z",
+ "updated": "2026-12-04T18:58:41.212Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-04T18:58:38.006Z",
+ "next": "2026-12-04T19:28:41.212Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 102
+   "n": 103
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1fltpix",
+   "timestamp": "2026-12-04T18:40:52.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari méritait-elle la 2e place du championnat avec sa F1 ? Vasseur défend son bilan",
+   "summary": "Frédéric Vasseur considère que Ferrari peut tirer un bilan relativement positif de sa saison 2026 de Formule 1, même si la Scuderia n'a pas atteint son objectif initial de remporter le championnat du monde. Passée de la quatrième à la deuxième place du…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-meritait-elle-la-2e-place-du-championnat-avec-sa-f1-vasseur-defend-son,214043.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459296_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-04T18:58:41.212Z"
+  },
   {
    "id": "news_u5dchq",
    "timestamp": "2026-12-04T18:00:00.000Z",
@@ -360,7 +373,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T18:28:38.006Z"
+   "firstSeen": "2026-12-04T18:58:41.212Z"
   },
   {
    "id": "news_13rje7i",
@@ -853,19 +866,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-veut-se-mesurer-a-verstappen-pour-le-titre-2027-sur-toute-une-saison,214011.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458692_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:53:11.460Z"
-  },
-  {
-   "id": "news_1lyam1k",
-   "timestamp": "2026-12-03T15:34:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "2027, dans la lignée de 2026",
-   "summary": "La Formule 1 s’apprête à tirer un trait sur sa saison 2026, tout en ayant déjà les yeux rivés sur 2027, dès la semaine prochaine avec les premiers essais de l’intersaison. Le règlement ne changera qu’à la marge l’an prochain. Les dynamiques de cette fin de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/2027-dans-la-lignee-de-2026.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/hamilton-norris-2027.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T15:53:11.460Z"
   }
