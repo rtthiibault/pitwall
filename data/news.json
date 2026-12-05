@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T13:02:00.024Z",
+ "updated": "2026-12-05T13:32:07.208Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T13:32:00.024Z",
+ "next": "2026-12-05T14:02:07.208Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 110
+   "n": 109
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_syqb0",
+   "timestamp": "2026-12-05T13:21:28.000Z",
+   "category": "PADDOCK",
+   "title": "Pirelli a finalisé sa gamme de pneus 2027, avec d’importants changements",
+   "summary": "Après des mois de développement et des séances d’essais menées avec les équipes, Pirelli a bouclé l’élaboration de ses pneumatiques pour la saison 2027 de Formule 1. Le manufacturier unique a prévu une gamme de six composés slicks, du C1, le plus dur, au C6…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/pirelli-a-finalise-sa-gamme-de-pneus-2027-avec-dimportants-changements.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/31-friday-yasmarina-2026.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T13:32:07.208Z"
+  },
   {
    "id": "news_b0u18w",
    "timestamp": "2026-12-05T12:59:35.000Z",
@@ -866,19 +879,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-confirme-ses-pilotes-pour-les-essais-d-abu-dhabi-sans-esteban,214035.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_71_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T09:27:00.285Z"
-  },
-  {
-   "id": "news_1eajgw4",
-   "timestamp": "2026-12-04T09:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "LIVE F1 - GP d'Abu Dhabi - les essais libres 1 en direct à Yas Marina",
-   "summary": "C'est l'heure du dernier week-end de la saison, qui débute ce vendredi matin par les EL1. Le Grand Prix d'Abu Dhabi est au calendrier depuis 2009 et c'est la manche de clôture de la saison sans arrêt depuis 2014, c'est donc une étape devenue classique au…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-gp-d-abu-dhabi-les-essais-libres-1-en-direct-a-yas-marina,214020.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_18_-4.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T09:27:00.285Z"
   }
