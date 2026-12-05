@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T08:30:58.374Z",
+ "updated": "2026-12-05T09:01:01.948Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T09:00:58.374Z",
+ "next": "2026-12-05T09:31:01.948Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 105
+   "n": 106
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1lxcsae",
+   "timestamp": "2026-12-05T08:28:00.000Z",
+   "category": "PADDOCK",
+   "title": "Plus de dégradation, retour du C6, deux intermédiaires : Pirelli dévoile ses nouveaux pneus F1 pour 2027",
+   "summary": "Pirelli indique ce matin à Abu Dhabi avoir finalisé sa nouvelle gamme de pneumatiques pour la saison 2027 de Formule 1, avec plusieurs évolutions destinées à diversifier les stratégies en course et à améliorer les performances dans des conditions de piste plus…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/plus-de-degradation-retour-du-c6-deux-intermediaires-pirelli-devoile-ses,214076.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1448833_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T09:01:01.948Z"
+  },
   {
    "id": "news_vbw75f",
    "timestamp": "2026-12-05T08:14:22.000Z",
@@ -438,7 +451,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-05T08:30:58.374Z"
+   "firstSeen": "2026-12-05T09:01:01.948Z"
   },
   {
    "id": "news_13rje7i",
@@ -855,19 +868,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458593_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T17:23:24.631Z"
-  },
-  {
-   "id": "news_cvufgq",
-   "timestamp": "2026-12-03T16:10:00.000Z",
-   "category": "PADDOCK",
-   "title": "Leclerc : 'ma seule priorité est de ramener Ferrari tout en haut'",
-   "summary": "Charles Leclerc refuse de se satisfaire de la deuxième place décrochée par Ferrari au championnat des constructeurs cette saison, même si le Monégasque tient à saluer la réaction de la Scuderia et l'ambitieux programme de développement mis en œuvre depuis le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-ma-seule-priorite-est-de-ramener-ferrari-tout-en-haut,214009.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458732_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T16:23:17.281Z"
   }
  ]
 }
