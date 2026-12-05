@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T15:02:41.509Z",
+ "updated": "2026-12-05T15:32:45.126Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T15:32:41.509Z",
+ "next": "2026-12-05T16:02:45.126Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,136 @@
   }
  ],
  "items": [
+  {
+   "id": "news_d533nd",
+   "timestamp": "2026-12-05T15:29:47.000Z",
+   "category": "PADDOCK",
+   "title": "Kimi Antonelli reconnaît la supériorité d’Isack Hadjar à Abou Dhabi : « Très content de la deuxième place »",
+   "summary": "Arrivés ensemble sur la grille de Formule 1 début 2025, Kimi Antonelli et Isack Hadjar faisaient débat il y a un an : lequel d’entre eux était, au regard du contexte, le meilleur rookie de l’année ? Depuis, le chemin parcouru par les deux pilotes est…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/kimi-antonelli-reconnait-la-superiorite-disack-hadjar-a-abou-dhabi-tres-content-de-la-deuxieme-place.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_145.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T15:32:45.126Z"
+  },
+  {
+   "id": "news_1vdejxe",
+   "timestamp": "2026-12-05T15:22:20.000Z",
+   "category": "PADDOCK",
+   "title": "George Russell 3e sur la grille à Abou Dhabi après une erreur en Q3 : « Bravo à Isack pour ce très beau tour »",
+   "summary": "George Russell avait peut-être de quoi faire mieux. Lors de son ultime tentative en Q3 sur le circuit de Yas Marina, le pilote Mercedes a d’abord signé le meilleur premier secteur, puis il a commis une faute qui l’a privé d’une meilleure place sur la grille. «…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/george-russell-3e-sur-la-grille-a-abou-dhabi-apres-une-erreur-en-q3-bravo-a-isack-pour-ce-tres-beau-tour.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/George-Russell-Abu-Dhabi.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "russell"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mercedes"
+   },
+   "firstSeen": "2026-12-05T15:32:45.126Z"
+  },
+  {
+   "id": "news_1dr94ev",
+   "timestamp": "2026-12-05T15:21:36.000Z",
+   "category": "PADDOCK",
+   "title": "La grille de départ du Grand Prix d'Abu Dhabi F1 2026",
+   "summary": "1 Isack Hadjar(Red Bull) 2 Kimi Antonelli(Mercedes) 3 George Russell(Mercedes) 4 Max Verstappen(Red ... Continuez de lire",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/grille-depart-grand-prix-abu-dhabi-2026/10880690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdpnY/s6/isack-hadjar-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T15:32:45.126Z"
+  },
+  {
+   "id": "news_mmo3o9",
+   "timestamp": "2026-12-05T15:14:03.000Z",
+   "category": "PADDOCK",
+   "title": "Isack Hadjar s'offre sa première pole position à Abu Dhabi !",
+   "summary": "Isack Hadjar a signé une magnifique première pole position en F1 avec Red Bull, devançant le champion du monde 2026 Kimi Antonelli lors de la dernière séance de qualifications de la saison, à Abu Dhabi. Hadjar a dominé chacune des phases des qualifications et…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/isack-hadjar-premiere-pole-position-abu-dhabi/10880710/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjEK2/s6/isack-hadjar-red-bull-racing.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-05T15:32:45.126Z"
+  },
+  {
+   "id": "news_1v2gidd",
+   "timestamp": "2026-12-05T15:10:57.000Z",
+   "category": "PADDOCK",
+   "title": "F1 - GP d'Abu Dhabi 2026 - Grille de départ",
+   "summary": "Pos.PiloteVoitureTemps Q1Temps Q2Temps Q3Pénalité 1 Isack Hadjar Red Bull RBPT Ford RB22 1:24.544 1:24.110 1:23.956 --- 2 Kimi Antonelli Mercedes W17 1:25.142 1:24.692 1:24.073 --- 3 George Russell Mercedes W17 1:24.965 1:24.495 1:24.160 --- 4 Max Verstappen…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-grille-de-depart,214098.html",
+   "image": "",
+   "impact": null,
+   "firstSeen": "2026-12-05T15:32:45.126Z"
+  },
+  {
+   "id": "news_1jbmcgo",
+   "timestamp": "2026-12-05T15:09:13.000Z",
+   "category": "PADDOCK",
+   "title": "GP d’Abou Dhabi – Qualifications : Première pole position pour Isack Hadjar !",
+   "summary": "Sur les onze dernières éditions du Grand Prix d’Abou Dhabi, onze fois le poleman s’est imposé. Isack Hadjar poursuivra-t-il la série dimanche pour aller s’offrir un premier succès en F1 ? Le Parisien s’est en tout cas donné toutes les chances en décrochant sa…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/gp-dabou-dhabi-qualifications-premiere-pole-position-pour-isack-hadjar.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1293.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-05T15:32:45.126Z"
+  },
+  {
+   "id": "news_dse93e",
+   "timestamp": "2026-12-05T15:08:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar signe sa première pole en carrière au GP d'Abu Dhabi devant les Mercedes F1",
+   "summary": "C'est l'heure de la séance qualificative du Grand Prix d'Abu Dhabi, dernière manche de la saison 2026 de F1. Les 22 pilotes vont s'attaquer pour la 23e et dernière fois de l'année au chrono afin de se placer sur la grille de départ pour l'ultime course de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-signe-sa-premiere-pole-en-carriere-au-gp-d-abu-dhabi-devant-les-mercedes,214082.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459869_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T15:32:45.126Z"
+  },
   {
    "id": "news_1x8uvsq",
    "timestamp": "2026-12-05T14:21:33.000Z",
@@ -764,123 +894,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459092_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T12:57:43.251Z"
-  },
-  {
-   "id": "news_zu7qaa",
-   "timestamp": "2026-12-04T12:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull a donné une seule condition surprenante à Verstappen pour Daytona",
-   "summary": "Red Bull a donné à Max Verstappen l'autorisation de participer aux 24 Heures de Daytona 2027, le directeur de l'équipe, Laurent Mekies, révélant que l'écurie n'a posé qu'une seule condition à sa participation pour éviter de se faire trop de souci. Verstappen…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-a-donne-une-seule-condition-surprenante-a-verstappen-pour-daytona,214030.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1450958_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T12:27:40.041Z"
-  },
-  {
-   "id": "news_19gjc8f",
-   "timestamp": "2026-12-04T11:45:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pierre Gasly atteint la barre des 200 GP et dépasse Alain Prost : « Un Grand Prix très particulier »",
-   "summary": "Pierre Gasly porte les couleurs de la France en F1 depuis un peu plus de neuf ans et le Normand s’approche d’un cap hautement symbolique. En prenant le départ du Grand Prix d’Abou Dhabi dimanche 6 décembre, le Français va courir son 200e GP, une performance…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-atteint-la-barre-des-200-gp-et-depasse-alain-prost-un-grand-prix-tres-particulier.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_105.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T11:57:36.556Z"
-  },
-  {
-   "id": "news_13a2l9m",
-   "timestamp": "2026-12-04T11:29:53.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Vendredi",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-vendredi,214038.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459014_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T11:57:36.556Z"
-  },
-  {
-   "id": "news_1h48su2",
-   "timestamp": "2026-12-04T11:19:00.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli pourrait gagner un prix qui n'a été remporté que par deux pilotes de F1",
-   "summary": "Kimi Antonelli a été nommé pour le prix de la personnalité sportive mondiale de l'année de la BBC. Le pilote Mercedes F1 va donc faire partie des candidats à ce prix, dont la remise est organisée dans le cadre de l'emblématique BBC Sports Personality of the…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-pourrait-gagner-un-prix-qui-n-a-ete-remporte-que-par-deux-pilotes-de,214032.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_15_-6.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "antonelli"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mercedes"
-   },
-   "firstSeen": "2026-12-04T11:57:36.556Z"
-  },
-  {
-   "id": "news_192q24d",
-   "timestamp": "2026-12-04T10:38:18.000Z",
-   "category": "PADDOCK",
-   "title": "EL1 - Max Verstappen devance les Ferrari à Abu Dhabi",
-   "summary": "Une semaine après avoir affronté l'enchaînement de virages rapides du circuit de Losail, les pilotes ont dû relever un défi différent à Abu Dhabi, sur un tracé plus équilibré. La première séance d'essais libres disputée en journée est rarement la plus…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/el1-gp-abu-dhabi-verstappen-devance-ferrari/10880346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T10:57:12.186Z"
-  },
-  {
-   "id": "news_1pe540c",
-   "timestamp": "2026-12-04T10:33:09.000Z",
-   "category": "PADDOCK",
-   "title": "GP d’Abou Dhabi – EL1 : Max Verstappen en forme, les Ferrari aussi",
-   "summary": "Vainqueur à cinq reprises lors des six derniers Grands Prix d’Abou Dhabi, Max Verstappen est chez lui sur le circuit de Yas Marina. Le Néerlandais l’a prouvé une fois de plus en se mettant tout de suite dans le rythme dès la première séance libre. Bien…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/gp-dabou-dhabi-el1-max-verstappen-en-forme-les-ferrari-aussi.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_155.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "max_verstappen"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-04T10:57:12.186Z"
-  },
-  {
-   "id": "news_1k8qs3d",
-   "timestamp": "2026-12-04T10:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "GP d'Abu Dhabi, EL1 : Verstappen et Red Bull impressionnent devant les Ferrari",
-   "summary": "C'est l'heure du dernier week-end de la saison, qui débute ce vendredi matin par les EL1. Le Grand Prix d'Abu Dhabi est au calendrier depuis 2009 et c'est la manche de clôture de la saison sans arrêt depuis 2014, c'est donc une étape devenue classique au…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gp-d-abu-dhabi-el1-verstappen-et-red-bull-impressionnent-devant-les-ferrari,214020.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458957_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T10:57:12.186Z"
   }
  ]
 }
