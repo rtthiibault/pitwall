@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T10:31:31.783Z",
+ "updated": "2026-12-05T11:01:37.058Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T11:01:31.783Z",
+ "next": "2026-12-05T11:31:37.058Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1u63l6v",
+   "timestamp": "2026-12-05T10:50:00.000Z",
+   "category": "PADDOCK",
+   "title": "« Une belle surprise » : Vandoorne de retour en F1 le temps d’une séance",
+   "summary": "Aston Martin avait adopté une stratégie particulière lors des Essais Libres 1 du Grand Prix d’Abou Dhabi, prenant le parti de remplacer ses deux titulaires, Fernando Alonso et Lance Stroll. L’Espagnol laissait sa place à Jak Crawford pour la dernière séance…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/une-belle-surprise-vandoorne-de-retour-en-f1-le-temps-dune-seance.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_435-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T11:01:37.058Z"
+  },
   {
    "id": "news_yjdr93",
    "timestamp": "2026-12-05T10:27:00.000Z",
@@ -491,19 +504,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/68VWP142/s6/lewis-hamilton-ferrari-toto-wo.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T13:27:47.037Z"
-  },
-  {
-   "id": "news_1aqht1j",
-   "timestamp": "2026-12-04T13:04:15.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Analyse technique – Las Vegas, le révélateur du règlement 2026 ; Losail, celui de ses limites",
-   "summary": "352 dépassements, 35 changements de leader et seulement 639 millièmes de seconde entre Max Verstappen et Lando Norris à l’arrivée : le Grand Prix de Las Vegas restera dans les annales. Huit jours plus tard, Kimi Antonelli franchissait la ligne au Qatar avec…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T10:31:31.783Z"
   },
   {
    "id": "news_13rje7i",
