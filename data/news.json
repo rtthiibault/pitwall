@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T14:02:11.896Z",
+ "updated": "2026-12-05T14:32:22.563Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T14:32:11.896Z",
+ "next": "2026-12-05T15:02:22.563Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_501m55",
+   "timestamp": "2026-12-05T14:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton sur le dîner de fin de saison : « Lorsque je suis arrivé en F1, il n’y avait rien de tout cela »",
+   "summary": "Initialement prévu pour rendre hommage à Sebastian Vettel, qui prenait sa retraite à la fin de la saison 2022, le dîner d’Abou Dhabi est devenu une tradition pour les pilotes de Formule 1, qui peuvent ainsi se retrouver pour une soirée loin des circuits…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/hamilton-sur-le-diner-de-fin-de-saison-lorsque-je-suis-arrive-en-f1-il-ny-avait-rien-de-tout-cela.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Photo_groupe_1200x800.png",
+   "impact": null,
+   "firstSeen": "2026-12-05T14:32:22.563Z"
+  },
+  {
+   "id": "news_1d5jswy",
+   "timestamp": "2026-12-05T13:47:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Cadillac F1 va pouvoir prendre de l'avance sur ses rivaux avec son moteur V8",
+   "summary": "Cadillac va bénéficier d'un avantage dans le calendrier de développement des futurs moteurs V8 de Formule 1, dont l'introduction est prévue pour la saison 2030. Dans le cadre des discussions entre la FIA et les motoristes concernant la prochaine réglementation…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-va-pouvoir-prendre-de-l-avance-sur-ses-rivaux-avec-son-moteur-v8,213969.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_37_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T14:32:22.563Z"
+  },
   {
    "id": "news_1obv0uv",
    "timestamp": "2026-12-05T13:30:00.000Z",
@@ -855,32 +881,6 @@
    "image": "",
    "impact": null,
    "firstSeen": "2026-12-04T10:57:12.186Z"
-  },
-  {
-   "id": "news_go4i7b",
-   "timestamp": "2026-12-04T10:03:34.000Z",
-   "category": "PADDOCK",
-   "title": "Colton Herta ne sera plus pilote de réserve pour Cadillac en 2027",
-   "summary": "À l’approche des essais d’après-saison à Abou Dhabi, les effectifs des écuries pour les années à venir se dessinent. Chez Cadillac, alors qu’il était il y a quelques semaines à peine un prétendant probable au baquet de Valtteri Bottas, Colton Herta ne sera…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/colton-herta-ne-sera-plus-pilote-de-reserve-pour-cadillac-en-2027.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126016_132-scaled.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T10:27:08.437Z"
-  },
-  {
-   "id": "news_1xfv1zn",
-   "timestamp": "2026-12-04T09:48:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bearman n'a aucun doute sur Câmara : c'est 'un rival' pour un futur baquet Ferrari",
-   "summary": "Oliver Bearman et Rafael Câmara ne se font aucune illusion sur la nature de leur future collaboration chez Haas F1 : au-delà de leur volonté commune de faire progresser l'écurie américaine, les deux protégés de Ferrari savent qu'ils seront également rivaux…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-n-a-aucun-doute-sur-camara-c-est-un-rival-pour-un-futur-baquet-ferrari,214029.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_5_-13.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T10:27:08.437Z"
   }
  ]
 }
