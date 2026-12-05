@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T08:00:55.390Z",
+ "updated": "2026-12-05T08:30:58.374Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T08:30:55.390Z",
+ "next": "2026-12-05T09:00:58.374Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 100
+   "n": 105
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_vbw75f",
+   "timestamp": "2026-12-05T08:14:22.000Z",
+   "category": "PADDOCK",
+   "title": "Pirelli annonce ses choix 2027 en espérant éviter les courses à un seul arrêt",
+   "summary": "Manufacturier unique de la Formule 1, Pirelli a présenté l'ensemble de sa gamme de pneus pour 2027, avec l'objectif d'améliorer le spectacle en augmentant le nombre d'arrêts au stand. Au terme d'un vaste programme d'essais et de développement, Pirelli a décidé…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pirelli-annonce-choix-2027-espere-limiter-courses-un-seul-arret/10880584/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T08:30:58.374Z"
+  },
+  {
+   "id": "news_1aep6fw",
+   "timestamp": "2026-12-05T07:53:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aller au Moyen-Orient pour la F1 n'était 'pas plus risqué que d'aller en France'",
+   "summary": "Toto Wolff a défendu la décision de la Formule 1 de maintenir ses deux dernières manches de la saison 2026 au Moyen-Orient malgré la poursuite du conflit militaire impliquant notamment l'Iran et les États-Unis. Le directeur de Mercedes affirme que les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aller-au-moyen-orient-pour-la-f1-n-etait-pas-plus-risque-que-d-aller-en-france,214073.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459373_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T08:30:58.374Z"
+  },
   {
    "id": "news_18hlfwo",
    "timestamp": "2026-12-05T07:26:00.000Z",
@@ -412,7 +438,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-05T08:00:55.390Z"
+   "firstSeen": "2026-12-05T08:30:58.374Z"
   },
   {
    "id": "news_13rje7i",
@@ -840,32 +866,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-ma-seule-priorite-est-de-ramener-ferrari-tout-en-haut,214009.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458732_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T16:23:17.281Z"
-  },
-  {
-   "id": "news_1568esp",
-   "timestamp": "2026-12-03T16:05:00.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Jeudi",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-jeudi,213988.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458599_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T12:27:40.041Z"
-  },
-  {
-   "id": "news_183wn91",
-   "timestamp": "2026-12-03T16:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lewis Hamilton, une saison de reconstruction",
-   "summary": "« Une année positive, une grande amélioration » : voilà comment Sir Lewis Hamilton a qualifié sa saison 2026 en conférence de presse à Abou Dhabi ce jeudi 3 décembre, théâtre du dernier Grand Prix de la saison. « Ce n’est évidemment pas parfait, je ne pense…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/lewis-hamilton-une-saison-de-reconstruction.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/lewis-hamilton-bilan-2026.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T16:23:17.281Z"
   }
