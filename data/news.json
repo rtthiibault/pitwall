@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T17:02:56.886Z",
+ "updated": "2026-12-05T17:33:00.591Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T17:32:56.886Z",
+ "next": "2026-12-05T18:03:00.591Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 115
+   "n": 116
   },
   {
    "name": "F1i",
@@ -26,6 +26,96 @@
   }
  ],
  "items": [
+  {
+   "id": "news_14x3idc",
+   "timestamp": "2026-12-05T17:28:17.000Z",
+   "category": "TECHNIQUE",
+   "title": "Bortoleto furieux après une panne qui pourrait coûter cher à Audi",
+   "summary": "Gabriel Bortoleto a fait part de sa frustration après son élimination dès le début de la Q2 à Abu Dhabi, causée par un problème mécanique sur son Audi. Le Brésilien était dans son premier tour chronométré en Q2 sur le circuit de Yas Marina quand son équipe lui…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/gabriel-bortoleto-furieux-panne-audi-coute-cher/10880810/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrjGY/s6/gabriel-bortoleto-audi-f1-team-2.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "audi"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": -2
+    },
+    "bettingOddsMultiplier": 1.04,
+    "impactLabel": "Fiabilité -2 pts | Cotes +4%"
+   },
+   "firstSeen": "2026-12-05T17:33:00.591Z"
+  },
+  {
+   "id": "news_qgh0bm",
+   "timestamp": "2026-12-05T17:22:00.000Z",
+   "category": "PADDOCK",
+   "title": "« Je ne pourrais pas être plus fier de lui » : Hamilton dithyrambique après la pole d’Isack Hadjar",
+   "summary": "Sixième sur la grille de départ du Grand Prix d’Abou Dhabi, Lewis Hamilton s’est satisfait de sa performance, mais il a principalement tenu à saluer Isack Hadjar, qui a signé sa première pole position en Formule 1 ce samedi. Pour le septuple champion du monde…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/je-ne-pourrais-pas-etre-plus-fier-de-lui-hamilton-dithyrambique-apres-la-pole-disack-hadjar.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/SI202612050201-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T17:33:00.591Z"
+  },
+  {
+   "id": "news_17dkehq",
+   "timestamp": "2026-12-05T17:11:00.000Z",
+   "category": "PADDOCK",
+   "title": "En difficulté avec sa Red Bull, Max Verstappen beau joueur : « Isack Hadjar a fait un super tour »",
+   "summary": "Pour la septième fois de l’année, Max Verstappen a été battu en qualifications par son équipier Isack Hadjar. Le Néerlandais en avait sans doute perdu l’habitude : depuis Daniel Ricciardo en 2018, aucun équipier ne l’avait autant inquiété sur un tour lancé…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/en-difficulte-avec-sa-red-bull-max-verstappen-beau-joueur-isack-hadjar-a-fait-un-super-tour.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1442.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T17:33:00.591Z"
+  },
+  {
+   "id": "news_nx98qw",
+   "timestamp": "2026-12-05T17:10:49.000Z",
+   "category": "PADDOCK",
+   "title": "Les simulations mettent Ferrari en difficulté chaque week-end selon Hamilton",
+   "summary": "Ferrari n'a plus grand-chose à jouer lors du dernier Grand Prix de la saison à Abu Dhabi, la deuxième place du championnat constructeurs étant déjà assurée. La Scuderia a toutefois donné l'impression, dans l'ensemble, d'être la quatrième force du plateau…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-simulations-difficulte-chaque-week-end-ferrari/10880797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T17:33:00.591Z"
+  },
+  {
+   "id": "news_tuv03z",
+   "timestamp": "2026-12-05T17:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin F1 en est réduite à se battre contre Cadillac pour la finale",
+   "summary": "Aston Martin F1 n'a pas échappé à une nouvelle double élimination en Q1 lors des qualifications du Grand Prix d'Abu Dhabi, Fernando Alonso et Lance Stroll devant se contenter de la dixième ligne de la grille de départ. Si l'Espagnol estime avoir extrait le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-en-est-reduite-a-se-battre-contre-cadillac-pour-la-finale,214085.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459244_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T17:33:00.591Z"
+  },
+  {
+   "id": "news_1rxfdzu",
+   "timestamp": "2026-12-05T16:56:00.000Z",
+   "category": "PADDOCK",
+   "title": "Les deux Racing Bulls en Q3, une journée 'presque parfaite' pour Lindblad",
+   "summary": "Racing Bulls a effectué un retournement de situation plutôt spectaculaire à Abu Dhabi après un vendredi très compliqué, marqué par des problèmes et un rythme très en retrait de ses concurrentes du milieu de peloton. Finalement, les deux pilotes ont amené les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-deux-racing-bulls-en-q3-une-journee-presque-parfaite-pour-lindblad,214090.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459833_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T17:33:00.591Z"
+  },
   {
    "id": "news_1giljq9",
    "timestamp": "2026-12-05T16:43:58.000Z",
@@ -818,96 +908,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459375_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T17:28:31.187Z"
-  },
-  {
-   "id": "news_1ajcgau",
-   "timestamp": "2026-12-04T17:05:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 affiche une compétitivité prometteuse en Libre 1 et 2 face à Haas",
-   "summary": "Audi F1 a débuté son dernier week-end de Grand Prix de la saison sur des bases encourageantes à Abu Dhabi, avec Nico Hülkenberg et Gabriel Bortoleto respectivement dixième et onzième des EL2. Les deux pilotes se montrent relativement satisfaits du niveau de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-affiche-une-competitivite-prometteuse-en-libre-1-et-2-face-a-haas,214053.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459298_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T17:28:31.187Z"
-  },
-  {
-   "id": "news_ndqd5k",
-   "timestamp": "2026-12-04T16:54:28.000Z",
-   "category": "PADDOCK",
-   "title": "Racing Bulls a vécu son 'vendredi le plus difficile de l'année' à Abu Dhabi",
-   "summary": "Racing Bulls va terminer une saison historique en allant chercher la cinquième place du classement des constructeurs, mais l'équipe pourrait y parvenir en vivant un dernier week-end particulièrement difficile. Les deux pilotes étaient loin du top 10 au terme…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/racing-bulls-a-vecu-son-vendredi-le-plus-difficile-de-l-annee-a-abu-dhabi,214055.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459330_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T17:28:31.187Z"
-  },
-  {
-   "id": "news_1fk9lju",
-   "timestamp": "2026-12-04T16:41:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Mercedes F1 déconcertée par son manque de rythme après les comparaisons de ses évolutions",
-   "summary": "Mercedes F1 se retrouve dans une quête assez inhabituelle de réponses après avoir subi une baisse de performance significative lors des essais libres ce vendredi au Grand Prix d'Abu Dhabi. À peine cinq jours après que Kimi Antonelli et George Russell ont…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-deconcertee-par-son-manque-de-rythme-apres-les-comparaisons-de-ses,214059.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459289_hires.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "mercedes"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": -3,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.12,
-    "impactLabel": "Aéro -3 pts | Cotes +12%"
-   },
-   "firstSeen": "2026-12-04T16:58:27.446Z"
-  },
-  {
-   "id": "news_gsbx09",
-   "timestamp": "2026-12-04T16:32:52.000Z",
-   "category": "PADDOCK",
-   "title": "Le rythme de McLaren surprend Red Bull à Abu Dhabi",
-   "summary": "Parmi les quatre écuries de pointe, seules deux abordent le dernier week-end, à Abu Dhabi, avec un enjeu au championnat. Red Bull et McLaren se disputent la troisième place du championnat constructeurs, avec plus de 10 millions de dollars de primes…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/rythme-mclaren-surprend-red-bull-abu-dhabi/10880506/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T16:58:27.446Z"
-  },
-  {
-   "id": "news_1ttoora",
-   "timestamp": "2026-12-04T16:29:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren F1 est dans le bon rythme, mais Verstappen et Red Bull inquiètent",
-   "summary": "McLaren F1 est dans la lutte pour les meilleures positions au terme de la première journée du Grand Prix d'Abu Dhabi, alors que la saison arrive à son terme et que l'équipe est à égalité avec Red Bull Racing. Lando Norris a signé le meilleur temps de la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-est-dans-le-bon-rythme-mais-verstappen-et-red-bull-inquietent,214058.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459449_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T16:58:27.446Z"
-  },
-  {
-   "id": "news_wlpy7c",
-   "timestamp": "2026-12-04T16:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Vandoorne savoure son retour en F1, Stroll puni, Aston Martin défend son choix inhabituel",
-   "summary": "Aston Martin F1 a adopté une approche inhabituelle ce vendredi à Abu Dhabi en faisant l'impasse sur les EL1 avec ses deux pilotes titulaires, Fernando Alonso et Lance Stroll, au profit de Jak Crawford et Stoffel Vandoorne. Le Belge s'est réjoui de retrouver le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vandoorne-savoure-son-retour-en-f1-stroll-puni-aston-martin-defend-son-choix,214049.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459002_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T16:58:27.446Z"
   }
  ]
 }
