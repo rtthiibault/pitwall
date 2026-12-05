@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T09:01:01.948Z",
+ "updated": "2026-12-05T09:31:22.850Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T09:31:01.948Z",
+ "next": "2026-12-05T10:01:22.850Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1k4wsas",
+   "timestamp": "2026-12-05T08:57:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Red Bull a conservé de précieuses cartouches pour son moteur 2027",
+   "summary": "Red Bull Powertrains entend bien poursuivre le développement de son groupe propulseur pour la saison 2027 de Formule 1, malgré les restrictions découlant des évaluations de performance réalisées par la FIA dans le cadre du dispositif ADUO. Ben Hodgkinson, le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-a-conserve-de-precieuses-cartouches-pour-son-moteur-2027,214074.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459092_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T09:31:22.850Z"
+  },
   {
    "id": "news_1lxcsae",
    "timestamp": "2026-12-05T08:28:00.000Z",
@@ -451,7 +464,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-05T09:01:01.948Z"
+   "firstSeen": "2026-12-05T09:31:22.850Z"
   },
   {
    "id": "news_13rje7i",
@@ -855,19 +868,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/25dL1jJ0/s6/lando-norris-mclaren-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T16:53:20.636Z"
-  },
-  {
-   "id": "news_a22s7c",
-   "timestamp": "2026-12-03T16:29:00.000Z",
-   "category": "PADDOCK",
-   "title": "Russell a 'appris à se relever' au cours d'une 'saison éprouvante'",
-   "summary": "George Russell reconnait qu'il est heureux d'arriver au bout d'une saison frustrante, alors qu'il lutte pour la troisième place du championnat. Le pilote Mercedes F1 a débuté l'année par une victoire à Melbourne et a fait office de favori pendant quelques…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-a-appris-a-se-relever-au-cours-d-une-saison-eprouvante,214012.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458593_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T17:23:24.631Z"
   }
  ]
 }
