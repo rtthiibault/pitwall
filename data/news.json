@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T14:32:22.563Z",
+ "updated": "2026-12-05T15:02:41.509Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T15:02:22.563Z",
+ "next": "2026-12-05T15:32:41.509Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1x8uvsq",
+   "timestamp": "2026-12-05T14:21:33.000Z",
+   "category": "PADDOCK",
+   "title": "F1 - GP d'Abu Dhabi 2026 - Qualifications",
+   "summary": "Chronos après Q2 : Pos.PiloteVoitureTemps Q1Temps Q2Temps Q3 1 Isack Hadjar Red Bull RBPT Ford RB22 1:24.544 1:24.110 2 Max Verstappen Red Bull RBPT Ford RB22 1:24.635 1:24.171 3 Oscar Piastri McLaren Mercedes MCL40 1:25.028 1:24.360 4 George Russell Mercedes…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-qualifications,214097.html",
+   "image": "",
+   "impact": null,
+   "firstSeen": "2026-12-05T15:02:41.509Z"
+  },
   {
    "id": "news_501m55",
    "timestamp": "2026-12-05T14:02:00.000Z",
@@ -866,19 +879,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gp-d-abu-dhabi-el1-verstappen-et-red-bull-impressionnent-devant-les-ferrari,214020.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458957_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T10:57:12.186Z"
-  },
-  {
-   "id": "news_jz753o",
-   "timestamp": "2026-12-04T10:30:12.000Z",
-   "category": "PADDOCK",
-   "title": "F1 - GP d'Abu Dhabi 2026 - Essais Libres 1",
-   "summary": "Pos.PiloteVoitureTempsTours 1 Max Verstappen Red Bull RBPT Ford RB22 1:26.381 25 2 Charles Leclerc Ferrari SF-26 1:26.635 22 3 Lewis Hamilton Ferrari SF-26 1:26.673 23 4 Oscar Piastri McLaren Mercedes MCL40 1:26.707 27 5 Ayumu Iwasa Red Bull RBPT Ford RB22…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-essais-libres-1,214037.html",
-   "image": "",
    "impact": null,
    "firstSeen": "2026-12-04T10:57:12.186Z"
   }
