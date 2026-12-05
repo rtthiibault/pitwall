@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T07:30:52.384Z",
+ "updated": "2026-12-05T08:00:55.390Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T08:00:52.384Z",
+ "next": "2026-12-05T08:30:55.390Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 101
+   "n": 100
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_18hlfwo",
+   "timestamp": "2026-12-05T07:26:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin F1 est 'ambitieuse' mais préfère 'ne pas se fixer d'objectif' pour 2027",
+   "summary": "Aston Martin F1 a connu la pire saison de sa jeune existence, avec une voiture ratée et un moteur Honda catastrophique, qui ont relégué l'équipe en dernière place pendant la moitié de la saison, et qui l'ont limitée à la dixième place du classement des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-est-ambitieuse-mais-prefere-ne-pas-se-fixer-d-objectif-pour,214042.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459295_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T08:00:55.390Z"
+  },
   {
    "id": "news_1yvyb98",
    "timestamp": "2026-12-05T06:47:00.000Z",
@@ -399,7 +412,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-05T07:30:52.384Z"
+   "firstSeen": "2026-12-05T08:00:55.390Z"
   },
   {
    "id": "news_13rje7i",
@@ -855,19 +868,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/lewis-hamilton-bilan-2026.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T16:23:17.281Z"
-  },
-  {
-   "id": "news_hd0nx1",
-   "timestamp": "2026-12-03T15:52:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bearman 'dissocie' ses résultats des performances de Haas F1 en 2026",
-   "summary": "Haas F1 termine une saison délicate qui avait pourtant très bien débuté, mais comme à son habitude, l'équipe a régressé au fil de la saison et a glissé dans la hiérarchie après avoir occupé la quatrième position du classement des constructeurs en début…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-dissocie-ses-resultats-des-performances-de-haas-f1-en-2026,214007.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458526_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:53:11.460Z"
   }
  ]
 }
