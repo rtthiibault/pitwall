@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T15:32:45.126Z",
+ "updated": "2026-12-05T16:02:48.549Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T16:02:45.126Z",
+ "next": "2026-12-05T16:32:48.549Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 110
+   "n": 111
   },
   {
    "name": "F1i",
@@ -26,6 +26,110 @@
   }
  ],
  "items": [
+  {
+   "id": "news_w6xkym",
+   "timestamp": "2026-12-05T16:01:04.000Z",
+   "category": "PADDOCK",
+   "title": "Les chiffres de la première pole position d’Isack Hadjar en Formule 1",
+   "summary": "1 – C’est la première pole position d’Isack Hadjar en Formule 1. Il l’a décrochée lors de la dernière qualification de la saison. 3 – Il a signé le meilleur temps de chacune des trois phases de la séance. 7 – C’est le nombre de fois où Isack Hadjar a battu Max…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/les-chiffres-de-la-premiere-pole-position-disack-hadjar-en-formule-1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Isack-Hadjar.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-05T16:02:48.549Z"
+  },
+  {
+   "id": "news_1kfi632",
+   "timestamp": "2026-12-05T15:52:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pierre Gasly félicite Isack Hadjar pour sa pole position : « Trop content pour lui ! »",
+   "summary": "Il suffisait de quelques détails pour que Pierre Gasly ne termine cette saison sur une très bonne note pour Alpine. 11e sur la grille de départ, le Tricolore a été devancé de peu par les deux pilotes Racing Bulls… l’histoire de la saison d’un pilote ayant…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-felicite-isack-hadjar-pour-sa-pole-position-trop-content-pour-lui.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_105-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T16:02:48.549Z"
+  },
+  {
+   "id": "news_tpp3sl",
+   "timestamp": "2026-12-05T15:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen en retrait face à Hadjar : 'c'est quelque chose d'un peu étrange'",
+   "summary": "Max Verstappen n'a pas retrouvé les sensations qu'il espérait au volant de sa Red Bull lors des qualifications du Grand Prix d'Abu Dhabi, dont il prendra le départ depuis la quatrième position. Alors que son équipier Isack Hadjar a décroché la première pole…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-en-retrait-face-a-hadjar-c-est-quelque-chose-d-un-peu-etrange,214091.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612040339.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T16:02:48.549Z"
+  },
+  {
+   "id": "news_1t0se54",
+   "timestamp": "2026-12-05T15:35:22.000Z",
+   "category": "PADDOCK",
+   "title": "F1 2026 : le bilan des duels en qualifications après Abu Dhabi",
+   "summary": "Après chaque séance de qualifications de Formule 1, Motorsport.com publie le bilan interne de chaque écurie entre ses deux pilotes. Lire aussi : Formule 1Isack Hadjar s'offre sa première pole position à Abu Dhabi ! Ces chiffres reposent exclusivement sur les…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/face-a-face-qualifications-2026-gp-abu-dhabi/10880720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T16:02:48.549Z"
+  },
+  {
+   "id": "news_9gm6gn",
+   "timestamp": "2026-12-05T15:35:21.000Z",
+   "category": "PADDOCK",
+   "title": "Isack Hadjar signe sa première pole en F1 : « Je me sens bien plus en contrôle de ma voiture »",
+   "summary": "C’est un jour qui fera date dans la carrière d’Isack Hadjar. Ce samedi 5 décembre, le pilote Red Bull est devenu poleman en Formule 1 pour la première fois de sa jeune carrière, à l’occasion du dernier Grand Prix de sa seconde saison dans la catégorie reine…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/isack-hadjar-signe-sa-premiere-pole-en-f1-je-me-sens-bien-plus-en-controle-de-ma-voiture.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1487.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T16:02:48.549Z"
+  },
+  {
+   "id": "news_k6t4zb",
+   "timestamp": "2026-12-05T15:33:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar savoure sa première pole en F1 : 'J'ai cru que je n'en signerais pas cette année'",
+   "summary": "Isack Hadjar a signé sa première pole position en carrière ce samedi après-midi au Grand Prix d'Abu Dhabi, en dominant de la tête et des épaules la séance de qualification, puisqu'il a été en tête de la Q1, de la Q2 et de la Q3. Le pilote Red Bull sera donc…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-savoure-sa-premiere-pole-en-f1-j-ai-cru-que-je-n-en-signerais-pas-cette,214099.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612040331.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-05T16:02:48.549Z"
+  },
   {
    "id": "news_d533nd",
    "timestamp": "2026-12-05T15:29:47.000Z",
@@ -779,6 +883,19 @@
    "firstSeen": "2026-12-04T15:28:02.887Z"
   },
   {
+   "id": "news_13a2l9m",
+   "timestamp": "2026-12-04T14:59:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Vendredi",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-vendredi,214038.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459014_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T16:02:48.549Z"
+  },
+  {
    "id": "news_x54vma",
    "timestamp": "2026-12-04T14:34:00.000Z",
    "category": "RÈGLEMENT",
@@ -803,97 +920,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YK159v10/s6/lando-norris-mclaren.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T14:27:54.795Z"
-  },
-  {
-   "id": "news_ydstx5",
-   "timestamp": "2026-12-04T14:02:47.000Z",
-   "category": "PADDOCK",
-   "title": "GP d’Abou Dhabi – EL2 : Lando Norris le plus rapide devant Max Verstappen",
-   "summary": "La monoplace papaye de Lando Norris ne sera bientôt plus flanquée du numéro 1, alors le Britannique a décidé d’en profiter. Leader des Essais Libres 2, le champion du monde 2025 a été l’auteur d’un meilleur chrono personnel en 1:25.178, lui permettant de se…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/gp-dabou-dhabi-el2-lando-norris-le-plus-rapide-devant-max-verstappen.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_576.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T14:27:54.795Z"
-  },
-  {
-   "id": "news_1cbnidb",
-   "timestamp": "2026-12-04T14:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "GP d'Abu Dhabi, EL2 : Norris devance Verstappen, le duel entre McLaren F1 et Red Bull est lancé",
-   "summary": "Le Grand Prix d'Abu Dhabi va vivre ses EL2 pour conclure la première journée de roulage, avec au programme des simulations en vue des qualifications et de la course. En effet, c'est la seule séance d'essais libres qui se déroule dans les mêmes conditions que…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gp-d-abu-dhabi-el2-norris-devance-verstappen-le-duel-entre-mclaren-f1-et-red,214039.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459238_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T14:27:54.795Z"
-  },
-  {
-   "id": "news_1kh6go0",
-   "timestamp": "2026-12-04T14:00:19.000Z",
-   "category": "PADDOCK",
-   "title": "F1 - GP d'Abu Dhabi 2026 - Essais Libres 2",
-   "summary": "Pos.PiloteVoitureTempsTours 1 Lando Norris McLaren Mercedes MCL40 1:25.178 30 2 Max Verstappen Red Bull RBPT Ford RB22 1:25.319 30 3 George Russell Mercedes W17 1:25.770 31 4 Charles Leclerc Ferrari SF-26 1:25.854 31 5 Kimi Antonelli Mercedes W17 1:25.990 30 6…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-essais-libres-2,214061.html",
-   "image": "",
-   "impact": null,
-   "firstSeen": "2026-12-04T14:27:54.795Z"
-  },
-  {
-   "id": "news_1av8ecc",
-   "timestamp": "2026-12-04T13:22:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Les pilotes F1 sont comme 'de petits enfants traumatisés' selon Wolff",
-   "summary": "La gestion de deux pilotes particulièrement compétitifs au sein d'une même écurie constitue l'un des défis les plus complexes auxquels sont confrontés les directeurs d'équipe en Formule 1. Lors de la conférence de presse FIA du jour à Abu Dhabi, Toto Wolff et…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-pilotes-f1-sont-comme-de-petits-enfants-traumatises-selon-wolff,214046.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459150_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T13:57:50.490Z"
-  },
-  {
-   "id": "news_1ejnrfb",
-   "timestamp": "2026-12-04T13:10:23.000Z",
-   "category": "PADDOCK",
-   "title": "Toto Wolff : \"Les pilotes sont des enfants traumatisés\"",
-   "summary": "Il s'est dit et écrit énormément de choses ces dernières semaine sur les tensions internes chez Ferrari. Et même trop aux yeux de Charles Leclerc. Frédéric Vasseur, le directeur de l'écurie, a répété à plusieurs reprises que les ambitions personnelles ne…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/toto-wolff-pilotes-sont-enfants-traumatises/10880410/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/68VWP142/s6/lewis-hamilton-ferrari-toto-wo.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T13:27:47.037Z"
-  },
-  {
-   "id": "news_13rje7i",
-   "timestamp": "2026-12-04T12:48:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ce que Vasseur pense du plan présenté par Hamilton à Ferrari",
-   "summary": "Frédéric Vasseur accueille favorablement les propositions formulées par Lewis Hamilton pour mieux encadrer ses affrontements en piste avec Charles Leclerc, sans pour autant garantir que Ferrari adoptera le plan présenté par le septuple champion du monde. Le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ce-que-vasseur-pense-du-plan-presente-par-hamilton-a-ferrari,214040.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459144_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T13:27:47.037Z"
-  },
-  {
-   "id": "news_jr3u5",
-   "timestamp": "2026-12-04T12:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "LIVE F1 - GP d'Abu Dhabi : les essais libres 2 en direct à Yas Marina",
-   "summary": "Le Grand Prix d'Abu Dhabi va vivre ses EL2 pour conclure la première journée de roulage, avec au programme des simulations en vue des qualifications et de la course. En effet, c'est la seule séance d'essais libres qui se déroule dans les mêmes conditions que…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-gp-d-abu-dhabi-les-essais-libres-2-en-direct-a-yas-marina,214039.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459092_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T12:57:43.251Z"
   }
  ]
 }
