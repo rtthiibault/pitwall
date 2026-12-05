@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T12:31:55.370Z",
+ "updated": "2026-12-05T13:02:00.024Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T13:01:55.370Z",
+ "next": "2026-12-05T13:32:00.024Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 107
+   "n": 110
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_b0u18w",
+   "timestamp": "2026-12-05T12:59:35.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Samedi",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-samedi,214083.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459681_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T13:02:00.024Z"
+  },
+  {
+   "id": "news_f9lbt",
+   "timestamp": "2026-12-05T12:53:00.000Z",
+   "category": "PADDOCK",
+   "title": "Sainz fixe un objectif minimum à Williams F1 pour la saison 2027",
+   "summary": "Carlos Sainz ne se fait guère d'illusions sur la capacité de Williams F1 à retrouver les avant-postes dès la saison prochaine, après une campagne 2026 particulièrement difficile pour l'écurie de Grove. L'Espagnol estime que le déficit de performance de sa…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-fixe-un-objectif-minimum-a-williams-f1-pour-la-saison-2027,214036.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459289_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T13:02:00.024Z"
+  },
+  {
+   "id": "news_1haf3gc",
+   "timestamp": "2026-12-05T12:18:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Mercedes F1 et Ferrari vont devoir réfléchir à l'avenir de leurs équipes clientes",
+   "summary": "L'introduction d'une nouvelle réglementation moteur en Formule 1 à l'horizon 2030 devrait entraîner une redistribution des cartes concernant les accords de fourniture de groupes propulseurs entre les constructeurs et leurs écuries clientes. Toto Wolff et…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-et-ferrari-vont-devoir-reflechir-a-l-avenir-de-leurs-equipes,214047.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1447510_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T13:02:00.024Z"
+  },
   {
    "id": "news_1mjwr1v",
    "timestamp": "2026-12-05T12:02:00.000Z",
@@ -181,6 +220,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_974.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T10:01:27.294Z"
+  },
+  {
+   "id": "news_6e1e8o",
+   "timestamp": "2026-12-05T08:58:28.000Z",
+   "category": "PADDOCK",
+   "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
+   "summary": "Le Grand Prix d'Abu Dhabi, disputé sur le circuit de Yas Marina, est la 23e et dernière manche de la saison 2026 de F1. Le décalage horaire entre les Émirats arabes unis et Paris est de trois heures, donc quand il est 9h en France, il est 12h à Abu Dhabi…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2eZxeElY/s6/abu-dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T13:02:00.024Z"
   },
   {
    "id": "news_1k4wsas",
@@ -829,58 +881,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_18_-4.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T09:27:00.285Z"
-  },
-  {
-   "id": "news_zyn28n",
-   "timestamp": "2026-12-04T08:35:38.000Z",
-   "category": "PADDOCK",
-   "title": "De l'espace à la piste : Hadjar et Adenot imaginent ensemble un casque inédit pour Abu Dhabi",
-   "summary": "À l'occasion du Grand Prix d'Abu Dhabi, Isack Hadjar portera un casque imaginé avec Sophie Adenot, astronaute française de l'Agence spatiale européenne (ESA). Une collaboration née d'une première rencontre pour le moins singulière : alors que Sophie se…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/de-l-espace-a-la-piste-hadjar-et-adenot-imaginent-ensemble-un-casque-inedit,214031.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612030579.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T08:56:56.021Z"
-  },
-  {
-   "id": "news_1fbb6jo",
-   "timestamp": "2026-12-04T08:14:03.000Z",
-   "category": "PADDOCK",
-   "title": "Isack Hadjar dévoile un casque spécial conçu avec l'astronaute Sophie Adenot",
-   "summary": "Isack Hadjar portera un casque inédit ce week-end à l'occasion du Grand Prix d'Abu Dhabi, fruit d'une collaboration avec Sophie Adenot, astronaute française de l'Agence spatiale européenne (ESA). Le pilote Red Bull et Sophie Adenot ont imaginé ensemble cette…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/isack-hadjar-sophie-adenot-casque-espace-abu-dhabi/6696282/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNxKP2/s6/unnamed-1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T08:26:52.050Z"
-  },
-  {
-   "id": "news_51tgcr",
-   "timestamp": "2026-12-04T08:06:00.000Z",
-   "category": "PADDOCK",
-   "title": "Adélaïde veut récupérer le Grand Prix d'Australie de F1",
-   "summary": "Plus de trois décennies après avoir accueilli son dernier Grand Prix de Formule 1, Adélaïde nourrit l'ambition de retrouver sa place au calendrier de la discipline. Peter Malinauskas, Premier ministre de l'État d'Australie-Méridionale, a révélé avoir déjà…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/adelaide-veut-recuperer-le-grand-prix-d-australie-de-f1,213962.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1033464_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T08:26:52.050Z"
-  },
-  {
-   "id": "news_1vm2k94",
-   "timestamp": "2026-12-04T07:33:00.000Z",
-   "category": "PADDOCK",
-   "title": "Norris se donne 5 ans pour un 2e titre et évoque déjà son avenir après la F1",
-   "summary": "Lando Norris n'imagine pas nécessairement poursuivre sa carrière en Formule 1 aussi longtemps que Lewis Hamilton, le pilote McLaren souhaitant également se donner le temps d'explorer d'autres horizons. Interrogé à Abu Dhabi sur ses nombreuses activités en…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-se-donne-5-ans-pour-un-2e-titre-et-evoque-deja-son-avenir-apres-la-f1,214017.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458607_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T07:56:48.328Z"
   }
  ]
 }
