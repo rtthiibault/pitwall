@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T13:32:07.208Z",
+ "updated": "2026-12-05T14:02:11.896Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T14:02:07.208Z",
+ "next": "2026-12-05T14:32:11.896Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 109
+   "n": 110
   },
   {
    "name": "F1i",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_1obv0uv",
+   "timestamp": "2026-12-05T13:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "EN DIRECT – Suivez les qualifications du GP d’Abou Dhabi de F1 en live texte",
+   "summary": "Qui remportera la dernière pole position de la saison de Formule 1 ? Réponse entre 15h et 16h, heure de Paris, avec l’ultime séance qualificative de l’année. Les Mercedes semblent moins dans le coup ce week-end, voilà qui pourrait être une aubaine pour Red…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/live-qualifications-abu-dhabi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1131-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T14:02:11.896Z"
+  },
+  {
    "id": "news_syqb0",
    "timestamp": "2026-12-05T13:21:28.000Z",
    "category": "PADDOCK",
@@ -38,6 +51,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/31-friday-yasmarina-2026.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T13:32:07.208Z"
+  },
+  {
+   "id": "news_1948cto",
+   "timestamp": "2026-12-05T13:15:00.000Z",
+   "category": "PADDOCK",
+   "title": "LIVE F1 - GP d'Abu Dhabi : la qualification en direct à Yas Marina",
+   "summary": "C'est l'heure de la séance qualificative du Grand Prix d'Abu Dhabi, dernière manche de la saison 2026 de F1. Les 22 pilotes vont s'attaquer pour la 23e et dernière fois de l'année au chrono afin de se placer sur la grille de départ pour l'ultime course de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-gp-d-abu-dhabi-la-qualification-en-direct-a-yas-marina,214082.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459372_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T14:02:11.896Z"
   },
   {
    "id": "news_b0u18w",
@@ -855,32 +881,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_5_-13.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T10:27:08.437Z"
-  },
-  {
-   "id": "news_10k0hql",
-   "timestamp": "2026-12-04T09:16:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Isack Hadjar souligne son axe d’amélioration pour 2027 : « Je suis un peu trop gentil »",
-   "summary": "Il occupe la 8e place du classement des pilotes cette année, et en dépit de quelques déceptions légitimes, Isack Hadjar réalise une saison 2026 solide au sein de l’écurie Red Bull. Trois fois troisième, sur le podium des Grands Prix de Monaco, d’Azerbaïdjan…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/isack-hadjar-souligne-son-axe-damelioration-pour-2027-je-suis-un-peu-trop-gentil.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/STL86979.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T09:27:00.285Z"
-  },
-  {
-   "id": "news_y0d94x",
-   "timestamp": "2026-12-04T09:13:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 confirme ses pilotes pour les essais d'Abu Dhabi... sans Esteban Ocon",
-   "summary": "Esteban Ocon ne participera pas aux essais d'après-saison de Formule 1 avec Aston Martin à Abu Dhabi, malgré les spéculations persistantes concernant un éventuel retour du Français au sein de l'écurie de Silverstone. L'équipe britannique a confirmé il y a…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-confirme-ses-pilotes-pour-les-essais-d-abu-dhabi-sans-esteban,214035.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_71_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T09:27:00.285Z"
   }
  ]
 }
