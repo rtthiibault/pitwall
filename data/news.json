@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T12:01:48.995Z",
+ "updated": "2026-12-05T12:31:55.370Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T12:31:48.995Z",
+ "next": "2026-12-05T13:01:55.370Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 109
+   "n": 107
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1mjwr1v",
+   "timestamp": "2026-12-05T12:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "George Russell pessimiste avant les qualifications : « Je ne pense pas me battre pour la pole »",
+   "summary": "Les classements sont une chose, les écarts quelque peu abyssaux constatés vendredi en sont une autre. Pour George Russell, rien de tout cela n’est une surprise. Mercedes s’attendait visiblement à souffrir à Abou Dhabi, là où McLaren et Red Bull avaient déjà…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/george-russell-pessimiste-avant-les-qualifications-je-ne-pense-pas-me-battre-pour-la-pole.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126023_038.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "russell"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mercedes"
+   },
+   "firstSeen": "2026-12-05T12:31:55.370Z"
+  },
   {
    "id": "news_ear4n7",
    "timestamp": "2026-12-05T11:40:38.000Z",
@@ -855,19 +881,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458607_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T07:56:48.328Z"
-  },
-  {
-   "id": "news_6e1e8o",
-   "timestamp": "2026-12-04T07:10:09.000Z",
-   "category": "PADDOCK",
-   "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
-   "summary": "Le Grand Prix d'Abu Dhabi, disputé sur le circuit de Yas Marina, est la 23e et dernière manche de la saison 2026 de F1. Le décalage horaire entre les Émirats arabes unis et Paris est de trois heures, donc quand il est 9h en France, il est 12h à Abu Dhabi…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2eZxeElY/s6/abu-dhabi.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T07:26:44.568Z"
   }
  ]
 }
