@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T07:00:49.365Z",
+ "updated": "2026-12-05T07:30:52.384Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T07:30:49.365Z",
+ "next": "2026-12-05T08:00:52.384Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 102
+   "n": 101
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1yvyb98",
+   "timestamp": "2026-12-05T06:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "À peine championne, Mercedes F1 est déjà repartie dans 'une spirale de l'inquiétude' pour 2027",
+   "summary": "Toto Wolff considère que le double sacre mondial de Mercedes F1 en 2026 occupe une place particulière parmi les nombreux titres remportés par l'écurie allemande depuis son retour aux avant-postes en 2014. Après quatre saisons plus difficiles, le constructeur a…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/a-peine-championne-mercedes-f1-est-deja-repartie-dans-une-spirale-de-l,214044.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458994_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T07:30:52.384Z"
+  },
   {
    "id": "news_oholdt",
    "timestamp": "2026-12-05T06:04:00.000Z",
@@ -386,7 +399,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-05T07:00:49.365Z"
+   "firstSeen": "2026-12-05T07:30:52.384Z"
   },
   {
    "id": "news_13rje7i",
@@ -853,19 +866,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-dissocie-ses-resultats-des-performances-de-haas-f1-en-2026,214007.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458526_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:53:11.460Z"
-  },
-  {
-   "id": "news_5lga02",
-   "timestamp": "2026-12-03T15:37:44.000Z",
-   "category": "PADDOCK",
-   "title": "Russell \"au plus bas\" après une saison 2026 très douloureuse",
-   "summary": "George Russell s'est confié sur sa saison 2026 de Formule 1, extrêmement décevante, qui l'a laissé \"au plus bas\" après avoir perdu le titre face à son coéquipier Kimi Antonelli. Le Britannique abordait cette année dans la peau du favori pour le titre, son…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/george-russell-plus-bas-cycle-2026/10880198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6O7zbkJ6/s6/george-russell-mercedes-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T15:53:11.460Z"
   }
