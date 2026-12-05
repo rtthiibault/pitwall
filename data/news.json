@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T17:33:00.591Z",
+ "updated": "2026-12-05T18:03:04.045Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T18:03:00.591Z",
+ "next": "2026-12-05T18:33:04.045Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 116
+   "n": 120
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_17cvylb",
+   "timestamp": "2026-12-05T17:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Cadillac F1 veut 'finir en beauté' sa première saison, Bottas et Pérez en dernière ligne",
+   "summary": "Cadillac F1 ne pouvait pas espérer beaucoup mieux que la dernière ligne au GP d'Abu Dhabi, et il n'y a pas eu de miracle du côté de l'équipe dans la séance de qualifications. Valtteri Bottas a terminé 21e tandis que Sergio Pérez sera dernier sur la grille, les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-veut-finir-en-beaute-sa-premiere-saison-bottas-et-perez-en-derniere,214084.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459451_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T18:03:04.045Z"
+  },
+  {
+   "id": "news_av9y1l",
+   "timestamp": "2026-12-05T17:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Oscar Piastri, cinquième sur la grille à Abou Dhabi : « Nous n’avions pas le même rythme que les autres »",
+   "summary": "À Abou Dhabi, McLaren n’a pas réussi à suivre le rythme des meilleurs en qualifications. Oscar Piastri prendra le départ de la dernière manche de la saison depuis la troisième ligne, en cinquième position, à 0.266 seconde de la pole signée par Isack Hadjar. Le…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/oscar-piastri-cinquieme-sur-la-grille-a-abou-dhabi-nous-navions-pas-le-meme-rythme-que-les-autres.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Oscar-Piastri.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T18:03:04.045Z"
+  },
+  {
+   "id": "news_161qoj5",
+   "timestamp": "2026-12-05T17:29:00.000Z",
+   "category": "PADDOCK",
+   "title": "Williams F1 a fait au mieux avec une Q2 pour Sainz à Abu Dhabi",
+   "summary": "Williams F1 termine la saison par une entrée en Q2 avec la 15e place de Carlos Sainz, qui est clairement le meilleur résultat que l'équipe pouvait espérer ce samedi aux qualifications du Grand Prix d'Abu Dhabi. L'équipe n'espérait pas vraiment mieux alors…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-a-fait-au-mieux-avec-une-q2-pour-sainz-a-abu-dhabi,214086.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459879_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T18:03:04.045Z"
+  },
   {
    "id": "news_14x3idc",
    "timestamp": "2026-12-05T17:28:17.000Z",
@@ -63,6 +102,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/SI202612050201-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T17:33:00.591Z"
+  },
+  {
+   "id": "news_186d8e2",
+   "timestamp": "2026-12-05T17:17:00.000Z",
+   "category": "PADDOCK",
+   "title": "Audi F1 subit un contretemps mécanique avant sa bataille finale avec Haas",
+   "summary": "Audi F1 n'a pas connu les qualifications qu'elle espérait à Abu Dhabi avant l'ultime manche de la saison 2026, décisive dans sa lutte avec Haas pour la septième place du championnat des constructeurs. Nico Hülkenberg s'élancera 12e après avoir une nouvelle…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-subit-un-contretemps-mecanique-avant-sa-bataille-finale-avec-haas,214088.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459872_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T18:03:04.045Z"
   },
   {
    "id": "news_17dkehq",
@@ -856,58 +908,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459296_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T18:58:41.212Z"
-  },
-  {
-   "id": "news_u5dchq",
-   "timestamp": "2026-12-04T18:00:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Décryptage – Budget 2025 transgressé : coup dur pour Williams ?",
-   "summary": "En amont du Grand Prix du Qatar, la FIA a rendu son verdict suite aux vérifications effectuées auprès des écuries pour déterminer si elles étaient ou non en conformité avec les limites imposées par le budget plafonné, introduit en 2021. Si huit des dix écuries…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/decryptage-budget-2025-transgresse-coup-dur-pour-williams.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/focus-williams-sainz.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T18:28:38.006Z"
-  },
-  {
-   "id": "news_170xnbz",
-   "timestamp": "2026-12-04T17:41:52.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes perplexe devant son retard d'une demi-seconde à Abu Dhabi",
-   "summary": "C'était la grande question dans le paddock, dimanche soir au Qatar : quelle part de la démonstration de force de Mercedes à Losail venait des caractéristiques du circuit, et quelle part montrait que les Flèches d'Argent avaient vraiment trouvé quelque chose…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mercedes-perplexe-retard-demi-seconde-abu-dhabi/10880541/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7ba7l0/s6/charles-leclerc-ferrari-george-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T17:58:34.641Z"
-  },
-  {
-   "id": "news_103t6qz",
-   "timestamp": "2026-12-04T17:29:18.000Z",
-   "category": "PADDOCK",
-   "title": "Stroll a frôlé le pire avec Piastri à cause du limiteur de vitesse",
-   "summary": "Dans une deuxième séance d'essais libres jusque-là plutôt calme au Grand Prix d'Abu Dhabi, Lance Stroll a provoqué une belle frayeur vendredi après-midi. Le Canadien s'est plaint à la radio d'un problème avec sa pédale d'accélérateur et avec l'unité de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lance-stroll-frole-pire-oscar-piastri-limiteur-vitesse/10880520/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T17:58:34.641Z"
-  },
-  {
-   "id": "news_1tfobos",
-   "timestamp": "2026-12-04T17:17:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari : Hamilton et Leclerc restent sur leur faim après les Libres à Abu Dhabi",
-   "summary": "Ferrari a connu une première journée d'essais libres relativement mitigée à Abu Dhabi, Charles Leclerc et Lewis Hamilton ayant respectivement signé les quatrième et huitième chronos des EL2. Si le Monégasque a ressenti une amélioration du comportement de sa…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-hamilton-et-leclerc-restent-sur-leur-faim-apres-les-libres-a-abu-dhabi,214057.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459375_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T17:28:31.187Z"
   }
  ]
 }
