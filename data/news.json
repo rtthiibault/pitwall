@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T16:32:53.602Z",
+ "updated": "2026-12-05T17:02:56.886Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T17:02:53.602Z",
+ "next": "2026-12-05T17:32:56.886Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 113
+   "n": 115
   },
   {
    "name": "F1i",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_1giljq9",
+   "timestamp": "2026-12-05T16:43:58.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen encore dérouté par ses problèmes d'équilibre chez Red Bull",
+   "summary": "Pour la première fois depuis le Grand Prix de Miami 2023, un coéquipier de Max Verstappen a décroché la pole position en Formule 1. À l'époque, il s'agissait de Sergio Pérez, même si la course disputée ensuite avait coupé l'élan du Mexicain. À Abu Dhabi ce…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/verstappen-encore-deroute-problemes-equilibre-red-bull/10880783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbAJXg0/s6/max-verstappen-red-bull-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T17:02:56.886Z"
+  },
+  {
+   "id": "news_1737j3",
+   "timestamp": "2026-12-05T16:43:00.000Z",
+   "category": "PADDOCK",
+   "title": "Alpine F1 aux portes de la Q3, Gasly veut briller pour sa 200e en présence de Prost",
+   "summary": "Alpine F1 a une nouvelle fois échoué aux portes de la Q3 lors des qualifications du Grand Prix d'Abu Dhabi, Pierre Gasly et Franco Colapinto devant respectivement se contenter des 11e et 13e positions sur la grille de départ. Un résultat représentatif de la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alpine-f1-aux-portes-de-la-q3-gasly-veut-briller-pour-sa-200e-en-presence-de,214089.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459875_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T17:02:56.886Z"
+  },
+  {
    "id": "news_1xms45h",
    "timestamp": "2026-12-05T16:31:14.000Z",
    "category": "PADDOCK",
@@ -40,6 +66,19 @@
    "firstSeen": "2026-12-05T16:32:53.602Z"
   },
   {
+   "id": "news_ea1c6h",
+   "timestamp": "2026-12-05T16:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "Haas F1 a connu 'une qualification décevante' au GP d'Abu Dhabi",
+   "summary": "Les pilotes Haas F1 se sont respectivement qualifiés 14e et 18e pour le Grand Prix d'Abu Dhabi, Oliver Bearman franchissant la Q1 contrairement à son équipier. Le Britannique espérait faire mieux mais n'a pas progressé entre ses deux tours de Q2, ce qui l'a…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/haas-f1-a-connu-une-qualification-decevante-au-gp-d-abu-dhabi,214087.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459837_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T17:02:56.886Z"
+  },
+  {
    "id": "news_10w1maf",
    "timestamp": "2026-12-05T16:29:54.000Z",
    "category": "PADDOCK",
@@ -51,6 +90,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T16:32:53.602Z"
+  },
+  {
+   "id": "news_1cmvbov",
+   "timestamp": "2026-12-05T16:21:00.000Z",
+   "category": "PADDOCK",
+   "title": "Leclerc pointe des erreurs 'sur lesquelles je ne vais pas trop m'étendre', désabusé avant la course",
+   "summary": "Charles Leclerc ne nourrit guère d'illusions concernant ses perspectives pour la dernière course de la saison 2026 de Formule 1 à Abu Dhabi. Huitième sur la grille de départ, le pilote Ferrari estime avoir exploité au mieux le potentiel dont il disposait en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-pointe-des-erreurs-sur-lesquelles-je-ne-vais-pas-trop-m-etendre,214094.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hyybfoowaaevdiv.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T17:02:56.886Z"
   },
   {
    "id": "news_12txpb6",
@@ -856,70 +908,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459002_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-04T16:58:27.446Z"
-  },
-  {
-   "id": "news_twiccu",
-   "timestamp": "2026-12-04T16:07:00.000Z",
-   "category": "PADDOCK",
-   "title": "Williams F1 espère une Q2 à Abu Dhabi mais pense surtout à 2027",
-   "summary": "Williams F1 a de nouveau connu une journée difficile à Abu Dhabi, pour lancer le dernier week-end de l'année. L'équipe de Grove est encore loin au classement malgré une première séance positive, et elle se retrouve à nouveau dans la lutte lointaine pour un…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-espere-une-q2-a-abu-dhabi-mais-pense-surtout-a-2027,214051.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459380_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T16:28:09.828Z"
-  },
-  {
-   "id": "news_nfniwz",
-   "timestamp": "2026-12-04T15:54:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen retrouve une Red Bull compétitive et s'attend à une belle bataille avec McLaren",
-   "summary": "Red Bull Racing a retrouvé un niveau de compétitivité nettement plus encourageant ce vendredi à Abu Dhabi après les difficultés rencontrées au Qatar le week-end dernier. Auteur du meilleur chrono des EL1 puis deuxième des EL2, Max Verstappen se montre…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-retrouve-une-red-bull-competitive-et-s-attend-a-une-belle-bataille,214056.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459284_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T16:28:09.828Z"
-  },
-  {
-   "id": "news_1bgoy2l",
-   "timestamp": "2026-12-04T15:40:15.000Z",
-   "category": "PADDOCK",
-   "title": "Alpine F1 retrouve des couleurs à Abu Dhabi et vise une double Q3",
-   "summary": "Alpine F1 a retrouvé des couleurs ce vendredi à Abu Dhabi après un Grand Prix du Qatar particulièrement difficile, Pierre Gasly et Franco Colapinto ayant respectivement terminé aux neuvième et douzième places des EL2. Le Français s'est montré satisfait de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alpine-f1-retrouve-des-couleurs-a-abu-dhabi-et-vise-une-double-q3,214054.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459388_hires.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "alpine"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": -1,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.04,
-    "impactLabel": "Aéro -1 pts | Cotes +4%"
-   },
-   "firstSeen": "2026-12-04T15:58:06.032Z"
-  },
-  {
-   "id": "news_w0mmch",
-   "timestamp": "2026-12-04T15:23:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren et Red Bull ont trouvé un accord pour le transfert de Gianpiero Lambiase",
-   "summary": "Zak Brown a confirmé que McLaren et Red Bull Racing étaient parvenues à un accord concernant les modalités de l'arrivée de Gianpiero Lambiase au sein de l'écurie de Woking, sans toutefois en dévoiler le calendrier précis. Alors que l'ingénieur de course de Max…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-et-red-bull-ont-trouve-un-accord-pour-le-transfert-de-gianpiero,214062.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1423439_hires-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T15:58:06.032Z"
   }
  ]
 }
