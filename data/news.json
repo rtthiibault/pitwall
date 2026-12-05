@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T18:03:04.045Z",
+ "updated": "2026-12-05T18:33:07.749Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T18:33:04.045Z",
+ "next": "2026-12-05T19:03:07.749Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 120
+   "n": 122
   },
   {
    "name": "F1i",
@@ -26,6 +26,71 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1jw4vxy",
+   "timestamp": "2026-12-05T18:13:22.000Z",
+   "category": "PADDOCK",
+   "title": "\"On s'est vus un peu plus beaux qu'on ne l'était\" chez McLaren",
+   "summary": "Les ambitions de McLaren pour la pole position au Grand Prix d'Abu Dhabi ont peut-être été amplifiées par son rythme en essais, alors que l'équipe doit désormais batailler pour devancer Red Bull dans la lutte pour la troisième place du championnat…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mclaren-plus-beaux-que-prevu-qualifs-norris-piastri-abu-dhabi/10880830/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YWKAMVBY/s6/oscar-piastri-mclaren.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T18:33:07.749Z"
+  },
+  {
+   "id": "news_1eswyhp",
+   "timestamp": "2026-12-05T18:10:00.000Z",
+   "category": "PADDOCK",
+   "title": "Comment une baisse de 10°C a contribué à la première pole de Hadjar en F1",
+   "summary": "Isack Hadjar est devenu à Abu Dhabi le 110e pilote de l'histoire de la Formule 1 à décrocher une pole position, au terme d'une séance de qualifications durant laquelle le Français s'est montré particulièrement à l'aise au volant de sa Red Bull. Le pilote de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/comment-une-baisse-de-10oc-a-contribue-a-la-premiere-pole-de-hadjar-en-f1,214100.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460044_hires.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-05T18:33:07.749Z"
+  },
+  {
+   "id": "news_1qey6ny",
+   "timestamp": "2026-12-05T18:10:00.000Z",
+   "category": "PADDOCK",
+   "title": "Huitième sur la grille, Charles Leclerc « n’a pas beaucoup d’espoir » pour le GP d’Abou Dhabi",
+   "summary": "Si Lewis Hamilton, sixième, est parvenu à séparer les McLaren en qualifications à Abou Dhabi, Charles Leclerc a connu une séance plus délicate, ne décrochant que la huitième position sur la grille. Le Monégasque évoque un souci sur sa monoplace, qui l’a…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/huitieme-sur-la-grille-charles-leclerc-na-pas-beaucoup-despoir-pour-le-gp-dabou-dhabi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1444-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T18:33:07.749Z"
+  },
+  {
+   "id": "news_1q9zari",
+   "timestamp": "2026-12-05T17:53:28.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton déplore des simulations trop éloignées de la réalité chez Ferrari",
+   "summary": "Lewis Hamilton estime avoir réalisé l'une de ses meilleures séances de qualifications de la saison 2026 de Formule 1 à Abu Dhabi, malgré une sixième place sur la grille de départ. Le septuple champion du monde considère avoir extrait tout le potentiel de sa…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-deplore-des-simulations-trop-eloignees-de-la-realite-chez-ferrari,214103.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459917_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T18:33:07.749Z"
+  },
   {
    "id": "news_17cvylb",
    "timestamp": "2026-12-05T17:41:00.000Z",
@@ -856,58 +921,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459373_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T08:30:58.374Z"
-  },
-  {
-   "id": "news_18hlfwo",
-   "timestamp": "2026-12-05T07:26:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 est 'ambitieuse' mais préfère 'ne pas se fixer d'objectif' pour 2027",
-   "summary": "Aston Martin F1 a connu la pire saison de sa jeune existence, avec une voiture ratée et un moteur Honda catastrophique, qui ont relégué l'équipe en dernière place pendant la moitié de la saison, et qui l'ont limitée à la dixième place du classement des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-est-ambitieuse-mais-prefere-ne-pas-se-fixer-d-objectif-pour,214042.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459295_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T08:00:55.390Z"
-  },
-  {
-   "id": "news_1yvyb98",
-   "timestamp": "2026-12-05T06:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "À peine championne, Mercedes F1 est déjà repartie dans 'une spirale de l'inquiétude' pour 2027",
-   "summary": "Toto Wolff considère que le double sacre mondial de Mercedes F1 en 2026 occupe une place particulière parmi les nombreux titres remportés par l'écurie allemande depuis son retour aux avant-postes en 2014. Après quatre saisons plus difficiles, le constructeur a…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/a-peine-championne-mercedes-f1-est-deja-repartie-dans-une-spirale-de-l,214044.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458994_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T07:30:52.384Z"
-  },
-  {
-   "id": "news_oholdt",
-   "timestamp": "2026-12-05T06:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari va remettre les choses à plat avec Hamilton et Leclerc durant l'hiver",
-   "summary": "Frédéric Vasseur estime que Ferrari devra profiter de la trêve hivernale pour remettre les choses à plat avec Charles Leclerc et Lewis Hamilton, après une saison 2026 marquée par plusieurs incidents entre les deux pilotes de la Scuderia. Le Français reste…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-va-remettre-les-choses-a-plat-avec-hamilton-et-leclerc-durant-l-hiver,214041.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458486_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T06:30:46.328Z"
-  },
-  {
-   "id": "news_1fltpix",
-   "timestamp": "2026-12-04T18:40:52.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari méritait-elle la 2e place du championnat avec sa F1 ? Vasseur défend son bilan",
-   "summary": "Frédéric Vasseur considère que Ferrari peut tirer un bilan relativement positif de sa saison 2026 de Formule 1, même si la Scuderia n'a pas atteint son objectif initial de remporter le championnat du monde. Passée de la quatrième à la deuxième place du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-meritait-elle-la-2e-place-du-championnat-avec-sa-f1-vasseur-defend-son,214043.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459296_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-04T18:58:41.212Z"
   }
  ]
 }
