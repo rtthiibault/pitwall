@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T06:00:43.149Z",
+ "updated": "2026-12-05T06:30:46.328Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T06:30:43.149Z",
+ "next": "2026-12-05T07:00:46.328Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 103
+   "n": 102
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_oholdt",
+   "timestamp": "2026-12-05T06:04:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari va remettre les choses à plat avec Hamilton et Leclerc durant l'hiver",
+   "summary": "Frédéric Vasseur estime que Ferrari devra profiter de la trêve hivernale pour remettre les choses à plat avec Charles Leclerc et Lewis Hamilton, après une saison 2026 marquée par plusieurs incidents entre les deux pilotes de la Scuderia. Le Français reste…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-va-remettre-les-choses-a-plat-avec-hamilton-et-leclerc-durant-l-hiver,214041.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458486_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T06:30:46.328Z"
+  },
   {
    "id": "news_1fltpix",
    "timestamp": "2026-12-04T18:40:52.000Z",
@@ -373,7 +386,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-05T06:00:43.149Z"
+   "firstSeen": "2026-12-05T06:30:46.328Z"
   },
   {
    "id": "news_13rje7i",
@@ -853,19 +866,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/george-russell-plus-bas-cycle-2026/10880198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6O7zbkJ6/s6/george-russell-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T15:53:11.460Z"
-  },
-  {
-   "id": "news_n9bnj",
-   "timestamp": "2026-12-03T15:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli veut se mesurer à Verstappen pour le titre 2027 sur toute une saison de F1",
-   "summary": "Kimi Antonelli ne s'attend pas à retrouver à Abu Dhabi la même supériorité que celle affichée par Mercedes lors du Grand Prix du Qatar, le nouveau champion du monde de Formule 1 anticipant une lutte particulièrement serrée entre les quatre écuries de pointe…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-veut-se-mesurer-a-verstappen-pour-le-titre-2027-sur-toute-une-saison,214011.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458692_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T15:53:11.460Z"
   }
