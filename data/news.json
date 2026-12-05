@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T23:59:34.960Z",
+ "updated": "2026-12-05T00:29:39.655Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T00:29:34.960Z",
+ "next": "2026-12-05T00:59:39.655Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -373,7 +373,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-04T23:59:34.960Z"
+   "firstSeen": "2026-12-05T00:29:39.655Z"
   },
   {
    "id": "news_13rje7i",
