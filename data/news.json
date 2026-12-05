@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T09:31:22.850Z",
+ "updated": "2026-12-05T10:01:27.294Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-05T10:01:22.850Z",
+ "next": "2026-12-05T10:31:27.294Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 106
+   "n": 107
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ufj7dz",
+   "timestamp": "2026-12-05T09:32:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bradley Lord dévoile le travail de Mercedes après « l’un des vendredis les plus difficiles de la saison » à Abou Dhabi",
+   "summary": "En cette fin de saison de F1, une évidence demeurait. Celle consistant à dire que Mercedes n’était plus la force dominante et outrageusement en avance sur le reste du peloton qu’elle fût entre Melbourne et Spa-Francorchamps. Cependant, le Grand Prix du Qatar a…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bradley-lord-devoile-le-travail-de-mercedes-apres-lun-des-vendredis-les-plus-difficiles-de-la-saison-a-abou-dhabi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_974.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-05T10:01:27.294Z"
+  },
   {
    "id": "news_1k4wsas",
    "timestamp": "2026-12-05T08:57:00.000Z",
@@ -464,7 +477,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/analyse-technique-las-vegas-le-revelateur-du-reglement-2026-losail-celui-de-ses-limites.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126025_2376-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-05T09:31:22.850Z"
+   "firstSeen": "2026-12-05T10:01:27.294Z"
   },
   {
    "id": "news_13rje7i",
@@ -855,19 +868,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458705_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-03T17:23:24.631Z"
-  },
-  {
-   "id": "news_1lsexb7",
-   "timestamp": "2026-12-03T16:44:10.000Z",
-   "category": "RÈGLEMENT",
-   "title": "\"Je déteste les batteries\" : Norris sait déjà que la F1 2027 sera meilleure",
-   "summary": "Après les ajustements présentés par la FIA pour le Grand Prix de Miami, les monoplaces se sont comportées de façon un peu plus naturelle en course, mais les pilotes de Formule 1 attendent toujours les nouvelles évolutions prévues pour 2027. La F1 va modifier…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lando-norris-deteste-batterie-2027-meilleur/10880221/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dL1jJ0/s6/lando-norris-mclaren-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-03T16:53:20.636Z"
   }
  ]
 }
