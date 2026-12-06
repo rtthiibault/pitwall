@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T11:06:11.168Z",
+ "updated": "2026-12-06T11:36:14.778Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T11:36:11.168Z",
+ "next": "2026-12-06T12:06:14.778Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_3u8k5s",
+   "timestamp": "2026-12-06T11:18:22.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren détaille le futur rôle de Lambiase et son accord avec Red Bull",
+   "summary": "Le Grand Prix d'Abu Dhabi marque la fin d'une époque, celle de l'un des tandems pilote-ingénieur de course les plus fructueux en Formule 1 ces dernières décennies. Max Verstappen a déjà expliqué que Gianpiero Lambiase allait lui manquer, tout en précisant que…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mclaren-detaille-gianpiero-lambiases-futur-role-accord-red-bull/10880924/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T11:36:14.778Z"
+  },
+  {
+   "id": "news_c2sl9c",
+   "timestamp": "2026-12-06T11:18:00.000Z",
+   "category": "PADDOCK",
+   "title": "Qui roulera lors des derniers essais F1 de l'année mardi à Abu Dhabi",
+   "summary": "La saison 2026 de Formule 1 ne s'achèvera pas totalement ce dimanche à Abu Dhabi, puisque les onze écuries retrouveront le circuit de Yas Marina mardi pour la traditionnelle journée d'essais collectifs d'après-saison. Entre le développement des pneumatiques…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/qui-roulera-lors-des-derniers-essais-f1-de-l-annee-mardi-a-abu-dhabi,214120.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458905_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T11:36:14.778Z"
+  },
   {
    "id": "news_1gaivkk",
    "timestamp": "2026-12-06T10:44:00.000Z",
@@ -480,6 +506,19 @@
    "firstSeen": "2026-12-05T17:33:00.591Z"
   },
   {
+   "id": "news_b0u18w",
+   "timestamp": "2026-12-05T17:10:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Samedi",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-samedi,214083.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459681_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T11:36:14.778Z"
+  },
+  {
    "id": "news_tuv03z",
    "timestamp": "2026-12-05T17:05:00.000Z",
    "category": "PADDOCK",
@@ -894,45 +933,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_37_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T14:32:22.563Z"
-  },
-  {
-   "id": "news_1obv0uv",
-   "timestamp": "2026-12-05T13:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "EN DIRECT – Suivez les qualifications du GP d’Abou Dhabi de F1 en live texte",
-   "summary": "Qui remportera la dernière pole position de la saison de Formule 1 ? Réponse entre 15h et 16h, heure de Paris, avec l’ultime séance qualificative de l’année. Les Mercedes semblent moins dans le coup ce week-end, voilà qui pourrait être une aubaine pour Red…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/live-qualifications-abu-dhabi.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1131-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T14:02:11.896Z"
-  },
-  {
-   "id": "news_syqb0",
-   "timestamp": "2026-12-05T13:21:28.000Z",
-   "category": "PADDOCK",
-   "title": "Pirelli a finalisé sa gamme de pneus 2027, avec d’importants changements",
-   "summary": "Après des mois de développement et des séances d’essais menées avec les équipes, Pirelli a bouclé l’élaboration de ses pneumatiques pour la saison 2027 de Formule 1. Le manufacturier unique a prévu une gamme de six composés slicks, du C1, le plus dur, au C6…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/pirelli-a-finalise-sa-gamme-de-pneus-2027-avec-dimportants-changements.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/31-friday-yasmarina-2026.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T13:32:07.208Z"
-  },
-  {
-   "id": "news_1948cto",
-   "timestamp": "2026-12-05T13:15:00.000Z",
-   "category": "PADDOCK",
-   "title": "LIVE F1 - GP d'Abu Dhabi : la qualification en direct à Yas Marina",
-   "summary": "C'est l'heure de la séance qualificative du Grand Prix d'Abu Dhabi, dernière manche de la saison 2026 de F1. Les 22 pilotes vont s'attaquer pour la 23e et dernière fois de l'année au chrono afin de se placer sur la grille de départ pour l'ultime course de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-gp-d-abu-dhabi-la-qualification-en-direct-a-yas-marina,214082.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459372_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T14:02:11.896Z"
   }
  ]
 }
