@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T07:35:46.328Z",
+ "updated": "2026-12-06T08:05:49.377Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T08:05:46.328Z",
+ "next": "2026-12-06T08:35:49.377Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 120
+   "n": 123
   },
   {
    "name": "F1i",
@@ -26,6 +26,58 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1uasr5y",
+   "timestamp": "2026-12-06T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Fernando Alonso relativise l’année difficile d’Aston Martin : « Nous sommes dans le même bateau que neuf autres équipes »",
+   "summary": "Dix-neuvième, partageant la dixième ligne de la grille de départ avec son équipier Lance Stroll, Fernando Alonso n’a pas pu faire grand-chose pour embellir la fin de saison d’Aston Martin, au moins en qualifications. L’Espagnol estime avoir piloté…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/fernando-alonso-relativise-lannee-difficile-daston-martin-nous-sommes-dans-le-meme-bateau-que-neuf-autres-equipes.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1611-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "alonso"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "aston_martin"
+   },
+   "firstSeen": "2026-12-06T08:05:49.377Z"
+  },
+  {
+   "id": "news_yd0ldz",
+   "timestamp": "2026-12-06T07:57:11.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen aidera-t-il Hadjar à gagner ? \"Battre McLaren est la priorité\"",
+   "summary": "Pour la première fois depuis le Grand Prix de Miami 2023, un pilote Red Bull autre que Max Verstappen s'élancera depuis la pole position. Ce jour-là, le Néerlandais était parti neuvième, mais il avait dépassé Sergio Pérez pour prendre la tête au 48e tour avant…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/verstappen-aide-hadjar-battre-mclaren-priorite/10880874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0JXRy5yY/s6/isack-hadjar-red-bull-racing-m-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T08:05:49.377Z"
+  },
+  {
+   "id": "news_101uk2q",
+   "timestamp": "2026-12-06T07:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton s'est senti incompris par Vasseur et refuse de changer son approche",
+   "summary": "Lewis Hamilton a répondu aux déclarations de Frédéric Vasseur concernant son rôle dans le développement technique de Ferrari. Alors que le directeur de la Scuderia avait tenu à rappeler que le septuple champion du monde n'était ni le concepteur en chef de ses…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-s-est-senti-incompris-par-vasseur-et-refuse-de-changer-son-approche,214109.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_9_-30.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T08:05:49.377Z"
+  },
   {
    "id": "news_174ehct",
    "timestamp": "2026-12-06T07:26:09.000Z",
@@ -882,45 +934,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_11_-5.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T10:31:31.783Z"
-  },
-  {
-   "id": "news_1lxvi21",
-   "timestamp": "2026-12-05T10:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "LIVE F1 - GP d'Abu Dhabi : les essais libres 3 en direct à Yas Marina",
-   "summary": "La deuxième journée du Grand Prix d'Abu Dhabi, dernière manche de la saison 2026 de F1, débute ce samedi matin avec les EL3, la dernière séance d'essais libres du week-end, mais aussi de l'année. Une heure de roulage qui se tient de jour, alors que le reste du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-gp-d-abu-dhabi-les-essais-libres-3-en-direct-a-yas-marina,214063.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459082_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T10:31:31.783Z"
-  },
-  {
-   "id": "news_ufj7dz",
-   "timestamp": "2026-12-05T09:32:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bradley Lord dévoile le travail de Mercedes après « l’un des vendredis les plus difficiles de la saison » à Abou Dhabi",
-   "summary": "En cette fin de saison de F1, une évidence demeurait. Celle consistant à dire que Mercedes n’était plus la force dominante et outrageusement en avance sur le reste du peloton qu’elle fût entre Melbourne et Spa-Francorchamps. Cependant, le Grand Prix du Qatar a…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bradley-lord-devoile-le-travail-de-mercedes-apres-lun-des-vendredis-les-plus-difficiles-de-la-saison-a-abou-dhabi.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_974.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T10:01:27.294Z"
-  },
-  {
-   "id": "news_6e1e8o",
-   "timestamp": "2026-12-05T08:58:28.000Z",
-   "category": "PADDOCK",
-   "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
-   "summary": "Le Grand Prix d'Abu Dhabi, disputé sur le circuit de Yas Marina, est la 23e et dernière manche de la saison 2026 de F1. Le décalage horaire entre les Émirats arabes unis et Paris est de trois heures, donc quand il est 9h en France, il est 12h à Abu Dhabi…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2eZxeElY/s6/abu-dhabi.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T13:02:00.024Z"
   }
  ]
 }
