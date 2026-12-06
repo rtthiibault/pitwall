@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T14:06:45.181Z",
+ "updated": "2026-12-06T14:36:49.465Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T14:36:45.181Z",
+ "next": "2026-12-06T15:06:49.465Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 124
+   "n": 121
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5px663",
+   "timestamp": "2026-12-06T14:33:08.000Z",
+   "category": "PADDOCK",
+   "title": "Grand Prix d’Abou Dhabi : Max Verstappen s’impose en doublant Oscar Piastri sur le fil !",
+   "summary": "Plus d’informations à suivre… F1 – Grand Prix d’Abou DhabiLe classement de la course The post Grand Prix d’Abou Dhabi : Max Verstappen s’impose en doublant Oscar Piastri sur le fil ! appeared first on AutoHebdo .",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/grand-prix-dabou-dhabi-max-verstappen-simpose-en-doublant-oscar-piastri-sur-le-fil.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2158.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T14:36:49.465Z"
+  },
   {
    "id": "news_x6hl7y",
    "timestamp": "2026-12-06T13:15:19.000Z",
@@ -906,32 +919,6 @@
    "url": "https://fr.motorsport.com/f1/news/grille-depart-grand-prix-abu-dhabi-2026/10880690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjdpnY/s6/isack-hadjar-red-bull-racing.jpg",
    "impact": null,
-   "firstSeen": "2026-12-05T15:32:45.126Z"
-  },
-  {
-   "id": "news_mmo3o9",
-   "timestamp": "2026-12-05T15:14:03.000Z",
-   "category": "PADDOCK",
-   "title": "Isack Hadjar s'offre sa première pole position à Abu Dhabi !",
-   "summary": "Isack Hadjar a signé une magnifique première pole position en F1 avec Red Bull, devançant le champion du monde 2026 Kimi Antonelli lors de la dernière séance de qualifications de la saison, à Abu Dhabi. Hadjar a dominé chacune des phases des qualifications et…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/isack-hadjar-premiere-pole-position-abu-dhabi/10880710/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjEK2/s6/isack-hadjar-red-bull-racing.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hadjar"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
    "firstSeen": "2026-12-05T15:32:45.126Z"
   }
  ]
