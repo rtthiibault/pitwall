@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T10:36:07.977Z",
+ "updated": "2026-12-06T11:06:11.168Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T11:06:07.977Z",
+ "next": "2026-12-06T11:36:11.168Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 124
+   "n": 125
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1gaivkk",
+   "timestamp": "2026-12-06T10:44:00.000Z",
+   "category": "PADDOCK",
+   "title": "Komatsu répond à la colère de Bearman et défend leur relation chez Haas F1",
+   "summary": "Ayao Komatsu a tenu à relativiser les tensions entre Oliver Bearman et Haas F1 après les vives critiques formulées par le pilote britannique à l'encontre des choix stratégiques de son équipe lors du Grand Prix du Qatar. Alors que l'écurie américaine ne dispose…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/komatsu-repond-a-la-colere-de-bearman-et-defend-leur-relation-chez-haas-f1,214117.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_5_-14.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T11:06:11.168Z"
+  },
   {
    "id": "news_16rmdcv",
    "timestamp": "2026-12-06T10:27:00.000Z",
@@ -920,19 +933,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459372_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T14:02:11.896Z"
-  },
-  {
-   "id": "news_b0u18w",
-   "timestamp": "2026-12-05T12:59:35.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Samedi",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-samedi,214083.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459681_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T13:02:00.024Z"
   }
  ]
 }
