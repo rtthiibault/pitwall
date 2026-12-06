@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T13:36:39.791Z",
+ "updated": "2026-12-06T14:06:45.181Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T14:06:39.791Z",
+ "next": "2026-12-06T14:36:45.181Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -375,6 +375,19 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459185_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T07:05:25.112Z"
+  },
+  {
+   "id": "news_15nwcm2",
+   "timestamp": "2026-12-06T06:21:00.000Z",
+   "category": "PADDOCK",
+   "title": "Guide de Noël 2026 : Le livre officiel des 24 Heures du Mans, toujours incontournable",
+   "summary": "Le mois de décembre est lancé et, comme chaque année, Nextgen-Auto vous proposera sa sélection de beaux ouvrages à glisser sous le sapin pour les fêtes de Noël. Si la Formule 1 occupe évidemment une place de choix dans nos suggestions, impossible de passer à…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/motorsport/guide-de-noel-2026-le-livre-officiel-des-24-heures-du-mans-toujours,214126.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/sans_titre-1-29.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T14:06:45.181Z"
   },
   {
    "id": "news_1eruuoz",
@@ -919,19 +932,6 @@
     "impactLabel": "Cotes -5%",
     "teamId": "red_bull"
    },
-   "firstSeen": "2026-12-05T15:32:45.126Z"
-  },
-  {
-   "id": "news_1v2gidd",
-   "timestamp": "2026-12-05T15:10:57.000Z",
-   "category": "PADDOCK",
-   "title": "F1 - GP d'Abu Dhabi 2026 - Grille de départ",
-   "summary": "Pos.PiloteVoitureTemps Q1Temps Q2Temps Q3Pénalité 1 Isack Hadjar Red Bull RBPT Ford RB22 1:24.544 1:24.110 1:23.956 --- 2 Kimi Antonelli Mercedes W17 1:25.142 1:24.692 1:24.073 --- 3 George Russell Mercedes W17 1:24.965 1:24.495 1:24.160 --- 4 Max Verstappen…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-grille-de-depart,214098.html",
-   "image": "",
-   "impact": null,
    "firstSeen": "2026-12-05T15:32:45.126Z"
   }
  ]
