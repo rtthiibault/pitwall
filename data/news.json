@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T16:07:00.516Z",
+ "updated": "2026-12-06T16:37:04.132Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T16:37:00.516Z",
+ "next": "2026-12-06T17:07:04.132Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 123
+   "n": 122
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_yu2kkj",
+   "timestamp": "2026-12-06T16:33:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pierre Gasly dans les points pour son 200e Grand Prix : « C’était une course assez spéciale »",
+   "summary": "La dernière course de l’année avait une saveur particulière pour Pierre Gasly. À Yas Marina, le pilote Alpine disputait le 200e Grand Prix de sa carrière en Formule 1, et il a pu le conclure dans les points. « Très content de cette dernière course de l’année…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-dans-les-points-pour-son-200e-grand-prix-cetait-une-course-assez-speciale.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T16:37:04.132Z"
+  },
+  {
+   "id": "news_6kd083",
+   "timestamp": "2026-12-06T16:07:00.000Z",
+   "category": "PADDOCK",
+   "title": "Max Verstappen ému comme rarement après sa victoire à Abu Dhabi",
+   "summary": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi de Formule 1 pour la sixième fois, mais cette victoire a une saveur particulière pour lui. Le Néerlandais est revenu aux avant-postes en fin d'épreuve, avant de dépasser Oscar Piastri dans l'avant-dernier…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/max-verstappen-emu-comme-rarement-apres-victoire-abu-dhabi/10881051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-06T16:37:04.132Z"
+  },
   {
    "id": "news_hjridu",
    "timestamp": "2026-12-06T15:52:00.000Z",
@@ -51,6 +90,19 @@
     "teamId": "mercedes"
    },
    "firstSeen": "2026-12-06T16:07:00.516Z"
+  },
+  {
+   "id": "news_ysqrc4",
+   "timestamp": "2026-12-06T15:50:59.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Norris défend sa bataille avec Russell face à une enquête cruciale pour McLaren F1",
+   "summary": "Lando Norris a terminé la course en quatrième position mais après l'arrivée, il est sous la menace d'une pénalité pour avoir gagné du temps hors piste dans sa bataille avec George Russell. Une sanction qui aurait de grosses implications car les deux points…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-defend-sa-bataille-avec-russell-face-a-une-enquete-cruciale-pour-mclaren,214139.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460631_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T16:37:04.132Z"
   },
   {
    "id": "news_2efqq9",
@@ -918,45 +970,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-simulations-difficulte-chaque-week-end-ferrari/10880797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T17:33:00.591Z"
-  },
-  {
-   "id": "news_b0u18w",
-   "timestamp": "2026-12-05T17:10:00.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Samedi",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-samedi,214083.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459681_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T11:36:14.778Z"
-  },
-  {
-   "id": "news_tuv03z",
-   "timestamp": "2026-12-05T17:05:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 en est réduite à se battre contre Cadillac pour la finale",
-   "summary": "Aston Martin F1 n'a pas échappé à une nouvelle double élimination en Q1 lors des qualifications du Grand Prix d'Abu Dhabi, Fernando Alonso et Lance Stroll devant se contenter de la dixième ligne de la grille de départ. Si l'Espagnol estime avoir extrait le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-en-est-reduite-a-se-battre-contre-cadillac-pour-la-finale,214085.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459244_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T17:33:00.591Z"
-  },
-  {
-   "id": "news_1rxfdzu",
-   "timestamp": "2026-12-05T16:56:00.000Z",
-   "category": "PADDOCK",
-   "title": "Les deux Racing Bulls en Q3, une journée 'presque parfaite' pour Lindblad",
-   "summary": "Racing Bulls a effectué un retournement de situation plutôt spectaculaire à Abu Dhabi après un vendredi très compliqué, marqué par des problèmes et un rythme très en retrait de ses concurrentes du milieu de peloton. Finalement, les deux pilotes ont amené les…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-deux-racing-bulls-en-q3-une-journee-presque-parfaite-pour-lindblad,214090.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459833_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T17:33:00.591Z"
   }
