@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T21:38:05.376Z",
+ "updated": "2026-12-06T22:08:09.552Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T22:08:05.376Z",
+ "next": "2026-12-06T22:38:09.552Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1fa9kz7",
+   "timestamp": "2026-12-06T21:39:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren envisage un droit de révision après la pénalité de Norris",
+   "summary": "Malgré la victoire impressionnante de Max Verstappen à Abu Dhabi, McLaren pensait avoir fait le nécessaire pour décrocher la troisième place du championnat constructeurs. La quatrième place de Lando Norris, ajoutée au troisième podium consécutif d'Oscar…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mclaren-envisage-droit-revision-penalite-norris-abu-dhabi/10881142/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-06T22:08:09.552Z"
+  },
   {
    "id": "news_1jxtpug",
    "timestamp": "2026-12-06T20:07:28.000Z",
@@ -921,19 +947,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YpbAkjd0/s6/zak-brown-mclaren-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T09:35:59.717Z"
-  },
-  {
-   "id": "news_10tzpfy",
-   "timestamp": "2026-12-06T08:32:50.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen a-t-il involontairement révélé le sexe de son deuxième enfant ?",
-   "summary": "Max Verstappen s'apprête à vivre une dernière course de la saison 2026 de Formule 1 particulièrement chargée en émotions à Abu Dhabi. Le quadruple champion du monde, qui a annoncé en début de semaine attendre un deuxième enfant avec Kelly Piquet, a peut-être…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-a-t-il-involontairement-revele-le-sexe-de-son-deuxieme-enfant,214111.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460117_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T09:05:56.205Z"
   }
  ]
 }
