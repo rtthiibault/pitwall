@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T10:06:04.478Z",
+ "updated": "2026-12-06T10:36:07.977Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T10:36:04.478Z",
+ "next": "2026-12-06T11:06:07.977Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 125
+   "n": 124
   },
   {
    "name": "F1i",
@@ -27,6 +27,45 @@
  ],
  "items": [
   {
+   "id": "news_16rmdcv",
+   "timestamp": "2026-12-06T10:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : le Grand Prix d'Abu Dhabi prolonge son contrat avec la F1 jusqu'en 2040",
+   "summary": "La Formule 1 a officialisé ce matin la prolongation du contrat du Grand Prix d'Abu Dhabi, qui restera inscrit au calendrier du championnat du monde jusqu'en 2040 au minimum. Présente dans la discipline depuis 2009, l'épreuve organisée sur le circuit de Yas…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-le-grand-prix-d-abu-dhabi-prolonge-son-contrat-avec-la-f1-jusqu-en,214122.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459975_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T10:36:07.977Z"
+  },
+  {
+   "id": "news_2n0x3m",
+   "timestamp": "2026-12-06T10:16:07.000Z",
+   "category": "PADDOCK",
+   "title": "La finale du championnat à Abu Dhabi jusqu'en 2040",
+   "summary": "Les dirigeants de la Formule 1 et les promoteurs du Grand Prix d'Abu Dhabi ont trouvé un accord pour prolonger de dix ans leur contrat, ce qui permettra au circuit de Yas Marina d'accueillir la finale de la saison jusqu'en 2040. Abu Dhabi a intégré le…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/finale-championnat-abu-dhabi-prolongation-2040/10880910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNyoQ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T10:36:07.977Z"
+  },
+  {
+   "id": "news_10tbf4p",
+   "timestamp": "2026-12-06T10:14:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le contrat du Grand Prix d’Abou Dhabi prolongé jusqu’en 2040",
+   "summary": "Arrivé au calendrier du championnat du monde de Formule 1 en 2009, le Grand Prix d’Abou Dhabi aura lieu sur le circuit de Yas Marina jusqu’en 2040 au moins, avec l’annonce ce dimanche matin de l’extension du contrat liant le circuit émirati à la Formule 1…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/le-contrat-du-grand-prix-dabou-dhabi-prolonge-jusquen-2040.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1638-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T10:36:07.977Z"
+  },
+  {
    "id": "news_q8h929",
    "timestamp": "2026-12-06T10:01:26.000Z",
    "category": "PADDOCK",
@@ -38,6 +77,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126016_490-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T10:06:04.478Z"
+  },
+  {
+   "id": "news_1o6rgj9",
+   "timestamp": "2026-12-06T10:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Les leçons de l'affaire Cadillac F1 : oui à General Motors, non aux investisseurs opportunistes selon Zak Brown",
+   "summary": "Après Mercedes et Toto Wolff, McLaren a également exprimé ses réserves concernant l'éventuelle revente de la participation majoritaire de TWG Global au sein de l'écurie Cadillac F1. Zak Brown estime qu'une opération permettant à un investisseur de réaliser une…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-lecons-de-l-affaire-cadillac-f1-oui-a-general-motors-non-aux-investisseurs,214115.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459784_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T10:36:07.977Z"
   },
   {
    "id": "news_ff23o1",
@@ -881,71 +933,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459681_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T13:02:00.024Z"
-  },
-  {
-   "id": "news_f9lbt",
-   "timestamp": "2026-12-05T12:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Sainz fixe un objectif minimum à Williams F1 pour la saison 2027",
-   "summary": "Carlos Sainz ne se fait guère d'illusions sur la capacité de Williams F1 à retrouver les avant-postes dès la saison prochaine, après une campagne 2026 particulièrement difficile pour l'écurie de Grove. L'Espagnol estime que le déficit de performance de sa…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-fixe-un-objectif-minimum-a-williams-f1-pour-la-saison-2027,214036.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459289_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T13:02:00.024Z"
-  },
-  {
-   "id": "news_1haf3gc",
-   "timestamp": "2026-12-05T12:18:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Mercedes F1 et Ferrari vont devoir réfléchir à l'avenir de leurs équipes clientes",
-   "summary": "L'introduction d'une nouvelle réglementation moteur en Formule 1 à l'horizon 2030 devrait entraîner une redistribution des cartes concernant les accords de fourniture de groupes propulseurs entre les constructeurs et leurs écuries clientes. Toto Wolff et…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-et-ferrari-vont-devoir-reflechir-a-l-avenir-de-leurs-equipes,214047.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1447510_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T13:02:00.024Z"
-  },
-  {
-   "id": "news_1mjwr1v",
-   "timestamp": "2026-12-05T12:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "George Russell pessimiste avant les qualifications : « Je ne pense pas me battre pour la pole »",
-   "summary": "Les classements sont une chose, les écarts quelque peu abyssaux constatés vendredi en sont une autre. Pour George Russell, rien de tout cela n’est une surprise. Mercedes s’attendait visiblement à souffrir à Abou Dhabi, là où McLaren et Red Bull avaient déjà…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/george-russell-pessimiste-avant-les-qualifications-je-ne-pense-pas-me-battre-pour-la-pole.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/11/DPPI_00126023_038.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "russell"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mercedes"
-   },
-   "firstSeen": "2026-12-05T12:31:55.370Z"
-  },
-  {
-   "id": "news_ear4n7",
-   "timestamp": "2026-12-05T11:40:38.000Z",
-   "category": "PADDOCK",
-   "title": "EL3 - Norris devance Russell, Verstappen agacé par le sous-virage",
-   "summary": "Lando Norris a envoyé un signal fort avant les qualifications du Grand Prix d'Abu Dhabi, sur le circuit de Yas Marina. Le pilote McLaren a bouclé un tour avec plus d'un dixième et demi d'avance sur George Russell, tandis que Max Verstappen a surtout souffert…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/el3-gp-abu-dhabi-norris-devant-russell/10880645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDZye0/s6/lando-norris-mclaren-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T12:01:48.995Z"
   }
  ]
 }
