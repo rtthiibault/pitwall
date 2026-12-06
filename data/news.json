@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T17:07:09.599Z",
+ "updated": "2026-12-06T17:37:15.025Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T17:37:09.599Z",
+ "next": "2026-12-06T18:07:15.025Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_16dqkam",
+   "timestamp": "2026-12-06T17:04:23.000Z",
+   "category": "TECHNIQUE",
+   "title": "Alonso accable son Aston Martin Honda à l'arrivée : 'cette saison était à la limite du dangereux'",
+   "summary": "Fernando Alonso ne regrettera certainement pas son Aston Martin AMR26, au volant de laquelle il vient de connaître l'une des saisons les plus difficiles de sa carrière en Formule 1. Le double champion du monde estime même que les écarts de vitesse en ligne…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alonso-accable-son-aston-martin-honda-a-l-arrivee-cette-saison-etait-a-la,214129.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460374_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T17:37:15.025Z"
+  },
   {
    "id": "news_1w1hw7x",
    "timestamp": "2026-12-06T17:00:00.000Z",
@@ -51,6 +64,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2GdKE9VY/s6/isack-hadjar-red-bull-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T17:07:09.599Z"
+  },
+  {
+   "id": "news_44e7qp",
+   "timestamp": "2026-12-06T16:49:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Russell refuse de récupérer sur tapis vert une position perdue face à Norris",
+   "summary": "George Russell a apporté un soutien inattendu à Lando Norris alors que le pilote McLaren faisait l'objet d'une enquête des commissaires sportifs à l'issue du Grand Prix d'Abu Dhabi, susceptible de faire basculer la troisième place du championnat des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-refuse-de-recuperer-sur-tapis-vert-une-position-perdue-face-a-norris,214138.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460406_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T17:37:15.025Z"
   },
   {
    "id": "news_1w8tpw0",
@@ -934,32 +960,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459917_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T18:33:07.749Z"
-  },
-  {
-   "id": "news_17cvylb",
-   "timestamp": "2026-12-05T17:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 veut 'finir en beauté' sa première saison, Bottas et Pérez en dernière ligne",
-   "summary": "Cadillac F1 ne pouvait pas espérer beaucoup mieux que la dernière ligne au GP d'Abu Dhabi, et il n'y a pas eu de miracle du côté de l'équipe dans la séance de qualifications. Valtteri Bottas a terminé 21e tandis que Sergio Pérez sera dernier sur la grille, les…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-veut-finir-en-beaute-sa-premiere-saison-bottas-et-perez-en-derniere,214084.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459451_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T18:03:04.045Z"
-  },
-  {
-   "id": "news_av9y1l",
-   "timestamp": "2026-12-05T17:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "Oscar Piastri, cinquième sur la grille à Abou Dhabi : « Nous n’avions pas le même rythme que les autres »",
-   "summary": "À Abou Dhabi, McLaren n’a pas réussi à suivre le rythme des meilleurs en qualifications. Oscar Piastri prendra le départ de la dernière manche de la saison depuis la troisième ligne, en cinquième position, à 0.266 seconde de la pole signée par Isack Hadjar. Le…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/oscar-piastri-cinquieme-sur-la-grille-a-abou-dhabi-nous-navions-pas-le-meme-rythme-que-les-autres.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Oscar-Piastri.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T18:03:04.045Z"
   }
  ]
 }
