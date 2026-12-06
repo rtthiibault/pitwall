@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T07:05:25.112Z",
+ "updated": "2026-12-06T07:35:46.328Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T07:35:25.112Z",
+ "next": "2026-12-06T08:05:46.328Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 120
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_174ehct",
+   "timestamp": "2026-12-06T07:26:09.000Z",
+   "category": "PADDOCK",
+   "title": "Comment Hadjar a franchi un cap : \"J'avais vraiment les crocs sur mon canapé\"",
+   "summary": "Isack Hadjar peut considérer depuis des semaines, voire des mois, que sa première année chez Red Bull est réussie. Mais face à la presse, il a souvent rappelé qu'il lui manquait encore quelque chose à ses yeux : une première victoire en Formule 1. Le Français…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/comment-hadjar-franchi-cap-premiere-pole-position/10880870/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDZaw0/s6/isack-hadjar-red-bull-racing-a-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T07:35:46.328Z"
+  },
   {
    "id": "news_12b4m7r",
    "timestamp": "2026-12-06T06:53:00.000Z",
@@ -908,19 +921,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2eZxeElY/s6/abu-dhabi.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T13:02:00.024Z"
-  },
-  {
-   "id": "news_1k4wsas",
-   "timestamp": "2026-12-05T08:57:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Red Bull a conservé de précieuses cartouches pour son moteur 2027",
-   "summary": "Red Bull Powertrains entend bien poursuivre le développement de son groupe propulseur pour la saison 2027 de Formule 1, malgré les restrictions découlant des évaluations de performance réalisées par la FIA dans le cadre du dispositif ADUO. Ben Hodgkinson, le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-a-conserve-de-precieuses-cartouches-pour-son-moteur-2027,214074.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459092_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T09:31:22.850Z"
   }
  ]
 }
