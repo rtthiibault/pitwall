@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T14:36:49.465Z",
+ "updated": "2026-12-06T15:06:53.478Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T15:06:49.465Z",
+ "next": "2026-12-06T15:36:53.478Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 121
+   "n": 120
   },
   {
    "name": "F1i",
@@ -27,6 +27,110 @@
  ],
  "items": [
   {
+   "id": "news_izig47",
+   "timestamp": "2026-12-06T15:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "5 choses à retenir d'un Grand Prix d'Abu Dhabi spectaculaire",
+   "summary": "L'avertissement de Verstappen pour 2027 Max Verstappen a affiché une forme impressionnante dans la seconde moitié de la saison 2026. Sa meilleure prestation est intervenue lors de la finale, à Abu Dhabi. Un joli coup stratégique de McLaren a semblé donner…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/5-choses-retenir-grand-prix-abu-dhabi-2026/10881001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJWe2/s6/le-depart-du-grand-prix-d-abu--2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T15:06:53.478Z"
+  },
+  {
+   "id": "news_c92mzr",
+   "timestamp": "2026-12-06T15:00:19.000Z",
+   "category": "PADDOCK",
+   "title": "Une victoire émouvante pour Verstappen après une « course folle »",
+   "summary": "Avec un dépassement dans l’avant-dernier tour sur Oscar Piastri, Max Verstappen est allé chercher au forceps sa 76e victoire en Formule 1, à l’issue d’un week-end difficile, au volant d’une Red Bull qui ne répondait pas comme il le souhaitait en début de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/une-victoire-emouvante-pour-verstappen-apres-une-course-folle.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2228.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-06T15:06:53.478Z"
+  },
+  {
+   "id": "news_15y692m",
+   "timestamp": "2026-12-06T14:51:22.000Z",
+   "category": "PADDOCK",
+   "title": "Tous les résultats et classements du Grand Prix d'Abu Dhabi F1 2026",
+   "summary": "... Continuez de lire",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/grand-prix-abu-dhabi-2026-resultats-classement/10880971/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjQg2/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T15:06:53.478Z"
+  },
+  {
+   "id": "news_tei45b",
+   "timestamp": "2026-12-06T14:50:38.000Z",
+   "category": "PADDOCK",
+   "title": "Deuxième, Oscar Piastri est passé tout proche de la victoire à Abou Dhabi : « La meilleure course de ma saison, de loin »",
+   "summary": "La victoire lui a échappé de peu. Deuxième du Grand Prix d’Abou Dhabi derrière Max Verstappen, Oscar Piastri est passé tout près d’un succès qui aurait conclu en beauté une saison 2026 compliquée. « Je suis évidemment déçu, j’aurais aimé gagner ! », a-t-il…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/deuxieme-oscar-piastri-est-passe-tout-proche-de-la-victoire-a-abou-dhabi-la-meilleure-course-de-ma-saison-de-loin.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Piastri-Abu-Dhabi.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "piastri"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-06T15:06:53.478Z"
+  },
+  {
+   "id": "news_gojrn7",
+   "timestamp": "2026-12-06T14:42:22.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen remporte le Grand Prix d'Abu Dhabi après un final à suspense",
+   "summary": "Max Verstappen a dépassé Oscar Piastri dans l'avant-dernier tour pour remporter sa cinquième victoire de la saison 2026 de Formule 1 à Abu Dhabi, tandis que McLaren a devancé Red Bull pour la troisième place du championnat constructeurs. Verstappen a pris le…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/verstappen-remporte-gp-abu-dhabi-2026-final-suspense/10880991/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaR182/s6/max-verstappen-red-bull-racing-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-06T15:06:53.478Z"
+  },
+  {
    "id": "news_5px663",
    "timestamp": "2026-12-06T14:33:08.000Z",
    "category": "PADDOCK",
@@ -38,6 +142,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2158.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T14:36:49.465Z"
+  },
+  {
+   "id": "news_86l14r",
+   "timestamp": "2026-12-06T14:31:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Verstappen gagne au GP d'Abu Dhabi, la 3e place du championnat constructeurs sous enquête",
+   "summary": "C'est l'heure de clore la saison 2026 de F1 avec la course du Grand Prix d'Abu Dhabi, 23e et dernière manche de l'année, qui se dispute ce dimanche sur le circuit de Yas Marina. Une grille de départ inédite nous attend pour cette course qui a la particularité…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-gagne-au-gp-d-abu-dhabi-la-3e-place-du-championnat-constructeurs,214104.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612060381.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T15:06:53.478Z"
   },
   {
    "id": "news_x6hl7y",
@@ -816,110 +933,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612040339.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T16:02:48.549Z"
-  },
-  {
-   "id": "news_1t0se54",
-   "timestamp": "2026-12-05T15:35:22.000Z",
-   "category": "PADDOCK",
-   "title": "F1 2026 : le bilan des duels en qualifications après Abu Dhabi",
-   "summary": "Après chaque séance de qualifications de Formule 1, Motorsport.com publie le bilan interne de chaque écurie entre ses deux pilotes. Lire aussi : Formule 1Isack Hadjar s'offre sa première pole position à Abu Dhabi ! Ces chiffres reposent exclusivement sur les…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/face-a-face-qualifications-2026-gp-abu-dhabi/10880720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T16:02:48.549Z"
-  },
-  {
-   "id": "news_9gm6gn",
-   "timestamp": "2026-12-05T15:35:21.000Z",
-   "category": "PADDOCK",
-   "title": "Isack Hadjar signe sa première pole en F1 : « Je me sens bien plus en contrôle de ma voiture »",
-   "summary": "C’est un jour qui fera date dans la carrière d’Isack Hadjar. Ce samedi 5 décembre, le pilote Red Bull est devenu poleman en Formule 1 pour la première fois de sa jeune carrière, à l’occasion du dernier Grand Prix de sa seconde saison dans la catégorie reine…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/isack-hadjar-signe-sa-premiere-pole-en-f1-je-me-sens-bien-plus-en-controle-de-ma-voiture.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1487.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T16:02:48.549Z"
-  },
-  {
-   "id": "news_k6t4zb",
-   "timestamp": "2026-12-05T15:33:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hadjar savoure sa première pole en F1 : 'J'ai cru que je n'en signerais pas cette année'",
-   "summary": "Isack Hadjar a signé sa première pole position en carrière ce samedi après-midi au Grand Prix d'Abu Dhabi, en dominant de la tête et des épaules la séance de qualification, puisqu'il a été en tête de la Q1, de la Q2 et de la Q3. Le pilote Red Bull sera donc…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-savoure-sa-premiere-pole-en-f1-j-ai-cru-que-je-n-en-signerais-pas-cette,214099.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612040331.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hadjar"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-05T16:02:48.549Z"
-  },
-  {
-   "id": "news_d533nd",
-   "timestamp": "2026-12-05T15:29:47.000Z",
-   "category": "PADDOCK",
-   "title": "Kimi Antonelli reconnaît la supériorité d’Isack Hadjar à Abou Dhabi : « Très content de la deuxième place »",
-   "summary": "Arrivés ensemble sur la grille de Formule 1 début 2025, Kimi Antonelli et Isack Hadjar faisaient débat il y a un an : lequel d’entre eux était, au regard du contexte, le meilleur rookie de l’année ? Depuis, le chemin parcouru par les deux pilotes est…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/kimi-antonelli-reconnait-la-superiorite-disack-hadjar-a-abou-dhabi-tres-content-de-la-deuxieme-place.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_145.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T15:32:45.126Z"
-  },
-  {
-   "id": "news_1vdejxe",
-   "timestamp": "2026-12-05T15:22:20.000Z",
-   "category": "PADDOCK",
-   "title": "George Russell 3e sur la grille à Abou Dhabi après une erreur en Q3 : « Bravo à Isack pour ce très beau tour »",
-   "summary": "George Russell avait peut-être de quoi faire mieux. Lors de son ultime tentative en Q3 sur le circuit de Yas Marina, le pilote Mercedes a d’abord signé le meilleur premier secteur, puis il a commis une faute qui l’a privé d’une meilleure place sur la grille. «…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/george-russell-3e-sur-la-grille-a-abou-dhabi-apres-une-erreur-en-q3-bravo-a-isack-pour-ce-tres-beau-tour.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/George-Russell-Abu-Dhabi.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "russell"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "mercedes"
-   },
-   "firstSeen": "2026-12-05T15:32:45.126Z"
-  },
-  {
-   "id": "news_1dr94ev",
-   "timestamp": "2026-12-05T15:21:36.000Z",
-   "category": "PADDOCK",
-   "title": "La grille de départ du Grand Prix d'Abu Dhabi F1 2026",
-   "summary": "1 Isack Hadjar(Red Bull) 2 Kimi Antonelli(Mercedes) 3 George Russell(Mercedes) 4 Max Verstappen(Red ... Continuez de lire",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/grille-depart-grand-prix-abu-dhabi-2026/10880690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdpnY/s6/isack-hadjar-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T15:32:45.126Z"
   }
  ]
 }
