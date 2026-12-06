@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T09:35:59.717Z",
+ "updated": "2026-12-06T10:06:04.478Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T10:05:59.717Z",
+ "next": "2026-12-06T10:36:04.478Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 124
+   "n": 125
   },
   {
    "name": "F1i",
@@ -26,6 +26,44 @@
   }
  ],
  "items": [
+  {
+   "id": "news_q8h929",
+   "timestamp": "2026-12-06T10:01:26.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren clarifie le futur rôle de Gianpiero Lambiase et fustige les « fake news »",
+   "summary": "Au mois d’avril, McLaren a annoncé le recrutement de Gianpiero Lambiase « au plus tard en 2028 », suivant les différents contrats en cours chez Red Bull et les périodes éventuelles de « congé de jardinage ». Ce dimanche matin à Abou Dhabi, Zak Brown, le patron…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-clarifie-le-futur-role-de-gianpiero-lambiase-et-fustige-les-fake-news.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126016_490-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T10:06:04.478Z"
+  },
+  {
+   "id": "news_ff23o1",
+   "timestamp": "2026-12-06T09:38:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Alonso affirme qu'il aurait dominé la plupart des Q1 en 2026 avec un moteur 'normal'",
+   "summary": "Fernando Alonso estime qu'il aurait pu signer le meilleur temps de la Q1 lors de la majorité des Grands Prix de la saison 2026 de Formule 1 si son Aston Martin avait disposé d'un moteur compétitif. Le double champion du monde, seulement 19e sur la grille de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alonso-affirme-qu-il-aurait-domine-la-plupart-des-q1-en-2026-avec-un-moteur,214114.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459857_hires.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "aston_martin"
+    ],
+    "managerModifiers": {
+     "powerUnit": 2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.92,
+    "impactLabel": "Moteur +2 pts | Cotes -8%"
+   },
+   "firstSeen": "2026-12-06T10:06:04.478Z"
+  },
   {
    "id": "news_c3h7mb",
    "timestamp": "2026-12-06T09:05:00.000Z",
@@ -906,45 +944,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/el3-gp-abu-dhabi-norris-devant-russell/10880645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoDZye0/s6/lando-norris-mclaren-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T12:01:48.995Z"
-  },
-  {
-   "id": "news_o18yj2",
-   "timestamp": "2026-12-05T11:34:57.000Z",
-   "category": "PADDOCK",
-   "title": "GP d’Abou Dhabi – EL3 : Lando Norris en tête avant les qualifications",
-   "summary": "À qui va revenir la dernière pole position de la saison ? Alors que Max Verstappen semblait très fort en Essais Libres 1, Lando Norris a dominé les deuxième et troisième séances libres du week-end. Le champion du monde 2025 a signé un chrono en 1:24.902, soit…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/gp-dabou-dhabi-el3-lando-norris-en-tete-avant-les-qualifications.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_879.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "norris"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-05T12:01:48.995Z"
-  },
-  {
-   "id": "news_4k9db5",
-   "timestamp": "2026-12-05T11:32:26.000Z",
-   "category": "PADDOCK",
-   "title": "F1 - GP d'Abu Dhabi 2026 - Essais Libres 3",
-   "summary": "Pos.PiloteVoitureTempsTours 1 Lando Norris McLaren Mercedes MCL40 1:24.902 17 2 George Russell Mercedes W17 1:25.062 16 3 Oscar Piastri McLaren Mercedes MCL40 1:25.104 16 4 Max Verstappen Red Bull RBPT Ford RB22 1:25.155 14 5 Kimi Antonelli Mercedes W17…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-essais-libres-3,214081.html",
-   "image": "",
    "impact": null,
    "firstSeen": "2026-12-05T12:01:48.995Z"
   }
