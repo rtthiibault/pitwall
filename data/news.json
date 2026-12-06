@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T19:37:46.468Z",
+ "updated": "2026-12-06T20:07:51.136Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T20:07:46.468Z",
+ "next": "2026-12-06T20:37:51.136Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 128
+   "n": 129
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_11i6ime",
+   "timestamp": "2026-12-06T19:09:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren F1 envisage un appel pour récupérer sa 3e place et annule son point presse",
+   "summary": "McLaren F1 étudie ce soir les différentes options à sa disposition après la pénalité de cinq secondes infligée à Lando Norris à l'issue du Grand Prix d'Abu Dhabi, qui lui a fait perdre la troisième place du championnat des constructeurs au profit de Red Bull…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-envisage-un-appel-pour-recuperer-sa-3e-place-et-annule-son-point,214157.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460767_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T20:07:51.136Z"
+  },
   {
    "id": "news_ibmye",
    "timestamp": "2026-12-06T18:27:25.000Z",
@@ -933,19 +946,6 @@
     "impactLabel": "Cotes +6%",
     "teamId": "aston_martin"
    },
-   "firstSeen": "2026-12-06T08:05:49.377Z"
-  },
-  {
-   "id": "news_yd0ldz",
-   "timestamp": "2026-12-06T07:57:11.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen aidera-t-il Hadjar à gagner ? \"Battre McLaren est la priorité\"",
-   "summary": "Pour la première fois depuis le Grand Prix de Miami 2023, un pilote Red Bull autre que Max Verstappen s'élancera depuis la pole position. Ce jour-là, le Néerlandais était parti neuvième, mais il avait dépassé Sergio Pérez pour prendre la tête au 48e tour avant…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/verstappen-aide-hadjar-battre-mclaren-priorite/10880874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0JXRy5yY/s6/isack-hadjar-red-bull-racing-m-2.jpg",
-   "impact": null,
    "firstSeen": "2026-12-06T08:05:49.377Z"
   }
  ]
