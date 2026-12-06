@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T18:37:36.833Z",
+ "updated": "2026-12-06T19:07:41.873Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T19:07:36.833Z",
+ "next": "2026-12-06T19:37:41.873Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 127
+   "n": 128
   },
   {
    "name": "F1i",
@@ -38,6 +38,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2558-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T18:37:36.833Z"
+  },
+  {
+   "id": "news_7kv7n8",
+   "timestamp": "2026-12-06T18:17:44.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton ironise et salue enfin une bataille en piste 'amusante' avec Leclerc",
+   "summary": "Lewis Hamilton considère que Ferrari a mené une expérience intéressante en matière de gestion de ses pilotes lors du Grand Prix d'Abu Dhabi, où lui et Charles Leclerc ont échangé leurs positions à plusieurs reprises avant de se livrer une bataille dans les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-ironise-et-salue-enfin-une-bataille-en-piste-amusante-avec-leclerc,214154.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460624_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T19:07:41.873Z"
   },
   {
    "id": "news_9pvt2g",
@@ -932,19 +945,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/verstappen-aide-hadjar-battre-mclaren-priorite/10880874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/0JXRy5yY/s6/isack-hadjar-red-bull-racing-m-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T08:05:49.377Z"
-  },
-  {
-   "id": "news_101uk2q",
-   "timestamp": "2026-12-06T07:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton s'est senti incompris par Vasseur et refuse de changer son approche",
-   "summary": "Lewis Hamilton a répondu aux déclarations de Frédéric Vasseur concernant son rôle dans le développement technique de Ferrari. Alors que le directeur de la Scuderia avait tenu à rappeler que le septuple champion du monde n'était ni le concepteur en chef de ses…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-s-est-senti-incompris-par-vasseur-et-refuse-de-changer-son-approche,214109.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_9_-30.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T08:05:49.377Z"
   }
