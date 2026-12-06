@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T16:37:04.132Z",
+ "updated": "2026-12-06T17:07:09.599Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T17:07:04.132Z",
+ "next": "2026-12-06T17:37:09.599Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 124
   },
   {
    "name": "F1i",
@@ -27,6 +27,58 @@
  ],
  "items": [
   {
+   "id": "news_1w1hw7x",
+   "timestamp": "2026-12-06T17:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Après une fin de saison difficile, Leclerc vise mieux en 2027 : « On aimerait remporter le championnat »",
+   "summary": "Finalement sixième du championnat du monde des Pilotes, Charles Leclerc estime avoir beaucoup appris en 2026. Vainqueur du Grand Prix de Grande-Bretagne, quelques semaines après le succès en Espagne de Lewis Hamilton, le Monégasque ne s’attendait pas à être le…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/apres-une-fin-de-saison-difficile-leclerc-vise-mieux-en-2027-on-aimerait-remporter-le-championnat.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2325-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T17:07:09.599Z"
+  },
+  {
+   "id": "news_1ugn181",
+   "timestamp": "2026-12-06T16:58:37.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar : \"On est passés de quelque chose de bien à quelque chose de terrible\"",
+   "summary": "Le Grand Prix d'Abu Dhabi ne s'est pas du tout passé comme Isack Hadjar l'avait imaginé. Le Français avait signé samedi sa première pole position en F1, au terme d'une première saison très réussie chez Red Bull, mais il n'a pas pu la convertir en victoire le…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/hadjar-passe-bien-a-terrible-abu-dhabi/10881082/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKE9VY/s6/isack-hadjar-red-bull-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T17:07:09.599Z"
+  },
+  {
+   "id": "news_1w8tpw0",
+   "timestamp": "2026-12-06T16:46:40.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen termine en beauté, pas Cadillac : les notes du Grand Prix d’Abou Dhabi",
+   "summary": "Max Verstappen : 10/10 Une qualif moyenne effacée par une course de très haute volée. Bravo ! Oscar Piastri : 9/10 Il a tout bien fait, dans la lignée de son excellente fin de saison. Sa gestion des gommes a failli être payante, à deux tours près. Kimi…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/verstappen-termine-en-beaute-pas-cadillac-les-notes-du-grand-prix-dabou-dhabi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/notes-Abou-Dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T17:07:09.599Z"
+  },
+  {
+   "id": "news_1jreny3",
+   "timestamp": "2026-12-06T16:36:00.000Z",
+   "category": "PADDOCK",
+   "title": "6e à l'arrivée, Hamilton pense déjà à s'attaquer au déficit de Ferrari dès son retour à Maranello",
+   "summary": "Lewis Hamilton a conclu sa deuxième saison avec Ferrari par une sixième place lors du Grand Prix d'Abu Dhabi, sans avoir véritablement été en mesure de se mêler à la lutte aux avant-postes. Le septuple champion du monde ne ressent toutefois pas de déception…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/6e-a-l-arrivee-hamilton-pense-deja-a-s-attaquer-au-deficit-de-ferrari-des-son,214136.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460380_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T17:07:09.599Z"
+  },
+  {
    "id": "news_yu2kkj",
    "timestamp": "2026-12-06T16:33:00.000Z",
    "category": "PADDOCK",
@@ -38,6 +90,32 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-1.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T16:37:04.132Z"
+  },
+  {
+   "id": "news_19ysa6i",
+   "timestamp": "2026-12-06T16:25:00.000Z",
+   "category": "PADDOCK",
+   "title": "Racing Bulls termine une saison 'solide' par une course décevante à Abu Dhabi",
+   "summary": "Racing Bulls n'a pas connu un dernier week-end de la saison de tout repos, mais l'équipe boucle l'année en cinquième position du championnat des constructeurs, un objectif convoité à l'époque de Toro Rosso et d'AlphaTauri pendant une quinzaine d'années, et que…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/racing-bulls-termine-une-saison-solide-par-une-course-decevante-a-abu-dhabi,214133.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460731_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T17:07:09.599Z"
+  },
+  {
+   "id": "news_1t1jfd4",
+   "timestamp": "2026-12-06T16:11:00.000Z",
+   "category": "PADDOCK",
+   "title": "Haas F1 remporte son duel à 10 millions de dollars face à Audi",
+   "summary": "Haas F1 a remporté son ultime duel avec Audi lors du Grand Prix d'Abu Dhabi, s'assurant ainsi la septième place du championnat des constructeurs 2026 avec un total de 32 points. Oliver Bearman a décroché le dernier point mis en jeu au terme d'une course durant…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/haas-f1-remporte-son-duel-a-10-millions-de-dollars-face-a-audi,214130.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460777_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T17:07:09.599Z"
   },
   {
    "id": "news_6kd083",
@@ -882,96 +960,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Oscar-Piastri.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T18:03:04.045Z"
-  },
-  {
-   "id": "news_161qoj5",
-   "timestamp": "2026-12-05T17:29:00.000Z",
-   "category": "PADDOCK",
-   "title": "Williams F1 a fait au mieux avec une Q2 pour Sainz à Abu Dhabi",
-   "summary": "Williams F1 termine la saison par une entrée en Q2 avec la 15e place de Carlos Sainz, qui est clairement le meilleur résultat que l'équipe pouvait espérer ce samedi aux qualifications du Grand Prix d'Abu Dhabi. L'équipe n'espérait pas vraiment mieux alors…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-a-fait-au-mieux-avec-une-q2-pour-sainz-a-abu-dhabi,214086.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459879_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T18:03:04.045Z"
-  },
-  {
-   "id": "news_14x3idc",
-   "timestamp": "2026-12-05T17:28:17.000Z",
-   "category": "TECHNIQUE",
-   "title": "Bortoleto furieux après une panne qui pourrait coûter cher à Audi",
-   "summary": "Gabriel Bortoleto a fait part de sa frustration après son élimination dès le début de la Q2 à Abu Dhabi, causée par un problème mécanique sur son Audi. Le Brésilien était dans son premier tour chronométré en Q2 sur le circuit de Yas Marina quand son équipe lui…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/gabriel-bortoleto-furieux-panne-audi-coute-cher/10880810/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrjGY/s6/gabriel-bortoleto-audi-f1-team-2.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "audi"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": -2
-    },
-    "bettingOddsMultiplier": 1.04,
-    "impactLabel": "Fiabilité -2 pts | Cotes +4%"
-   },
-   "firstSeen": "2026-12-05T17:33:00.591Z"
-  },
-  {
-   "id": "news_qgh0bm",
-   "timestamp": "2026-12-05T17:22:00.000Z",
-   "category": "PADDOCK",
-   "title": "« Je ne pourrais pas être plus fier de lui » : Hamilton dithyrambique après la pole d’Isack Hadjar",
-   "summary": "Sixième sur la grille de départ du Grand Prix d’Abou Dhabi, Lewis Hamilton s’est satisfait de sa performance, mais il a principalement tenu à saluer Isack Hadjar, qui a signé sa première pole position en Formule 1 ce samedi. Pour le septuple champion du monde…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/je-ne-pourrais-pas-etre-plus-fier-de-lui-hamilton-dithyrambique-apres-la-pole-disack-hadjar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/SI202612050201-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T17:33:00.591Z"
-  },
-  {
-   "id": "news_186d8e2",
-   "timestamp": "2026-12-05T17:17:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 subit un contretemps mécanique avant sa bataille finale avec Haas",
-   "summary": "Audi F1 n'a pas connu les qualifications qu'elle espérait à Abu Dhabi avant l'ultime manche de la saison 2026, décisive dans sa lutte avec Haas pour la septième place du championnat des constructeurs. Nico Hülkenberg s'élancera 12e après avoir une nouvelle…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-subit-un-contretemps-mecanique-avant-sa-bataille-finale-avec-haas,214088.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459872_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T18:03:04.045Z"
-  },
-  {
-   "id": "news_17dkehq",
-   "timestamp": "2026-12-05T17:11:00.000Z",
-   "category": "PADDOCK",
-   "title": "En difficulté avec sa Red Bull, Max Verstappen beau joueur : « Isack Hadjar a fait un super tour »",
-   "summary": "Pour la septième fois de l’année, Max Verstappen a été battu en qualifications par son équipier Isack Hadjar. Le Néerlandais en avait sans doute perdu l’habitude : depuis Daniel Ricciardo en 2018, aucun équipier ne l’avait autant inquiété sur un tour lancé…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/en-difficulte-avec-sa-red-bull-max-verstappen-beau-joueur-isack-hadjar-a-fait-un-super-tour.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1442.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T17:33:00.591Z"
-  },
-  {
-   "id": "news_nx98qw",
-   "timestamp": "2026-12-05T17:10:49.000Z",
-   "category": "PADDOCK",
-   "title": "Les simulations mettent Ferrari en difficulté chaque week-end selon Hamilton",
-   "summary": "Ferrari n'a plus grand-chose à jouer lors du dernier Grand Prix de la saison à Abu Dhabi, la deuxième place du championnat constructeurs étant déjà assurée. La Scuderia a toutefois donné l'impression, dans l'ensemble, d'être la quatrième force du plateau…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-simulations-difficulte-chaque-week-end-ferrari/10880797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T17:33:00.591Z"
   }
  ]
 }
