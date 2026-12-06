@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T13:06:36.503Z",
+ "updated": "2026-12-06T13:36:39.791Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T13:36:36.503Z",
+ "next": "2026-12-06T14:06:39.791Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_x6hl7y",
+   "timestamp": "2026-12-06T13:15:19.000Z",
+   "category": "PADDOCK",
+   "title": "VIDÉO – Le départ du Grand Prix d’Abou Dhabi de F1",
+   "summary": "Kimi Antonelli a pris le meilleur au départ du Grand Prix d’Abou Dhabi sur les deux Red Bull, Max Verstappen dépassant Isack Hadjar à la fin du premier tour de piste. Suivez le Grand Prix en live texte. The post VIDÉO – Le départ du Grand Prix d’Abou Dhabi de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/video-le-depart-du-grand-prix-dabou-dhabi-de-f1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1639-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T13:36:39.791Z"
+  },
   {
    "id": "news_1xf0pqa",
    "timestamp": "2026-12-06T12:31:32.000Z",
@@ -919,32 +932,6 @@
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-grille-de-depart,214098.html",
    "image": "",
    "impact": null,
-   "firstSeen": "2026-12-05T15:32:45.126Z"
-  },
-  {
-   "id": "news_1jbmcgo",
-   "timestamp": "2026-12-05T15:09:13.000Z",
-   "category": "PADDOCK",
-   "title": "GP d’Abou Dhabi – Qualifications : Première pole position pour Isack Hadjar !",
-   "summary": "Sur les onze dernières éditions du Grand Prix d’Abou Dhabi, onze fois le poleman s’est imposé. Isack Hadjar poursuivra-t-il la série dimanche pour aller s’offrir un premier succès en F1 ? Le Parisien s’est en tout cas donné toutes les chances en décrochant sa…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/gp-dabou-dhabi-qualifications-premiere-pole-position-pour-isack-hadjar.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1293.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hadjar"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
    "firstSeen": "2026-12-05T15:32:45.126Z"
   }
  ]
