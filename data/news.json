@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T08:05:49.377Z",
+ "updated": "2026-12-06T08:35:53.075Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T08:35:49.377Z",
+ "next": "2026-12-06T09:05:53.075Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1iw3yhj",
+   "timestamp": "2026-12-06T08:04:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren F1 en dit plus sur le futur rôle de Lambiase... et son arrivée ?",
+   "summary": "McLaren F1 a tenu il y a quelques minutes une rencontre avec les médias concernant l'arrivée de Gianpiero Lambiase. Zak Brown s'est amusé des nombreuses rumeurs ayant circulé sur les réseaux sociaux concernant cette conférence de presse à Abu Dhabi. Certains…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-en-dit-plus-sur-le-futur-role-de-lambiase-et-son-arrivee,214110.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1431348_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T08:35:53.075Z"
+  },
   {
    "id": "news_1uasr5y",
    "timestamp": "2026-12-06T08:00:00.000Z",
@@ -921,19 +934,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_435-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T11:01:37.058Z"
-  },
-  {
-   "id": "news_yjdr93",
-   "timestamp": "2026-12-05T10:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "'Hamilton, l'hypocrite' : Elon Musk attaque le septuple champion du monde de F1",
-   "summary": "Elon Musk s'en est pris à Lewis Hamilton sur son réseau social X, qualifiant le septuple champion du monde de Formule 1 d'hypocrite à la suite de son appel à une mobilisation internationale face à la crise humanitaire à Gaza. Le pilote Ferrari, qui s'est…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-l-hypocrite-elon-musk-attaque-le-septuple-champion-du-monde-de-f1,214078.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_11_-5.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T10:31:31.783Z"
   }
  ]
 }
