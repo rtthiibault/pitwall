@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T15:06:53.478Z",
+ "updated": "2026-12-06T15:36:57.051Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T15:36:53.478Z",
+ "next": "2026-12-06T16:06:57.051Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 120
+   "n": 119
   },
   {
    "name": "F1i",
@@ -26,6 +26,84 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ibfqyy",
+   "timestamp": "2026-12-06T15:31:36.000Z",
+   "category": "PADDOCK",
+   "title": "Huitième depuis la pole, Isack Hadjar a vécu « une journée un peu catastrophique »",
+   "summary": "Dépassé par Kimi Antonelli au départ, Isack Hadjar essayait de garder à l’esprit l’objectif global pour Red Bull, qui était d’aller chercher la troisième place du championnat des constructeurs. Après avoir perdu une place face à son équipier Max Verstappen, le…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/huitieme-depuis-la-pole-isack-hadjar-a-vecu-une-journee-un-peu-catastrophique.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1816-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-06T15:36:57.051Z"
+  },
+  {
+   "id": "news_1o9crpj",
+   "timestamp": "2026-12-06T15:11:02.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Norris sous enquête, la troisième place de McLaren au championnat en danger",
+   "summary": "Malgré la victoire de Max Verstappen, McLaren occupe provisoirement la troisième place finale du championnat constructeurs. L'écurie de Woking le doit à une manœuvre de Lando Norris dans le dernier tour, le Britannique étant parvenu à repasser George Russell…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/lando-norris-enquete-abu-dhabi-mclaren-troisieme-place-championnat-danger/10881019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDZ370/s6/lando-norris-mclaren.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T15:36:57.051Z"
+  },
+  {
+   "id": "news_tnzz68",
+   "timestamp": "2026-12-06T15:11:00.000Z",
+   "category": "PADDOCK",
+   "title": "Kimi Antonelli conclut son année de champion sur le podium à Abou Dhabi : « Un énorme merci à l’équipe »",
+   "summary": "Pour le dernier Grand Prix de son année de champion, Kimi Antonelli a eu droit à une course animée. Le pilote Mercedes a pris un bon départ, puis le premier passage par les stands a tout compliqué puisqu’il a dû patienter pour laisser passer la monoplace du…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/kimi-antonelli-conclut-son-annee-de-champion-sur-le-podium-a-abou-dhabi-un-enorme-merci-a-lequipe.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Antonelli-Abou-Dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T15:36:57.051Z"
+  },
+  {
+   "id": "news_1kchcob",
+   "timestamp": "2026-12-06T15:05:40.000Z",
+   "category": "PADDOCK",
+   "title": "En larmes après sa victoire, Verstappen a tenu une promesse et dit adieu à Lambiase",
+   "summary": "Max Verstappen s'est imposé au Grand Prix d'Abu Dhabi depuis la quatrième place sur la grille, remportant sa cinquième course de l'année et la 76e de sa carrière. Le pilote Red Bull a très certainement produit une de ses plus belles réalisations pour aller…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/en-larmes-apres-sa-victoire-verstappen-a-tenu-une-promesse-et-dit-adieu-a,214140.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460669_hires.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-06T15:36:57.051Z"
+  },
   {
    "id": "news_izig47",
    "timestamp": "2026-12-06T15:03:00.000Z",
@@ -129,6 +207,19 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-12-06T15:06:53.478Z"
+  },
+  {
+   "id": "news_1v0g40t",
+   "timestamp": "2026-12-06T14:38:35.000Z",
+   "category": "PADDOCK",
+   "title": "F1 - GP d'Abu Dhabi 2026 - Course",
+   "summary": "Pos.PiloteVoitureEcartArrêts 1 Max Verstappen Red Bull RBPT Ford RB22 58 tours - 1h28m51.010s 2 2 Oscar Piastri McLaren Mercedes MCL40 +1.672 1 3 Kimi Antonelli Mercedes W17 +2.315 2 4 Lando Norris McLaren Mercedes MCL40 +8.790 1 5 George Russell Mercedes W17…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-course,214127.html",
+   "image": "",
+   "impact": null,
+   "firstSeen": "2026-12-06T15:36:57.051Z"
   },
   {
    "id": "news_5px663",
@@ -855,84 +946,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/hyydnbpwuaa6-gh.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T16:32:53.602Z"
-  },
-  {
-   "id": "news_w6xkym",
-   "timestamp": "2026-12-05T16:01:04.000Z",
-   "category": "PADDOCK",
-   "title": "Les chiffres de la première pole position d’Isack Hadjar en Formule 1",
-   "summary": "1 – C’est la première pole position d’Isack Hadjar en Formule 1. Il l’a décrochée lors de la dernière qualification de la saison. 3 – Il a signé le meilleur temps de chacune des trois phases de la séance. 7 – C’est le nombre de fois où Isack Hadjar a battu Max…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/les-chiffres-de-la-premiere-pole-position-disack-hadjar-en-formule-1.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Isack-Hadjar.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hadjar"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-05T16:02:48.549Z"
-  },
-  {
-   "id": "news_1zv027",
-   "timestamp": "2026-12-05T16:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren F1 déchante en qualifications, Piastri et Norris reconnaissent la supériorité de Red Bull",
-   "summary": "McLaren n'a pas été en mesure de concrétiser les espoirs suscités par ses performances lors des essais libres du Grand Prix d'Abu Dhabi. Oscar Piastri et Lando Norris devront respectivement s'élancer des cinquième et septième positions, derrière les deux Red…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-dechante-en-qualifications-piastri-et-norris-reconnaissent-la,214092.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hyyhc2ywsaat_uj.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T16:32:53.602Z"
-  },
-  {
-   "id": "news_1kfi632",
-   "timestamp": "2026-12-05T15:52:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pierre Gasly félicite Isack Hadjar pour sa pole position : « Trop content pour lui ! »",
-   "summary": "Il suffisait de quelques détails pour que Pierre Gasly ne termine cette saison sur une très bonne note pour Alpine. 11e sur la grille de départ, le Tricolore a été devancé de peu par les deux pilotes Racing Bulls… l’histoire de la saison d’un pilote ayant…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-felicite-isack-hadjar-pour-sa-pole-position-trop-content-pour-lui.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_105-1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T16:02:48.549Z"
-  },
-  {
-   "id": "news_1xtnxj1",
-   "timestamp": "2026-12-05T15:51:10.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli et Russell félicitent Mercedes F1 d'avoir 'retourné la situation' en qualifs",
-   "summary": "Mercedes F1 a raté la pole position au Grand Prix d'Abu Dhabi, mais l'équipe continue à se montrer comme une des favorites en cette fin de saison après avoir dominé le week-end dernier et avoir remporté les deux titres mondiaux. Les deux pilotes se sont placés…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-et-russell-felicitent-mercedes-f1-d-avoir-retourne-la-situation-en,214093.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459452_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T16:32:53.602Z"
-  },
-  {
-   "id": "news_tpp3sl",
-   "timestamp": "2026-12-05T15:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen en retrait face à Hadjar : 'c'est quelque chose d'un peu étrange'",
-   "summary": "Max Verstappen n'a pas retrouvé les sensations qu'il espérait au volant de sa Red Bull lors des qualifications du Grand Prix d'Abu Dhabi, dont il prendra le départ depuis la quatrième position. Alors que son équipier Isack Hadjar a décroché la première pole…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-en-retrait-face-a-hadjar-c-est-quelque-chose-d-un-peu-etrange,214091.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612040339.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T16:02:48.549Z"
   }
  ]
 }
