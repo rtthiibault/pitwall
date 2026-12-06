@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T18:07:18.788Z",
+ "updated": "2026-12-06T18:37:36.833Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T18:37:18.788Z",
+ "next": "2026-12-06T19:07:36.833Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 125
+   "n": 127
   },
   {
    "name": "F1i",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_ibmye",
+   "timestamp": "2026-12-06T18:27:25.000Z",
+   "category": "RÈGLEMENT",
+   "title": "F1 2026 – Le classement final du Championnat du Monde de F1 après le Grand Prix d’Abou Dhabi",
+   "summary": "Kimi Antonelli et Mercedes avaient déjà remporté les deux titres mondiaux, le suspense principal portait sur la troisième place des deux championnats, qui reviennent finalement à George Russell et Red Bull, suite à la pénalité de Lando Norris après le dernier…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/f1-2026-le-classement-final-du-championnat-du-monde-de-f1-apres-le-grand-prix-dabou-dhabi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2558-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T18:37:36.833Z"
+  },
+  {
+   "id": "news_9pvt2g",
+   "timestamp": "2026-12-06T17:59:00.000Z",
+   "category": "PADDOCK",
+   "title": "Cadillac F1 conclut sa première année par une course 'douloureuse'",
+   "summary": "Cadillac F1 n'a pas connu une fin de saison facile au Grand Prix d'Abu Dhabi, avec une seule voiture à l'arrivée. Sergio Pérez a terminé 19e et dernier de la course tandis que son équipier a abandonné, et l'équipe n'a pas pu lutter contre les autres teams tout…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-conclut-sa-premiere-annee-par-une-course-douloureuse,214128.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460734_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T18:37:36.833Z"
+  },
+  {
    "id": "news_hswpbd",
    "timestamp": "2026-12-06T17:54:08.000Z",
    "category": "RÈGLEMENT",
@@ -38,6 +64,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2y7QE4e6/s6/lando-norris-mclaren.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T18:07:18.788Z"
+  },
+  {
+   "id": "news_1np58r4",
+   "timestamp": "2026-12-06T17:47:52.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Officiel : McLaren F1 perd sa troisième place au championnat sur tapis vert !",
+   "summary": "Coup de théâtre à l'issue du Grand Prix d'Abu Dhabi ! Lando Norris a écopé d'une pénalité de cinq secondes pour avoir quitté la piste et en avoir tiré un avantage durable lors de son affrontement avec George Russell en fin de course. Cette sanction, qui…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-mclaren-f1-perd-sa-troisieme-place-au-championnat-sur-tapis-vert,214152.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459953_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T18:37:36.833Z"
   },
   {
    "id": "news_2o59fs",
@@ -908,45 +947,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_9_-30.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T08:05:49.377Z"
-  },
-  {
-   "id": "news_174ehct",
-   "timestamp": "2026-12-06T07:26:09.000Z",
-   "category": "PADDOCK",
-   "title": "Comment Hadjar a franchi un cap : \"J'avais vraiment les crocs sur mon canapé\"",
-   "summary": "Isack Hadjar peut considérer depuis des semaines, voire des mois, que sa première année chez Red Bull est réussie. Mais face à la presse, il a souvent rappelé qu'il lui manquait encore quelque chose à ses yeux : une première victoire en Formule 1. Le Français…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/comment-hadjar-franchi-cap-premiere-pole-position/10880870/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDZaw0/s6/isack-hadjar-red-bull-racing-a-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T07:35:46.328Z"
-  },
-  {
-   "id": "news_12b4m7r",
-   "timestamp": "2026-12-06T06:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hülkenberg dénonce un calendrier de F1 devenu épuisant, Sainz défend Liberty Media",
-   "summary": "Le calendrier toujours plus exigeant de la Formule 1 continue de diviser les pilotes, alors que le championnat 2026 s'achève à Abu Dhabi au terme d'une succession particulièrement éprouvante de Grands Prix. Nico Hülkenberg a vivement critiqué le rythme imposé…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hulkenberg-denonce-un-calendrier-de-f1-devenu-epuisant-sainz-defend-liberty,214026.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459185_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T07:05:25.112Z"
-  },
-  {
-   "id": "news_15nwcm2",
-   "timestamp": "2026-12-06T06:21:00.000Z",
-   "category": "PADDOCK",
-   "title": "Guide de Noël 2026 : Le livre officiel des 24 Heures du Mans, toujours incontournable",
-   "summary": "Le mois de décembre est lancé et, comme chaque année, Nextgen-Auto vous proposera sa sélection de beaux ouvrages à glisser sous le sapin pour les fêtes de Noël. Si la Formule 1 occupe évidemment une place de choix dans nos suggestions, impossible de passer à…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/motorsport/guide-de-noel-2026-le-livre-officiel-des-24-heures-du-mans-toujours,214126.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/sans_titre-1-29.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T14:06:45.181Z"
   }
  ]
 }
