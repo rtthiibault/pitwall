@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T12:06:18.169Z",
+ "updated": "2026-12-06T12:36:21.435Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T12:36:18.169Z",
+ "next": "2026-12-06T13:06:21.435Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 127
+   "n": 126
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1xf0pqa",
+   "timestamp": "2026-12-06T12:31:32.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Avant-course",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-avant-course,214125.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460226_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T12:36:21.435Z"
+  },
   {
    "id": "news_1blhzuf",
    "timestamp": "2026-12-06T12:00:00.000Z",
@@ -932,19 +945,6 @@
     "impactLabel": "Cotes -5%",
     "teamId": "red_bull"
    },
-   "firstSeen": "2026-12-05T15:32:45.126Z"
-  },
-  {
-   "id": "news_dse93e",
-   "timestamp": "2026-12-05T15:08:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hadjar signe sa première pole en carrière au GP d'Abu Dhabi devant les Mercedes F1",
-   "summary": "C'est l'heure de la séance qualificative du Grand Prix d'Abu Dhabi, dernière manche de la saison 2026 de F1. Les 22 pilotes vont s'attaquer pour la 23e et dernière fois de l'année au chrono afin de se placer sur la grille de départ pour l'ultime course de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-signe-sa-premiere-pole-en-carriere-au-gp-d-abu-dhabi-devant-les-mercedes,214082.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459869_hires.jpg",
-   "impact": null,
    "firstSeen": "2026-12-05T15:32:45.126Z"
   }
  ]
