@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T17:37:15.025Z",
+ "updated": "2026-12-06T18:07:18.788Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T18:07:15.025Z",
+ "next": "2026-12-06T18:37:18.788Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 124
+   "n": 125
   },
   {
    "name": "F1i",
@@ -26,6 +26,84 @@
   }
  ],
  "items": [
+  {
+   "id": "news_hswpbd",
+   "timestamp": "2026-12-06T17:54:08.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Norris pénalisé, McLaren perd la troisième place du championnat",
+   "summary": "Lando Norris a reçu cinq secondes de pénalité après le Grand Prix d'Abu Dhabi. Le champion du monde a coupé la chicane des virages 6 et 7, puis a décidé de ne pas rendre aussitôt la position. La scène s'est produite dans l'avant-dernier tour, quand George…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/norris-penalise-mclaren-perd-troisieme-place-championnat-2026/10881107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7QE4e6/s6/lando-norris-mclaren.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T18:07:18.788Z"
+  },
+  {
+   "id": "news_2o59fs",
+   "timestamp": "2026-12-06T17:43:12.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Lando Norris pénalisé, Red Bull termine troisième du championnat",
+   "summary": "En lutte contre la Mercedes de George Russell lors de l’avant-dernier tour à Abou Dhabi, Lando Norris a coupé la chicane du virage n°6, lorsque son compatriote a tenté une attaque par l’intérieur. Les commissaires sportifs ont noté que le champion du monde…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/lando-norris-penalise-red-bull-termine-troisieme-du-championnat.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2435-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T18:07:18.788Z"
+  },
+  {
+   "id": "news_93xbtt",
+   "timestamp": "2026-12-06T17:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lewis Hamilton aux Tifosi : « Restez avec nous, ne perdez pas espoir, et forza Ferrari ! »",
+   "summary": "Comme en qualifications, Lewis Hamilton a donné le maximum pour tirer le plus possible d’une Ferrari qui n’avait pas le niveau des meilleures équipes lors du Grand Prix d’Abou Dhabi. Le Britannique estime qu’Abou Dhabi a montré ce que les week-ends précédents…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/lewis-hamilton-aux-tifosi-restez-avec-nous-ne-perdez-pas-espoir-et-forza-ferrari.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2491-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T18:07:18.788Z"
+  },
+  {
+   "id": "news_xjlam3",
+   "timestamp": "2026-12-06T17:37:00.000Z",
+   "category": "PADDOCK",
+   "title": "Audi F1 s'incline face à Haas et mesure le travail qui l'attend pour 2027",
+   "summary": "Audi F1 n'est pas parvenue à renverser la situation face à Haas lors du Grand Prix d'Abu Dhabi et doit finalement se contenter de la huitième place du championnat des constructeurs pour sa première saison en Formule 1. Nico Hülkenberg a terminé la dernière…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-s-incline-face-a-haas-et-mesure-le-travail-qui-l-attend-pour-2027,214132.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460661_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T18:07:18.788Z"
+  },
+  {
+   "id": "news_1v5jwmc",
+   "timestamp": "2026-12-06T17:25:00.000Z",
+   "category": "PADDOCK",
+   "title": "Gasly se félicite d'une neuvième place 'spéciale' mais veut mieux en 2027",
+   "summary": "Alpine F1 n'a jamais pu aller chercher la cinquième place de Racing Bulls au classement, mais l'équipe termine sa saison sur une bonne note avec la neuvième position de Pierre Gasly au Grand Prix d'Abu Dhabi, conférant deux points de plus à l'équipe d'Enstone…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gasly-se-felicite-d-une-neuvieme-place-speciale-mais-veut-mieux-en-2027,214134.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460375_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T18:07:18.788Z"
+  },
+  {
+   "id": "news_m6lrlo",
+   "timestamp": "2026-12-06T17:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Sainz et Albon sont heureux d'en finir avec la FW48 après un résultat anecdotique",
+   "summary": "Williams F1 a conclu sa saison avec un résultat similaire à son niveau global de l'année, puisque les deux pilotes ont franchi la ligne d'arrivée en 14e et 17e positions respectivement. Une performance qui résume malheureusement une année particulièrement…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-et-albon-sont-heureux-d-en-finir-avec-la-fw48-apres-un-resultat,214131.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460400_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T18:07:18.788Z"
+  },
   {
    "id": "news_16dqkam",
    "timestamp": "2026-12-06T17:04:23.000Z",
@@ -869,97 +947,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/sans_titre-1-29.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T14:06:45.181Z"
-  },
-  {
-   "id": "news_1eruuoz",
-   "timestamp": "2026-12-06T06:06:00.000Z",
-   "category": "PADDOCK",
-   "title": "18 ans sans titre en F1... mais pas de révolution nécessaire chez Ferrari selon Vasseur",
-   "summary": "Ferrari s'apprête à terminer une nouvelle saison de Formule 1 sans titre mondial, prolongeant une disette au championnat des constructeurs qui remonte désormais à 2008. Frédéric Vasseur ne considère toutefois pas que cette situation justifie une profonde…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/18-ans-sans-titre-en-f1-mais-pas-de-revolution-necessaire-chez-ferrari-selon,214048.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hyxro-hwoaah8uw.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T06:35:21.145Z"
-  },
-  {
-   "id": "news_en3hfa",
-   "timestamp": "2026-12-05T18:45:00.000Z",
-   "category": "PADDOCK",
-   "title": "« C’est un bon résumé de notre saison » : Victime d’un souci mécanique, Bortoleto estime avoir perdu une chance de Q3",
-   "summary": "C’est un week-end crucial pour Audi, revenue à deux petits points de Haas dans la lutte pour la septième place du classement des constructeurs. Le genre de week-ends où l’on souhaite que tout se passe à merveille, ce qui ne fut pas le cas pour Gabriel…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/cest-un-bon-resume-de-notre-saison-victime-dun-souci-mecanique-bortoleto-estime-avoir-perdu-une-chance-de-q3.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1381-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T19:03:11.565Z"
-  },
-  {
-   "id": "news_1jw4vxy",
-   "timestamp": "2026-12-05T18:13:22.000Z",
-   "category": "PADDOCK",
-   "title": "\"On s'est vus un peu plus beaux qu'on ne l'était\" chez McLaren",
-   "summary": "Les ambitions de McLaren pour la pole position au Grand Prix d'Abu Dhabi ont peut-être été amplifiées par son rythme en essais, alors que l'équipe doit désormais batailler pour devancer Red Bull dans la lutte pour la troisième place du championnat…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mclaren-plus-beaux-que-prevu-qualifs-norris-piastri-abu-dhabi/10880830/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YWKAMVBY/s6/oscar-piastri-mclaren.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T18:33:07.749Z"
-  },
-  {
-   "id": "news_1eswyhp",
-   "timestamp": "2026-12-05T18:10:00.000Z",
-   "category": "PADDOCK",
-   "title": "Comment une baisse de 10°C a contribué à la première pole de Hadjar en F1",
-   "summary": "Isack Hadjar est devenu à Abu Dhabi le 110e pilote de l'histoire de la Formule 1 à décrocher une pole position, au terme d'une séance de qualifications durant laquelle le Français s'est montré particulièrement à l'aise au volant de sa Red Bull. Le pilote de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/comment-une-baisse-de-10oc-a-contribue-a-la-premiere-pole-de-hadjar-en-f1,214100.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460044_hires.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hadjar"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-05T18:33:07.749Z"
-  },
-  {
-   "id": "news_1qey6ny",
-   "timestamp": "2026-12-05T18:10:00.000Z",
-   "category": "PADDOCK",
-   "title": "Huitième sur la grille, Charles Leclerc « n’a pas beaucoup d’espoir » pour le GP d’Abou Dhabi",
-   "summary": "Si Lewis Hamilton, sixième, est parvenu à séparer les McLaren en qualifications à Abou Dhabi, Charles Leclerc a connu une séance plus délicate, ne décrochant que la huitième position sur la grille. Le Monégasque évoque un souci sur sa monoplace, qui l’a…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/huitieme-sur-la-grille-charles-leclerc-na-pas-beaucoup-despoir-pour-le-gp-dabou-dhabi.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1444-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T18:33:07.749Z"
-  },
-  {
-   "id": "news_1q9zari",
-   "timestamp": "2026-12-05T17:53:28.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton déplore des simulations trop éloignées de la réalité chez Ferrari",
-   "summary": "Lewis Hamilton estime avoir réalisé l'une de ses meilleures séances de qualifications de la saison 2026 de Formule 1 à Abu Dhabi, malgré une sixième place sur la grille de départ. Le septuple champion du monde considère avoir extrait tout le potentiel de sa…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-deplore-des-simulations-trop-eloignees-de-la-realite-chez-ferrari,214103.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459917_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T18:33:07.749Z"
   }
  ]
 }
