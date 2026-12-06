@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T11:36:14.778Z",
+ "updated": "2026-12-06T12:06:18.169Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T12:06:14.778Z",
+ "next": "2026-12-06T12:36:18.169Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 125
+   "n": 127
   },
   {
    "name": "F1i",
@@ -26,6 +26,58 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1blhzuf",
+   "timestamp": "2026-12-06T12:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "LIVE F1 - GP d'Abu Dhabi : la course en direct à Yas Marina",
+   "summary": "C'est l'heure de clore la saison 2026 de F1 avec la course du Grand Prix d'Abu Dhabi, 23e et dernière manche de l'année, qui se dispute ce dimanche sur le circuit de Yas Marina. Une grille de départ inédite nous attend pour cette course qui a la particularité…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-gp-d-abu-dhabi-la-course-en-direct-a-yas-marina,214104.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612050157.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T12:06:18.169Z"
+  },
+  {
+   "id": "news_oha6od",
+   "timestamp": "2026-12-06T12:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "EN DIRECT – Hadjar en pole, suivez le Grand Prix d’Abou Dhabi 2026 en direct",
+   "summary": "EN DIRECT – Grand Prix d’Abou DhabiSuivez la course en direct commenté The post EN DIRECT – Hadjar en pole, suivez le Grand Prix d’Abou Dhabi 2026 en direct appeared first on AutoHebdo .",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/en-direct-hadjar-en-pole-suivez-le-grand-prix-dabou-dhabi-2026-en-direct.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Isack-Hadjar-Abu-Dhabi.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-06T12:06:18.169Z"
+  },
+  {
+   "id": "news_sh6kqk",
+   "timestamp": "2026-12-06T11:46:00.000Z",
+   "category": "PADDOCK",
+   "title": "Iwasa brille avec Red Bull mais son rêve de F1 s'éloigne",
+   "summary": "Ayumu Iwasa reconnaît que le temps commence à jouer contre lui dans sa quête d'un volant de titulaire en Formule 1. Malgré une nouvelle prestation convaincante au volant de la Red Bull lors des premiers essais libres du Grand Prix d'Abu Dhabi, le pilote…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/iwasa-brille-avec-red-bull-mais-son-reve-de-f1-s-eloigne,214119.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458937_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T12:06:18.169Z"
+  },
   {
    "id": "news_3u8k5s",
    "timestamp": "2026-12-06T11:18:22.000Z",
@@ -894,45 +946,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459869_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T15:32:45.126Z"
-  },
-  {
-   "id": "news_1x8uvsq",
-   "timestamp": "2026-12-05T14:21:33.000Z",
-   "category": "PADDOCK",
-   "title": "F1 - GP d'Abu Dhabi 2026 - Qualifications",
-   "summary": "Chronos après Q2 : Pos.PiloteVoitureTemps Q1Temps Q2Temps Q3 1 Isack Hadjar Red Bull RBPT Ford RB22 1:24.544 1:24.110 2 Max Verstappen Red Bull RBPT Ford RB22 1:24.635 1:24.171 3 Oscar Piastri McLaren Mercedes MCL40 1:25.028 1:24.360 4 George Russell Mercedes…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-qualifications,214097.html",
-   "image": "",
-   "impact": null,
-   "firstSeen": "2026-12-05T15:02:41.509Z"
-  },
-  {
-   "id": "news_501m55",
-   "timestamp": "2026-12-05T14:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton sur le dîner de fin de saison : « Lorsque je suis arrivé en F1, il n’y avait rien de tout cela »",
-   "summary": "Initialement prévu pour rendre hommage à Sebastian Vettel, qui prenait sa retraite à la fin de la saison 2022, le dîner d’Abou Dhabi est devenu une tradition pour les pilotes de Formule 1, qui peuvent ainsi se retrouver pour une soirée loin des circuits…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/hamilton-sur-le-diner-de-fin-de-saison-lorsque-je-suis-arrive-en-f1-il-ny-avait-rien-de-tout-cela.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Photo_groupe_1200x800.png",
-   "impact": null,
-   "firstSeen": "2026-12-05T14:32:22.563Z"
-  },
-  {
-   "id": "news_1d5jswy",
-   "timestamp": "2026-12-05T13:47:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Cadillac F1 va pouvoir prendre de l'avance sur ses rivaux avec son moteur V8",
-   "summary": "Cadillac va bénéficier d'un avantage dans le calendrier de développement des futurs moteurs V8 de Formule 1, dont l'introduction est prévue pour la saison 2030. Dans le cadre des discussions entre la FIA et les motoristes concernant la prochaine réglementation…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-va-pouvoir-prendre-de-l-avance-sur-ses-rivaux-avec-son-moteur-v8,213969.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_37_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T14:32:22.563Z"
   }
  ]
 }
