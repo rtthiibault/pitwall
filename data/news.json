@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T06:05:16.961Z",
+ "updated": "2026-12-06T06:35:21.145Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T06:35:16.961Z",
+ "next": "2026-12-06T07:05:21.145Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 121
+   "n": 120
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1eruuoz",
+   "timestamp": "2026-12-06T06:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "18 ans sans titre en F1... mais pas de révolution nécessaire chez Ferrari selon Vasseur",
+   "summary": "Ferrari s'apprête à terminer une nouvelle saison de Formule 1 sans titre mondial, prolongeant une disette au championnat des constructeurs qui remonte désormais à 2008. Frédéric Vasseur ne considère toutefois pas que cette situation justifie une profonde…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/18-ans-sans-titre-en-f1-mais-pas-de-revolution-necessaire-chez-ferrari-selon,214048.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hyxro-hwoaah8uw.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T06:35:21.145Z"
+  },
   {
    "id": "news_en3hfa",
    "timestamp": "2026-12-05T18:45:00.000Z",
@@ -908,19 +921,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1448833_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T09:01:01.948Z"
-  },
-  {
-   "id": "news_vbw75f",
-   "timestamp": "2026-12-05T08:14:22.000Z",
-   "category": "PADDOCK",
-   "title": "Pirelli annonce ses choix 2027 en espérant éviter les courses à un seul arrêt",
-   "summary": "Manufacturier unique de la Formule 1, Pirelli a présenté l'ensemble de sa gamme de pneus pour 2027, avec l'objectif d'améliorer le spectacle en augmentant le nombre d'arrêts au stand. Au terme d'un vaste programme d'essais et de développement, Pirelli a décidé…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pirelli-annonce-choix-2027-espere-limiter-courses-un-seul-arret/10880584/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T08:30:58.374Z"
   }
  ]
 }
