@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T15:36:57.051Z",
+ "updated": "2026-12-06T16:07:00.516Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T16:06:57.051Z",
+ "next": "2026-12-06T16:37:00.516Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 119
+   "n": 123
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_hjridu",
+   "timestamp": "2026-12-06T15:52:00.000Z",
+   "category": "PADDOCK",
+   "title": "Troisième d’un championnat remporté par son équipier, George Russell soulagé de tourner la page : « Je suis content que cette saison soit terminée »",
+   "summary": "À Yas Marina, les écarts étaient minimes devant, et George Russell a dû se battre dans un peloton très serré pour décrocher la cinquième place. « C’était une course où les écarts étaient très faibles, il n’y avait que très peu de marge chez les six premiers »…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/troisieme-dun-championnat-remporte-par-son-equipier-george-russell-soulage-de-tourner-la-page-je-suis-content-que-cette-saison-soit-terminee.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/George-Russell.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "russell"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mercedes"
+   },
+   "firstSeen": "2026-12-06T16:07:00.516Z"
+  },
+  {
+   "id": "news_2efqq9",
+   "timestamp": "2026-12-06T15:32:32.000Z",
+   "category": "PADDOCK",
+   "title": "Leclerc est heureux d'en finir avec la saison et espère moins de 'bruit' autour de Ferrari en 2027",
+   "summary": "Charles Leclerc termine la saison par une septième place à Abu Dhabi, qui lui offre la sixième place finale au championnat des pilotes. Malgré une victoire, il s'agit de son plus mauvais classement depuis la saison 2021, et il admet être heureux de voir…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-est-heureux-d-en-finir-avec-la-saison-et-espere-moins-de-bruit-autour,214135.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460398_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T16:07:00.516Z"
+  },
   {
    "id": "news_1ibfqyy",
    "timestamp": "2026-12-06T15:31:36.000Z",
@@ -51,6 +90,58 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-12-06T15:36:57.051Z"
+  },
+  {
+   "id": "news_68jtxn",
+   "timestamp": "2026-12-06T15:25:34.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar déplore une course 'catastrophique' malgré un bon premier relais",
+   "summary": "Isack Hadjar espérait forcément mieux qu'une huitième place au Grand Prix d'Abu Dhabi en s'élançant premier sur la grille, au lendemain de sa première pole position en carrière. Le pilote Red Bull s'est fait déborder au départ par Kimi Antonelli, puis par Max…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-deplore-une-course-catastrophique-malgre-un-bon-premier-relais,214137.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460492_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T16:07:00.516Z"
+  },
+  {
+   "id": "news_147x7v4",
+   "timestamp": "2026-12-06T15:23:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Stella défend Norris alors que McLaren pourrait perdre sa 3e place chez les commissaires",
+   "summary": "McLaren F1 n'est pas encore assurée de conserver sa troisième place au championnat des constructeurs malgré les deuxième et quatrième positions décrochées par Oscar Piastri et Lando Norris lors du Grand Prix d'Abu Dhabi. Ce dernier fait l'objet d'une enquête…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stella-defend-norris-alors-que-mclaren-pourrait-perdre-sa-3e-place-chez-les,214144.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460617_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T16:07:00.516Z"
+  },
+  {
+   "id": "news_1dg250m",
+   "timestamp": "2026-12-06T15:20:40.000Z",
+   "category": "PADDOCK",
+   "title": "Troisième à Abu Dhabi, Antonelli termine avec 'fierté' une saison historique",
+   "summary": "Kimi Antonelli a terminé sur le podium de la dernière course de la saison, son 18e de l'année, après sa troisième place au Grand Prix d'Abu Dhabi. Le pilote Mercedes F1 conclut ainsi en beauté la saison de son titre mondial, puisqu'il est devenu au Mexique le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/troisieme-a-abu-dhabi-antonelli-termine-avec-fierte-une-saison-historique,214141.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460665_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T16:07:00.516Z"
+  },
+  {
+   "id": "news_lnibq2",
+   "timestamp": "2026-12-06T15:13:44.000Z",
+   "category": "PADDOCK",
+   "title": "Piastri est 'déçu' mais finit solidement une année 'pas facile' pour lui",
+   "summary": "Oscar Piastri pourrait être heureux d'avoir terminé pour la troisième fois de suite sur le podium, mais le pilote McLaren F1 sera évidemment déçu d'avoir concédé la victoire à deux tours de l'arrivée à Max Verstappen, après un dépassement qui n'a laissé aucune…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-est-decu-mais-finit-solidement-une-annee-pas-facile-pour-lui,214142.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460373_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T16:07:00.516Z"
   },
   {
    "id": "news_1o9crpj",
@@ -116,6 +207,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJWe2/s6/le-depart-du-grand-prix-d-abu--2.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T15:06:53.478Z"
+  },
+  {
+   "id": "news_171jyfh",
+   "timestamp": "2026-12-06T15:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Course",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-course,214143.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460344_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T16:07:00.516Z"
   },
   {
    "id": "news_c92mzr",
@@ -855,97 +959,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459833_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T17:33:00.591Z"
-  },
-  {
-   "id": "news_1giljq9",
-   "timestamp": "2026-12-05T16:43:58.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen encore dérouté par ses problèmes d'équilibre chez Red Bull",
-   "summary": "Pour la première fois depuis le Grand Prix de Miami 2023, un coéquipier de Max Verstappen a décroché la pole position en Formule 1. À l'époque, il s'agissait de Sergio Pérez, même si la course disputée ensuite avait coupé l'élan du Mexicain. À Abu Dhabi ce…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/verstappen-encore-deroute-problemes-equilibre-red-bull/10880783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbAJXg0/s6/max-verstappen-red-bull-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T17:02:56.886Z"
-  },
-  {
-   "id": "news_1737j3",
-   "timestamp": "2026-12-05T16:43:00.000Z",
-   "category": "PADDOCK",
-   "title": "Alpine F1 aux portes de la Q3, Gasly veut briller pour sa 200e en présence de Prost",
-   "summary": "Alpine F1 a une nouvelle fois échoué aux portes de la Q3 lors des qualifications du Grand Prix d'Abu Dhabi, Pierre Gasly et Franco Colapinto devant respectivement se contenter des 11e et 13e positions sur la grille de départ. Un résultat représentatif de la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alpine-f1-aux-portes-de-la-q3-gasly-veut-briller-pour-sa-200e-en-presence-de,214089.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459875_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T17:02:56.886Z"
-  },
-  {
-   "id": "news_1xms45h",
-   "timestamp": "2026-12-05T16:31:14.000Z",
-   "category": "PADDOCK",
-   "title": "La grille de départ du Grand Prix d’Abou Dhabi de F1 2026",
-   "summary": "Voilà deux ans qu’il l’attendait, elle est enfin là. La première pole position d’Isack Hadjar est arrivée lors du dernier rendez-vous de la saison 2026 de F1, à Abou Dhabi, là où l’on attendait plutôt une McLaren, ou bien son coéquipier Max Verstappen en tête…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/la-grille-de-depart-du-grand-prix-dabou-dhabi-de-f1-2026.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1501.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T16:32:53.602Z"
-  },
-  {
-   "id": "news_ea1c6h",
-   "timestamp": "2026-12-05T16:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "Haas F1 a connu 'une qualification décevante' au GP d'Abu Dhabi",
-   "summary": "Les pilotes Haas F1 se sont respectivement qualifiés 14e et 18e pour le Grand Prix d'Abu Dhabi, Oliver Bearman franchissant la Q1 contrairement à son équipier. Le Britannique espérait faire mieux mais n'a pas progressé entre ses deux tours de Q2, ce qui l'a…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/haas-f1-a-connu-une-qualification-decevante-au-gp-d-abu-dhabi,214087.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459837_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T17:02:56.886Z"
-  },
-  {
-   "id": "news_10w1maf",
-   "timestamp": "2026-12-05T16:29:54.000Z",
-   "category": "PADDOCK",
-   "title": "\"Ils se sont débarrassés du vieux\" : Hamilton tacle Marko après la pole de Hadjar",
-   "summary": "Lewis Hamilton s'est réjoui de voir Isack Hadjar signer sa première pole position en Formule 1 avec Red Bull au Grand Prix d'Abu Dhabi, tout en lançant une pique à l'ancien conseiller de l'écurie, Helmut Marko. Il a évoqué \"des changements positifs\" depuis…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/hamilton-tacle-marko-apres-pole-hadjar/10880770/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T16:32:53.602Z"
-  },
-  {
-   "id": "news_1cmvbov",
-   "timestamp": "2026-12-05T16:21:00.000Z",
-   "category": "PADDOCK",
-   "title": "Leclerc pointe des erreurs 'sur lesquelles je ne vais pas trop m'étendre', désabusé avant la course",
-   "summary": "Charles Leclerc ne nourrit guère d'illusions concernant ses perspectives pour la dernière course de la saison 2026 de Formule 1 à Abu Dhabi. Huitième sur la grille de départ, le pilote Ferrari estime avoir exploité au mieux le potentiel dont il disposait en…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-pointe-des-erreurs-sur-lesquelles-je-ne-vais-pas-trop-m-etendre,214094.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hyybfoowaaevdiv.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T17:02:56.886Z"
-  },
-  {
-   "id": "news_12txpb6",
-   "timestamp": "2026-12-05T16:10:36.000Z",
-   "category": "PADDOCK",
-   "title": "'On ne pouvait pas aller plus vite' : Hamilton est ravi de sa sixième place à Abu Dhabi",
-   "summary": "Lewis Hamilton a réussi à signer le sixième temps de la séance qualificative du Grand Prix d'Abu Dhabi, et il s'élancera donc en troisième ligne de la grille de départ aux côtés d'Oscar Piastri. Bien que cette position pourrait être frustrante, le pilote…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/on-ne-pouvait-pas-aller-plus-vite-hamilton-est-ravi-de-sa-sixieme-place-a-abu,214095.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hyydnbpwuaa6-gh.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T16:32:53.602Z"
   }
  ]
 }
