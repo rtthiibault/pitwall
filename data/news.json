@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T20:07:51.136Z",
+ "updated": "2026-12-06T20:37:55.788Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T20:37:51.136Z",
+ "next": "2026-12-06T21:07:55.788Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 129
+   "n": 131
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1jxtpug",
+   "timestamp": "2026-12-06T20:07:28.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Officiel : McLaren F1, 'en désaccord avec la FIA', se donne du temps pour étudier un appel",
+   "summary": "Après avoir annulé son point presse, McLaren F1 a finalement publié son communiqué officiel à l'issue du Grand Prix d'Abu Dhabi, mais l'écurie de Woking n'a pas encore annoncé si elle engagerait une procédure pour contester la pénalité infligée à Lando Norris…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-mclaren-f1-en-desaccord-avec-la-fia-se-donne-du-temps-pour-etudier-un,214161.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hy3bwrywgaeu4o8.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T20:37:55.788Z"
+  },
+  {
+   "id": "news_1ggr0q8",
+   "timestamp": "2026-12-06T19:44:05.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Red Bull savoure sa 3e place et félicite la FIA d'avoir sanctionné Norris 'sans compliquer les choses'",
+   "summary": "Laurent Mekies a salué le travail de la FIA et des commissaires sportifs après la pénalité infligée à Lando Norris à l'issue du Grand Prix d'Abu Dhabi, qui a permis à Red Bull Racing de décrocher la troisième place du championnat des constructeurs. Le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-savoure-sa-3e-place-et-felicite-la-fia-d-avoir-sanctionne-norris-sans,214156.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460147_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T20:37:55.788Z"
+  },
   {
    "id": "news_11i6ime",
    "timestamp": "2026-12-06T19:09:00.000Z",
@@ -908,45 +934,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460117_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T09:05:56.205Z"
-  },
-  {
-   "id": "news_1iw3yhj",
-   "timestamp": "2026-12-06T08:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren F1 en dit plus sur le futur rôle de Lambiase... et son arrivée ?",
-   "summary": "McLaren F1 a tenu il y a quelques minutes une rencontre avec les médias concernant l'arrivée de Gianpiero Lambiase. Zak Brown s'est amusé des nombreuses rumeurs ayant circulé sur les réseaux sociaux concernant cette conférence de presse à Abu Dhabi. Certains…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-en-dit-plus-sur-le-futur-role-de-lambiase-et-son-arrivee,214110.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1431348_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T08:35:53.075Z"
-  },
-  {
-   "id": "news_1uasr5y",
-   "timestamp": "2026-12-06T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Fernando Alonso relativise l’année difficile d’Aston Martin : « Nous sommes dans le même bateau que neuf autres équipes »",
-   "summary": "Dix-neuvième, partageant la dixième ligne de la grille de départ avec son équipier Lance Stroll, Fernando Alonso n’a pas pu faire grand-chose pour embellir la fin de saison d’Aston Martin, au moins en qualifications. L’Espagnol estime avoir piloté…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/fernando-alonso-relativise-lannee-difficile-daston-martin-nous-sommes-dans-le-meme-bateau-que-neuf-autres-equipes.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1611-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "alonso"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "aston_martin"
-   },
-   "firstSeen": "2026-12-06T08:05:49.377Z"
   }
  ]
 }
