@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T09:05:56.205Z",
+ "updated": "2026-12-06T09:35:59.717Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T09:35:56.205Z",
+ "next": "2026-12-06T10:05:59.717Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 123
+   "n": 124
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_c3h7mb",
+   "timestamp": "2026-12-06T09:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar et les pilotes Mercedes F1 prédisent 'beaucoup de bagarre' pour la victoire",
+   "summary": "La bataille pourrait faire rage pour la victoire au Grand Prix d'Abu Dhabi, une course qui verra deux équipes sur les deux premières lignes. Mais sur un circuit où le poleman s'est imposé lors des 11 dernières éditions, le départ sera crucial. Néanmoins, la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-et-les-pilotes-mercedes-f1-predisent-beaucoup-de-bagarre-pour-la,214101.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460060_hires.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-06T09:35:59.717Z"
+  },
+  {
+   "id": "news_8pj2lf",
+   "timestamp": "2026-12-06T09:02:18.000Z",
+   "category": "PADDOCK",
+   "title": "Zak Brown critique à son tour vivement les propriétaires de Cadillac",
+   "summary": "La vente supposée de l'actionnariat de TWG Global chez Cadillac continue de faire grincer des dents dans le paddock. Une semaine après les critiques du patron de Mercedes, Toto Wolff, qui avait accusé les propriétaires d'être \"tout dans le spectacle, rien dans…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/zak-brown-critique-vivement-proprietaires-cadillac/10880884/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbAkjd0/s6/zak-brown-mclaren-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T09:35:59.717Z"
+  },
   {
    "id": "news_10tzpfy",
    "timestamp": "2026-12-06T08:32:50.000Z",
@@ -908,32 +947,6 @@
    "image": "",
    "impact": null,
    "firstSeen": "2026-12-05T12:01:48.995Z"
-  },
-  {
-   "id": "news_1b0d4j2",
-   "timestamp": "2026-12-05T11:32:00.000Z",
-   "category": "PADDOCK",
-   "title": "GP d'Abu Dhabi, EL3 : Norris reste en tête, Verstappen s'énerve sur une Red Bull capricieuse",
-   "summary": "La deuxième journée du Grand Prix d'Abu Dhabi, dernière manche de la saison 2026 de F1, débute ce samedi matin avec les EL3, la dernière séance d'essais libres du week-end, mais aussi de l'année. Une heure de roulage qui se tient de jour, alors que le reste du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gp-d-abu-dhabi-el3-norris-reste-en-tete-verstappen-s-enerve-sur-une-red-bull,214063.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459612_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T12:01:48.995Z"
-  },
-  {
-   "id": "news_ey1lk6",
-   "timestamp": "2026-12-05T10:58:00.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff maintient ses accusations sur Cadillac et rappelle le coût pour les autres équipes de F1",
-   "summary": "Toto Wolff a quelque peu tempéré ses critiques à l'encontre des propriétaires de Cadillac F1 à Abu Dhabi, après avoir été vivement rappelé à l'ordre jeudi par Marcin Budkowski, le directeur de l'écurie américaine. Le patron de Mercedes reconnaît avoir…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-maintient-ses-accusations-sur-cadillac-et-rappelle-le-cout-pour-les,214045.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459113_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T11:31:42.502Z"
   }
  ]
 }
