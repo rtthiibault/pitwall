@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T08:35:53.075Z",
+ "updated": "2026-12-06T09:05:56.205Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-06T09:05:53.075Z",
+ "next": "2026-12-06T09:35:56.205Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_10tzpfy",
+   "timestamp": "2026-12-06T08:32:50.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen a-t-il involontairement révélé le sexe de son deuxième enfant ?",
+   "summary": "Max Verstappen s'apprête à vivre une dernière course de la saison 2026 de Formule 1 particulièrement chargée en émotions à Abu Dhabi. Le quadruple champion du monde, qui a annoncé en début de semaine attendre un deuxième enfant avec Kelly Piquet, a peut-être…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-a-t-il-involontairement-revele-le-sexe-de-son-deuxieme-enfant,214111.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460117_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-06T09:05:56.205Z"
+  },
   {
    "id": "news_1iw3yhj",
    "timestamp": "2026-12-06T08:04:00.000Z",
@@ -921,19 +934,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459113_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-05T11:31:42.502Z"
-  },
-  {
-   "id": "news_1u63l6v",
-   "timestamp": "2026-12-05T10:50:00.000Z",
-   "category": "PADDOCK",
-   "title": "« Une belle surprise » : Vandoorne de retour en F1 le temps d’une séance",
-   "summary": "Aston Martin avait adopté une stratégie particulière lors des Essais Libres 1 du Grand Prix d’Abou Dhabi, prenant le parti de remplacer ses deux titulaires, Fernando Alonso et Lance Stroll. L’Espagnol laissait sa place à Jak Crawford pour la dernière séance…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/une-belle-surprise-vandoorne-de-retour-en-f1-le-temps-dune-seance.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_435-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-05T11:01:37.058Z"
   }
  ]
 }
