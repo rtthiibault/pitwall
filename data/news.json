@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T12:11:45.582Z",
+ "updated": "2026-12-07T12:41:49.497Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T12:41:45.582Z",
+ "next": "2026-12-07T13:11:49.497Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_3ekau5",
+   "timestamp": "2026-12-07T12:16:19.000Z",
+   "category": "PADDOCK",
+   "title": "Sainz étonné de voir des pilotes zapper les essais Pirelli à Abu Dhabi",
+   "summary": "Le pilote Williams Carlos Sainz a été surpris d'apprendre que plusieurs pilotes du milieu de grille allaient faire l'impasse sur les essais Pirelli prévus mardi à Abu Dhabi. Comme le veut l'usage, les 11 écuries de F1 feront rouler deux voitures mardi sur le…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/sainz-etonne-pilotes-zapper-essais-pirelli-abu-dhabi/10881196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJ4wY/s6/carlos-sainz-williams-sergio-p.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T12:41:49.497Z"
+  },
+  {
+   "id": "news_n3t1oh",
+   "timestamp": "2026-12-07T12:12:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren envisage de contester la pénalité de Lando Norris",
+   "summary": "Le feuilleton de la saison 2026 de Formule 1 n’est peut-être pas tout à fait arrivé à son terme ! Max Verstappen a remporté l’ultime manche de la saison, mais c’est désormais sur le terrain juridique que pourrait se jouer le dernier duel de l’année. Arrivée à…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-envisage-de-contester-la-penalite-de-lando-norris.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2729.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-07T12:41:49.497Z"
+  },
   {
    "id": "news_1g7fqmq",
    "timestamp": "2026-12-07T12:01:00.000Z",
@@ -820,6 +859,19 @@
    "firstSeen": "2026-12-06T16:07:00.516Z"
   },
   {
+   "id": "news_1xf0pqa",
+   "timestamp": "2026-12-06T15:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Avant-course",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-avant-course,214125.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460226_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T12:41:49.497Z"
+  },
+  {
    "id": "news_c92mzr",
    "timestamp": "2026-12-06T15:00:19.000Z",
    "category": "PADDOCK",
@@ -908,45 +960,6 @@
     "impactLabel": "Cotes -5%",
     "teamId": "red_bull"
    },
-   "firstSeen": "2026-12-06T15:06:53.478Z"
-  },
-  {
-   "id": "news_1v0g40t",
-   "timestamp": "2026-12-06T14:38:35.000Z",
-   "category": "PADDOCK",
-   "title": "F1 - GP d'Abu Dhabi 2026 - Course",
-   "summary": "Pos.PiloteVoitureEcartArrêts 1 Max Verstappen Red Bull RBPT Ford RB22 58 tours - 1h28m51.010s 2 2 Oscar Piastri McLaren Mercedes MCL40 +1.672 1 3 Kimi Antonelli Mercedes W17 +2.315 2 4 Lando Norris McLaren Mercedes MCL40 +8.790 1 5 George Russell Mercedes W17…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/resultats/f1-gp-d-abu-dhabi-2026-course,214127.html",
-   "image": "",
-   "impact": null,
-   "firstSeen": "2026-12-06T15:36:57.051Z"
-  },
-  {
-   "id": "news_5px663",
-   "timestamp": "2026-12-06T14:33:08.000Z",
-   "category": "PADDOCK",
-   "title": "Grand Prix d’Abou Dhabi : Max Verstappen s’impose en doublant Oscar Piastri sur le fil !",
-   "summary": "Plus d’informations à suivre… F1 – Grand Prix d’Abou DhabiLe classement de la course The post Grand Prix d’Abou Dhabi : Max Verstappen s’impose en doublant Oscar Piastri sur le fil ! appeared first on AutoHebdo .",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/grand-prix-dabou-dhabi-max-verstappen-simpose-en-doublant-oscar-piastri-sur-le-fil.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2158.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T14:36:49.465Z"
-  },
-  {
-   "id": "news_86l14r",
-   "timestamp": "2026-12-06T14:31:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Verstappen gagne au GP d'Abu Dhabi, la 3e place du championnat constructeurs sous enquête",
-   "summary": "C'est l'heure de clore la saison 2026 de F1 avec la course du Grand Prix d'Abu Dhabi, 23e et dernière manche de l'année, qui se dispute ce dimanche sur le circuit de Yas Marina. Une grille de départ inédite nous attend pour cette course qui a la particularité…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-gagne-au-gp-d-abu-dhabi-la-3e-place-du-championnat-constructeurs,214104.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612060381.jpg",
-   "impact": null,
    "firstSeen": "2026-12-06T15:06:53.478Z"
   }
  ]
