@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T22:13:41.086Z",
+ "updated": "2026-12-07T22:43:47.641Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T22:43:41.086Z",
+ "next": "2026-12-07T23:13:47.641Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,12 +12,12 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 123
   },
   {
    "name": "F1i",
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "err": "fetch failed"
   },
   {
    "name": "AutoHebdo",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_19s39ei",
+   "timestamp": "2026-12-07T22:18:43.000Z",
+   "category": "PADDOCK",
+   "title": "Vidéo - Grand Prix, le Talk de la F1 - Débriefing du Grand Prix d'Abu Dhabi 2026",
+   "summary": "Rediffusion de l'émission 'Grand Prix', le talk de la F1, du 7 décembre 2026, qui revient sur le GP d'Abu Dhabi avec la très belle victoire de Max Verstappen et la 3e place ratée de McLaren ! On a aussi abordé la fin de saison décevante de Ferrari, la pole…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/videos/video-grand-prix-le-talk-de-la-f1-debriefing-du-grand-prix-d-abu-dhabi-2026,214193.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/grandprixabudhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T22:43:47.641Z"
+  },
   {
    "id": "news_cvpuhp",
    "timestamp": "2026-12-07T19:30:04.000Z",
@@ -857,32 +870,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460777_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T17:07:09.599Z"
-  },
-  {
-   "id": "news_6kd083",
-   "timestamp": "2026-12-06T16:07:00.000Z",
-   "category": "PADDOCK",
-   "title": "Max Verstappen ému comme rarement après sa victoire à Abu Dhabi",
-   "summary": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi de Formule 1 pour la sixième fois, mais cette victoire a une saveur particulière pour lui. Le Néerlandais est revenu aux avant-postes en fin d'épreuve, avant de dépasser Oscar Piastri dans l'avant-dernier…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/max-verstappen-emu-comme-rarement-apres-victoire-abu-dhabi/10881051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "max_verstappen"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-06T16:37:04.132Z"
   }
  ]
 }
