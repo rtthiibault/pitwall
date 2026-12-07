@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T10:11:10.083Z",
+ "updated": "2026-12-07T10:41:15.474Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T10:41:10.083Z",
+ "next": "2026-12-07T11:11:15.474Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_12zhrpr",
+   "timestamp": "2026-12-07T10:35:00.000Z",
+   "category": "PADDOCK",
+   "title": "Frédéric Vasseur dresse le bilan : « Chez Ferrari, les hauts sont très hauts et les bas sont très compliqués »",
+   "summary": "Lewis Hamilton appelant les Tifosi à continuer de croire en eux, Charles Leclerc reconnaissant que le bruit autour de l’équipe a pu être éprouvant cette année… Ce ne sont pas des pilotes ravis de la saison écoulée qui sont apparus devant les caméras ce…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/frederic-vasseur-dresse-le-bilan-chez-ferrari-les-hauts-sont-tres-hauts-et-les-bas-sont-tres-compliques.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2611.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T10:41:15.474Z"
+  },
   {
    "id": "news_1qgar5y",
    "timestamp": "2026-12-07T09:48:00.000Z",
@@ -920,19 +933,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/mclaren-detaille-gianpiero-lambiases-futur-role-accord-red-bull/10880924/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T11:36:14.778Z"
-  },
-  {
-   "id": "news_c2sl9c",
-   "timestamp": "2026-12-06T11:18:00.000Z",
-   "category": "PADDOCK",
-   "title": "Qui roulera lors des derniers essais F1 de l'année mardi à Abu Dhabi",
-   "summary": "La saison 2026 de Formule 1 ne s'achèvera pas totalement ce dimanche à Abu Dhabi, puisque les onze écuries retrouveront le circuit de Yas Marina mardi pour la traditionnelle journée d'essais collectifs d'après-saison. Entre le développement des pneumatiques…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/qui-roulera-lors-des-derniers-essais-f1-de-l-annee-mardi-a-abu-dhabi,214120.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458905_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T11:36:14.778Z"
   }
