@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T15:42:13.483Z",
+ "updated": "2026-12-07T16:12:17.115Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T16:12:13.483Z",
+ "next": "2026-12-07T16:42:17.115Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 126
+   "n": 124
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_altlkk",
+   "timestamp": "2026-12-07T15:46:00.000Z",
+   "category": "PADDOCK",
+   "title": "Briatore veut retenir les 'moments forts et mémorables' d'Alpine F1 en 2026",
+   "summary": "Alpine F1 n'avait presque aucun espoir d'aller chercher la cinquième place du championnat des constructeurs à Abu Dhabi, même si c'était mathématiquement possible. Les deux points inscrits par Pierre Gasly n'ont pas suffi, mais ce résultat conclut une année…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/briatore-veut-retenir-les-moments-forts-et-memorables-d-alpine-f1-en-2026,214155.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_13_-8.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T16:12:17.115Z"
+  },
   {
    "id": "news_15g56qu",
    "timestamp": "2026-12-07T15:00:00.000Z",
@@ -894,19 +907,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/lando-norris-enquete-abu-dhabi-mclaren-troisieme-place-championnat-danger/10881019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoDZ370/s6/lando-norris-mclaren.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T15:36:57.051Z"
-  },
-  {
-   "id": "news_tnzz68",
-   "timestamp": "2026-12-06T15:11:00.000Z",
-   "category": "PADDOCK",
-   "title": "Kimi Antonelli conclut son année de champion sur le podium à Abou Dhabi : « Un énorme merci à l’équipe »",
-   "summary": "Pour le dernier Grand Prix de son année de champion, Kimi Antonelli a eu droit à une course animée. Le pilote Mercedes a pris un bon départ, puis le premier passage par les stands a tout compliqué puisqu’il a dû patienter pour laisser passer la monoplace du…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/kimi-antonelli-conclut-son-annee-de-champion-sur-le-podium-a-abou-dhabi-un-enorme-merci-a-lequipe.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Antonelli-Abou-Dhabi.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T15:36:57.051Z"
   }
