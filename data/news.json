@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T07:40:30.619Z",
+ "updated": "2026-12-07T08:10:35.714Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T08:10:30.619Z",
+ "next": "2026-12-07T08:40:35.714Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 126
+   "n": 127
   },
   {
    "name": "F1i",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_w8712n",
+   "timestamp": "2026-12-07T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Dixième à Abou Dhabi, Oliver Bearman salue la saison de Haas : « Ce qu’on a réalisé est incroyable »",
+   "summary": "Oliver Bearman n’en espérait pas tant au moment d’aborder le dernier Grand Prix de la saison. Dixième à l’arrivée, le pilote Haas a décroché un point qu’il n’avait pas vraiment prévu. « C’est exactement ce que nous souhaitions, et même un peu plus, car je ne…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/dixieme-a-abou-dhabi-oliver-bearman-salue-la-saison-de-haas-ce-quon-a-realise-est-incroyable.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bearman-Abu-Dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T08:10:35.714Z"
+  },
+  {
    "id": "news_h3izsy",
    "timestamp": "2026-12-07T07:34:51.000Z",
    "category": "PADDOCK",
@@ -38,6 +51,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T07:40:30.619Z"
+  },
+  {
+   "id": "news_1xkxoe",
+   "timestamp": "2026-12-07T07:34:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli accuse Alonso et a apprécié son duel avec Max : répétition générale avant la saison de F1 2027 ?",
+   "summary": "Kimi Antonelli a fait partie des pilotes en lice jusqu'au bout pour la victoire, lors de ce formidable Grand Prix d'Abu Dhabi. L'Italien occupait même la première place à la fin du premier tour, à la faveur de son meilleur départ. Cependant une stratégie trop…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-accuse-alonso-et-a-apprecie-son-duel-avec-max-repetition-generale,214159.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460629_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T08:10:35.714Z"
   },
   {
    "id": "news_pq4b7m",
@@ -894,32 +920,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/le-contrat-du-grand-prix-dabou-dhabi-prolonge-jusquen-2040.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1638-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T10:36:07.977Z"
-  },
-  {
-   "id": "news_q8h929",
-   "timestamp": "2026-12-06T10:01:26.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren clarifie le futur rôle de Gianpiero Lambiase et fustige les « fake news »",
-   "summary": "Au mois d’avril, McLaren a annoncé le recrutement de Gianpiero Lambiase « au plus tard en 2028 », suivant les différents contrats en cours chez Red Bull et les périodes éventuelles de « congé de jardinage ». Ce dimanche matin à Abou Dhabi, Zak Brown, le patron…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-clarifie-le-futur-role-de-gianpiero-lambiase-et-fustige-les-fake-news.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126016_490-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T10:06:04.478Z"
-  },
-  {
-   "id": "news_1o6rgj9",
-   "timestamp": "2026-12-06T10:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Les leçons de l'affaire Cadillac F1 : oui à General Motors, non aux investisseurs opportunistes selon Zak Brown",
-   "summary": "Après Mercedes et Toto Wolff, McLaren a également exprimé ses réserves concernant l'éventuelle revente de la participation majoritaire de TWG Global au sein de l'écurie Cadillac F1. Zak Brown estime qu'une opération permettant à un investisseur de réaliser une…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-lecons-de-l-affaire-cadillac-f1-oui-a-general-motors-non-aux-investisseurs,214115.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459784_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T10:36:07.977Z"
   }
