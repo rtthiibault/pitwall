@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T16:42:38.540Z",
+ "updated": "2026-12-07T17:12:42.829Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T17:12:38.540Z",
+ "next": "2026-12-07T17:42:42.829Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 123
+   "n": 121
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1mwcr2l",
+   "timestamp": "2026-12-07T17:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Budkowski félicite Cadillac F1 pour avoir 'marqué l'histoire du sport automobile'",
+   "summary": "Cadillac F1 vient de finir sa première saison d'existence et de compétition, une année marquée par des difficultés à surmonter sur plusieurs plans, à commencer par la fiabilité. L'équipe a découvert la Formule 1 et le perfectionnisme que celle-ci requiert pour…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/budkowski-felicite-cadillac-f1-pour-avoir-marque-l-histoire-du-sport-automobile,214153.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_70_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T17:12:42.829Z"
+  },
   {
    "id": "news_ilboz",
    "timestamp": "2026-12-07T16:22:00.000Z",
@@ -894,19 +907,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stella-defend-norris-alors-que-mclaren-pourrait-perdre-sa-3e-place-chez-les,214144.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460617_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T16:07:00.516Z"
-  },
-  {
-   "id": "news_1dg250m",
-   "timestamp": "2026-12-06T15:20:40.000Z",
-   "category": "PADDOCK",
-   "title": "Troisième à Abu Dhabi, Antonelli termine avec 'fierté' une saison historique",
-   "summary": "Kimi Antonelli a terminé sur le podium de la dernière course de la saison, son 18e de l'année, après sa troisième place au Grand Prix d'Abu Dhabi. Le pilote Mercedes F1 conclut ainsi en beauté la saison de son titre mondial, puisqu'il est devenu au Mexique le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/troisieme-a-abu-dhabi-antonelli-termine-avec-fierte-une-saison-historique,214141.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460665_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T16:07:00.516Z"
   }
