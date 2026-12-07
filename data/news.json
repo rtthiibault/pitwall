@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T18:42:56.610Z",
+ "updated": "2026-12-07T19:13:00.805Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T19:12:56.610Z",
+ "next": "2026-12-07T19:43:00.805Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 121
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_c2sl9c",
+   "timestamp": "2026-12-07T18:45:00.000Z",
+   "category": "PADDOCK",
+   "title": "Qui roulera lors des derniers essais F1 de l'année mardi à Abu Dhabi",
+   "summary": "La saison 2026 de Formule 1 ne s'est pas totalement achevée ce dimanche à Abu Dhabi, puisque les onze écuries retrouveront le circuit de Yas Marina mardi pour la traditionnelle journée d'essais collectifs d'après-saison. Entre le développement des pneumatiques…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/qui-roulera-lors-des-derniers-essais-f1-de-l-annee-mardi-a-abu-dhabi,214120.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458905_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T19:13:00.805Z"
+  },
   {
    "id": "news_1sjnrz",
    "timestamp": "2026-12-07T18:27:00.000Z",
@@ -883,19 +896,6 @@
     "teamId": "mercedes"
    },
    "firstSeen": "2026-12-06T16:07:00.516Z"
-  },
-  {
-   "id": "news_ysqrc4",
-   "timestamp": "2026-12-06T15:50:59.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Norris défend sa bataille avec Russell face à une enquête cruciale pour McLaren F1",
-   "summary": "Lando Norris a terminé la course en quatrième position mais après l'arrivée, il est sous la menace d'une pénalité pour avoir gagné du temps hors piste dans sa bataille avec George Russell. Une sanction qui aurait de grosses implications car les deux points…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-defend-sa-bataille-avec-russell-face-a-une-enquete-cruciale-pour-mclaren,214139.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460631_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T16:37:04.132Z"
   }
  ]
 }
