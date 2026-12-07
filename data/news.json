@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T09:41:04.479Z",
+ "updated": "2026-12-07T10:11:10.083Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T10:11:04.479Z",
+ "next": "2026-12-07T10:41:10.083Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1qgar5y",
+   "timestamp": "2026-12-07T09:48:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Le coup de sang de Verstappen contre le règlement F1 : on a tué le pilotage !",
+   "summary": "La révolution réglementaire de 2026 a été beaucoup décriée en début d'année… et pourtant, après quelques correctifs, elle a offert de l'excellent spectacle sur certains Grands Prix. Notamment lors du dernier Grand Prix de l'année à Abu Dhabi, qui nous a offert…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-coup-de-sang-de-verstappen-contre-le-reglement-f1-on-a-tue-le-pilotage,214160.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459056_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T10:11:10.083Z"
+  },
   {
    "id": "news_1c1rfea",
    "timestamp": "2026-12-07T09:01:00.000Z",
@@ -922,19 +935,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458905_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T11:36:14.778Z"
-  },
-  {
-   "id": "news_1gaivkk",
-   "timestamp": "2026-12-06T10:44:00.000Z",
-   "category": "PADDOCK",
-   "title": "Komatsu répond à la colère de Bearman et défend leur relation chez Haas F1",
-   "summary": "Ayao Komatsu a tenu à relativiser les tensions entre Oliver Bearman et Haas F1 après les vives critiques formulées par le pilote britannique à l'encontre des choix stratégiques de son équipe lors du Grand Prix du Qatar. Alors que l'écurie américaine ne dispose…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/komatsu-repond-a-la-colere-de-bearman-et-defend-leur-relation-chez-haas-f1,214117.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_5_-14.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T11:06:11.168Z"
   }
  ]
 }
