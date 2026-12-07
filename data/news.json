@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T08:40:41.030Z",
+ "updated": "2026-12-07T09:10:57.776Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T09:10:41.030Z",
+ "next": "2026-12-07T09:40:57.776Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1c1rfea",
+   "timestamp": "2026-12-07T09:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Vasseur refuse de noircir le bilan de Ferrari malgré ses dernières courses difficiles",
+   "summary": "Frédéric Vasseur estime que Ferrari a obtenu le meilleur résultat possible lors du Grand Prix d'Abu Dhabi, malgré les modestes sixième et septième places décrochées par Lewis Hamilton et Charles Leclerc. Si la Scuderia a terminé la saison 2026 de Formule 1 en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-refuse-de-noircir-le-bilan-de-ferrari-malgre-ses-dernieres-courses,214145.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460390_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T09:10:57.776Z"
+  },
+  {
+   "id": "news_yqojfb",
+   "timestamp": "2026-12-07T09:00:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Victor Martins rejoint Aston Martin et pilotera la Valkyrie en 2027",
+   "summary": "Victor Martins a trouvé son volant pour 2027. Aston Martin a annoncé ce lundi 7 décembre la signature du Français pour la saison 2027 du FIA WEC en catégorie Hypercar, à bord de la Valkyrie. Champion de FIA Formule 3 en 2022 puis vainqueur de courses en…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/endurance/victor-martins-rejoint-aston-martin-et-pilotera-la-valkyrie-en-2027.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Victor-Martins-scaled.jpeg",
+   "impact": null,
+   "firstSeen": "2026-12-07T09:10:57.776Z"
+  },
   {
    "id": "news_1ar660y",
    "timestamp": "2026-12-07T08:15:00.000Z",
@@ -909,32 +935,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_5_-14.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T11:06:11.168Z"
-  },
-  {
-   "id": "news_16rmdcv",
-   "timestamp": "2026-12-06T10:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Officiel : le Grand Prix d'Abu Dhabi prolonge son contrat avec la F1 jusqu'en 2040",
-   "summary": "La Formule 1 a officialisé ce matin la prolongation du contrat du Grand Prix d'Abu Dhabi, qui restera inscrit au calendrier du championnat du monde jusqu'en 2040 au minimum. Présente dans la discipline depuis 2009, l'épreuve organisée sur le circuit de Yas…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-le-grand-prix-d-abu-dhabi-prolonge-son-contrat-avec-la-f1-jusqu-en,214122.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459975_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T10:36:07.977Z"
-  },
-  {
-   "id": "news_2n0x3m",
-   "timestamp": "2026-12-06T10:16:07.000Z",
-   "category": "PADDOCK",
-   "title": "La finale du championnat à Abu Dhabi jusqu'en 2040",
-   "summary": "Les dirigeants de la Formule 1 et les promoteurs du Grand Prix d'Abu Dhabi ont trouvé un accord pour prolonger de dix ans leur contrat, ce qui permettra au circuit de Yas Marina d'accueillir la finale de la saison jusqu'en 2040. Abu Dhabi a intégré le…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/finale-championnat-abu-dhabi-prolongation-2040/10880910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyoQ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T10:36:07.977Z"
   }
  ]
 }
