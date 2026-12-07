@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T17:42:46.959Z",
+ "updated": "2026-12-07T18:12:51.414Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T18:12:46.959Z",
+ "next": "2026-12-07T18:42:51.414Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 120
+   "n": 121
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_qi0x55",
+   "timestamp": "2026-12-07T18:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le bouquet final de la F1 et le bilan du CFR à la Une du N°2591 d’AUTOhebdo",
+   "summary": "À la Une d’AUTOhebdo cette semaine : The post Le bouquet final de la F1 et le bilan du CFR à la Une du N°2591 d’AUTOhebdo appeared first on AutoHebdo .",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/magazine/le-bouquet-final-de-la-f1-et-le-bilan-du-cfr-a-la-une-du-n2591-dautohebdo.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/couv2591.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T18:12:51.414Z"
+  },
+  {
+   "id": "news_fhu7r0",
+   "timestamp": "2026-12-07T17:45:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - GP d'Abu Dhabi de F1 2026 - La galerie 'bonus' du week-end",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-la-galerie-bonus-du-week-end,214178.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_16_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T18:12:51.414Z"
+  },
   {
    "id": "news_1h6mw3k",
    "timestamp": "2026-12-07T17:26:46.000Z",
@@ -868,45 +894,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-est-heureux-d-en-finir-avec-la-saison-et-espere-moins-de-bruit-autour,214135.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460398_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T16:07:00.516Z"
-  },
-  {
-   "id": "news_1ibfqyy",
-   "timestamp": "2026-12-06T15:31:36.000Z",
-   "category": "PADDOCK",
-   "title": "Huitième depuis la pole, Isack Hadjar a vécu « une journée un peu catastrophique »",
-   "summary": "Dépassé par Kimi Antonelli au départ, Isack Hadjar essayait de garder à l’esprit l’objectif global pour Red Bull, qui était d’aller chercher la troisième place du championnat des constructeurs. Après avoir perdu une place face à son équipier Max Verstappen, le…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/huitieme-depuis-la-pole-isack-hadjar-a-vecu-une-journee-un-peu-catastrophique.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1816-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hadjar"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-06T15:36:57.051Z"
-  },
-  {
-   "id": "news_68jtxn",
-   "timestamp": "2026-12-06T15:25:34.000Z",
-   "category": "PADDOCK",
-   "title": "Hadjar déplore une course 'catastrophique' malgré un bon premier relais",
-   "summary": "Isack Hadjar espérait forcément mieux qu'une huitième place au Grand Prix d'Abu Dhabi en s'élançant premier sur la grille, au lendemain de sa première pole position en carrière. Le pilote Red Bull s'est fait déborder au départ par Kimi Antonelli, puis par Max…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-deplore-une-course-catastrophique-malgre-un-bon-premier-relais,214137.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460492_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T16:07:00.516Z"
   }
