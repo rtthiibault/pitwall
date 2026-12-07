@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T13:41:56.996Z",
+ "updated": "2026-12-07T14:12:01.113Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T14:11:56.996Z",
+ "next": "2026-12-07T14:42:01.113Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 129
+   "n": 128
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1mu193d",
+   "timestamp": "2026-12-07T13:56:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Il peut être fier' : Mercedes F1 félicite Russell pour sa 3e place au championnat",
+   "summary": "Mercedes F1 a conclu une année très positive par un nouveau podium, le 18e de l'année pour Kimi Antonelli, et une quatrième place pour George Russell. Un résultat solide qui permet au pilote britannique de sauver la troisième place du championnat, et de faire…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/il-peut-etre-fier-mercedes-f1-felicite-russell-pour-sa-3e-place-au-championnat,214147.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_59_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T14:12:01.113Z"
+  },
   {
    "id": "news_1uqki66",
    "timestamp": "2026-12-07T13:20:00.000Z",
@@ -909,19 +922,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460344_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T16:07:00.516Z"
-  },
-  {
-   "id": "news_1xf0pqa",
-   "timestamp": "2026-12-06T15:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Avant-course",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-avant-course,214125.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460226_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T12:41:49.497Z"
   }
  ]
 }
