@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T08:10:35.714Z",
+ "updated": "2026-12-07T08:40:41.030Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T08:40:35.714Z",
+ "next": "2026-12-07T09:10:41.030Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 127
+   "n": 128
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ar660y",
+   "timestamp": "2026-12-07T08:15:00.000Z",
+   "category": "PADDOCK",
+   "title": "Piastri déçu de passer à deux tours d'une victoire qui aurait tout changé pour McLaren",
+   "summary": "Oscar Piastri la tenait presque ! Sans aucune victoire encore cette année, le pilote McLaren F1 occupait la première place du Grand Prix d'Abu Dhabi au moment d'entamer l'avant-dernier tour. Mais ce diable de Max Verstappen a encore frappé : avec des tendres…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-decu-de-passer-a-deux-tours-d-une-victoire-qui-aurait-tout-change-pour,214158.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460679_hires.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "piastri"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-07T08:40:41.030Z"
+  },
   {
    "id": "news_w8712n",
    "timestamp": "2026-12-07T08:00:00.000Z",
@@ -907,19 +933,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/finale-championnat-abu-dhabi-prolongation-2040/10880910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/01QNyoQ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T10:36:07.977Z"
-  },
-  {
-   "id": "news_10tbf4p",
-   "timestamp": "2026-12-06T10:14:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le contrat du Grand Prix d’Abou Dhabi prolongé jusqu’en 2040",
-   "summary": "Arrivé au calendrier du championnat du monde de Formule 1 en 2009, le Grand Prix d’Abou Dhabi aura lieu sur le circuit de Yas Marina jusqu’en 2040 au moins, avec l’annonce ce dimanche matin de l’extension du contrat liant le circuit émirati à la Formule 1…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/le-contrat-du-grand-prix-dabou-dhabi-prolonge-jusquen-2040.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1638-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T10:36:07.977Z"
   }
