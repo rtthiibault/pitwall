@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T11:41:41.809Z",
+ "updated": "2026-12-07T12:11:45.582Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T12:11:41.809Z",
+ "next": "2026-12-07T12:41:45.582Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 128
+   "n": 129
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1g7fqmq",
+   "timestamp": "2026-12-07T12:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : Krack quitte Aston Martin F1, la place libérée pour Wheatley",
+   "summary": "Mike Krack a annoncé après la fin du Grand Prix d'Abu Dhabi qu'il ne serait plus chez Aston Martin F1 l'année prochaine, quittant l'équipe après cinq années à jouer un rôle dans la direction. Son départ laisse la place à Jonathan Wheatley, qui a quitté Audi…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-krack-quitte-aston-martin-f1-la-place-liberee-pour-wheatley,214179.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1426637_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T12:11:45.582Z"
+  },
+  {
+   "id": "news_fke0cn",
+   "timestamp": "2026-12-07T11:39:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Pourquoi McLaren F1 a près de 100 millions de dollars de raisons de contester la pénalité de Norris",
+   "summary": "La pénalité infligée à Lando Norris à l'issue du Grand Prix d'Abu Dhabi pourrait avoir des conséquences financières bien plus importantes pour McLaren F1 que les quelque 10 millions de dollars versés en plus à la fin de l'année. Si l'écurie de Woking étudie…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-mclaren-f1-a-pres-de-100-millions-de-dollars-de-raisons-de-contester,214173.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460373_hires-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-07T12:11:45.582Z"
+  },
   {
    "id": "news_5b1hc3",
    "timestamp": "2026-12-07T11:31:31.000Z",
@@ -909,32 +948,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612060381.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T15:06:53.478Z"
-  },
-  {
-   "id": "news_x6hl7y",
-   "timestamp": "2026-12-06T13:15:19.000Z",
-   "category": "PADDOCK",
-   "title": "VIDÉO – Le départ du Grand Prix d’Abou Dhabi de F1",
-   "summary": "Kimi Antonelli a pris le meilleur au départ du Grand Prix d’Abou Dhabi sur les deux Red Bull, Max Verstappen dépassant Isack Hadjar à la fin du premier tour de piste. Suivez le Grand Prix en live texte. The post VIDÉO – Le départ du Grand Prix d’Abou Dhabi de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/video-le-depart-du-grand-prix-dabou-dhabi-de-f1.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1639-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T13:36:39.791Z"
-  },
-  {
-   "id": "news_1xf0pqa",
-   "timestamp": "2026-12-06T12:31:32.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Avant-course",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-avant-course,214125.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460226_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T12:36:21.435Z"
   }
  ]
 }
