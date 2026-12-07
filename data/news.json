@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T05:40:01.956Z",
+ "updated": "2026-12-07T06:10:07.212Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T06:10:01.956Z",
+ "next": "2026-12-07T06:40:07.212Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 130
+   "n": 129
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_lu5rzk",
+   "timestamp": "2026-12-07T06:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le cauchemar puis la folie : Verstappen a failli abandonner à Abu Dhabi !",
+   "summary": "Ne jamais enterrer Super Max ! En difficulté durant son deuxième relais, hier à Abu Dhabi, en raison d'une voiture qu'il jugeait de plus en plus inconduisible, Max Verstappen a repris vie durant son dernier relais. Dépassant la Mercedes d'Antonelli puis les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-cauchemar-puis-la-folie-verstappen-a-failli-abandonner-a-abu-dhabi,214151.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460632_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T06:10:07.212Z"
+  },
   {
    "id": "news_1fa9kz7",
    "timestamp": "2026-12-06T21:39:00.000Z",
@@ -933,19 +946,6 @@
     "impactLabel": "Cotes -5%",
     "teamId": "red_bull"
    },
-   "firstSeen": "2026-12-06T09:35:59.717Z"
-  },
-  {
-   "id": "news_8pj2lf",
-   "timestamp": "2026-12-06T09:02:18.000Z",
-   "category": "PADDOCK",
-   "title": "Zak Brown critique à son tour vivement les propriétaires de Cadillac",
-   "summary": "La vente supposée de l'actionnariat de TWG Global chez Cadillac continue de faire grincer des dents dans le paddock. Une semaine après les critiques du patron de Mercedes, Toto Wolff, qui avait accusé les propriétaires d'être \"tout dans le spectacle, rien dans…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/zak-brown-critique-vivement-proprietaires-cadillac/10880884/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbAkjd0/s6/zak-brown-mclaren-2.jpg",
-   "impact": null,
    "firstSeen": "2026-12-06T09:35:59.717Z"
   }
  ]
