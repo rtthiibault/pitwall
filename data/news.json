@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T14:42:05.243Z",
+ "updated": "2026-12-07T15:12:09.194Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T15:12:05.243Z",
+ "next": "2026-12-07T15:42:09.194Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 128
+   "n": 127
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_15g56qu",
+   "timestamp": "2026-12-07T15:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "SONDAGE – Notez les pilotes de la saison 2026 de Formule 1",
+   "summary": "En 2026, la F1 a réservé à son public quelques surprises. Kimi Antonelli champion du monde pour la première fois, devenant ainsi le plus jeune de toute l’histoire à soulever le trophée, a réussi à dominer assez nettement George Russell, son coéquipier. Promis…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/sondage-notez-les-pilotes-de-la-saison-2026-de-formule-1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1749.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T15:12:09.194Z"
+  },
+  {
+   "id": "news_zx6k52",
+   "timestamp": "2026-12-07T14:55:54.000Z",
+   "category": "PADDOCK",
+   "title": "\"Je vais couper la radio\" : Ce que révèlent les échanges chez Ferrari à Abu Dhabi",
+   "summary": "Pour Lewis Hamilton, la stratégie de Ferrari au Grand Prix d'Abu Dhabi, où il a finalement pris la sixième place avec 1\"2 d'avance sur Charles Leclerc, a été \"une bonne expérience du point de vue de l'équipe\". Leclerc a lui aussi assuré après la course que les…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/echanges-radio-ferrari-hamilton-leclerc-abu-dhabi/10881311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaROg2/s6/charles-leclerc-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T15:12:09.194Z"
+  },
+  {
+   "id": "news_1x85qhz",
+   "timestamp": "2026-12-07T14:34:00.000Z",
+   "category": "PADDOCK",
+   "title": "Permane est 'fier' de Racing Bulls après un 'résultat historique'",
+   "summary": "Racing Bulls a conclu son année 2026 par une course difficile, mais l'important était ailleurs pour les troupes d'Alan Permane, le directeur de l'équipe de Faenza. En effet, le team a assuré sa cinquième place au championnat des constructeurs, l'objectif avoué…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/permane-est-fier-de-racing-bulls-apres-un-resultat-historique,214149.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_116_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T15:12:09.194Z"
+  },
   {
    "id": "news_1mu193d",
    "timestamp": "2026-12-07T13:56:00.000Z",
@@ -870,58 +909,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Antonelli-Abou-Dhabi.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T15:36:57.051Z"
-  },
-  {
-   "id": "news_1kchcob",
-   "timestamp": "2026-12-06T15:05:40.000Z",
-   "category": "PADDOCK",
-   "title": "En larmes après sa victoire, Verstappen a tenu une promesse et dit adieu à Lambiase",
-   "summary": "Max Verstappen s'est imposé au Grand Prix d'Abu Dhabi depuis la quatrième place sur la grille, remportant sa cinquième course de l'année et la 76e de sa carrière. Le pilote Red Bull a très certainement produit une de ses plus belles réalisations pour aller…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/en-larmes-apres-sa-victoire-verstappen-a-tenu-une-promesse-et-dit-adieu-a,214140.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460669_hires.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "max_verstappen"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-06T15:36:57.051Z"
-  },
-  {
-   "id": "news_izig47",
-   "timestamp": "2026-12-06T15:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "5 choses à retenir d'un Grand Prix d'Abu Dhabi spectaculaire",
-   "summary": "L'avertissement de Verstappen pour 2027 Max Verstappen a affiché une forme impressionnante dans la seconde moitié de la saison 2026. Sa meilleure prestation est intervenue lors de la finale, à Abu Dhabi. Un joli coup stratégique de McLaren a semblé donner…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/5-choses-retenir-grand-prix-abu-dhabi-2026/10881001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJWe2/s6/le-depart-du-grand-prix-d-abu--2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T15:06:53.478Z"
-  },
-  {
-   "id": "news_171jyfh",
-   "timestamp": "2026-12-06T15:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - GP d'Abu Dhabi de F1 2026 - Course",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-gp-d-abu-dhabi-de-f1-2026-course,214143.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460344_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T16:07:00.516Z"
   }
  ]
 }
