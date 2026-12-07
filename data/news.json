@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T10:41:15.474Z",
+ "updated": "2026-12-07T11:11:37.895Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T11:11:15.474Z",
+ "next": "2026-12-07T11:41:37.895Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_157u284",
+   "timestamp": "2026-12-07T10:57:23.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Le classement final du GP d’Abou Dhabi de F1 2026 après la pénalité de Lando Norris",
+   "summary": "Max Verstappen s’est une nouvelle fois imposé à Abou Dhabi, devant Oscar Piastri et Kimi Antonelli. Quatrième en piste, Lando Norris a été pénalisé de cinq secondes pour avoir quitté la piste et gagné un avantage dans sa lutte contre George Russell, faisant…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/le-classement-final-du-gp-dabou-dhabi-de-f1-2026-apres-la-penalite-de-lando-norris.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2700-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-07T11:11:37.895Z"
+  },
+  {
    "id": "news_12zhrpr",
    "timestamp": "2026-12-07T10:35:00.000Z",
    "category": "PADDOCK",
@@ -38,6 +64,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2611.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T10:41:15.474Z"
+  },
+  {
+   "id": "news_11dpdy2",
+   "timestamp": "2026-12-07T10:29:00.000Z",
+   "category": "PADDOCK",
+   "title": "Russell victime de vertiges à Abu Dhabi, Pérez lui vient en aide",
+   "summary": "George Russell a connu un moment de faiblesse physique à l'issue du Grand Prix d'Abu Dhabi gier. Le pilote Mercedes, qui semblait souffrir de vertiges et éprouver des difficultés à rester stable sur ses jambes dans le parc fermé, a reçu l'assistance de Sergio…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-victime-de-vertiges-a-abu-dhabi-perez-lui-vient-en-aide,214168.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460735_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T11:11:37.895Z"
   },
   {
    "id": "news_1qgar5y",
@@ -909,32 +948,6 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-12-06T12:06:18.169Z"
-  },
-  {
-   "id": "news_sh6kqk",
-   "timestamp": "2026-12-06T11:46:00.000Z",
-   "category": "PADDOCK",
-   "title": "Iwasa brille avec Red Bull mais son rêve de F1 s'éloigne",
-   "summary": "Ayumu Iwasa reconnaît que le temps commence à jouer contre lui dans sa quête d'un volant de titulaire en Formule 1. Malgré une nouvelle prestation convaincante au volant de la Red Bull lors des premiers essais libres du Grand Prix d'Abu Dhabi, le pilote…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/iwasa-brille-avec-red-bull-mais-son-reve-de-f1-s-eloigne,214119.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458937_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T12:06:18.169Z"
-  },
-  {
-   "id": "news_3u8k5s",
-   "timestamp": "2026-12-06T11:18:22.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren détaille le futur rôle de Lambiase et son accord avec Red Bull",
-   "summary": "Le Grand Prix d'Abu Dhabi marque la fin d'une époque, celle de l'un des tandems pilote-ingénieur de course les plus fructueux en Formule 1 ces dernières décennies. Max Verstappen a déjà expliqué que Gianpiero Lambiase allait lui manquer, tout en précisant que…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mclaren-detaille-gianpiero-lambiases-futur-role-accord-red-bull/10880924/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T11:36:14.778Z"
   }
  ]
 }
