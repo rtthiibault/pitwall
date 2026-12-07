@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T12:41:49.497Z",
+ "updated": "2026-12-07T13:11:53.086Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T13:11:49.497Z",
+ "next": "2026-12-07T13:41:53.086Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1u0m3i2",
+   "timestamp": "2026-12-07T13:01:40.000Z",
+   "category": "PADDOCK",
+   "title": "Après cinq saisons chez Aston Martin, Mike Krack quitte l’écurie",
+   "summary": "C’était le rituel du jeudi matin sur les Grands Prix : cette saison, les journées médias s’ouvraient quasi systématiquement par un point presse d’un quart d’heure en compagnie de Mike Krack, responsable des opérations de piste, et de Shintaro Orihara…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/apres-cinq-saisons-chez-aston-martin-mike-krack-quitte-lecurie.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125026_890.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T13:11:53.086Z"
+  },
+  {
+   "id": "news_1od8zmc",
+   "timestamp": "2026-12-07T12:58:54.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Verstappen: \"Je ne touche plus à cette voiture, sauf peut-être pour la nettoyer\"",
+   "summary": "Le Grand Prix d'Abu Dhabi a clôturé une saison de Formule 1 riche en événements. Elle avait commencé à Bahreïn, où plusieurs pilotes avaient vivement critiqué le nouveau règlement technique, Max Verstappen allant jusqu'à parler d'une \"Formule E sous…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/max-verstappen-touche-plus-voiture-2026-sauf-nettoyer/10881221/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qed1GA2/s6/max-verstappen-red-bull-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T13:11:53.086Z"
+  },
+  {
+   "id": "news_17zyeiq",
+   "timestamp": "2026-12-07T12:37:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi Sainz se réjouit de voir certains pilotes quitter Abu Dhabi sans faire les essais F1",
+   "summary": "Carlos Sainz s'étonne de voir plusieurs pilotes de Formule 1 faire volontairement l'impasse sur les essais d'après-saison d'Abu Dhabi, qui leur offrent pourtant une première occasion de découvrir les pneumatiques Pirelli de 2027 dans leur spécification…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-sainz-se-rejouit-de-voir-certains-pilotes-quitter-abu-dhabi-sans-faire,214166.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459519_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T13:11:53.086Z"
+  },
   {
    "id": "news_3ekau5",
    "timestamp": "2026-12-07T12:16:19.000Z",
@@ -881,71 +920,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/une-victoire-emouvante-pour-verstappen-apres-une-course-folle.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2228.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "max_verstappen"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-06T15:06:53.478Z"
-  },
-  {
-   "id": "news_15y692m",
-   "timestamp": "2026-12-06T14:51:22.000Z",
-   "category": "PADDOCK",
-   "title": "Tous les résultats et classements du Grand Prix d'Abu Dhabi F1 2026",
-   "summary": "... Continuez de lire",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/grand-prix-abu-dhabi-2026-resultats-classement/10880971/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjQg2/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T15:06:53.478Z"
-  },
-  {
-   "id": "news_tei45b",
-   "timestamp": "2026-12-06T14:50:38.000Z",
-   "category": "PADDOCK",
-   "title": "Deuxième, Oscar Piastri est passé tout proche de la victoire à Abou Dhabi : « La meilleure course de ma saison, de loin »",
-   "summary": "La victoire lui a échappé de peu. Deuxième du Grand Prix d’Abou Dhabi derrière Max Verstappen, Oscar Piastri est passé tout près d’un succès qui aurait conclu en beauté une saison 2026 compliquée. « Je suis évidemment déçu, j’aurais aimé gagner ! », a-t-il…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/deuxieme-oscar-piastri-est-passe-tout-proche-de-la-victoire-a-abou-dhabi-la-meilleure-course-de-ma-saison-de-loin.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Piastri-Abu-Dhabi.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "piastri"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-06T15:06:53.478Z"
-  },
-  {
-   "id": "news_gojrn7",
-   "timestamp": "2026-12-06T14:42:22.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen remporte le Grand Prix d'Abu Dhabi après un final à suspense",
-   "summary": "Max Verstappen a dépassé Oscar Piastri dans l'avant-dernier tour pour remporter sa cinquième victoire de la saison 2026 de Formule 1 à Abu Dhabi, tandis que McLaren a devancé Red Bull pour la troisième place du championnat constructeurs. Verstappen a pris le…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/verstappen-remporte-gp-abu-dhabi-2026-final-suspense/10880991/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaR182/s6/max-verstappen-red-bull-racing-2.jpg",
    "impact": {
     "targetType": "driver",
     "targetIds": [
