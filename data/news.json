@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T11:11:37.895Z",
+ "updated": "2026-12-07T11:41:41.809Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T11:41:37.895Z",
+ "next": "2026-12-07T12:11:41.809Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 127
+   "n": 128
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5b1hc3",
+   "timestamp": "2026-12-07T11:31:31.000Z",
+   "category": "PADDOCK",
+   "title": "Mike Krack quitte Aston Martin avant un remaniement attendu",
+   "summary": "C'était attendu depuis un moment, c'est désormais officiel après le dernier Grand Prix de la saison 2026 de Formule 1 : Mike Krack quitte Aston Martin. Le Luxembourgeois avait été recruté début 2022 comme directeur d'équipe, en remplacement d'Otmar Szafnauer…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mike-krack-quitte-aston-martin-remaniement-attendu/10881246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7v44b6/s6/mike-krack-aston-martin-chief-.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T11:41:41.809Z"
+  },
+  {
+   "id": "news_i6soet",
+   "timestamp": "2026-12-07T11:12:00.000Z",
+   "category": "PADDOCK",
+   "title": "Vasseur recadre Hamilton et Leclerc : plus de performance, moins de commentaires en 2027",
+   "summary": "Frédéric Vasseur a écarté les spéculations selon lesquelles le Grand Prix d'Abu Dhabi aurait été sa dernière course à la tête de Ferrari, tout en adressant une nouvelle mise en garde à Lewis Hamilton et Charles Leclerc. Alors que les désaccords impliquant les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-recadre-hamilton-et-leclerc-plus-de-performance-moins-de-commentaires,214169.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458734_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T11:41:41.809Z"
+  },
   {
    "id": "news_157u284",
    "timestamp": "2026-12-07T10:57:23.000Z",
@@ -909,45 +935,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460226_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T12:36:21.435Z"
-  },
-  {
-   "id": "news_1blhzuf",
-   "timestamp": "2026-12-06T12:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "LIVE F1 - GP d'Abu Dhabi : la course en direct à Yas Marina",
-   "summary": "C'est l'heure de clore la saison 2026 de F1 avec la course du Grand Prix d'Abu Dhabi, 23e et dernière manche de l'année, qui se dispute ce dimanche sur le circuit de Yas Marina. Une grille de départ inédite nous attend pour cette course qui a la particularité…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/live-f1-gp-d-abu-dhabi-la-course-en-direct-a-yas-marina,214104.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612050157.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T12:06:18.169Z"
-  },
-  {
-   "id": "news_oha6od",
-   "timestamp": "2026-12-06T12:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "EN DIRECT – Hadjar en pole, suivez le Grand Prix d’Abou Dhabi 2026 en direct",
-   "summary": "EN DIRECT – Grand Prix d’Abou DhabiSuivez la course en direct commenté The post EN DIRECT – Hadjar en pole, suivez le Grand Prix d’Abou Dhabi 2026 en direct appeared first on AutoHebdo .",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/en-direct-hadjar-en-pole-suivez-le-grand-prix-dabou-dhabi-2026-en-direct.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Isack-Hadjar-Abu-Dhabi.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hadjar"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-06T12:06:18.169Z"
   }
  ]
 }
