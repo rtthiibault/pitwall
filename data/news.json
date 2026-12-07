@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T17:12:42.829Z",
+ "updated": "2026-12-07T17:42:46.959Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T17:42:42.829Z",
+ "next": "2026-12-07T18:12:46.959Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 121
+   "n": 120
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1h6mw3k",
+   "timestamp": "2026-12-07T17:26:46.000Z",
+   "category": "PADDOCK",
+   "title": "Qui sera en piste aux essais d'Abu Dhabi ?",
+   "summary": "La Formule 1 a peut-être refermé sa saison 2026 en compétition, mais les écuries et les pilotes restent à Abu Dhabi pour une dernière journée d'essais. Il se tiendra ce mardi 8 décembre sur le circuit de Yas Marina, comme le veut une habitude née en 2009…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/qui-pilotes-ecuries-participe-essais-abu-dhabi-2026/10881343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/25d3aAN0/s6/pierre-gasly-alpine.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T17:42:46.959Z"
+  },
   {
    "id": "news_1mwcr2l",
    "timestamp": "2026-12-07T17:01:00.000Z",
@@ -894,19 +907,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-deplore-une-course-catastrophique-malgre-un-bon-premier-relais,214137.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460492_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T16:07:00.516Z"
-  },
-  {
-   "id": "news_147x7v4",
-   "timestamp": "2026-12-06T15:23:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Stella défend Norris alors que McLaren pourrait perdre sa 3e place chez les commissaires",
-   "summary": "McLaren F1 n'est pas encore assurée de conserver sa troisième place au championnat des constructeurs malgré les deuxième et quatrième positions décrochées par Oscar Piastri et Lando Norris lors du Grand Prix d'Abu Dhabi. Ce dernier fait l'objet d'une enquête…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stella-defend-norris-alors-que-mclaren-pourrait-perdre-sa-3e-place-chez-les,214144.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460617_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T16:07:00.516Z"
   }
