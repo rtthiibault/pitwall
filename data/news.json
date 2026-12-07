@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T19:13:00.805Z",
+ "updated": "2026-12-07T19:43:05.267Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-07T19:43:00.805Z",
+ "next": "2026-12-07T20:13:05.267Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 121
+   "n": 122
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_cvpuhp",
+   "timestamp": "2026-12-07T19:30:04.000Z",
+   "category": "PADDOCK",
+   "title": "Leclerc va installer sa femme et son bébé à Maranello pour préparer la saison 2027",
+   "summary": "Charles Leclerc ne compte pas attendre la fin de la trêve hivernale pour se consacrer à la préparation de la saison 2027 de Formule 1. Le pilote Ferrari a révélé qu'il prévoyait d'installer temporairement sa famille à Maranello durant les fêtes de fin d'année…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-va-installer-sa-femme-et-son-bebe-a-maranello-pour-preparer-la-saison,214191.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_13_-16.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-07T19:43:05.267Z"
+  },
   {
    "id": "news_c2sl9c",
    "timestamp": "2026-12-07T18:45:00.000Z",
@@ -870,32 +883,6 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-12-06T16:37:04.132Z"
-  },
-  {
-   "id": "news_hjridu",
-   "timestamp": "2026-12-06T15:52:00.000Z",
-   "category": "PADDOCK",
-   "title": "Troisième d’un championnat remporté par son équipier, George Russell soulagé de tourner la page : « Je suis content que cette saison soit terminée »",
-   "summary": "À Yas Marina, les écarts étaient minimes devant, et George Russell a dû se battre dans un peloton très serré pour décrocher la cinquième place. « C’était une course où les écarts étaient très faibles, il n’y avait que très peu de marge chez les six premiers »…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/troisieme-dun-championnat-remporte-par-son-equipier-george-russell-soulage-de-tourner-la-page-je-suis-content-que-cette-saison-soit-terminee.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/George-Russell.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "russell"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mercedes"
-   },
-   "firstSeen": "2026-12-06T16:07:00.516Z"
   }
  ]
 }
