@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T16:48:07.174Z",
+ "updated": "2026-12-08T17:18:19.997Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T17:18:07.174Z",
+ "next": "2026-12-08T17:48:19.997Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 120
+   "n": 117
   },
   {
    "name": "F1i",
@@ -26,6 +26,59 @@
   }
  ],
  "items": [
+  {
+   "id": "news_13y026b",
+   "timestamp": "2026-12-08T17:09:33.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren – La guerre de Trois",
+   "summary": "Un combat qui sent la poudre entre Red Bull et McLaren : voilà de quoi nous ramener un an en arrière, sur ce même circuit de Yas Marina. À l’époque, Lando Norris décrochait le sacre face à Max Verstappen. Douze mois plus tard, les enjeux étaient moins glamour…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-la-guerre-de-trois.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_576.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T17:18:19.997Z"
+  },
+  {
+   "id": "news_1itfc2m",
+   "timestamp": "2026-12-08T16:54:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Leclerc et Hamilton relativisent leurs pannes de moteurs, Beganovic sauve la journée de Ferrari",
+   "summary": "Ferrari a conclu sa saison 2026 de Formule 1 par une journée d'essais particulièrement contrastée à Abu Dhabi. Charles Leclerc et Lewis Hamilton ont successivement rencontré des problèmes moteur qui ont considérablement perturbé leur programme d'évaluation des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-et-hamilton-relativisent-leurs-pannes-de-moteurs-beganovic-sauve-la,214222.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461200_hires.jpg",
+   "impact": {
+    "targetType": "engine",
+    "targetIds": [
+     "ferrari",
+     "haas",
+     "cadillac"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": -2
+    },
+    "bettingOddsMultiplier": 1.12,
+    "impactLabel": "Moteur -2 pts | Fiabilité -2 pts | Cotes +12%"
+   },
+   "firstSeen": "2026-12-08T17:18:19.997Z"
+  },
+  {
+   "id": "news_g453q",
+   "timestamp": "2026-12-08T16:41:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Cadillac F1 a connu 'une journée très productive' grâce à une bonne fiabilité",
+   "summary": "Cadillac F1 a achevé la dernière journée en piste de sa saison inaugurale lors des essais d'après-saison 2026 à Abu Dhabi. sur le circuit de Yas Marina. Comme les autres teams, l'équipe américaine a fait rouler deux voitures, l'une pour les essais de pneus…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-a-connu-une-journee-tres-productive-grace-a-une-bonne-fiabilite,214221.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461042_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T17:18:19.997Z"
+  },
   {
    "id": "news_xrhb4w",
    "timestamp": "2026-12-08T16:23:45.000Z",
@@ -869,58 +922,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1426637_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T12:11:45.582Z"
-  },
-  {
-   "id": "news_fke0cn",
-   "timestamp": "2026-12-07T11:39:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Pourquoi McLaren F1 a près de 100 millions de dollars de raisons de contester la pénalité de Norris",
-   "summary": "La pénalité infligée à Lando Norris à l'issue du Grand Prix d'Abu Dhabi pourrait avoir des conséquences financières bien plus importantes pour McLaren F1 que les quelque 10 millions de dollars versés en plus à la fin de l'année. Si l'écurie de Woking étudie…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-mclaren-f1-a-pres-de-100-millions-de-dollars-de-raisons-de-contester,214173.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460373_hires-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "norris"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-07T12:11:45.582Z"
-  },
-  {
-   "id": "news_5b1hc3",
-   "timestamp": "2026-12-07T11:31:31.000Z",
-   "category": "PADDOCK",
-   "title": "Mike Krack quitte Aston Martin avant un remaniement attendu",
-   "summary": "C'était attendu depuis un moment, c'est désormais officiel après le dernier Grand Prix de la saison 2026 de Formule 1 : Mike Krack quitte Aston Martin. Le Luxembourgeois avait été recruté début 2022 comme directeur d'équipe, en remplacement d'Otmar Szafnauer…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mike-krack-quitte-aston-martin-remaniement-attendu/10881246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7v44b6/s6/mike-krack-aston-martin-chief-.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T11:41:41.809Z"
-  },
-  {
-   "id": "news_i6soet",
-   "timestamp": "2026-12-07T11:12:00.000Z",
-   "category": "PADDOCK",
-   "title": "Vasseur recadre Hamilton et Leclerc : plus de performance, moins de commentaires en 2027",
-   "summary": "Frédéric Vasseur a écarté les spéculations selon lesquelles le Grand Prix d'Abu Dhabi aurait été sa dernière course à la tête de Ferrari, tout en adressant une nouvelle mise en garde à Lewis Hamilton et Charles Leclerc. Alors que les désaccords impliquant les…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-recadre-hamilton-et-leclerc-plus-de-performance-moins-de-commentaires,214169.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458734_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T11:41:41.809Z"
   }
  ]
 }
