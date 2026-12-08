@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T10:46:36.881Z",
+ "updated": "2026-12-08T11:16:41.730Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T11:16:36.881Z",
+ "next": "2026-12-08T11:46:41.730Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 123
+   "n": 122
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ez5vh0",
+   "timestamp": "2026-12-08T10:43:00.000Z",
+   "category": "PADDOCK",
+   "title": "Tsunoda a deux options, en F1 ou ailleurs, la décision prise dès demain",
+   "summary": "Yuki Tsunoda pourrait prendre une décision concernant la suite de sa carrière dès ce mercredi 9 décembre, au lendemain des essais d'Abu Dhabi qui devraient marquer la fin de son contrat actuel avec Red Bull. Le manager du pilote japonais, Diego Menchaca, a…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/tsunoda-a-deux-options-en-f1-ou-ailleurs-la-decision-prise-des-demain,214202.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1451339_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T11:16:41.730Z"
+  },
   {
    "id": "news_rkm3rb",
    "timestamp": "2026-12-08T10:31:00.000Z",
@@ -882,19 +895,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460734_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T18:37:36.833Z"
-  },
-  {
-   "id": "news_hswpbd",
-   "timestamp": "2026-12-06T17:54:08.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Norris pénalisé, McLaren perd la troisième place du championnat",
-   "summary": "Lando Norris a reçu cinq secondes de pénalité après le Grand Prix d'Abu Dhabi. Le champion du monde a coupé la chicane des virages 6 et 7, puis a décidé de ne pas rendre aussitôt la position. La scène s'est produite dans l'avant-dernier tour, quand George…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/norris-penalise-mclaren-perd-troisieme-place-championnat-2026/10881107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7QE4e6/s6/lando-norris-mclaren.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T18:07:18.788Z"
   }
  ]
 }
