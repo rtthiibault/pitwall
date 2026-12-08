@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T13:47:19.415Z",
+ "updated": "2026-12-08T14:17:24.376Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T14:17:19.415Z",
+ "next": "2026-12-08T14:47:24.376Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 120
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1qfdnzj",
+   "timestamp": "2026-12-08T14:09:05.000Z",
+   "category": "PADDOCK",
+   "title": "Essais d’Abou Dhabi – Isack Hadjar termine l’année avec le meilleur temps",
+   "summary": "La déception de la huitième place du Grand Prix d’Abou Dhabi ce dimanche est sans doute toujours très présente pour Isack Hadjar, mais le Français a au moins pu terminer la saison en signant le meilleur temps des essais d’Abou Dhabi, qui clôturaient donc…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/essais-dabou-dhabi-isack-hadjar-termine-lannee-avec-le-meilleur-temps.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/3-postseasontests-2026-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-08T14:17:24.376Z"
+  },
   {
    "id": "news_1s0ila7",
    "timestamp": "2026-12-08T13:19:00.000Z",
@@ -881,19 +907,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460626_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T07:10:17.005Z"
-  },
-  {
-   "id": "news_lu5rzk",
-   "timestamp": "2026-12-07T06:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le cauchemar puis la folie : Verstappen a failli abandonner à Abu Dhabi !",
-   "summary": "Ne jamais enterrer Super Max ! En difficulté durant son deuxième relais, hier à Abu Dhabi, en raison d'une voiture qu'il jugeait de plus en plus inconduisible, Max Verstappen a repris vie durant son dernier relais. Dépassant la Mercedes d'Antonelli puis les…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-cauchemar-puis-la-folie-verstappen-a-failli-abandonner-a-abu-dhabi,214151.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460632_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T06:10:07.212Z"
   }
  ]
 }
