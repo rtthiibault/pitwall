@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T05:45:22.429Z",
+ "updated": "2026-12-08T06:15:27.571Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T06:15:22.429Z",
+ "next": "2026-12-08T06:45:27.571Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 124
+   "n": 123
   },
   {
    "name": "F1i",
@@ -26,6 +26,44 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ol79k0",
+   "timestamp": "2026-12-08T06:00:02.000Z",
+   "category": "TECHNIQUE",
+   "title": "Audi prépare un nouveau moteur pour 2028 avant de viser le titre en 2030",
+   "summary": "Mattia Binotto a révélé qu'Audi travaillait à la conception d'un nouveau moteur pour la saison 2028 de Formule 1, avec l'objectif de jouer le titre en 2030. La marque allemande a débuté en F1 cette année et, même si elle a signé une honorable huitième place au…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/audi-prepare-nouveau-moteur-2028-viser-titre-2030/10881254/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw13x2/s6/gabriel-bortoleto-audi-f1-team.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T06:15:27.571Z"
+  },
+  {
+   "id": "news_zc9mov",
+   "timestamp": "2026-12-08T05:31:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Honda perd l'un de ses plus grands espoirs en F1 au profit de Toyota",
+   "summary": "Ayumu Iwasa a annoncé un changement particulièrement surprenant dans l'orientation de sa carrière en quittant la filière Honda pour rejoindre Toyota Gazoo Racing. Le champion 2025 de Super Formula, également membre du programme de jeunes pilotes de Red Bull…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/honda-perd-l-un-de-ses-plus-grands-espoirs-en-f1-au-profit-de-toyota,214185.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_21_-6.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "red_bull"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-12-08T06:15:27.571Z"
+  },
   {
    "id": "news_1ktufs",
    "timestamp": "2026-12-07T22:44:00.000Z",
@@ -842,32 +880,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/6e-a-l-arrivee-hamilton-pense-deja-a-s-attaquer-au-deficit-de-ferrari-des-son,214136.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460380_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T17:07:09.599Z"
-  },
-  {
-   "id": "news_yu2kkj",
-   "timestamp": "2026-12-06T16:33:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pierre Gasly dans les points pour son 200e Grand Prix : « C’était une course assez spéciale »",
-   "summary": "La dernière course de l’année avait une saveur particulière pour Pierre Gasly. À Yas Marina, le pilote Alpine disputait le 200e Grand Prix de sa carrière en Formule 1, et il a pu le conclure dans les points. « Très content de cette dernière course de l’année…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-dans-les-points-pour-son-200e-grand-prix-cetait-une-course-assez-speciale.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T16:37:04.132Z"
-  },
-  {
-   "id": "news_19ysa6i",
-   "timestamp": "2026-12-06T16:25:00.000Z",
-   "category": "PADDOCK",
-   "title": "Racing Bulls termine une saison 'solide' par une course décevante à Abu Dhabi",
-   "summary": "Racing Bulls n'a pas connu un dernier week-end de la saison de tout repos, mais l'équipe boucle l'année en cinquième position du championnat des constructeurs, un objectif convoité à l'époque de Toro Rosso et d'AlphaTauri pendant une quinzaine d'années, et que…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/racing-bulls-termine-une-saison-solide-par-une-course-decevante-a-abu-dhabi,214133.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460731_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T17:07:09.599Z"
   }
