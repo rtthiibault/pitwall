@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T20:49:09.497Z",
+ "updated": "2026-12-08T21:19:13.221Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T21:19:09.497Z",
+ "next": "2026-12-08T21:49:13.221Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 114
+   "n": 116
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1yne3tz",
+   "timestamp": "2026-12-08T20:32:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren F1 ne lâche rien et conteste officiellement la pénalité de Norris",
+   "summary": "McLaren F1 n'a pas renoncé à récupérer la troisième place du championnat du monde des constructeurs 2026. L'écurie de Woking a officiellement confirmé ce mardi soir avoir déposé une demande de droit de révision concernant la pénalité de cinq secondes infligée…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-ne-lache-rien-et-conteste-officiellement-la-penalite-de-norris,214233.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_165_-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-08T21:19:13.221Z"
+  },
   {
    "id": "news_17zjptu",
    "timestamp": "2026-12-08T20:20:42.000Z",
@@ -51,6 +77,19 @@
     "teamId": "mclaren"
    },
    "firstSeen": "2026-12-08T20:49:09.497Z"
+  },
+  {
+   "id": "news_lo3jq4",
+   "timestamp": "2026-12-08T20:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "Herta rebondit chez Penske pour les 500 Miles d'Indianapolis, les liens avec Cadillac rompus ?",
+   "summary": "Le Team Penske a créé la surprise en annonçant le recrutement de Colton Herta pour disputer les 500 Miles d'Indianapolis en 2027, au volant d'une quatrième monoplace engagée par la prestigieuse écurie américaine. Après avoir quitté l'IndyCar pour tenter une…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/herta-rebondit-chez-penske-pour-les-500-miles-d-indianapolis-les-liens-avec,214232.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_17_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T21:19:13.221Z"
   },
   {
    "id": "news_1dtlng9",
@@ -896,32 +935,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/63QaROg2/s6/charles-leclerc-ferrari.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T15:12:09.194Z"
-  },
-  {
-   "id": "news_1x85qhz",
-   "timestamp": "2026-12-07T14:34:00.000Z",
-   "category": "PADDOCK",
-   "title": "Permane est 'fier' de Racing Bulls après un 'résultat historique'",
-   "summary": "Racing Bulls a conclu son année 2026 par une course difficile, mais l'important était ailleurs pour les troupes d'Alan Permane, le directeur de l'équipe de Faenza. En effet, le team a assuré sa cinquième place au championnat des constructeurs, l'objectif avoué…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/permane-est-fier-de-racing-bulls-apres-un-resultat-historique,214149.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_116_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T15:12:09.194Z"
-  },
-  {
-   "id": "news_1mu193d",
-   "timestamp": "2026-12-07T13:56:00.000Z",
-   "category": "PADDOCK",
-   "title": "'Il peut être fier' : Mercedes F1 félicite Russell pour sa 3e place au championnat",
-   "summary": "Mercedes F1 a conclu une année très positive par un nouveau podium, le 18e de l'année pour Kimi Antonelli, et une quatrième place pour George Russell. Un résultat solide qui permet au pilote britannique de sauver la troisième place du championnat, et de faire…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/il-peut-etre-fier-mercedes-f1-felicite-russell-pour-sa-3e-place-au-championnat,214147.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_59_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T14:12:01.113Z"
   }
  ]
 }
