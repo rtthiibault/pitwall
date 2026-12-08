@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T17:48:25.012Z",
+ "updated": "2026-12-08T18:18:29.814Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T18:18:25.012Z",
+ "next": "2026-12-08T18:48:29.814Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 116
+   "n": 114
   },
   {
    "name": "F1i",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_11va6ai",
+   "timestamp": "2026-12-08T17:39:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton cloue le bec à Musk : 'le privilège ne doit pas être une excuse pour garder le silence'",
+   "summary": "Lewis Hamilton a décidé de répondre aux attaques répétées d'Elon Musk en publiant un long message sur son compte Instagram ce mardi. Le septuple champion du monde de Formule 1 regrette que le débat suscité par ses déclarations sur les inégalités de richesse et…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-cloue-le-bec-a-musk-le-privilege-ne-doit-pas-etre-une-excuse-pour,214224.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458662_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T18:18:29.814Z"
+  },
+  {
    "id": "news_bd1q6t",
    "timestamp": "2026-12-08T17:34:35.000Z",
    "category": "PADDOCK",
@@ -38,6 +51,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T17:48:25.012Z"
+  },
+  {
+   "id": "news_58iqwo",
+   "timestamp": "2026-12-08T17:25:00.000Z",
+   "category": "PADDOCK",
+   "title": "Tsolov fait le plein de kilomètres à Abu Dhabi avec Racing Bulls",
+   "summary": "Racing Bulls a conclu sa saison 2026 de Formule 1 avec une journée d'essais particulièrement productive à Abu Dhabi, malgré un changement de groupe propulseur sur la monoplace d'Arvid Lindblad dans la matinée. Le Britannique a néanmoins pu couvrir 123 tours…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/tsolov-fait-le-plein-de-kilometres-a-abu-dhabi-avec-racing-bulls,214225.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_19_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T18:18:29.814Z"
   },
   {
    "id": "news_awa9kx",
@@ -883,32 +909,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2Qed1GA2/s6/max-verstappen-red-bull-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T13:11:53.086Z"
-  },
-  {
-   "id": "news_17zyeiq",
-   "timestamp": "2026-12-07T12:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi Sainz se réjouit de voir certains pilotes quitter Abu Dhabi sans faire les essais F1",
-   "summary": "Carlos Sainz s'étonne de voir plusieurs pilotes de Formule 1 faire volontairement l'impasse sur les essais d'après-saison d'Abu Dhabi, qui leur offrent pourtant une première occasion de découvrir les pneumatiques Pirelli de 2027 dans leur spécification…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-sainz-se-rejouit-de-voir-certains-pilotes-quitter-abu-dhabi-sans-faire,214166.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459519_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T13:11:53.086Z"
-  },
-  {
-   "id": "news_3ekau5",
-   "timestamp": "2026-12-07T12:16:19.000Z",
-   "category": "PADDOCK",
-   "title": "Sainz étonné de voir des pilotes zapper les essais Pirelli à Abu Dhabi",
-   "summary": "Le pilote Williams Carlos Sainz a été surpris d'apprendre que plusieurs pilotes du milieu de grille allaient faire l'impasse sur les essais Pirelli prévus mardi à Abu Dhabi. Comme le veut l'usage, les 11 écuries de F1 feront rouler deux voitures mardi sur le…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/sainz-etonne-pilotes-zapper-essais-pirelli-abu-dhabi/10881196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJ4wY/s6/carlos-sainz-williams-sergio-p.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T12:41:49.497Z"
   }
  ]
 }
