@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T10:16:31.493Z",
+ "updated": "2026-12-08T10:46:36.881Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T10:46:31.493Z",
+ "next": "2026-12-08T11:16:36.881Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_rkm3rb",
+   "timestamp": "2026-12-08T10:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "F1 The Show, événement du début de la saison 2027 à Milan, dévoile la date d’ouverture de sa billetterie",
+   "summary": "Deux ans après F1 Live, célébrant en grande pompe les 75 ans de la F1 à travers un spectacle inédit à Londres, Milan s’apprête à accueillir une soirée du même acabit. À l’Unipol Dôme, le 18 février prochain, l’intégralité des livrées seront présentées de la…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/f1-the-show-evenement-du-debut-de-la-saison-2027-a-milan-devoile-la-date-douverture-de-sa-billetterie.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/e21713f5-abb8-4cda-bbcc-6920756e1512-1.png",
+   "impact": null,
+   "firstSeen": "2026-12-08T10:46:36.881Z"
+  },
   {
    "id": "news_17edlbi",
    "timestamp": "2026-12-08T10:04:40.000Z",
@@ -882,19 +895,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2y7QE4e6/s6/lando-norris-mclaren.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T18:07:18.788Z"
-  },
-  {
-   "id": "news_1np58r4",
-   "timestamp": "2026-12-06T17:47:52.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Officiel : McLaren F1 perd sa troisième place au championnat sur tapis vert !",
-   "summary": "Coup de théâtre à l'issue du Grand Prix d'Abu Dhabi ! Lando Norris a écopé d'une pénalité de cinq secondes pour avoir quitté la piste et en avoir tiré un avantage durable lors de son affrontement avec George Russell en fin de course. Cette sanction, qui…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-mclaren-f1-perd-sa-troisieme-place-au-championnat-sur-tapis-vert,214152.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459953_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T18:37:36.833Z"
   }
  ]
 }
