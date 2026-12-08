@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T11:46:46.216Z",
+ "updated": "2026-12-08T12:16:51.729Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T12:16:46.216Z",
+ "next": "2026-12-08T12:46:51.729Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 123
   },
   {
    "name": "F1i",
@@ -26,6 +26,31 @@
   }
  ],
  "items": [
+  {
+   "id": "news_w0l3dg",
+   "timestamp": "2026-12-08T11:50:00.000Z",
+   "category": "PADDOCK",
+   "title": "La dernière journée d'essais de Ferrari vire au cauchemar à Abu Dhabi",
+   "summary": "La dernière journée d'essais de la saison 2026 de Formule 1 tourne pour le moment au cauchemar pour Ferrari à Abu Dhabi. Charles Leclerc a perdu près de deux heures de roulage ce matin à la suite d'une défaillance de son groupe propulseur, avant que Lewis…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-derniere-journee-d-essais-de-ferrari-vire-au-cauchemar-a-abu-dhabi,214210.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460955_hires.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "ferrari"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": -1,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.04,
+    "impactLabel": "Aéro -1 pts | Cotes +4%"
+   },
+   "firstSeen": "2026-12-08T12:16:51.729Z"
+  },
   {
    "id": "news_1or21yn",
    "timestamp": "2026-12-08T11:39:00.000Z",
@@ -882,19 +907,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460767_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T20:07:51.136Z"
-  },
-  {
-   "id": "news_ibmye",
-   "timestamp": "2026-12-06T18:27:25.000Z",
-   "category": "RÈGLEMENT",
-   "title": "F1 2026 – Le classement final du Championnat du Monde de F1 après le Grand Prix d’Abou Dhabi",
-   "summary": "Kimi Antonelli et Mercedes avaient déjà remporté les deux titres mondiaux, le suspense principal portait sur la troisième place des deux championnats, qui reviennent finalement à George Russell et Red Bull, suite à la pénalité de Lando Norris après le dernier…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/f1-2026-le-classement-final-du-championnat-du-monde-de-f1-apres-le-grand-prix-dabou-dhabi.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2558-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T18:37:36.833Z"
   }
  ]
 }
