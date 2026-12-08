@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T11:16:41.730Z",
+ "updated": "2026-12-08T11:46:46.216Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T11:46:41.730Z",
+ "next": "2026-12-08T12:16:46.216Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1or21yn",
+   "timestamp": "2026-12-08T11:39:00.000Z",
+   "category": "PADDOCK",
+   "title": "Exclusif – Victor Martins : « J’ai découvert que c’est avec une pression permanente que je suis le meilleur »",
+   "summary": "Victor, vous avez eu une année bien chargée entre le WEC avec Alpine, la F1 avec Williams et des essais en Formule E avec Nissan… C’est sûr ! Déjà, la saison de WEC m’a pris pas mal de temps. Il n’y a eu que huit courses, mais il y a aussi eu toute la…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/endurance/exclusif-victor-martins-jai-decouvert-que-cest-avec-une-pression-permanente-que-je-suis-le-meilleur.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_02226030_2965-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T11:46:46.216Z"
+  },
+  {
+   "id": "news_16rs40b",
+   "timestamp": "2026-12-08T11:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Elon Musk intensifie ses attaques contre Lewis Hamilton",
+   "summary": "Elon Musk a de nouveau pris pour cible Lewis Hamilton après les déclarations du septuple champion du monde de Formule 1 dénonçant le contraste entre l'existence de fortunes colossales et la persistance de la faim dans le monde. Après avoir qualifié le pilote…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/elon-musk-intensifie-ses-attaques-contre-lewis-hamilton,214204.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_6_-23.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T11:46:46.216Z"
+  },
   {
    "id": "news_ez5vh0",
    "timestamp": "2026-12-08T10:43:00.000Z",
@@ -867,32 +893,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/f1-2026-le-classement-final-du-championnat-du-monde-de-f1-apres-le-grand-prix-dabou-dhabi.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2558-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T18:37:36.833Z"
-  },
-  {
-   "id": "news_7kv7n8",
-   "timestamp": "2026-12-06T18:17:44.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton ironise et salue enfin une bataille en piste 'amusante' avec Leclerc",
-   "summary": "Lewis Hamilton considère que Ferrari a mené une expérience intéressante en matière de gestion de ses pilotes lors du Grand Prix d'Abu Dhabi, où lui et Charles Leclerc ont échangé leurs positions à plusieurs reprises avant de se livrer une bataille dans les…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-ironise-et-salue-enfin-une-bataille-en-piste-amusante-avec-leclerc,214154.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460624_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T19:07:41.873Z"
-  },
-  {
-   "id": "news_9pvt2g",
-   "timestamp": "2026-12-06T17:59:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 conclut sa première année par une course 'douloureuse'",
-   "summary": "Cadillac F1 n'a pas connu une fin de saison facile au Grand Prix d'Abu Dhabi, avec une seule voiture à l'arrivée. Sergio Pérez a terminé 19e et dernier de la course tandis que son équipier a abandonné, et l'équipe n'a pas pu lutter contre les autres teams tout…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-conclut-sa-premiere-annee-par-une-course-douloureuse,214128.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460734_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T18:37:36.833Z"
   }
