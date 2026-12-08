@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T17:18:19.997Z",
+ "updated": "2026-12-08T17:48:25.012Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T17:48:19.997Z",
+ "next": "2026-12-08T18:18:25.012Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 117
+   "n": 116
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_bd1q6t",
+   "timestamp": "2026-12-08T17:34:35.000Z",
+   "category": "PADDOCK",
+   "title": "La courte réponse de Marko à Hamilton après ses critiques à Abu Dhabi",
+   "summary": "Lewis Hamilton et Helmut Marko ne partiront décidément pas en vacances ensemble. Le dernier épisode de leur différend, régulièrement alimenté par médias interposés, a eu lieu le week-end dernier après la pole position d'Isack Hadjar au Grand Prix d'Abu Dhabi…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/courte-reponse-helmut-marko-lewis-hamilton-abu-dhabi/10881613/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T17:48:25.012Z"
+  },
+  {
+   "id": "news_awa9kx",
+   "timestamp": "2026-12-08T17:11:29.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull conclut positivement la saison par 'une journée très importante' à Abu Dhabi",
+   "summary": "Red Bull a conclu sa saison 2026 en tête du classement des essais d'après-saison, après avoir signé la pole position et gagné la course au Grand Prix d'Abu Dhabi le week-end dernier. Sur le même circuit de Yas Marina, Isack Hadjar a conclu la journée en tête…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-conclut-positivement-la-saison-par-une-journee-tres-importante-a-abu,214223.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460903_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T17:48:25.012Z"
+  },
   {
    "id": "news_13y026b",
    "timestamp": "2026-12-08T17:09:33.000Z",
@@ -883,45 +909,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2dEoJ4wY/s6/carlos-sainz-williams-sergio-p.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T12:41:49.497Z"
-  },
-  {
-   "id": "news_n3t1oh",
-   "timestamp": "2026-12-07T12:12:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "McLaren envisage de contester la pénalité de Lando Norris",
-   "summary": "Le feuilleton de la saison 2026 de Formule 1 n’est peut-être pas tout à fait arrivé à son terme ! Max Verstappen a remporté l’ultime manche de la saison, mais c’est désormais sur le terrain juridique que pourrait se jouer le dernier duel de l’année. Arrivée à…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-envisage-de-contester-la-penalite-de-lando-norris.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2729.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "norris"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-07T12:41:49.497Z"
-  },
-  {
-   "id": "news_1g7fqmq",
-   "timestamp": "2026-12-07T12:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Officiel : Krack quitte Aston Martin F1, la place libérée pour Wheatley",
-   "summary": "Mike Krack a annoncé après la fin du Grand Prix d'Abu Dhabi qu'il ne serait plus chez Aston Martin F1 l'année prochaine, quittant l'équipe après cinq années à jouer un rôle dans la direction. Son départ laisse la place à Jonathan Wheatley, qui a quitté Audi…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-krack-quitte-aston-martin-f1-la-place-liberee-pour-wheatley,214179.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1426637_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T12:11:45.582Z"
   }
  ]
 }
