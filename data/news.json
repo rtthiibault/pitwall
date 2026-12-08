@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T09:46:26.544Z",
+ "updated": "2026-12-08T10:16:31.493Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T10:16:26.544Z",
+ "next": "2026-12-08T10:46:31.493Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 123
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_17edlbi",
+   "timestamp": "2026-12-08T10:04:40.000Z",
+   "category": "TECHNIQUE",
+   "title": "Vasseur admet que Ferrari n'a pas assez misé sur le moteur 2026",
+   "summary": "L'heure est au bilan en cette fin de saison. Le directeur de Ferrari, Frédéric Vasseur, a choisi ce moment pour revenir sur certaines décisions qui ont guidé le projet 2026 de la Scuderia, prises bien avant que la monoplace ne prenne la piste. Tout au long de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/vasseur-admet-ferrari-pas-mise-assez-moteur-2026/10881456/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0kZXJlV6/s6/lewis-hamilton-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T10:16:31.493Z"
+  },
+  {
+   "id": "news_cc56j7",
+   "timestamp": "2026-12-08T10:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Champion de F2 mais sans avenir immédiat en F1, Dunne se dirige vers l'IndyCar",
+   "summary": "Sacré champion de Formule 2 à Abu Dhabi au terme d'une spectaculaire remontée au championnat, Alex Dunne devrait pourtant poursuivre sa carrière en IndyCar en 2027, faute de perspectives en Formule 1. Le jeune pilote irlandais, membre de l'Alpine F1 Academy…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/champion-de-f2-mais-sans-avenir-immediat-en-f1-dunne-se-dirige-vers-l-indycar,214175.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460341_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T10:16:31.493Z"
+  },
+  {
+   "id": "news_1jzwbdw",
+   "timestamp": "2026-12-08T09:31:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Essais F1 d'Abu Dhabi : Piastri domine la matinée, Hadjar enchaîne les tours, Leclerc en panne",
+   "summary": "Oscar Piastri occupe la tête du classement à la mi-journée des essais d'après-saison de Formule 1 à Abu Dhabi, avec une avance de plus de neuf dixièmes de seconde sur Charles Leclerc. McLaren F1 place même ses deux monoplaces parmi les trois premières…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/essais-f1-d-abu-dhabi-piastri-domine-la-matinee-hadjar-enchaine-les-tours,214205.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461006_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T10:16:31.493Z"
+  },
   {
    "id": "news_1iiru3c",
    "timestamp": "2026-12-08T09:07:00.000Z",
@@ -856,45 +895,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459953_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T18:37:36.833Z"
-  },
-  {
-   "id": "news_2o59fs",
-   "timestamp": "2026-12-06T17:43:12.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Lando Norris pénalisé, Red Bull termine troisième du championnat",
-   "summary": "En lutte contre la Mercedes de George Russell lors de l’avant-dernier tour à Abou Dhabi, Lando Norris a coupé la chicane du virage n°6, lorsque son compatriote a tenté une attaque par l’intérieur. Les commissaires sportifs ont noté que le champion du monde…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/lando-norris-penalise-red-bull-termine-troisieme-du-championnat.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2435-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T18:07:18.788Z"
-  },
-  {
-   "id": "news_93xbtt",
-   "timestamp": "2026-12-06T17:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lewis Hamilton aux Tifosi : « Restez avec nous, ne perdez pas espoir, et forza Ferrari ! »",
-   "summary": "Comme en qualifications, Lewis Hamilton a donné le maximum pour tirer le plus possible d’une Ferrari qui n’avait pas le niveau des meilleures équipes lors du Grand Prix d’Abou Dhabi. Le Britannique estime qu’Abou Dhabi a montré ce que les week-ends précédents…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/lewis-hamilton-aux-tifosi-restez-avec-nous-ne-perdez-pas-espoir-et-forza-ferrari.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2491-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T18:07:18.788Z"
-  },
-  {
-   "id": "news_xjlam3",
-   "timestamp": "2026-12-06T17:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 s'incline face à Haas et mesure le travail qui l'attend pour 2027",
-   "summary": "Audi F1 n'est pas parvenue à renverser la situation face à Haas lors du Grand Prix d'Abu Dhabi et doit finalement se contenter de la huitième place du championnat des constructeurs pour sa première saison en Formule 1. Nico Hülkenberg a terminé la dernière…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-s-incline-face-a-haas-et-mesure-le-travail-qui-l-attend-pour-2027,214132.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460661_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T18:07:18.788Z"
   }
  ]
 }
