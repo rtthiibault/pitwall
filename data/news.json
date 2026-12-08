@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T12:47:00.455Z",
+ "updated": "2026-12-08T13:17:05.313Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T13:17:00.455Z",
+ "next": "2026-12-08T13:47:05.313Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1909i5z",
+   "timestamp": "2026-12-08T12:53:00.000Z",
+   "category": "PADDOCK",
+   "title": "L’espoir belge Dries Van Langendonck courra en FREC en 2027, McLaren annonce les programmes de ses juniors",
+   "summary": "La stratégie de McLaren est désormais très claire, elle se tourne radicalement vers l’avenir long terme. Premièrement, notons qu’Alessandro Alunni Bravi ayant quitté ses fonctions de responsable des jeunes pilotes, le programme est désormais régi par trois…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/monoplace/frec/lespoir-belge-dries-van-langendonck-courra-en-frec-en-2027-mclaren-annonce-les-programmes-de-ses-juniors.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DVL_1.webp",
+   "impact": null,
+   "firstSeen": "2026-12-08T13:17:05.313Z"
+  },
+  {
+   "id": "news_180s6jr",
+   "timestamp": "2026-12-08T12:34:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hankook et Bridgestone poussent, Pirelli pourrait-elle délaisser la F1 au profit du MotoGP uniquement après 2028 ?",
+   "summary": "L'engagement de Pirelli en MotoGP à compter de la saison 2027 soulève de nouvelles interrogations concernant l'avenir du manufacturier italien en Formule 1. Alors que son contrat actuel avec la catégorie reine du sport automobile court jusqu'à la fin de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hankook-et-bridgestone-poussent-pirelli-pourrait-elle-delaisser-la-f1-au-profit,214208.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_1_-5.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T13:17:05.313Z"
+  },
   {
    "id": "news_izvpx1",
    "timestamp": "2026-12-08T12:18:34.000Z",
@@ -881,32 +907,6 @@
     "teamId": "mclaren"
    },
    "firstSeen": "2026-12-06T22:08:09.552Z"
-  },
-  {
-   "id": "news_1jxtpug",
-   "timestamp": "2026-12-06T20:07:28.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Officiel : McLaren F1, 'en désaccord avec la FIA', se donne du temps pour étudier un appel",
-   "summary": "Après avoir annulé son point presse, McLaren F1 a finalement publié son communiqué officiel à l'issue du Grand Prix d'Abu Dhabi, mais l'écurie de Woking n'a pas encore annoncé si elle engagerait une procédure pour contester la pénalité infligée à Lando Norris…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-mclaren-f1-en-desaccord-avec-la-fia-se-donne-du-temps-pour-etudier-un,214161.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hy3bwrywgaeu4o8.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T20:37:55.788Z"
-  },
-  {
-   "id": "news_1ggr0q8",
-   "timestamp": "2026-12-06T19:44:05.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Red Bull savoure sa 3e place et félicite la FIA d'avoir sanctionné Norris 'sans compliquer les choses'",
-   "summary": "Laurent Mekies a salué le travail de la FIA et des commissaires sportifs après la pénalité infligée à Lando Norris à l'issue du Grand Prix d'Abu Dhabi, qui a permis à Red Bull Racing de décrocher la troisième place du championnat des constructeurs. Le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-savoure-sa-3e-place-et-felicite-la-fia-d-avoir-sanctionne-norris-sans,214156.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460147_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T20:37:55.788Z"
   }
  ]
 }
