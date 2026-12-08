@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T08:45:57.921Z",
+ "updated": "2026-12-08T09:16:19.787Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T09:15:57.921Z",
+ "next": "2026-12-08T09:46:19.787Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 122
+   "n": 121
   },
   {
    "name": "F1i",
@@ -51,6 +51,32 @@
     "teamId": "mclaren"
    },
    "firstSeen": "2026-12-08T08:45:57.921Z"
+  },
+  {
+   "id": "news_1n6224o",
+   "timestamp": "2026-12-08T08:35:00.000Z",
+   "category": "PADDOCK",
+   "title": "Les essais F1 d'Abu Dhabi ont démarré, ce que McLaren F1 a déjà découvert avec les nouveaux Pirelli",
+   "summary": "Les onze écuries de Formule 1 ont entamé ce mardi à Abu Dhabi une journée d'essais particulièrement importante dans la préparation de la saison 2027, avec la découverte des nouveaux pneumatiques Pirelli, dont la dégradation devrait être plus importante. Randy…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-essais-f1-d-abu-dhabi-ont-demarre-ce-que-mclaren-f1-a-deja-decouvert-avec,214200.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460905_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T09:16:19.787Z"
+  },
+  {
+   "id": "news_116ymtq",
+   "timestamp": "2026-12-08T08:30:16.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - Essais F1 2026 - Abu Dhabi / Yas Marina - (8 décembre)",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-essais-f1-2026-abu-dhabi-yas-marina-8-decembre,214199.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460948_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T09:16:19.787Z"
   },
   {
    "id": "news_omsvvx",
@@ -869,32 +895,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460375_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T18:07:18.788Z"
-  },
-  {
-   "id": "news_m6lrlo",
-   "timestamp": "2026-12-06T17:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Sainz et Albon sont heureux d'en finir avec la FW48 après un résultat anecdotique",
-   "summary": "Williams F1 a conclu sa saison avec un résultat similaire à son niveau global de l'année, puisque les deux pilotes ont franchi la ligne d'arrivée en 14e et 17e positions respectivement. Une performance qui résume malheureusement une année particulièrement…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-et-albon-sont-heureux-d-en-finir-avec-la-fw48-apres-un-resultat,214131.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460400_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T18:07:18.788Z"
-  },
-  {
-   "id": "news_16dqkam",
-   "timestamp": "2026-12-06T17:04:23.000Z",
-   "category": "TECHNIQUE",
-   "title": "Alonso accable son Aston Martin Honda à l'arrivée : 'cette saison était à la limite du dangereux'",
-   "summary": "Fernando Alonso ne regrettera certainement pas son Aston Martin AMR26, au volant de laquelle il vient de connaître l'une des saisons les plus difficiles de sa carrière en Formule 1. Le double champion du monde estime même que les écarts de vitesse en ligne…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alonso-accable-son-aston-martin-honda-a-l-arrivee-cette-saison-etait-a-la,214129.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460374_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T17:37:15.025Z"
   }
  ]
 }
