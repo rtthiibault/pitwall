@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T14:17:24.376Z",
+ "updated": "2026-12-08T14:47:46.030Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T14:47:24.376Z",
+ "next": "2026-12-08T15:17:46.030Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,33 @@
   }
  ],
  "items": [
+  {
+   "id": "news_n5x48h",
+   "timestamp": "2026-12-08T14:27:33.000Z",
+   "category": "TECHNIQUE",
+   "title": "Hadjar domine les essais d'Abu Dhabi, des soucis moteur chez Ferrari",
+   "summary": "Même si la saison 2026 de Formule 1 s'est officiellement achevée dimanche soir, les écuries ont eu droit à une journée de roulage supplémentaire sur le circuit de Yas Marina. Isack Hadjar a signé le meilleur temps mardi en 1'24\"870, devant Lando Norris et…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/hadjar-domine-essais-abu-dhabi-ferrari-soucis-moteur/10881561/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJwJ0/s6/isack-hadjar-red-bull-racing-2.jpg",
+   "impact": {
+    "targetType": "engine",
+    "targetIds": [
+     "ferrari",
+     "haas",
+     "cadillac"
+    ],
+    "managerModifiers": {
+     "powerUnit": 2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.92,
+    "impactLabel": "Moteur +2 pts | Cotes -8%"
+   },
+   "firstSeen": "2026-12-08T14:47:46.030Z"
+  },
   {
    "id": "news_1qfdnzj",
    "timestamp": "2026-12-08T14:09:05.000Z",
@@ -51,6 +78,32 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-12-08T14:17:24.376Z"
+  },
+  {
+   "id": "news_e9edgc",
+   "timestamp": "2026-12-08T14:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "Essais F1 d'Abu Dhabi : Hadjar conclut en tête, une journée catastrophe pour Ferrari",
+   "summary": "Isack Hadjar a conclu la saison 2026 de Formule 1 en signant le meilleur temps de la dernière journée d'essais de l'année à Abu Dhabi, trois jours après avoir décroché sur ce même circuit la première pole position de sa carrière. Le Français devance Lando…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/essais-f1-d-abu-dhabi-hadjar-conclut-en-tete-une-journee-catastrophe-pour,214213.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_82_-5.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hadjar"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-08T14:47:46.030Z"
   },
   {
    "id": "news_1s0ila7",
@@ -881,32 +934,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T07:40:30.619Z"
-  },
-  {
-   "id": "news_1xkxoe",
-   "timestamp": "2026-12-07T07:34:00.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli accuse Alonso et a apprécié son duel avec Max : répétition générale avant la saison de F1 2027 ?",
-   "summary": "Kimi Antonelli a fait partie des pilotes en lice jusqu'au bout pour la victoire, lors de ce formidable Grand Prix d'Abu Dhabi. L'Italien occupait même la première place à la fin du premier tour, à la faveur de son meilleur départ. Cependant une stratégie trop…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-accuse-alonso-et-a-apprecie-son-duel-avec-max-repetition-generale,214159.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460629_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T08:10:35.714Z"
-  },
-  {
-   "id": "news_pq4b7m",
-   "timestamp": "2026-12-07T06:42:00.000Z",
-   "category": "PADDOCK",
-   "title": "Leclerc ne cache plus son inquiétude face à la régression de Ferrari",
-   "summary": "Charles Leclerc a dressé un constat particulièrement préoccupant de la situation de Ferrari à l'issue du Grand Prix d'Abu Dhabi, où le Monégasque n'a pu faire mieux que septième. Alors que la Scuderia avait entamé la saison 2026 de Formule 1 en tant que…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-ne-cache-plus-son-inquietude-face-a-la-regression-de-ferrari,214146.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460626_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T07:10:17.005Z"
   }
  ]
 }
