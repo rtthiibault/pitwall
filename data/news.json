@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T14:47:46.030Z",
+ "updated": "2026-12-08T15:17:50.875Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T15:17:46.030Z",
+ "next": "2026-12-08T15:47:50.875Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1kq1xtp",
+   "timestamp": "2026-12-08T14:38:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi la Red Bull de Verstappen était devenue 'impossible à piloter' en course",
+   "summary": "Laurent Mekies a expliqué pourquoi Max Verstappen avait éprouvé autant de difficultés au volant de sa Red Bull RB22 lors de son deuxième relais du Grand Prix d'Abu Dhabi, au point de qualifier sa monoplace d'impossible à piloter. Le directeur de Red Bull…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-la-red-bull-de-verstappen-etait-devenue-impossible-a-piloter-en-course,214214.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_241_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T15:17:50.875Z"
+  },
   {
    "id": "news_n5x48h",
    "timestamp": "2026-12-08T14:27:33.000Z",
@@ -921,19 +934,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bearman-Abu-Dhabi.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T08:10:35.714Z"
-  },
-  {
-   "id": "news_h3izsy",
-   "timestamp": "2026-12-07T07:34:51.000Z",
-   "category": "PADDOCK",
-   "title": "Les tops et les flops d'un Grand Prix d'Abu Dhabi captivant",
-   "summary": "Même si les principaux honneurs de la Formule 1 2026 avaient déjà été attribués, le Grand Prix d'Abu Dhabi a peut-être offert la plus belle édition jamais vue à Yas Marina, pour conclure en beauté une éprouvante saison de 23 épreuves. Le circuit de Yas Marina…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/top-flops-grand-prix-abu-dhabi-2026-captivant/10881129/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T07:40:30.619Z"
   }
  ]
 }
