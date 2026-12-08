@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T20:19:05.619Z",
+ "updated": "2026-12-08T20:49:09.497Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T20:49:05.619Z",
+ "next": "2026-12-08T21:19:09.497Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_17zjptu",
+   "timestamp": "2026-12-08T20:20:42.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren demande la révision de la pénalité de Norris à Abu Dhabi",
+   "summary": "McLaren a officiellement demandé un droit de révision de la décision des commissaires d'infliger cinq secondes de pénalité à Lando Norris au Grand Prix d'Abu Dhabi. Cette sanction a coûté à l'écurie la troisième place du championnat constructeurs. L'écurie de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mclaren-demande-revision-penalite-norris-abu-dhabi/10881652/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNyMD0/s6/lando-norris-mclaren.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-08T20:49:09.497Z"
+  },
   {
    "id": "news_1dtlng9",
    "timestamp": "2026-12-08T19:27:57.000Z",
@@ -896,19 +922,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_59_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T14:12:01.113Z"
-  },
-  {
-   "id": "news_1uqki66",
-   "timestamp": "2026-12-07T13:20:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ben Sulayem se défend après ses propos controversés et a écrit aux 22 pilotes de F1",
-   "summary": "Mohammed Ben Sulayem a tenu à clarifier ses propos controversés concernant la sécurité au Mexique et au Brésil, tenus en marge du Grand Prix du Qatar alors que les tensions au Moyen-Orient faisaient planer des incertitudes sur la tenue des deux dernières…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ben-sulayem-se-defend-apres-ses-propos-controverses-et-a-ecrit-aux-22-pilotes,214171.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460029_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T13:41:56.996Z"
   }
  ]
 }
