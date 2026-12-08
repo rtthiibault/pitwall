@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T07:45:47.983Z",
+ "updated": "2026-12-08T08:15:53.650Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T08:15:47.983Z",
+ "next": "2026-12-08T08:45:53.650Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 123
+   "n": 121
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5ley7v",
+   "timestamp": "2026-12-08T07:39:02.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar inconsolable : 'si je ne gagne pas l'année prochaine, je prends ma retraite'",
+   "summary": "Le contraste entre la joie de Max Verstappen et la profonde déception d'Isack Hadjar était particulièrement saisissant lors des célébrations de Red Bull Racing à l'issue du Grand Prix d'Abu Dhabi. Auteur de sa première pole position en Formule 1 la veille, le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-inconsolable-si-je-ne-gagne-pas-l-annee-prochaine-je-prends-ma-retraite,214196.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_201_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T08:15:53.650Z"
+  },
   {
    "id": "news_90p1a7",
    "timestamp": "2026-12-08T07:03:00.000Z",
@@ -869,19 +882,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2GdKE9VY/s6/isack-hadjar-red-bull-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T17:07:09.599Z"
-  },
-  {
-   "id": "news_44e7qp",
-   "timestamp": "2026-12-06T16:49:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Russell refuse de récupérer sur tapis vert une position perdue face à Norris",
-   "summary": "George Russell a apporté un soutien inattendu à Lando Norris alors que le pilote McLaren faisait l'objet d'une enquête des commissaires sportifs à l'issue du Grand Prix d'Abu Dhabi, susceptible de faire basculer la troisième place du championnat des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-refuse-de-recuperer-sur-tapis-vert-une-position-perdue-face-a-norris,214138.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460406_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T17:37:15.025Z"
   }
  ]
 }
