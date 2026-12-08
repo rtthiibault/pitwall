@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T12:16:51.729Z",
+ "updated": "2026-12-08T12:47:00.455Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T12:46:51.729Z",
+ "next": "2026-12-08T13:17:00.455Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 123
+   "n": 121
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_izvpx1",
+   "timestamp": "2026-12-08T12:18:34.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi Lambiase s'est excusé auprès de Verstappen avant leur dernière course",
+   "summary": "Juste après le Grand Prix d'Abu Dhabi, dernière course en Formule 1 pour l'un des duos pilote-ingénieur de course les plus victorieux de ces dernières décennies, Max Verstappen a eu le sourire : \"J'ai gagné la première course avec lui, et la dernière. C'est…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pourquoi-gianpiero-lambiase-excuse-max-verstappen-avant-derniere-course/10881471/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T12:47:00.455Z"
+  },
   {
    "id": "news_w0l3dg",
    "timestamp": "2026-12-08T11:50:00.000Z",
@@ -894,19 +907,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460147_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T20:37:55.788Z"
-  },
-  {
-   "id": "news_11i6ime",
-   "timestamp": "2026-12-06T19:09:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "McLaren F1 envisage un appel pour récupérer sa 3e place et annule son point presse",
-   "summary": "McLaren F1 étudie ce soir les différentes options à sa disposition après la pénalité de cinq secondes infligée à Lando Norris à l'issue du Grand Prix d'Abu Dhabi, qui lui a fait perdre la troisième place du championnat des constructeurs au profit de Red Bull…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-envisage-un-appel-pour-recuperer-sa-3e-place-et-annule-son-point,214157.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460767_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T20:07:51.136Z"
   }
  ]
 }
