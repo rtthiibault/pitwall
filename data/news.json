@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T08:15:53.650Z",
+ "updated": "2026-12-08T08:45:57.921Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T08:45:53.650Z",
+ "next": "2026-12-08T09:15:57.921Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 121
+   "n": 122
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1gu29p",
+   "timestamp": "2026-12-08T08:35:02.000Z",
+   "category": "PADDOCK",
+   "title": "Que cachait l'arrêt tardif de McLaren, et a-t-il vraiment coûté la victoire à Piastri ?",
+   "summary": "Avec trois podiums consécutifs, Oscar Piastri a terminé la saison 2026 sur une bonne dynamique. Cette fin d'année donne des raisons d'espérer, même si une question demeure : jusqu'où aurait-il pu aller ? La victoire semblait en effet à sa portée à Abu Dhabi…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pourquoi-arret-tardif-mclaren-a-t-il-coute-victoire-piastri/10881338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyJWG6/s6/oscar-piastri-mclaren-4.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "piastri"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-08T08:45:57.921Z"
+  },
+  {
+   "id": "news_omsvvx",
+   "timestamp": "2026-12-08T08:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton refuse de limiter son rôle chez Ferrari à celui de simple pilote",
+   "summary": "Lewis Hamilton est convaincu de pouvoir franchir un nouveau cap avec Ferrari en 2027, à condition que la Scuderia parvienne notamment à remédier au déficit de performance de son groupe propulseur, qui a considérablement limité ses ambitions cette saison. Le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-refuse-de-limiter-son-role-chez-ferrari-a-celui-de-simple-pilote,214198.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_8_-22.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T08:45:57.921Z"
+  },
   {
    "id": "news_5ley7v",
    "timestamp": "2026-12-08T07:39:02.000Z",
@@ -856,32 +895,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460374_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-06T17:37:15.025Z"
-  },
-  {
-   "id": "news_1w1hw7x",
-   "timestamp": "2026-12-06T17:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Après une fin de saison difficile, Leclerc vise mieux en 2027 : « On aimerait remporter le championnat »",
-   "summary": "Finalement sixième du championnat du monde des Pilotes, Charles Leclerc estime avoir beaucoup appris en 2026. Vainqueur du Grand Prix de Grande-Bretagne, quelques semaines après le succès en Espagne de Lewis Hamilton, le Monégasque ne s’attendait pas à être le…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/apres-une-fin-de-saison-difficile-leclerc-vise-mieux-en-2027-on-aimerait-remporter-le-championnat.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2325-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T17:07:09.599Z"
-  },
-  {
-   "id": "news_1ugn181",
-   "timestamp": "2026-12-06T16:58:37.000Z",
-   "category": "PADDOCK",
-   "title": "Hadjar : \"On est passés de quelque chose de bien à quelque chose de terrible\"",
-   "summary": "Le Grand Prix d'Abu Dhabi ne s'est pas du tout passé comme Isack Hadjar l'avait imaginé. Le Français avait signé samedi sa première pole position en F1, au terme d'une première saison très réussie chez Red Bull, mais il n'a pas pu la convertir en victoire le…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/hadjar-passe-bien-a-terrible-abu-dhabi/10881082/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKE9VY/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-06T17:07:09.599Z"
   }
  ]
 }
