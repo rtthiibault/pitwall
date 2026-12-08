@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T15:47:56.651Z",
+ "updated": "2026-12-08T16:18:01.779Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T16:17:56.651Z",
+ "next": "2026-12-08T16:48:01.779Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 120
+   "n": 121
   },
   {
    "name": "F1i",
@@ -26,6 +26,97 @@
   }
  ],
  "items": [
+  {
+   "id": "news_6krev2",
+   "timestamp": "2026-12-08T16:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "'On a l'impression que 2027 commence' : Colapinto a connu des tests productifs à Abu Dhabi",
+   "summary": "Alpine F1 a bouclé sa saison 2026 avec une journée productive à Abu Dhabi lors des essais d'après-saison. Les deux A526 n'ont pas connu de problèmes, permettant à leurs deux pilotes de boucler l'équivalent de deux distances de courses chacun, accumulant ainsi…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/on-a-l-impression-que-2027-commence-colapinto-a-connu-des-tests-productifs-a,214218.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460979_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T16:18:01.779Z"
+  },
+  {
+   "id": "news_odi2o4",
+   "timestamp": "2026-12-08T15:56:00.000Z",
+   "category": "PADDOCK",
+   "title": "Freddie Slater s'est illustré lors de sa journée d'essais avec Audi F1",
+   "summary": "Audi F1 a conclu sa première saison dans la catégorie reine du sport automobile par une journée d'essais particulièrement productive à Abu Dhabi, avec 251 tours cumulés entre Gabriel Bortoleto et Freddie Slater. Le pilote brésilien a pu mener à bien…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/freddie-slater-s-est-illustre-lors-de-sa-journee-d-essais-avec-audi-f1,214217.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461199_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T16:18:01.779Z"
+  },
+  {
+   "id": "news_1secu3n",
+   "timestamp": "2026-12-08T15:48:24.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Red Bull juge évidente la pénalité de Norris à Abu Dhabi",
+   "summary": "Le patron de Red Bull, Laurent Mekies, estime que la pénalité controversée de cinq secondes infligée à Lando Norris au Grand Prix d'Abu Dhabi de Formule 1 était une évidence. Dimanche à Yas Marina, le pilote McLaren a coupé la chicane des virages 6 et 7 dans…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/red-bull-juge-evidente-penalite-lando-norris-gp-abu-dhabi/10881518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-08T16:18:01.779Z"
+  },
+  {
+   "id": "news_vlg6o2",
+   "timestamp": "2026-12-08T15:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "Isack Hadjar – Espoirs et désespoir à Abou Dhabi",
+   "summary": "Si vous attendez des hurlements ou un pilote sautillant dans tous les sens, avec Isack Hadjar, vous êtes mal tombés. Non, le jeune homme n’est pas un bloc de glace sans émotion comme Kimi Räikkönen, ni un taiseux comme Oscar Piastri. Lui, c’est encore autre…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/isack-hadjar-espoirs-et-desespoir-a-abou-dhabi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1487.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T16:18:01.779Z"
+  },
+  {
+   "id": "news_15embrs",
+   "timestamp": "2026-12-08T15:44:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes F1 dit adieu à la W17 avec près de 2000 kms à Abu Dhabi",
+   "summary": "Mercedes F1 a disputé ce mardi sa dernière séance avec la W17, monoplace au succès complet cette année puisqu'elle a permis à l'équipe de remporter les deux titres. Les deux titulaires se sont relayés au volant dans le cadre de la journée de tests avec…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-dit-adieu-a-la-w17-avec-pres-de-2000-kms-a-abu-dhabi,214216.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460904_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T16:18:01.779Z"
+  },
+  {
+   "id": "news_d31j1b",
+   "timestamp": "2026-12-08T15:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren F1 rassurée par le comportement des Pirelli 2027 avec Norris et Piastri au volant",
+   "summary": "McLaren F1 a conclu sa saison 2026 par une journée d'essais particulièrement productive à Abu Dhabi, avec 254 tours cumulés entre Lando Norris, Oscar Piastri et Leonardo Fornaroli. Les deux pilotes titulaires de l'écurie de Woking, respectivement deuxième et…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-rassuree-par-le-comportement-des-pirelli-2027-avec-norris-et-piastri,214215.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461108_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T16:18:01.779Z"
+  },
   {
    "id": "news_a160xo",
    "timestamp": "2026-12-08T15:07:00.000Z",
@@ -843,97 +934,6 @@
     "teamId": "mclaren"
    },
    "firstSeen": "2026-12-07T11:11:37.895Z"
-  },
-  {
-   "id": "news_12zhrpr",
-   "timestamp": "2026-12-07T10:35:00.000Z",
-   "category": "PADDOCK",
-   "title": "Frédéric Vasseur dresse le bilan : « Chez Ferrari, les hauts sont très hauts et les bas sont très compliqués »",
-   "summary": "Lewis Hamilton appelant les Tifosi à continuer de croire en eux, Charles Leclerc reconnaissant que le bruit autour de l’équipe a pu être éprouvant cette année… Ce ne sont pas des pilotes ravis de la saison écoulée qui sont apparus devant les caméras ce…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/frederic-vasseur-dresse-le-bilan-chez-ferrari-les-hauts-sont-tres-hauts-et-les-bas-sont-tres-compliques.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2611.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T10:41:15.474Z"
-  },
-  {
-   "id": "news_11dpdy2",
-   "timestamp": "2026-12-07T10:29:00.000Z",
-   "category": "PADDOCK",
-   "title": "Russell victime de vertiges à Abu Dhabi, Pérez lui vient en aide",
-   "summary": "George Russell a connu un moment de faiblesse physique à l'issue du Grand Prix d'Abu Dhabi gier. Le pilote Mercedes, qui semblait souffrir de vertiges et éprouver des difficultés à rester stable sur ses jambes dans le parc fermé, a reçu l'assistance de Sergio…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-victime-de-vertiges-a-abu-dhabi-perez-lui-vient-en-aide,214168.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460735_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T11:11:37.895Z"
-  },
-  {
-   "id": "news_1qgar5y",
-   "timestamp": "2026-12-07T09:48:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Le coup de sang de Verstappen contre le règlement F1 : on a tué le pilotage !",
-   "summary": "La révolution réglementaire de 2026 a été beaucoup décriée en début d'année… et pourtant, après quelques correctifs, elle a offert de l'excellent spectacle sur certains Grands Prix. Notamment lors du dernier Grand Prix de l'année à Abu Dhabi, qui nous a offert…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-coup-de-sang-de-verstappen-contre-le-reglement-f1-on-a-tue-le-pilotage,214160.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459056_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T10:11:10.083Z"
-  },
-  {
-   "id": "news_1c1rfea",
-   "timestamp": "2026-12-07T09:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Vasseur refuse de noircir le bilan de Ferrari malgré ses dernières courses difficiles",
-   "summary": "Frédéric Vasseur estime que Ferrari a obtenu le meilleur résultat possible lors du Grand Prix d'Abu Dhabi, malgré les modestes sixième et septième places décrochées par Lewis Hamilton et Charles Leclerc. Si la Scuderia a terminé la saison 2026 de Formule 1 en…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-refuse-de-noircir-le-bilan-de-ferrari-malgre-ses-dernieres-courses,214145.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460390_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T09:10:57.776Z"
-  },
-  {
-   "id": "news_yqojfb",
-   "timestamp": "2026-12-07T09:00:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Victor Martins rejoint Aston Martin et pilotera la Valkyrie en 2027",
-   "summary": "Victor Martins a trouvé son volant pour 2027. Aston Martin a annoncé ce lundi 7 décembre la signature du Français pour la saison 2027 du FIA WEC en catégorie Hypercar, à bord de la Valkyrie. Champion de FIA Formule 3 en 2022 puis vainqueur de courses en…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/endurance/victor-martins-rejoint-aston-martin-et-pilotera-la-valkyrie-en-2027.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Victor-Martins-scaled.jpeg",
-   "impact": null,
-   "firstSeen": "2026-12-07T09:10:57.776Z"
-  },
-  {
-   "id": "news_1ar660y",
-   "timestamp": "2026-12-07T08:15:00.000Z",
-   "category": "PADDOCK",
-   "title": "Piastri déçu de passer à deux tours d'une victoire qui aurait tout changé pour McLaren",
-   "summary": "Oscar Piastri la tenait presque ! Sans aucune victoire encore cette année, le pilote McLaren F1 occupait la première place du Grand Prix d'Abu Dhabi au moment d'entamer l'avant-dernier tour. Mais ce diable de Max Verstappen a encore frappé : avec des tendres…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-decu-de-passer-a-deux-tours-d-une-victoire-qui-aurait-tout-change-pour,214158.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460679_hires.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "piastri"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-07T08:40:41.030Z"
   }
  ]
 }
