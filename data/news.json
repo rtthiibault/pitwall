@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08T18:48:34.847Z",
+ "updated": "2026-12-08T19:18:40.115Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-08T19:18:34.847Z",
+ "next": "2026-12-08T19:48:40.115Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1xieo3i",
+   "timestamp": "2026-12-08T19:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Édito – Pause fraîcheur",
+   "summary": "Et voilà, c’en est fini du F1 Circus version 2026. Le funambule Verstappen a réalisé sa dernière pirouette, enchaînant les arabesques sans jamais tomber pour atteindre, une fois de plus, le bout du fil en premier. En habile jongleur, Kimi Antonelli aura fait…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/edito-pause-fraicheur.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2700-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-08T19:18:40.115Z"
+  },
   {
    "id": "news_11va6ai",
    "timestamp": "2026-12-08T17:39:00.000Z",
@@ -894,19 +907,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/apres-cinq-saisons-chez-aston-martin-mike-krack-quitte-lecurie.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125026_890.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T13:11:53.086Z"
-  },
-  {
-   "id": "news_1od8zmc",
-   "timestamp": "2026-12-07T12:58:54.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Verstappen: \"Je ne touche plus à cette voiture, sauf peut-être pour la nettoyer\"",
-   "summary": "Le Grand Prix d'Abu Dhabi a clôturé une saison de Formule 1 riche en événements. Elle avait commencé à Bahreïn, où plusieurs pilotes avaient vivement critiqué le nouveau règlement technique, Max Verstappen allant jusqu'à parler d'une \"Formule E sous…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/max-verstappen-touche-plus-voiture-2026-sauf-nettoyer/10881221/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qed1GA2/s6/max-verstappen-red-bull-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T13:11:53.086Z"
   }
