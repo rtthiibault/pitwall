@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T13:52:31.489Z",
+ "updated": "2026-12-09T14:22:35.875Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T14:22:31.489Z",
+ "next": "2026-12-09T14:52:35.875Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 114
+   "n": 116
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1des7n6",
+   "timestamp": "2026-12-09T14:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "Tsolov chez Red Bull, Dunne sans baquet en F1 : l'éternel paradoxe de la F2",
+   "summary": "Nikola Tsolov ne semble pas particulièrement affecté par la perte du titre de champion de Formule 2 face à Alex Dunne lors de la finale de la saison à Abu Dhabi. Le jeune pilote bulgare préfère relativiser cet échec en rappelant qu'aucun des champions du monde…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/tsolov-chez-red-bull-dunne-sans-baquet-en-f1-l-eternel-paradoxe-de-la-f2,214249.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_5_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T14:22:35.875Z"
+  },
+  {
+   "id": "news_1w9t722",
+   "timestamp": "2026-12-09T14:00:05.000Z",
+   "category": "PADDOCK",
+   "title": "Russell encouragé par sa forme de fin de saison malgré des résultats mitigés",
+   "summary": "George Russell estime que les progrès réalisés lors des \"cinq derniers Grands Prix\" d'une saison 2026 de Formule 1 très difficile ont été éclipsés par le resserrement de la hiérarchie. Le pilote Mercedes a terminé troisième du championnat, à 148 points de son…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/george-russell-encourage-forme-fin-saison-2026/10881763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T14:22:35.875Z"
+  },
   {
    "id": "news_hcu0dk",
    "timestamp": "2026-12-09T13:29:00.000Z",
@@ -897,32 +923,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_201_.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T08:15:53.650Z"
-  },
-  {
-   "id": "news_90p1a7",
-   "timestamp": "2026-12-08T07:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull ne confirme pas que Hadjar a servi à ralentir Antonelli, Mercedes F1 n'a aucun doute",
-   "summary": "Laurent Mekies est resté évasif lorsqu'on lui a demandé si l'équipe avait délibérément fait rentrer Isack Hadjar aux stands pour retarder Kimi Antonelli. Le patron de Red Bull ne l'a pas non plus nié, et Mercedes F1 a clairement compris que la stratégie de sa…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-ne-confirme-pas-que-hadjar-a-servi-a-ralentir-antonelli-mercedes-f1-n,214180.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457035_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T07:15:43.292Z"
-  },
-  {
-   "id": "news_gxqpnz",
-   "timestamp": "2026-12-08T06:14:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Audi F1 confirme un nouveau moteur pour 2028, l'année 2027 déjà prête à être sacrifiée",
-   "summary": "Mattia Binotto a révélé qu'Audi F1 travaille à la construction d'un nouveau moteur pour la saison 2028, année durant laquelle un gel des moteurs entrera en vigueur, avant que la nouvelle réglementation des V8 fasse son apparition en 2030. Une année qui est…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-confirme-un-nouveau-moteur-pour-2028-l-annee-2027-deja-prete-a-etre,214184.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi_2_-9.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T06:45:32.169Z"
   }
  ]
 }
