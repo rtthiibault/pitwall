@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T09:21:24.274Z",
+ "updated": "2026-12-09T09:51:28.915Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T09:51:24.274Z",
+ "next": "2026-12-09T10:21:28.915Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1htmiqu",
+   "timestamp": "2026-12-09T09:38:00.000Z",
+   "category": "PADDOCK",
+   "title": "Avec Hamilton et Leclerc, Alesi s'inquiète d'une fracture chez les fans de Ferrari",
+   "summary": "Jean Alesi s'inquiète des conséquences de la difficile saison 2026 de Ferrari sur l'unité de ses supporters, alors que la gestion de Lewis Hamilton et Charles Leclerc par Frédéric Vasseur fait l'objet de critiques croissantes. L'ancien pilote de la Scuderia…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/avec-hamilton-et-leclerc-alesi-s-inquiete-d-une-fracture-chez-les-fans-de,214247.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460256_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T09:51:28.915Z"
+  },
+  {
+   "id": "news_d8quhr",
+   "timestamp": "2026-12-09T09:31:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Mercedes : Les ténors ferment le ban",
+   "summary": "Il se tient debout face au podium suspendu, entouré de son père Marco, de sa mère Veronica et de sa petite sœur Maggie. Soudain, le circuit de Yas Marina est plongé dans l’obscurité. La lumière revient alors que le trio de chanteurs italiens Il Volo, troisième…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mercedes-les-tenors-ferment-le-ban.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/mercedes-tenors.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T09:51:28.915Z"
+  },
   {
    "id": "news_y5xtc2",
    "timestamp": "2026-12-09T08:57:00.000Z",
@@ -909,32 +935,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_16_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T18:12:51.414Z"
-  },
-  {
-   "id": "news_1h6mw3k",
-   "timestamp": "2026-12-07T17:26:46.000Z",
-   "category": "PADDOCK",
-   "title": "Qui sera en piste aux essais d'Abu Dhabi ?",
-   "summary": "La Formule 1 a peut-être refermé sa saison 2026 en compétition, mais les écuries et les pilotes restent à Abu Dhabi pour une dernière journée d'essais. Il se tiendra ce mardi 8 décembre sur le circuit de Yas Marina, comme le veut une habitude née en 2009…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/qui-pilotes-ecuries-participe-essais-abu-dhabi-2026/10881343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/25d3aAN0/s6/pierre-gasly-alpine.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T17:42:46.959Z"
-  },
-  {
-   "id": "news_1mwcr2l",
-   "timestamp": "2026-12-07T17:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Budkowski félicite Cadillac F1 pour avoir 'marqué l'histoire du sport automobile'",
-   "summary": "Cadillac F1 vient de finir sa première saison d'existence et de compétition, une année marquée par des difficultés à surmonter sur plusieurs plans, à commencer par la fiabilité. L'équipe a découvert la Formule 1 et le perfectionnisme que celle-ci requiert pour…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/budkowski-felicite-cadillac-f1-pour-avoir-marque-l-histoire-du-sport-automobile,214153.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_70_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T17:12:42.829Z"
   }
  ]
 }
