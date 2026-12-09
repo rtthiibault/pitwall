@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T16:53:02.402Z",
+ "updated": "2026-12-09T17:23:06.789Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T17:23:02.402Z",
+ "next": "2026-12-09T17:53:06.789Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 103
+   "n": 102
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_111tbvn",
+   "timestamp": "2026-12-09T17:17:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Red Bull Powertrains voulait 'surprendre' pour ses débuts, Ford salue son partenaire",
+   "summary": "Red Bull Powertrains et Ford arrivent au terme de leur première saison en tant que motoristes associés en F1, alors que le V6 hybride qu'ils ont produit a disputé les 23 courses de la saison avec un certain succès. Malgré les craintes d'une première saison…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-powertrains-voulait-surprendre-pour-ses-debuts-ford-salue-son,214033.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_270_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T17:23:06.789Z"
+  },
   {
    "id": "news_1qi730c",
    "timestamp": "2026-12-09T16:45:53.000Z",
@@ -895,19 +908,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/vasseur-admet-ferrari-pas-mise-assez-moteur-2026/10881456/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/0kZXJlV6/s6/lewis-hamilton-ferrari.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T10:16:31.493Z"
-  },
-  {
-   "id": "news_cc56j7",
-   "timestamp": "2026-12-08T10:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Champion de F2 mais sans avenir immédiat en F1, Dunne se dirige vers l'IndyCar",
-   "summary": "Sacré champion de Formule 2 à Abu Dhabi au terme d'une spectaculaire remontée au championnat, Alex Dunne devrait pourtant poursuivre sa carrière en IndyCar en 2027, faute de perspectives en Formule 1. Le jeune pilote irlandais, membre de l'Alpine F1 Academy…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/champion-de-f2-mais-sans-avenir-immediat-en-f1-dunne-se-dirige-vers-l-indycar,214175.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460341_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T10:16:31.493Z"
   }
