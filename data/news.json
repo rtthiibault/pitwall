@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T16:22:55.874Z",
+ "updated": "2026-12-09T16:53:02.402Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T16:52:55.874Z",
+ "next": "2026-12-09T17:23:02.402Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 105
+   "n": 103
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1qi730c",
+   "timestamp": "2026-12-09T16:45:53.000Z",
+   "category": "PADDOCK",
+   "title": "Max Verstappen dévoile sa livrée pour les 24 Heures de Daytona",
+   "summary": "Max Verstappen a dévoilé la livrée qui habillera sa Mercedes-AMG GT3 aux 24 Heures de Daytona 2027. La présentation a lieu une semaine après l'annonce de l'engagement du quadruple champion du monde de Formule 1 pour la manche d'ouverture de l'IMSA, du 28 au 31…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/imsa/news/max-verstappen-devoile-livree-24h-daytona-2027/10881835/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwV7Y/s6/la-livree-de-la-mercedes-de-ma.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T16:53:02.402Z"
+  },
+  {
+   "id": "news_snui8p",
+   "timestamp": "2026-12-09T16:26:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Une série concurrente à la F1 avec des moteurs V10 se prépare, des débuts espérés en 2028",
+   "summary": "Une nouvelle série de monoplaces propulsée par un V10 appelée Formula VX, ou FVX, a été annoncée avec un ancien de la F1 à la tête du projet. C'est en effet Geoff Willis qui supervise ce projet, et les personnes qui sont à la tête de l'entreprise visent à lui…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-serie-concurrente-a-la-f1-avec-des-moteurs-v10-se-prepare-des-debuts,214259.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_34153_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T16:53:02.402Z"
+  },
   {
    "id": "news_124mpat",
    "timestamp": "2026-12-09T15:55:52.000Z",
@@ -884,32 +910,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460341_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T10:16:31.493Z"
-  },
-  {
-   "id": "news_1jzwbdw",
-   "timestamp": "2026-12-08T09:31:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Essais F1 d'Abu Dhabi : Piastri domine la matinée, Hadjar enchaîne les tours, Leclerc en panne",
-   "summary": "Oscar Piastri occupe la tête du classement à la mi-journée des essais d'après-saison de Formule 1 à Abu Dhabi, avec une avance de plus de neuf dixièmes de seconde sur Charles Leclerc. McLaren F1 place même ses deux monoplaces parmi les trois premières…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/essais-f1-d-abu-dhabi-piastri-domine-la-matinee-hadjar-enchaine-les-tours,214205.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461006_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T10:16:31.493Z"
-  },
-  {
-   "id": "news_1iiru3c",
-   "timestamp": "2026-12-08T09:07:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bearman a 'tout donné', Komatsu est 'heureux' de la 7e place de Haas F1",
-   "summary": "La bataille pour la septième place du championnat du monde de Formule 1 s'est finalement décantée à Abu Dhabi, Haas F1 parvenant à rester devant Audi au championnat pour s'assurer cette position. Aidé par une pénalité infligée à Liam Lawson devant lui, Ollie…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-a-tout-donne-komatsu-est-heureux-de-la-7e-place-de-haas-f1,214181.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas3_16_-17.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T09:46:26.544Z"
   }
  ]
 }
