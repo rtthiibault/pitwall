@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T17:23:06.789Z",
+ "updated": "2026-12-09T17:53:11.428Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T17:53:06.789Z",
+ "next": "2026-12-09T18:23:11.428Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 102
+   "n": 99
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1rznsi6",
+   "timestamp": "2026-12-09T17:27:08.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Pénalité de Norris : la FIA fixe une date pour étudier la demande de McLaren",
+   "summary": "La FIA a confirmé avoir reçu la demande de droit de révision déposée par McLaren concernant la pénalité de cinq secondes infligée à Lando Norris au Grand Prix d'Abu Dhabi. L'audience est programmée le vendredi 11 décembre. Norris a terminé quatrième à Yas…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/fia-fixe-date-examen-contestation-mclaren-abu-dhabi/10881850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NoVQX0/s6/lando-norris-mclaren-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-09T17:53:11.428Z"
+  },
   {
    "id": "news_111tbvn",
    "timestamp": "2026-12-09T17:17:00.000Z",
@@ -897,19 +923,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/e21713f5-abb8-4cda-bbcc-6920756e1512-1.png",
    "impact": null,
    "firstSeen": "2026-12-08T10:46:36.881Z"
-  },
-  {
-   "id": "news_17edlbi",
-   "timestamp": "2026-12-08T10:04:40.000Z",
-   "category": "TECHNIQUE",
-   "title": "Vasseur admet que Ferrari n'a pas assez misé sur le moteur 2026",
-   "summary": "L'heure est au bilan en cette fin de saison. Le directeur de Ferrari, Frédéric Vasseur, a choisi ce moment pour revenir sur certaines décisions qui ont guidé le projet 2026 de la Scuderia, prises bien avant que la monoplace ne prenne la piste. Tout au long de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/vasseur-admet-ferrari-pas-mise-assez-moteur-2026/10881456/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0kZXJlV6/s6/lewis-hamilton-ferrari.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T10:16:31.493Z"
   }
  ]
 }
