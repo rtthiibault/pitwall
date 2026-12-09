@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T07:21:04.909Z",
+ "updated": "2026-12-09T07:51:09.934Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T07:51:04.909Z",
+ "next": "2026-12-09T08:21:09.934Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 112
+   "n": 115
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_17ezklv",
+   "timestamp": "2026-12-09T07:29:31.000Z",
+   "category": "PADDOCK",
+   "title": "Marko remet Hamilton à sa place après ses déclarations sur Hadjar",
+   "summary": "Helmut Marko n'a guère apprécié les remarques de Lewis Hamilton concernant sa gestion des jeunes pilotes chez Red Bull Racing. Le septuple champion du monde de Formule 1 avait suggéré, après la première pole position en carrière d'Isack Hadjar à Abu Dhabi, que…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/marko-remet-hamilton-a-sa-place-apres-ses-declarations-sur-hadjar,214236.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_155_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T07:51:09.934Z"
+  },
   {
    "id": "news_93tu21",
    "timestamp": "2026-12-09T06:42:00.000Z",
@@ -922,19 +935,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0mXyJe46/s6/fernando-alonso-aston-martin-r.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T16:42:38.540Z"
-  },
-  {
-   "id": "news_altlkk",
-   "timestamp": "2026-12-07T15:46:00.000Z",
-   "category": "PADDOCK",
-   "title": "Briatore veut retenir les 'moments forts et mémorables' d'Alpine F1 en 2026",
-   "summary": "Alpine F1 n'avait presque aucun espoir d'aller chercher la cinquième place du championnat des constructeurs à Abu Dhabi, même si c'était mathématiquement possible. Les deux points inscrits par Pierre Gasly n'ont pas suffi, mais ce résultat conclut une année…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/briatore-veut-retenir-les-moments-forts-et-memorables-d-alpine-f1-en-2026,214155.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_13_-8.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T16:12:17.115Z"
   }
  ]
 }
