@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T17:53:11.428Z",
+ "updated": "2026-12-09T18:23:32.402Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T18:23:11.428Z",
+ "next": "2026-12-09T18:53:32.402Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 99
+   "n": 97
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1bjufhd",
+   "timestamp": "2026-12-09T18:11:43.000Z",
+   "category": "PADDOCK",
+   "title": "Racing Bulls – Épilogue amer d’une année enchantée",
+   "summary": "Cela aura été le week-end de tous les paradoxes pour Racing Bulls. Celui où l’écurie de Faenza repart sans point seulement pour la quatrième fois de la saison. Celui aussi où Arvid Lindblad a enchaîné un quatrième abandon sur les cinq dernières manches. Celui…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/racing-bulls-epilogue-amer-dune-annee-enchantee.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2763-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T18:23:32.402Z"
+  },
   {
    "id": "news_1rznsi6",
    "timestamp": "2026-12-09T17:27:08.000Z",
@@ -910,19 +923,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1451339_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T11:16:41.730Z"
-  },
-  {
-   "id": "news_rkm3rb",
-   "timestamp": "2026-12-08T10:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "F1 The Show, événement du début de la saison 2027 à Milan, dévoile la date d’ouverture de sa billetterie",
-   "summary": "Deux ans après F1 Live, célébrant en grande pompe les 75 ans de la F1 à travers un spectacle inédit à Londres, Milan s’apprête à accueillir une soirée du même acabit. À l’Unipol Dôme, le 18 février prochain, l’intégralité des livrées seront présentées de la…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/f1-the-show-evenement-du-debut-de-la-saison-2027-a-milan-devoile-la-date-douverture-de-sa-billetterie.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/e21713f5-abb8-4cda-bbcc-6920756e1512-1.png",
-   "impact": null,
-   "firstSeen": "2026-12-08T10:46:36.881Z"
   }
  ]
 }
