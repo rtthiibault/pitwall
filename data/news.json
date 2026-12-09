@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T06:50:42.969Z",
+ "updated": "2026-12-09T07:21:04.909Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T07:20:42.969Z",
+ "next": "2026-12-09T07:51:04.909Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 113
+   "n": 112
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_93tu21",
+   "timestamp": "2026-12-09T06:42:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren engage la fille de Mika Häkkinen en F1 Academy... mais n'aura aucun jeune pilote en F2 ou en F3 !",
+   "summary": "McLaren F1 a décidé de restructurer son programme de développement de jeunes pilotes pour la saison 2027, en adoptant une stratégie davantage tournée vers le long terme. Pour la première fois depuis 2022, l'écurie de Woking ne soutiendra aucun pilote évoluant…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-engage-la-fille-de-mika-hakkinen-en-f1-academy-mais-n-aura-aucun-jeune,214229.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/eh_1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T07:21:04.909Z"
+  },
   {
    "id": "news_7wu2q8",
    "timestamp": "2026-12-09T05:53:00.000Z",
@@ -922,19 +935,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_13_-8.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T16:12:17.115Z"
-  },
-  {
-   "id": "news_15g56qu",
-   "timestamp": "2026-12-07T15:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "SONDAGE – Notez les pilotes de la saison 2026 de Formule 1",
-   "summary": "En 2026, la F1 a réservé à son public quelques surprises. Kimi Antonelli champion du monde pour la première fois, devenant ainsi le plus jeune de toute l’histoire à soulever le trophée, a réussi à dominer assez nettement George Russell, son coéquipier. Promis…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/sondage-notez-les-pilotes-de-la-saison-2026-de-formule-1.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1749.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T15:12:09.194Z"
   }
  ]
 }
