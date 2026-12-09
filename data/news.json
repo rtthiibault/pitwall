@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T18:23:32.402Z",
+ "updated": "2026-12-09T18:53:37.440Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T18:53:32.402Z",
+ "next": "2026-12-09T19:23:37.440Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 97
+   "n": 98
   },
   {
    "name": "F1i",
@@ -38,6 +38,32 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2763-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T18:23:32.402Z"
+  },
+  {
+   "id": "news_1sjde4q",
+   "timestamp": "2026-12-09T18:02:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren F1 sera fixée vendredi sur sa contestation de la pénalité de Norris",
+   "summary": "McLaren F1 sera fixée vendredi sur la recevabilité de sa demande de droit de révision concernant la pénalité infligée à Lando Norris à l'issue du Grand Prix d'Abu Dhabi. La FIA a officiellement convoqué les représentants de l'écurie de Woking pour une audience…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-sera-fixee-vendredi-sur-sa-contestation-de-la-penalite-de-norris,214261.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_116_-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-09T18:53:37.440Z"
   },
   {
    "id": "news_1rznsi6",
@@ -910,19 +936,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_6_-23.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T11:46:46.216Z"
-  },
-  {
-   "id": "news_ez5vh0",
-   "timestamp": "2026-12-08T10:43:00.000Z",
-   "category": "PADDOCK",
-   "title": "Tsunoda a deux options, en F1 ou ailleurs, la décision prise dès demain",
-   "summary": "Yuki Tsunoda pourrait prendre une décision concernant la suite de sa carrière dès ce mercredi 9 décembre, au lendemain des essais d'Abu Dhabi qui devraient marquer la fin de son contrat actuel avec Red Bull. Le manager du pilote japonais, Diego Menchaca, a…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/tsunoda-a-deux-options-en-f1-ou-ailleurs-la-decision-prise-des-demain,214202.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1451339_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T11:16:41.730Z"
   }
  ]
 }
