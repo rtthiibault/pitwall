@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T08:21:14.721Z",
+ "updated": "2026-12-09T08:51:19.677Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T08:51:14.721Z",
+ "next": "2026-12-09T09:21:19.677Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 113
+   "n": 112
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1u8qbi6",
+   "timestamp": "2026-12-09T08:14:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari ne comprend toujours pas ce qui a fait chuter sa performance en fin de saison",
+   "summary": "Charles Leclerc souhaite que Ferrari comprenne au cours de l'hiver les raisons pour lesquelles les bonnes sensations éprouvées au volant de la SF-26 ne se sont pas traduites par des performances convaincantes lors des dernières courses de la saison 2026 de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-ne-comprend-toujours-pas-ce-qui-a-fait-chuter-sa-performance-en-fin-de,214241.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli_14_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T08:51:19.677Z"
+  },
   {
    "id": "news_17ezklv",
    "timestamp": "2026-12-09T07:29:31.000Z",
@@ -920,19 +933,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mcnish-est-extremement-fier-d-audi-f1-malgre-une-finale-frustrante,214150.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi_1_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T16:42:38.540Z"
-  },
-  {
-   "id": "news_169gura",
-   "timestamp": "2026-12-07T16:16:04.000Z",
-   "category": "PADDOCK",
-   "title": "Alonso : l'Aston Martin était \"à la limite du dangereux\" en 2026",
-   "summary": "Fernando Alonso estime que l'Aston Martin AMR26 était cette année \"à la limite du dangereux\". Il n'a pas caché son soulagement de voir l'année s'achever. Avec seulement sept unités inscrites en 23 Grands Prix, le double champion du monde sort de sa pire saison…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/fernando-alonso-aston-martin-limite-dangereux-2026/10881278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyJe46/s6/fernando-alonso-aston-martin-r.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T16:42:38.540Z"
   }
