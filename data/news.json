@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T15:22:46.033Z",
+ "updated": "2026-12-09T15:52:50.488Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T15:52:46.033Z",
+ "next": "2026-12-09T16:22:50.488Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 111
+   "n": 108
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1i53bsu",
+   "timestamp": "2026-12-09T15:38:36.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen dévoile la livrée spectaculaire de sa Mercedes pour les 24 Heures de Daytona",
+   "summary": "Une semaine après avoir confirmé la première participation de Max Verstappen aux 24 Heures de Daytona, Verstappen Racing a dévoilé la livrée de la Mercedes-AMG GT3 avec laquelle le quadruple champion du monde de Formule 1 disputera la célèbre épreuve…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-devoile-la-livree-spectaculaire-de-sa-mercedes-pour-les-24-heures-de,214258.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612090012.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T15:52:50.488Z"
+  },
   {
    "id": "news_1sbsgxf",
    "timestamp": "2026-12-09T15:19:00.000Z",
@@ -908,19 +921,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-essais-f1-d-abu-dhabi-ont-demarre-ce-que-mclaren-f1-a-deja-decouvert-avec,214200.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460905_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T09:16:19.787Z"
-  },
-  {
-   "id": "news_116ymtq",
-   "timestamp": "2026-12-08T08:30:16.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - Essais F1 2026 - Abu Dhabi / Yas Marina - (8 décembre)",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-essais-f1-2026-abu-dhabi-yas-marina-8-decembre,214199.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460948_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T09:16:19.787Z"
   }
