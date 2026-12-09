@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T13:22:26.941Z",
+ "updated": "2026-12-09T13:52:31.489Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T13:52:26.941Z",
+ "next": "2026-12-09T14:22:31.489Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 113
+   "n": 114
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_hcu0dk",
+   "timestamp": "2026-12-09T13:29:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes F1 reconnaît s'être trompée dans le développement de sa W17",
+   "summary": "Mercedes F1 a reconnu avoir emprunté une mauvaise direction dans le développement de sa W17 avec les évolutions introduites lors du Grand Prix de Malaisie. Bradley Lord, directeur adjoint de l'écurie allemande, a expliqué que si ces nouveautés avaient…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-reconnait-s-etre-trompee-dans-le-developpement-de-sa-w17,214252.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_6_-9.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T13:52:31.489Z"
+  },
   {
    "id": "news_hx4c8f",
    "timestamp": "2026-12-09T12:48:00.000Z",
@@ -910,19 +923,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi_2_-9.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T06:45:32.169Z"
-  },
-  {
-   "id": "news_1ol79k0",
-   "timestamp": "2026-12-08T06:00:02.000Z",
-   "category": "TECHNIQUE",
-   "title": "Audi prépare un nouveau moteur pour 2028 avant de viser le titre en 2030",
-   "summary": "Mattia Binotto a révélé qu'Audi travaillait à la conception d'un nouveau moteur pour la saison 2028 de Formule 1, avec l'objectif de jouer le titre en 2030. La marque allemande a débuté en F1 cette année et, même si elle a signé une honorable huitième place au…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/audi-prepare-nouveau-moteur-2028-viser-titre-2030/10881254/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw13x2/s6/gabriel-bortoleto-audi-f1-team.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T06:15:27.571Z"
   }
  ]
 }
