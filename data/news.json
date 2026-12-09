@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T14:52:40.739Z",
+ "updated": "2026-12-09T15:22:46.033Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T15:22:40.739Z",
+ "next": "2026-12-09T15:52:46.033Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 114
+   "n": 111
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1sbsgxf",
+   "timestamp": "2026-12-09T15:19:00.000Z",
+   "category": "PADDOCK",
+   "title": "Leonardo Fornaroli s’est offert une vraie journée de F1 pour boucler 2026",
+   "summary": "Le rideau est tombé sur la saison 2026 de McLaren à Yas Marina, théâtre du Grand Prix d’Abou Dhabi mais aussi des derniers essais de la saison disputés ce mardi 8 décembre, dominés par Isack Hadjar (Red Bull). Pour cette ultime sortie de la MCL40, l’écurie de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/leonardo-fornaroli-sest-offert-une-vraie-journee-de-f1-pour-boucler-2026.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/fornaroli-abou-dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T15:22:46.033Z"
+  },
+  {
+   "id": "news_xbowec",
+   "timestamp": "2026-12-09T15:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Stella attribue la déception de McLaren F1 aux 'trois mois de retard' pris en 2025",
+   "summary": "McLaren F1 a marqué des progrès cette année, passant d'un début de saison avec un manque de performance et de fiabilité à une dernière partie durant laquelle le team a gagné des courses et joué des séries de podiums. Andrea Stella, le directeur de l'équipe…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stella-attribue-la-deception-de-mclaren-f1-aux-trois-mois-de-retard-pris-en,214227.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren2_171_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T15:22:46.033Z"
+  },
   {
    "id": "news_1des7n6",
    "timestamp": "2026-12-09T14:13:00.000Z",
@@ -897,32 +923,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460948_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T09:16:19.787Z"
-  },
-  {
-   "id": "news_omsvvx",
-   "timestamp": "2026-12-08T08:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton refuse de limiter son rôle chez Ferrari à celui de simple pilote",
-   "summary": "Lewis Hamilton est convaincu de pouvoir franchir un nouveau cap avec Ferrari en 2027, à condition que la Scuderia parvienne notamment à remédier au déficit de performance de son groupe propulseur, qui a considérablement limité ses ambitions cette saison. Le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-refuse-de-limiter-son-role-chez-ferrari-a-celui-de-simple-pilote,214198.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_8_-22.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T08:45:57.921Z"
-  },
-  {
-   "id": "news_5ley7v",
-   "timestamp": "2026-12-08T07:39:02.000Z",
-   "category": "PADDOCK",
-   "title": "Hadjar inconsolable : 'si je ne gagne pas l'année prochaine, je prends ma retraite'",
-   "summary": "Le contraste entre la joie de Max Verstappen et la profonde déception d'Isack Hadjar était particulièrement saisissant lors des célébrations de Red Bull Racing à l'issue du Grand Prix d'Abu Dhabi. Auteur de sa première pole position en Formule 1 la veille, le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-inconsolable-si-je-ne-gagne-pas-l-annee-prochaine-je-prends-ma-retraite,214196.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_201_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T08:15:53.650Z"
   }
  ]
 }
