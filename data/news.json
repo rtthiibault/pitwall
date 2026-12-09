@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T15:52:50.488Z",
+ "updated": "2026-12-09T16:22:55.874Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T16:22:50.488Z",
+ "next": "2026-12-09T16:52:55.874Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 108
+   "n": 105
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_124mpat",
+   "timestamp": "2026-12-09T15:55:52.000Z",
+   "category": "PADDOCK",
+   "title": "La livrée de Verstappen Racing pour Daytona dévoilée",
+   "summary": "La Mercedes-AMG n°03, que se partageront Max Verstappen, Jules Gounon et Dani Juncadella lors des 24 Heures de Daytona en janvier prochain, a été dévoilée sur le tracé floridien. Le design, qui met évidemment Red Bull en partenaire principal, reprend cette…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/endurance/la-livree-de-verstappen-racing-pour-daytona-devoilee.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/SI202612090002-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T16:22:55.874Z"
+  },
   {
    "id": "news_1i53bsu",
    "timestamp": "2026-12-09T15:38:36.000Z",
@@ -389,6 +402,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2700-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T19:18:40.115Z"
+  },
+  {
+   "id": "news_116ymtq",
+   "timestamp": "2026-12-08T17:45:00.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - Essais F1 2026 - Abu Dhabi / Yas Marina - (8 décembre)",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-essais-f1-2026-abu-dhabi-yas-marina-8-decembre,214199.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460948_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T16:22:55.874Z"
   },
   {
    "id": "news_11va6ai",
@@ -884,45 +910,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas3_16_-17.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T09:46:26.544Z"
-  },
-  {
-   "id": "news_1gu29p",
-   "timestamp": "2026-12-08T08:35:02.000Z",
-   "category": "PADDOCK",
-   "title": "Que cachait l'arrêt tardif de McLaren, et a-t-il vraiment coûté la victoire à Piastri ?",
-   "summary": "Avec trois podiums consécutifs, Oscar Piastri a terminé la saison 2026 sur une bonne dynamique. Cette fin d'année donne des raisons d'espérer, même si une question demeure : jusqu'où aurait-il pu aller ? La victoire semblait en effet à sa portée à Abu Dhabi…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-arret-tardif-mclaren-a-t-il-coute-victoire-piastri/10881338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyJWG6/s6/oscar-piastri-mclaren-4.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "piastri"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-08T08:45:57.921Z"
-  },
-  {
-   "id": "news_1n6224o",
-   "timestamp": "2026-12-08T08:35:00.000Z",
-   "category": "PADDOCK",
-   "title": "Les essais F1 d'Abu Dhabi ont démarré, ce que McLaren F1 a déjà découvert avec les nouveaux Pirelli",
-   "summary": "Les onze écuries de Formule 1 ont entamé ce mardi à Abu Dhabi une journée d'essais particulièrement importante dans la préparation de la saison 2027, avec la découverte des nouveaux pneumatiques Pirelli, dont la dégradation devrait être plus importante. Randy…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-essais-f1-d-abu-dhabi-ont-demarre-ce-que-mclaren-f1-a-deja-decouvert-avec,214200.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460905_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T09:16:19.787Z"
   }
  ]
 }
