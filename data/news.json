@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T12:21:54.972Z",
+ "updated": "2026-12-09T12:52:21.995Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T12:51:54.972Z",
+ "next": "2026-12-09T13:22:21.995Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 111
+   "n": 112
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_hx4c8f",
+   "timestamp": "2026-12-09T12:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pierre Gasly, à 200 à l’heure",
+   "summary": "600 Grands Prix à eux trois, et surtout une place de choix dans l’histoire de la Formule 1 française. Pierre Gasly a eu la chance de fêter son 200e départ dans la catégorie-reine aux côtés de Jean Alesi, l’homme aux 201 GP, et d’Alain Prost, dont le compteur…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-a-200-a-lheure.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/pierre-gasly-200.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T12:52:21.995Z"
+  },
+  {
+   "id": "news_f9p8h0",
+   "timestamp": "2026-12-09T12:45:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pirelli perd un autre responsable majeur de son programme en Formule 1",
+   "summary": "Les spéculations concernant un éventuel retrait de Pirelli de la Formule 1 à l'issue de la saison 2028 se sont intensifiées avec le départ annoncé d'un autre responsable important du programme du manufacturier italien dans la catégorie reine. Simone Berra…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pirelli-perd-un-autre-responsable-majeur-de-son-programme-en-formule-1,214246.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_20_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T12:52:21.995Z"
+  },
+  {
+   "id": "news_1fo6duc",
+   "timestamp": "2026-12-09T12:42:24.000Z",
+   "category": "PADDOCK",
+   "title": "F1 2027 : tous les horaires des Grands Prix et des sprints",
+   "summary": "Les horaires de départ de la saison 2027 de Formule 1 ont été dévoilés, alors que la discipline se prépare à organiser pour la première fois un championnat comportant 10 courses sprint. Après avoir déjà présenté le calendrier 2027, marqué par le retour du…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/f1-2027-horaires-tous-les-grands-prix/10881764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7b4bO0/s6/l-horloge-tag-heuer-dans-la-vo-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T12:52:21.995Z"
+  },
   {
    "id": "news_7z9224",
    "timestamp": "2026-12-09T11:56:00.000Z",
@@ -884,57 +923,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/68Vw13x2/s6/gabriel-bortoleto-audi-f1-team.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T06:15:27.571Z"
-  },
-  {
-   "id": "news_zc9mov",
-   "timestamp": "2026-12-08T05:31:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Honda perd l'un de ses plus grands espoirs en F1 au profit de Toyota",
-   "summary": "Ayumu Iwasa a annoncé un changement particulièrement surprenant dans l'orientation de sa carrière en quittant la filière Honda pour rejoindre Toyota Gazoo Racing. Le champion 2025 de Super Formula, également membre du programme de jeunes pilotes de Red Bull…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/honda-perd-l-un-de-ses-plus-grands-espoirs-en-f1-au-profit-de-toyota,214185.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_21_-6.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "red_bull"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
-   },
-   "firstSeen": "2026-12-08T06:15:27.571Z"
-  },
-  {
-   "id": "news_1ktufs",
-   "timestamp": "2026-12-07T22:44:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen et Lambiase : un dernier conte de fées grâce à un coup de maître",
-   "summary": "Gianpiero Lambiase ne pouvait rêver d'une meilleure manière de conclure sa longue collaboration avec Max Verstappen en Formule 1. L'ingénieur de course du quadruple champion du monde est revenu sur les choix stratégiques qui ont permis au Néerlandais de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-et-lambiase-un-dernier-conte-de-fees-grace-a-un-coup-de-maitre,214188.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_214_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T23:14:01.765Z"
-  },
-  {
-   "id": "news_19s39ei",
-   "timestamp": "2026-12-07T22:18:43.000Z",
-   "category": "PADDOCK",
-   "title": "Vidéo - Grand Prix, le Talk de la F1 - Débriefing du Grand Prix d'Abu Dhabi 2026",
-   "summary": "Rediffusion de l'émission 'Grand Prix', le talk de la F1, du 7 décembre 2026, qui revient sur le GP d'Abu Dhabi avec la très belle victoire de Max Verstappen et la 3e place ratée de McLaren ! On a aussi abordé la fin de saison décevante de Ferrari, la pole…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/videos/video-grand-prix-le-talk-de-la-f1-debriefing-du-grand-prix-d-abu-dhabi-2026,214193.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/grandprixabudhabi.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T22:43:47.641Z"
   }
  ]
 }
