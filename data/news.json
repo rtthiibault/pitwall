@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T10:51:40.632Z",
+ "updated": "2026-12-09T11:21:45.310Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-09T11:21:40.632Z",
+ "next": "2026-12-09T11:51:45.310Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 111
+   "n": 112
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1logol",
+   "timestamp": "2026-12-09T11:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli devra payer pour avoir son propre trophée de champion du monde de F1",
+   "summary": "Sacré champion du monde de Formule 1 il y a plus d'un mois au Mexique, Andrea Kimi Antonelli n'a toujours pas reçu le prestigieux trophée récompensant son premier titre mondial. Le jeune pilote Mercedes devra patienter jusqu'à samedi prochain, lors du…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-devra-payer-pour-avoir-son-propre-trophee-de-champion-du-monde-de-f1,214186.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1449962_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T11:21:45.310Z"
+  },
+  {
+   "id": "news_qtqhtu",
+   "timestamp": "2026-12-09T11:07:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari : Échange de civilités",
+   "summary": "Ils auraient voulu donner le change qu’ils ne s’y seraient pas mieux pris. À Yas Marina, Charles Leclerc et Lewis Hamilton ont été sages comme des images, obéissant au doigt et à l’œil aux ordres venus du muret. Au Monégasque qui répondait dans la seconde à…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/ferrari-echange-de-civilites.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/ferrari-civilites.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-09T11:21:45.310Z"
+  },
   {
    "id": "news_14uvg3k",
    "timestamp": "2026-12-09T10:41:16.000Z",
@@ -909,32 +935,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_13_-16.jpg",
    "impact": null,
    "firstSeen": "2026-12-07T19:43:05.267Z"
-  },
-  {
-   "id": "news_c2sl9c",
-   "timestamp": "2026-12-07T18:45:00.000Z",
-   "category": "PADDOCK",
-   "title": "Qui roulera lors des derniers essais F1 de l'année mardi à Abu Dhabi",
-   "summary": "La saison 2026 de Formule 1 ne s'est pas totalement achevée ce dimanche à Abu Dhabi, puisque les onze écuries retrouveront le circuit de Yas Marina mardi pour la traditionnelle journée d'essais collectifs d'après-saison. Entre le développement des pneumatiques…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/qui-roulera-lors-des-derniers-essais-f1-de-l-annee-mardi-a-abu-dhabi,214120.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458905_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T19:13:00.805Z"
-  },
-  {
-   "id": "news_1sjnrz",
-   "timestamp": "2026-12-07T18:27:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "McLaren F1 ne décolère pas, Zak Brown prend la parole",
-   "summary": "Zak Brown a pris la parole et réaffirmé le profond désaccord de McLaren F1 avec la décision des commissaires sportifs de la FIA d'infliger cinq secondes de pénalité à Lando Norris à l'issue du Grand Prix d'Abu Dhabi. Le PDG de McLaren estime que son équipe…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-ne-decolere-pas-zak-brown-prend-la-parole,214187.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_165_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-07T18:42:56.610Z"
   }
  ]
 }
