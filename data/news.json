@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T06:56:15.288Z",
+ "updated": "2026-12-10T07:26:18.554Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T07:26:15.288Z",
+ "next": "2026-12-10T07:56:18.554Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 94
+   "n": 93
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ecayt8",
+   "timestamp": "2026-12-10T06:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "Toyota et Haas F1 envoient un champion japonais de 31 ans en F2",
+   "summary": "Champion de Super Formula en 2024 et quadruple champion de Super GT, Sho Tsuboi a décidé de donner une nouvelle orientation à sa carrière en rejoignant le championnat de Formule 2 en 2027, à l'âge de 31 ans. Le pilote japonais évoluera au sein de l'écurie…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/toyota-et-haas-f1-envoient-un-champion-japonais-de-31-ans-en-f2,214228.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/dsc00734-460.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T07:26:18.554Z"
+  },
   {
    "id": "news_vmqvk0",
    "timestamp": "2026-12-10T06:03:00.000Z",
@@ -923,19 +936,6 @@
     "impactLabel": "Aéro -1 pts | Cotes +4%"
    },
    "firstSeen": "2026-12-08T12:16:51.729Z"
-  },
-  {
-   "id": "news_1or21yn",
-   "timestamp": "2026-12-08T11:39:00.000Z",
-   "category": "PADDOCK",
-   "title": "Exclusif – Victor Martins : « J’ai découvert que c’est avec une pression permanente que je suis le meilleur »",
-   "summary": "Victor, vous avez eu une année bien chargée entre le WEC avec Alpine, la F1 avec Williams et des essais en Formule E avec Nissan… C’est sûr ! Déjà, la saison de WEC m’a pris pas mal de temps. Il n’y a eu que huit courses, mais il y a aussi eu toute la…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/endurance/exclusif-victor-martins-jai-decouvert-que-cest-avec-une-pression-permanente-que-je-suis-le-meilleur.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_02226030_2965-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T11:46:46.216Z"
   }
  ]
 }
