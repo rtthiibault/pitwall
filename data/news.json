@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T12:57:24.062Z",
+ "updated": "2026-12-10T13:27:29.155Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T13:27:24.062Z",
+ "next": "2026-12-10T13:57:29.155Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 94
+   "n": 96
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5m5fgl",
+   "timestamp": "2026-12-10T13:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Iwasa chez Toyota, une porte ouverte vers un baquet chez Haas F1 ?",
+   "summary": "Le passage d'Ayumu Iwasa de Honda à Toyota dans le cadre de sa carrière en Super Formula a soulevé des interrogations concernant les perspectives du pilote japonais en Formule 1, compte tenu des liens de plus en plus étroits entre le constructeur nippon et…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/iwasa-chez-toyota-une-porte-ouverte-vers-un-baquet-chez-haas-f1,214268.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460819_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T13:27:29.155Z"
+  },
   {
    "id": "news_1lt5ibd",
    "timestamp": "2026-12-10T12:18:00.000Z",
@@ -868,19 +881,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/on-a-l-impression-que-2027-commence-colapinto-a-connu-des-tests-productifs-a,214218.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460979_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T16:18:01.779Z"
-  },
-  {
-   "id": "news_odi2o4",
-   "timestamp": "2026-12-08T15:56:00.000Z",
-   "category": "PADDOCK",
-   "title": "Freddie Slater s'est illustré lors de sa journée d'essais avec Audi F1",
-   "summary": "Audi F1 a conclu sa première saison dans la catégorie reine du sport automobile par une journée d'essais particulièrement productive à Abu Dhabi, avec 251 tours cumulés entre Gabriel Bortoleto et Freddie Slater. Le pilote brésilien a pu mener à bien…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/freddie-slater-s-est-illustre-lors-de-sa-journee-d-essais-avec-audi-f1,214217.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461199_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T16:18:01.779Z"
   }
