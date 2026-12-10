@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T13:57:33.817Z",
+ "updated": "2026-12-10T14:27:38.394Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T14:27:33.817Z",
+ "next": "2026-12-10T14:57:38.394Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1y5eekz",
+   "timestamp": "2026-12-10T13:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "Boya a réussi à 'profiter' de son premier test en F1 malgré un programme chargé",
+   "summary": "Mari Boya, membre de la Driver Academy de'Aston Martin F1, a pris la piste au volant d'une voiture de Formule 1 pour la première fois mardi, avec 122 tours au compteur, soit 637 kilomètres à Abu Dhabi. Au volant de l'AMR26 dans le cadre des essais de fin de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/boya-a-reussi-a-profiter-de-son-premier-test-en-f1-malgre-un-programme-charge,214260.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_1_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T14:27:38.394Z"
+  },
   {
    "id": "news_5m5fgl",
    "timestamp": "2026-12-10T13:02:00.000Z",
@@ -870,19 +883,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461058_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T16:48:07.174Z"
-  },
-  {
-   "id": "news_6krev2",
-   "timestamp": "2026-12-08T16:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "'On a l'impression que 2027 commence' : Colapinto a connu des tests productifs à Abu Dhabi",
-   "summary": "Alpine F1 a bouclé sa saison 2026 avec une journée productive à Abu Dhabi lors des essais d'après-saison. Les deux A526 n'ont pas connu de problèmes, permettant à leurs deux pilotes de boucler l'équivalent de deux distances de courses chacun, accumulant ainsi…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/on-a-l-impression-que-2027-commence-colapinto-a-connu-des-tests-productifs-a,214218.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460979_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T16:18:01.779Z"
   }
  ]
 }
