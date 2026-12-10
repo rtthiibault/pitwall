@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T14:27:38.394Z",
+ "updated": "2026-12-10T14:57:43.113Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T14:57:38.394Z",
+ "next": "2026-12-10T15:27:43.113Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_11xiwfe",
+   "timestamp": "2026-12-10T14:44:24.000Z",
+   "category": "PADDOCK",
+   "title": "\"C'est mon dernier contrat\" : pourquoi Pérez quittera la F1 en 2029",
+   "summary": "À contre-courant des pilotes qui cherchent à prolonger leur carrière jusqu'à la quarantaine, Sergio Pérez ne compte pas rester en Formule 1 au-delà de son contrat actuel chez Cadillac. Avant le Grand Prix de Mexico, Pérez a annoncé une prolongation qui le…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/sergio-perez-dernier-contrat-fin-cadillac-2029/10881942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6Alvv7oY/s6/sergio-perez-cadillac-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T14:57:43.113Z"
+  },
+  {
+   "id": "news_wmv87r",
+   "timestamp": "2026-12-10T14:34:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pérez fixe officiellement la date de la fin de sa carrière en Formule 1",
+   "summary": "Sergio Pérez a désormais fixé l'horizon auquel il mettra un terme à sa carrière en Formule 1. Le pilote mexicain a révélé que son contrat actuel avec Cadillac F1, qui court jusqu'à la fin de la saison 2029, serait le dernier de sa carrière dans la catégorie…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/perez-fixe-officiellement-la-date-de-la-fin-de-sa-carriere-en-formule-1,214291.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_80_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T14:57:43.113Z"
+  },
   {
    "id": "news_1y5eekz",
    "timestamp": "2026-12-10T13:47:00.000Z",
@@ -857,32 +883,6 @@
     "impactLabel": "Moteur -2 pts | Fiabilité -2 pts | Cotes +12%"
    },
    "firstSeen": "2026-12-08T17:18:19.997Z"
-  },
-  {
-   "id": "news_g453q",
-   "timestamp": "2026-12-08T16:41:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Cadillac F1 a connu 'une journée très productive' grâce à une bonne fiabilité",
-   "summary": "Cadillac F1 a achevé la dernière journée en piste de sa saison inaugurale lors des essais d'après-saison 2026 à Abu Dhabi. sur le circuit de Yas Marina. Comme les autres teams, l'équipe américaine a fait rouler deux voitures, l'une pour les essais de pneus…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-a-connu-une-journee-tres-productive-grace-a-une-bonne-fiabilite,214221.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461042_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T17:18:19.997Z"
-  },
-  {
-   "id": "news_xrhb4w",
-   "timestamp": "2026-12-08T16:23:45.000Z",
-   "category": "PADDOCK",
-   "title": "Câmara se sent 'plus à l'aise' après 'une longue journée' dans la Haas",
-   "summary": "Haas F1 Team a conclu sa saison 2026 sur le circuit de Yas Marina mardi, l'équipe ayant mis en piste Rafael Câmara et Ryo Hirakawa au volant des deux VF-26 pour la journée. Câmara, qui disputera sa première saison complète en Formule 1 l'an prochain avec…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/camara-se-sent-plus-a-l-aise-apres-une-longue-journee-dans-la-haas,214220.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461058_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T16:48:07.174Z"
   }
  ]
 }
