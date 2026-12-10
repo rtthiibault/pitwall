@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T10:57:03.890Z",
+ "updated": "2026-12-10T11:27:09.203Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T11:27:03.890Z",
+ "next": "2026-12-10T11:57:09.203Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 95
+   "n": 96
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5c9o52",
+   "timestamp": "2026-12-10T11:23:20.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Le retour du V8 en F1 officiellement confirmé par la FIA",
+   "summary": "« Le Conseil mondial du sport automobile de la FIA a approuvé le cadre réglementaire relatif aux unités de puissance pour 2030, marquant une étape majeure qui façonnera l’avenir du Championnat du monde de Formule 1 de la FIA. » De cette manière, l’organe…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/actu-auto/le-retour-du-v8-en-f1-officiellement-confirme-par-la-fia.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126014_1496.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T11:27:09.203Z"
+  },
+  {
+   "id": "news_kyqgyl",
+   "timestamp": "2026-12-10T11:00:03.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Vasseur trouve \"assez évident\" de savoir où Ferrari doit progresser pour 2027",
+   "summary": "Fred Vasseur a jugé \"assez évident\", pour Ferrari, de cibler ses points faibles en vue de la saison 2027, la transition étant beaucoup plus simple qu'en 2026. Cette année, la Formule 1 a introduit une profonde refonte réglementaire, avec d'importants…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/vasseur-assez-evident-savoir-ou-ferrari-doit-progresser-2027/10881824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74krG2/s6/lewis-hamilton-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T11:27:09.203Z"
+  },
+  {
+   "id": "news_1kgp4wh",
+   "timestamp": "2026-12-10T10:58:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Officiel : la F1 valide les V8 pour 2030 et dévoile les premières caractéristiques officielles du moteur",
+   "summary": "Le Conseil mondial du sport automobile de la FIA a officiellement approuvé ce jeudi à Shanghai le cadre réglementaire des futurs groupes propulseurs de Formule 1 qui entreront en vigueur en 2030. La catégorie reine retrouvera des moteurs V8, avec une…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-la-f1-valide-les-v8-pour-2030-et-devoile-les-premieres,214282.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_1_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T11:27:09.203Z"
+  },
   {
    "id": "news_1ilks7n",
    "timestamp": "2026-12-10T10:27:00.000Z",
@@ -857,59 +896,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461108_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T16:18:01.779Z"
-  },
-  {
-   "id": "news_a160xo",
-   "timestamp": "2026-12-08T15:07:00.000Z",
-   "category": "PADDOCK",
-   "title": "La F1 dévoile les contours de son événement à Milan pour le lancement de la saison 2027",
-   "summary": "La Formule 1 a dévoilé les contours de son grand événement de lancement de la saison 2027, qui se déroulera à Milan au mois de février prochain. Baptisé F1 Live Milan, ce rendez-vous inédit s'articulera autour de trois expériences destinées aux fans, avec en…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-devoile-les-contours-de-son-evenement-a-milan-pour-le-lancement-de-la,214212.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/f1_live_milan_the_show_kv_final.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T15:47:56.651Z"
-  },
-  {
-   "id": "news_1kq1xtp",
-   "timestamp": "2026-12-08T14:38:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi la Red Bull de Verstappen était devenue 'impossible à piloter' en course",
-   "summary": "Laurent Mekies a expliqué pourquoi Max Verstappen avait éprouvé autant de difficultés au volant de sa Red Bull RB22 lors de son deuxième relais du Grand Prix d'Abu Dhabi, au point de qualifier sa monoplace d'impossible à piloter. Le directeur de Red Bull…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-la-red-bull-de-verstappen-etait-devenue-impossible-a-piloter-en-course,214214.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_241_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T15:17:50.875Z"
-  },
-  {
-   "id": "news_n5x48h",
-   "timestamp": "2026-12-08T14:27:33.000Z",
-   "category": "TECHNIQUE",
-   "title": "Hadjar domine les essais d'Abu Dhabi, des soucis moteur chez Ferrari",
-   "summary": "Même si la saison 2026 de Formule 1 s'est officiellement achevée dimanche soir, les écuries ont eu droit à une journée de roulage supplémentaire sur le circuit de Yas Marina. Isack Hadjar a signé le meilleur temps mardi en 1'24\"870, devant Lando Norris et…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/hadjar-domine-essais-abu-dhabi-ferrari-soucis-moteur/10881561/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJwJ0/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "impact": {
-    "targetType": "engine",
-    "targetIds": [
-     "ferrari",
-     "haas",
-     "cadillac"
-    ],
-    "managerModifiers": {
-     "powerUnit": 2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.92,
-    "impactLabel": "Moteur +2 pts | Cotes -8%"
-   },
-   "firstSeen": "2026-12-08T14:47:46.030Z"
   }
  ]
 }
