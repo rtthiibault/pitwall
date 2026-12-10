@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T05:56:07.892Z",
+ "updated": "2026-12-10T06:26:11.533Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T06:26:07.892Z",
+ "next": "2026-12-10T06:56:11.533Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 95
+   "n": 94
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_vmqvk0",
+   "timestamp": "2026-12-10T06:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin F1 répond à Alonso sur la dangerosité de sa monoplace",
+   "summary": "Mike Krack a réagi aux déclarations de Fernando Alonso, qui avait estimé que piloter son Aston Martin avait parfois été à la limite du dangereux au cours de la saison 2026 de Formule 1, en raison de l'important différentiel de vitesse avec ses adversaires dans…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-repond-a-alonso-sur-la-dangerosite-de-sa-monoplace,214262.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_179_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T06:26:11.533Z"
+  },
   {
    "id": "news_1bjufhd",
    "timestamp": "2026-12-09T18:11:43.000Z",
@@ -921,19 +934,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/endurance/exclusif-victor-martins-jai-decouvert-que-cest-avec-une-pression-permanente-que-je-suis-le-meilleur.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_02226030_2965-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T11:46:46.216Z"
-  },
-  {
-   "id": "news_16rs40b",
-   "timestamp": "2026-12-08T11:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Elon Musk intensifie ses attaques contre Lewis Hamilton",
-   "summary": "Elon Musk a de nouveau pris pour cible Lewis Hamilton après les déclarations du septuple champion du monde de Formule 1 dénonçant le contraste entre l'existence de fortunes colossales et la persistance de la faim dans le monde. Après avoir qualifié le pilote…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/elon-musk-intensifie-ses-attaques-contre-lewis-hamilton,214204.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_6_-23.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T11:46:46.216Z"
   }
