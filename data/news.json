@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T09:56:38.460Z",
+ "updated": "2026-12-10T10:26:43.167Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T10:26:38.460Z",
+ "next": "2026-12-10T10:56:43.167Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1d8d4av",
+   "timestamp": "2026-12-10T09:52:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lawson : J'ai eu un peu l'impression que Red Bull attendait que j'échoue",
+   "summary": "Liam Lawson a révélé qu'il s'est interrogé sur les raisons qui poussaient Racing Bulls à retarder la prolongation de son contrat pour 2027, et qu'il s'est même demandé si l'équipe attendait qu'il échoue pour le remplacer. L'équipe a signé le meilleur résultat…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lawson-j-ai-eu-un-peu-l-impression-que-red-bull-attendait-que-j-echoue,214257.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_12_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T10:26:43.167Z"
+  },
   {
    "id": "news_19q0oiu",
    "timestamp": "2026-12-10T09:16:00.000Z",
@@ -910,32 +923,6 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-12-08T14:17:24.376Z"
-  },
-  {
-   "id": "news_e9edgc",
-   "timestamp": "2026-12-08T14:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Essais F1 d'Abu Dhabi : Hadjar conclut en tête, une journée catastrophe pour Ferrari",
-   "summary": "Isack Hadjar a conclu la saison 2026 de Formule 1 en signant le meilleur temps de la dernière journée d'essais de l'année à Abu Dhabi, trois jours après avoir décroché sur ce même circuit la première pole position de sa carrière. Le Français devance Lando…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/essais-f1-d-abu-dhabi-hadjar-conclut-en-tete-une-journee-catastrophe-pour,214213.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_82_-5.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hadjar"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-08T14:47:46.030Z"
   }
  ]
 }
