@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T08:56:30.534Z",
+ "updated": "2026-12-10T09:26:34.438Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T09:26:30.534Z",
+ "next": "2026-12-10T09:56:34.438Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 94
+   "n": 95
   },
   {
    "name": "F1i",
@@ -26,6 +26,44 @@
   }
  ],
  "items": [
+  {
+   "id": "news_mndvzt",
+   "timestamp": "2026-12-10T09:00:03.000Z",
+   "category": "PADDOCK",
+   "title": "\"Arrête de me dire des conneries\" : les échanges radio de Piastri à Abu Dhabi",
+   "summary": "Deuxième du Grand Prix d'Abu Dhabi le week-end dernier, Oscar Piastri a égalé son meilleur résultat de la saison 2026, lui qui avait déjà fini deuxième au Japon. Mais pour y parvenir, la tension est parfois montée, comme le montrent les échanges radio chez…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/echanges-radio-piastri-mclaren-abu-dhabi-2026/10881904/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6O7zVQO6/s6/oscar-piastri-mclaren-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T09:26:34.438Z"
+  },
+  {
+   "id": "news_jgd19u",
+   "timestamp": "2026-12-10T08:39:00.000Z",
+   "category": "PADDOCK",
+   "title": "Vasseur en a assez de voir les réactions autour de Ferrari passer de l'euphorie à la crise",
+   "summary": "Frédéric Vasseur déplore le manque de mesure dans les réactions qui accompagnent les performances de Ferrari en Formule 1. Alors que la Scuderia n'est pas parvenue à contester la domination de Mercedes en 2026, son directeur a régulièrement été confronté à des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-en-a-assez-de-voir-les-reactions-autour-de-ferrari-passer-de-l-euphorie,214271.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1424062_hires.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "ferrari"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": -1,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.04,
+    "impactLabel": "Aéro -1 pts | Cotes +4%"
+   },
+   "firstSeen": "2026-12-10T09:26:34.438Z"
+  },
   {
    "id": "news_p26hel",
    "timestamp": "2026-12-10T08:02:00.000Z",
@@ -898,32 +936,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_4_-15.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T13:47:19.415Z"
-  },
-  {
-   "id": "news_1909i5z",
-   "timestamp": "2026-12-08T12:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "L’espoir belge Dries Van Langendonck courra en FREC en 2027, McLaren annonce les programmes de ses juniors",
-   "summary": "La stratégie de McLaren est désormais très claire, elle se tourne radicalement vers l’avenir long terme. Premièrement, notons qu’Alessandro Alunni Bravi ayant quitté ses fonctions de responsable des jeunes pilotes, le programme est désormais régi par trois…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/monoplace/frec/lespoir-belge-dries-van-langendonck-courra-en-frec-en-2027-mclaren-annonce-les-programmes-de-ses-juniors.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DVL_1.webp",
-   "impact": null,
-   "firstSeen": "2026-12-08T13:17:05.313Z"
-  },
-  {
-   "id": "news_180s6jr",
-   "timestamp": "2026-12-08T12:34:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hankook et Bridgestone poussent, Pirelli pourrait-elle délaisser la F1 au profit du MotoGP uniquement après 2028 ?",
-   "summary": "L'engagement de Pirelli en MotoGP à compter de la saison 2027 soulève de nouvelles interrogations concernant l'avenir du manufacturier italien en Formule 1. Alors que son contrat actuel avec la catégorie reine du sport automobile court jusqu'à la fin de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hankook-et-bridgestone-poussent-pirelli-pourrait-elle-delaisser-la-f1-au-profit,214208.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_1_-5.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T13:17:05.313Z"
   }
  ]
 }
