@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T11:27:09.203Z",
+ "updated": "2026-12-10T11:57:13.381Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T11:57:09.203Z",
+ "next": "2026-12-10T12:27:13.381Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 96
+   "n": 93
   },
   {
    "name": "F1i",
@@ -38,6 +38,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126014_1496.jpg",
    "impact": null,
    "firstSeen": "2026-12-10T11:27:09.203Z"
+  },
+  {
+   "id": "news_5npyko",
+   "timestamp": "2026-12-10T11:23:20.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Le retour du V8 en F1 officiellement confirmé par la FIA",
+   "summary": "« Le Conseil mondial du sport automobile de la FIA a approuvé le cadre réglementaire relatif aux unités de puissance pour 2030, marquant une étape majeure qui façonnera l’avenir du Championnat du monde de Formule 1 de la FIA. » De cette manière, l’organe…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/le-retour-du-v8-en-f1-officiellement-confirme-par-la-fia.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126014_1496.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T11:57:13.381Z"
   },
   {
    "id": "news_kyqgyl",
@@ -881,19 +894,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-dit-adieu-a-la-w17-avec-pres-de-2000-kms-a-abu-dhabi,214216.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460904_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T16:18:01.779Z"
-  },
-  {
-   "id": "news_d31j1b",
-   "timestamp": "2026-12-08T15:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren F1 rassurée par le comportement des Pirelli 2027 avec Norris et Piastri au volant",
-   "summary": "McLaren F1 a conclu sa saison 2026 par une journée d'essais particulièrement productive à Abu Dhabi, avec 254 tours cumulés entre Lando Norris, Oscar Piastri et Leonardo Fornaroli. Les deux pilotes titulaires de l'écurie de Woking, respectivement deuxième et…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-rassuree-par-le-comportement-des-pirelli-2027-avec-norris-et-piastri,214215.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461108_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T16:18:01.779Z"
   }
