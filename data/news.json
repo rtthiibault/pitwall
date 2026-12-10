@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T15:27:47.286Z",
+ "updated": "2026-12-10T15:57:51.738Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T15:57:47.286Z",
+ "next": "2026-12-10T16:27:51.738Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 93
+   "n": 94
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1h00lpm",
+   "timestamp": "2026-12-10T15:21:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen a impressionné Schumacher comme rarement lors de sa victoire à Abu Dhabi",
+   "summary": "Ralf Schumacher reconnaît avoir été surpris par la victoire de Max Verstappen lors du Grand Prix d'Abu Dhabi, une performance qui restera probablement comme l'une des plus impressionnantes du Néerlandais au cours de la saison 2026 de Formule 1. Au-delà de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-a-impressionne-schumacher-comme-rarement-lors-de-sa-victoire-a-abu,214292.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_252_.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-10T15:57:51.738Z"
+  },
   {
    "id": "news_37a39l",
    "timestamp": "2026-12-10T15:15:00.000Z",
@@ -856,19 +882,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460903_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T17:48:25.012Z"
-  },
-  {
-   "id": "news_13y026b",
-   "timestamp": "2026-12-08T17:09:33.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren – La guerre de Trois",
-   "summary": "Un combat qui sent la poudre entre Red Bull et McLaren : voilà de quoi nous ramener un an en arrière, sur ce même circuit de Yas Marina. À l’époque, Lando Norris décrochait le sacre face à Max Verstappen. Douze mois plus tard, les enjeux étaient moins glamour…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-la-guerre-de-trois.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_576.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T17:18:19.997Z"
   }
  ]
 }
