@@ -3425,6 +3425,7 @@
           <div class="seg" role="group" aria-label="Vitesse de la course">${[1, 2, 4, 8].map((v) => `<button class="${v === 1 ? 'on' : ''}" data-action="race-speed" data-v="${v}">×${v}</button>`).join('')}</div>
           <div class="seg" role="group" aria-label="Style de la carte">${[['anim', 'Animée'], ['flat', '2D épurée']].map(([k, l]) => `<button class="${mapStyle() === k ? 'on' : ''}" data-action="map-style" data-v="${k}">${l}</button>`).join('')}</div>
           <button class="btn sm ghost low-btn ${lowMode() ? 'on' : ''}" data-action="low-mode" title="Désactive les effets visuels lourds et limite la carte à 24 images par seconde">Config basse${lowMode() ? ' ✓' : ''}</button>
+          <button class="btn sm ghost snd-btn" data-action="sound-tg" title="Sons du jeu" aria-label="Sons du jeu">${F1.sfx && F1.sfx.enabled() ? '🔊' : '🔇'}</button>
           <button class="btn sm ghost" data-rfs="1" title="Plein écran">⛶</button>
           <button class="btn sm ghost" data-action="m-skip">Passer ⏭</button></div></div>
       <div class="race-main">
@@ -3500,7 +3501,7 @@
     // Crevaison sur débris : la course se fige, le joueur choisit les pneus montés au prochain passage
     function checkPunct() {
       const x = res.me; if (!x || !x.punct || x.punct !== res.lap || res.punctAsked === res.lap || done || x.out) return;
-      res.punctAsked = res.lap; paused = true;
+      res.punctAsked = res.lap; paused = true; SFX('radio');
       const box = $('#radio'); let leftS = 15;
       box.innerHTML = `<div class="radio-box">${RHEAD('Crevaison !', '<b class="radio-cd" id="punctCd">15</b>')}
         <p><b>Vous avez roulé sur un débris : crevaison lente.</b> Retour au stand obligatoire en fin de tour ${Math.min(LAPS, res.lap + 1)}. Quels pneus monter ? Sans réponse, l'équipe monte les pneus adaptés à la piste.</p>${tyreChoice(res.lap)}</div>`;
@@ -3541,6 +3542,10 @@
       for (; evI < evs.length; evI++) {
         const e = evs[evI];
         const who = e.who != null ? byI.get(e.who) : null;
+        if (e.type === 'sc') SFX('sc');
+        else if (who && who.c.me && /arrêt au stand/.test(e.txt)) SFX('pit');
+        else if (e.type === 'dnf' && who) { SFX('crash', !!who.c.me); if (who.c.me) SFX('engineStop'); }
+        else if (who && who.c.me && e.type === 'gain' && /dépasse|gagne/.test(e.txt)) SFX('whoosh');
         if (e.type === 'sc') showFlag('🚨 VOITURE DE SÉCURITÉ', 'sc', 4500);
         if (e.type !== 'sc' && e.type !== 'wx' && who && !who.c.me && e.type !== 'dnf' && e.type !== 'tr' && !/arrêt au stand|puissance/.test(e.txt)) continue; // n'affiche que les faits marquants
         if (e.type === 'tr') {
@@ -3555,7 +3560,7 @@
     };
     // Radio stand : la course se fige, 15 secondes pour décider, sinon le choix prudent s'applique
     const askRadio = (dil, then) => {
-      paused = true;
+      paused = true; SFX('radio');
       const box = $('#radio');
       const RADIO_S = 15; let leftS = RADIO_S;
       const answer = (idx, auto, tyre) => {
@@ -3628,6 +3633,7 @@
       clearInterval(raceTimer); raceTimer = null; clearInterval(radioTimer); radioTimer = null; S.raceFinish = null;
       MG().simulate({ R: res }); // termine les tours restants sans intervention (bouton Passer, fenêtre fermée)
       const me = res.final.find((x) => x.i === meX.i);
+      SFX('engineStop'); if (!silent) SFX('finish', me.out ? 0 : me.pos);
       if (res.weekly) return finishWeekly(silent, me);
       const rw = MG().rewards(me.pos, me.out, leagueBefore);
       rw.pc = Math.round(rw.pc * (1 + ctx.tb.pc));
@@ -3921,15 +3927,17 @@
         onIncident: (x, out) => showFlag(out.crash ? `🟡 DRAPEAU JAUNE · accident de <b>${esc(x.c.me ? 'votre voiture' : x.name)}</b>` : `💨 ${esc(out.why)} · <b>${esc(x.c.me ? 'votre voiture' : x.name)}</b> s'arrête`, out.crash ? 'yellow' : 'mech'),
       });
     } catch (e) { console.warn(e); const st = $('.race-stage'); if (st) st.classList.add('off'); }
-    let lastTick = performance.now(), hfT = 0, revT = 0;
+    let lastTick = performance.now(), hfT = 0, revT = 0, litN = 0;
     raceTimer = setInterval(() => {
       // temps réel écoulé (et non nombre de ticks) : la course garde son rythme même sur un appareil lent
       const nowT = performance.now(), el = Math.min(500, nowT - lastTick); lastTick = nowT;
       if (flagT && nowT > flagT) { flagEl.classList.remove('on'); flagT = 0; }
-      if (paused) return;
+      if (paused) { if (nowT - hfT >= 250) { hfT = nowT; SFX('engineSet', null, 0.3); } return; }
       T = Math.min(lap + 1, LAPS, T + (el / LAP_MS) * (T < 0 ? 1 : S.raceSpeed || 1)); // ne dépasse jamais le dernier tour calculé
-      if (!started && T >= 0) { started = true; showFlag('🚦 Extinction des feux : c\'est parti !', 'mech', 2200); }
-      if (nowT - hfT >= 250) { hfT = nowT; towerTick(); teleTick(); mapWxTick(); }
+      // procédure de départ : les 5 feux rouges s'allument un à un (un bip chacun), puis s'éteignent
+      if (T < 0) { const li = Math.floor(((T + 0.5) / 0.5) * 6); if (li > litN && li <= 5) { litN = li; SFX('light'); } }
+      if (!started && T >= 0) { started = true; showFlag('🚦 Extinction des feux : c\'est parti !', 'mech', 2200); SFX('go'); setTimeout(() => { if (!done) SFX('engineStart'); }, 500); }
+      if (nowT - hfT >= 250) { hfT = nowT; towerTick(); teleTick(); mapWxTick(); if (started) { const tl = S.raceMap && S.raceMap.tele ? S.raceMap.tele() : null; SFX('engineSet', tl && !tl.out ? tl.rpm : 10500, tl && (tl.pit || tl.out) ? 0.35 : 1); } }
       mtTick(nowT);
       if (S.raceMap && S.raceMap.tele && nowT - revT > 70) { revT = nowT; const t = S.raceMap.tele(), lit = Math.round(((t.rpm - 9000) / 3600) * 15); $$('#tele .rev i').forEach((el, i) => el.classList.toggle('on', i < lit)); }
       const L = Math.floor(T + 1e-6);
@@ -4435,6 +4443,9 @@
           <label class="muted" style="font-size:13px;font-weight:700">Pseudo</label><div class="row" style="flex-wrap:nowrap;gap:6px"><input class="field" id="nameIn" maxlength="24" value="${esc(name)}"><button class="btn sm" data-action="rename">Enregistrer</button></div>
           <small class="muted">${so.me ? 'Affiché dans tes ligues et les classements.' : 'Il servira de pseudo en ligne quand tu créeras ton profil joueur.'}</small>
           <a class="btn sm ghost" href="#/profil" style="justify-self:start">Changer de photo de profil</a></div>
+        <div class="card set-c"><h3>Sons</h3>
+          ${tg('sound', !F1.sfx || F1.sfx.enabled(), 'Sons du jeu', 'Boutons, gains, feux de départ, radio, arrêts au stand, arrivée')}
+          ${tg('engine', !F1.sfx || F1.sfx.engineOn() || getPref('engine') !== 'off', 'Bruit du moteur en course', 'Le régime suit la télémétrie de votre voiture')}</div>
         <div class="card set-c"><h3>Courses du F1 Manager</h3>
           ${tg('low', lowMode(), 'Mode économie', 'Moins d\'effets visuels pendant les courses, pour les appareils modestes')}
           ${tg('mapFlat', mapStyle() === 'flat', 'Carte 2D épurée', 'Tracé simple, sans animation de décor')}
@@ -4451,6 +4462,8 @@
     if (k === 'low') setPref('low', on ? '1' : '');
     else if (k === 'mapFlat') setPref('mapStyle', on ? 'flat' : '');
     else if (k === 'mapTele') setPref('mapTele', on ? '1' : '');
+    else if (k === 'sound') { if (F1.sfx) F1.sfx.setEnabled(on); }
+    else if (k === 'engine') { if (F1.sfx) F1.sfx.setEngine(on); }
     toast('⚙️', 'Préférence enregistrée');
   });
 
@@ -4515,7 +4528,7 @@
     $('#modal').innerHTML = `<div class="modal" data-action="modal-bg"><div class="modal-box">${html}</div></div>`;
     const f = $('#modal input'); if (f) setTimeout(() => f.focus(), 50);
   }
-  const closeModal = () => { if (S.raceFinish) S.raceFinish(true); if (raceTimer) { clearInterval(raceTimer); raceTimer = null; } if (S.raceMap) { S.raceMap.dispose(); S.raceMap = null; } const wasRace = !!$('#modal .race-modal'); if (wasRace && document.fullscreenElement) document.exitFullscreen().catch(() => {}); document.documentElement.classList.remove('race-lock'); $('#modal').innerHTML = ''; if (wasRace && /^#\/manager/.test(location.hash)) route(); };
+  const closeModal = () => { SFX('engineStop'); if (S.raceFinish) S.raceFinish(true); if (raceTimer) { clearInterval(raceTimer); raceTimer = null; } if (S.raceMap) { S.raceMap.dispose(); S.raceMap = null; } const wasRace = !!$('#modal .race-modal'); if (wasRace && document.fullscreenElement) document.exitFullscreen().catch(() => {}); document.documentElement.classList.remove('race-lock'); $('#modal').innerHTML = ''; if (wasRace && /^#\/manager/.test(location.hash)) route(); };
   function welcome() {
     modal(`<div style="font-size:42px">🏎️</div><h2>Bienvenue au muret des stands</h2>
       <p class="muted">PITWALL est un jeu de pronostics <b>gratuit</b> sur la Formule 1. Vous démarrez avec <b style="color:var(--gold)">${fmt(F1.store.START)} jetons virtuels</b> et recevez une prime à chaque Grand Prix. Les cotes sont recalculées après chaque course à partir des résultats officiels, et vos paris sont réglés automatiquement.</p>
@@ -4551,7 +4564,10 @@
   }
 
   /* =================== Toasts & confettis =================== */
+  // sons du jeu (js/sfx.js) : jamais bloquants
+  function SFX(k, ...a) { try { if (F1.sfx && F1.sfx[k]) F1.sfx[k](...a); } catch (e) { /* audio indisponible */ } }
   function toast(icon, html, cls = '', ms = 3500) {
+    if (/\bwin\b/.test(cls)) SFX('coin'); else if (/\berr\b/.test(cls)) SFX('error');
     const t = document.createElement('div');
     t.className = 'toast ' + cls;
     t.innerHTML = `<span class="ti">${icon}</span><span>${html}</span>`;
@@ -4560,6 +4576,7 @@
   }
   let confettiParts = [], confettiRun = false;
   function confetti(n = 150) {
+    SFX('fanfare');
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const cv = $('#confetti'), ctx = cv.getContext('2d');
     cv.width = innerWidth * devicePixelRatio; cv.height = innerHeight * devicePixelRatio;
@@ -4706,6 +4723,7 @@
       case 'cr-new': F1.store.careerNewSeason(); route(); toast('🏁', `Saison ${F1.store.career().cal.season} de Carrière lancée`, 'win'); break;
       case 'cr-reset': modal(`<h2>Recommencer la Carrière ?</h2><p class="muted">Votre écurie, vos pilotes, votre R&D, votre garage, vos PitCoins et votre championnat de Carrière seront effacés. Le F1 Manager classique n'est pas touché.</p><div class="row" style="justify-content:flex-end;gap:8px"><button class="btn ghost" data-action="modal-close">Annuler</button><button class="btn" data-action="cr-reset-ok">Effacer la Carrière</button></div>`); break;
       case 'cr-reset-ok': F1.store.careerReset(); closeModal(); location.hash = '#/carriere'; route(); toast('🔄', 'Carrière remise à zéro', 'win'); break;
+      case 'sound-tg': { const on = !(F1.sfx && F1.sfx.enabled()); if (F1.sfx) F1.sfx.setEnabled(on); $$('[data-action="sound-tg"]').forEach((b) => { b.textContent = on ? '🔊' : '🔇'; }); if (on && $('#modal .race-modal')) SFX('engineStart'); break; }
       case 'm-skip': if (S.raceFinish && raceTimer) S.raceFinish(); break;
       case 'm-close': closeModal(); if (isCareer()) route(); break;
       case 'f-retry': F1.social.init().then(route); break;
