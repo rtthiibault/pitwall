@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T16:28:11.687Z",
+ "updated": "2026-12-10T16:58:22.188Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T16:58:11.687Z",
+ "next": "2026-12-10T17:28:22.188Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 93
+   "n": 94
   },
   {
    "name": "F1i",
@@ -26,6 +26,70 @@
   }
  ],
  "items": [
+  {
+   "id": "news_f6jr6v",
+   "timestamp": "2026-12-10T16:50:03.000Z",
+   "category": "PADDOCK",
+   "title": "Jonathan Wheatley nommé Team Principal d’Aston Martin",
+   "summary": "La nouvelle était attendue, elle est désormais officielle : Jonathan Wheatley rejoindra Aston Martin à compter du 1er janvier prochain en qualité de Team Principal. Le Britannique était libre de tout contrat depuis son départ soudain d’Audi en début d’année…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/jonathan-wheatley-nomme-team-principal-daston-martin.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/2de0f9e2-92c3-38dc-1192-d1c0ab47b106.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T16:58:22.188Z"
+  },
+  {
+   "id": "news_cnlkop",
+   "timestamp": "2026-12-10T16:42:26.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : Wheatley devient team principal d'Aston Martin F1",
+   "summary": "Aston Martin F1 a annoncé aujourd'hui la nomination de Jonathan Wheatley au poste de team principal, à compter du 1er janvier 2027. Le Britannique avait quitté Audi précipitamment en mars après avoir été chez Red Bull pendant de nombreuses années, et le départ…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-wheatley-devient-team-principal-d-aston-martin-f1,214295.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/1a139652-e186-100a-1c36-333fcd2f7e66.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T16:58:22.188Z"
+  },
+  {
+   "id": "news_vizrmv",
+   "timestamp": "2026-12-10T16:31:34.000Z",
+   "category": "PADDOCK",
+   "title": "Jonathan Wheatley est le nouveau patron d'Aston Martin F1",
+   "summary": "La rumeur circulait dans le paddock depuis très longtemps, mais c'est enfin officiel depuis jeudi : Jonathan Wheatley est le nouveau directeur d'équipe d'Aston Martin. Motorsport.com avait révélé dès le mois de mars qu'Adrian Newey allait quitter son poste de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/jonathan-wheatley-nouveau-patron-aston-martin/10882047/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/03-rs-conormcdphoto-z92-4475-e-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T16:58:22.188Z"
+  },
+  {
+   "id": "news_1qvi143",
+   "timestamp": "2026-12-10T16:15:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Quatre abandons en cinq courses : Lindblad préfère rire de sa malchance plutôt que d'en pleurer",
+   "summary": "Arvid Lindblad préfère rire de la malchance qui l'a accompagné lors des dernières courses de sa première saison en Formule 1, plutôt que de s'apitoyer sur son sort. Le jeune pilote de Racing Bulls a été contraint à l'abandon dès le premier tour du Grand Prix…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/quatre-abandons-en-cinq-courses-lindblad-prefere-rire-de-sa-malchance-plutot,214264.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459931_hires.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "rb"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": -2
+    },
+    "bettingOddsMultiplier": 1.04,
+    "impactLabel": "Fiabilité -2 pts | Cotes +4%"
+   },
+   "firstSeen": "2026-12-10T16:58:22.188Z"
+  },
   {
    "id": "news_1wblgb5",
    "timestamp": "2026-12-10T16:00:00.000Z",
@@ -830,58 +894,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2700-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T19:18:40.115Z"
-  },
-  {
-   "id": "news_116ymtq",
-   "timestamp": "2026-12-08T17:45:00.000Z",
-   "category": "PADDOCK",
-   "title": "Photos - Essais F1 2026 - Abu Dhabi / Yas Marina - (8 décembre)",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-essais-f1-2026-abu-dhabi-yas-marina-8-decembre,214199.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460948_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T16:22:55.874Z"
-  },
-  {
-   "id": "news_11va6ai",
-   "timestamp": "2026-12-08T17:39:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton cloue le bec à Musk : 'le privilège ne doit pas être une excuse pour garder le silence'",
-   "summary": "Lewis Hamilton a décidé de répondre aux attaques répétées d'Elon Musk en publiant un long message sur son compte Instagram ce mardi. Le septuple champion du monde de Formule 1 regrette que le débat suscité par ses déclarations sur les inégalités de richesse et…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-cloue-le-bec-a-musk-le-privilege-ne-doit-pas-etre-une-excuse-pour,214224.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458662_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T18:18:29.814Z"
-  },
-  {
-   "id": "news_bd1q6t",
-   "timestamp": "2026-12-08T17:34:35.000Z",
-   "category": "PADDOCK",
-   "title": "La courte réponse de Marko à Hamilton après ses critiques à Abu Dhabi",
-   "summary": "Lewis Hamilton et Helmut Marko ne partiront décidément pas en vacances ensemble. Le dernier épisode de leur différend, régulièrement alimenté par médias interposés, a eu lieu le week-end dernier après la pole position d'Isack Hadjar au Grand Prix d'Abu Dhabi…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/courte-reponse-helmut-marko-lewis-hamilton-abu-dhabi/10881613/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T17:48:25.012Z"
-  },
-  {
-   "id": "news_58iqwo",
-   "timestamp": "2026-12-08T17:25:00.000Z",
-   "category": "PADDOCK",
-   "title": "Tsolov fait le plein de kilomètres à Abu Dhabi avec Racing Bulls",
-   "summary": "Racing Bulls a conclu sa saison 2026 de Formule 1 avec une journée d'essais particulièrement productive à Abu Dhabi, malgré un changement de groupe propulseur sur la monoplace d'Arvid Lindblad dans la matinée. Le Britannique a néanmoins pu couvrir 123 tours…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/tsolov-fait-le-plein-de-kilometres-a-abu-dhabi-avec-racing-bulls,214225.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_19_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T18:18:29.814Z"
   }
  ]
 }
