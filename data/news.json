@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T17:28:25.818Z",
+ "updated": "2026-12-10T17:58:29.502Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T17:58:25.818Z",
+ "next": "2026-12-10T18:28:29.502Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_11rjr4k",
+   "timestamp": "2026-12-10T17:32:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Le calendrier du Championnat d’Europe de la Montagne dévoilé",
+   "summary": "On en sait plus sur le programme sportif 2027 des pilotes du Championnat d’Europe de la Montagne, et notamment du Français Kévin Petit. Réunie en Conseil Mondial cette semaine à Shanghaï, la FIA a profité de l’occasion pour officialiser de nombreuses…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T17:58:29.502Z"
+  },
+  {
+   "id": "news_15hqjbw",
+   "timestamp": "2026-12-10T17:20:31.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren F1 dispose de preuves pour faire annuler la pénalité de Norris",
+   "summary": "McLaren F1 compte s'appuyer sur de nouvelles images provenant des caméras embarquées à 360 degrés des monoplaces pour tenter de faire annuler la pénalité de cinq secondes infligée à Lando Norris à l'issue du Grand Prix d'Abu Dhabi. Selon les dernières…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-dispose-de-preuves-pour-faire-annuler-la-penalite-de-norris,214296.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1455495_hires.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-10T17:58:29.502Z"
+  },
   {
    "id": "news_f6jr6v",
    "timestamp": "2026-12-10T16:50:03.000Z",
@@ -868,32 +907,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_17_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T21:19:13.221Z"
-  },
-  {
-   "id": "news_1dtlng9",
-   "timestamp": "2026-12-08T19:27:57.000Z",
-   "category": "PADDOCK",
-   "title": "Liam Lawson participera à la Race of Champions 2027",
-   "summary": "Liam Lawson participera à la Race of Champions 2027, organisée dans son pays, en Nouvelle-Zélande, au Hnry Stadium de Wellington, en janvier. Le Kiwi y retrouvera un autre pilote actuellement en Formule 1, Valtteri Bottas, le quadruple champion du monde de F1…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/liam-lawson-race-of-champions-2027/10881643/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T19:48:45.439Z"
-  },
-  {
-   "id": "news_1xieo3i",
-   "timestamp": "2026-12-08T19:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Édito – Pause fraîcheur",
-   "summary": "Et voilà, c’en est fini du F1 Circus version 2026. Le funambule Verstappen a réalisé sa dernière pirouette, enchaînant les arabesques sans jamais tomber pour atteindre, une fois de plus, le bout du fil en premier. En habile jongleur, Kimi Antonelli aura fait…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/edito-pause-fraicheur.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2700-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T19:18:40.115Z"
   }
  ]
 }
