@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T11:57:13.381Z",
+ "updated": "2026-12-10T12:27:19.868Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T12:27:13.381Z",
+ "next": "2026-12-10T12:57:19.868Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 93
+   "n": 94
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_i1a3e4",
+   "timestamp": "2026-12-10T12:10:30.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Le retour des V8 en Formule 1 pour 2030 est entériné",
+   "summary": "Le dernier obstacle théorique au retour des moteurs V8 en Formule 1 a été levé. Le Conseil mondial du Sport automobile de la FIA a ratifié un ensemble de propositions convenues entre les parties prenantes il y a quelques semaines. Alors que la réglementation…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/retour-moteur-v8-2030-enterine/10881991/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKRoQY/s6/max-verstappen-red-bull-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T12:27:19.868Z"
+  },
+  {
+   "id": "news_r1tcj0",
+   "timestamp": "2026-12-10T11:40:00.000Z",
+   "category": "PADDOCK",
+   "title": "Voici les dix pilotes de F1 les mieux rémunérés et leurs salaires en 2026",
+   "summary": "Max Verstappen devance de justesse Lewis Hamilton au classement des pilotes de Formule 1 les mieux rémunérés en 2026, établi par le magazine économique américain Forbes. Avec des revenus annuels estimés à 66,7 millions d'euros, le quadruple champion du monde…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/voici-les-dix-pilotes-de-f1-les-mieux-remuneres-et-leurs-salaires-en-2026,214281.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1450518_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T12:27:19.868Z"
+  },
   {
    "id": "news_5c9o52",
    "timestamp": "2026-12-10T11:23:20.000Z",
@@ -869,32 +895,6 @@
     "impactLabel": "Cotes +6%",
     "teamId": "mclaren"
    },
-   "firstSeen": "2026-12-08T16:18:01.779Z"
-  },
-  {
-   "id": "news_vlg6o2",
-   "timestamp": "2026-12-08T15:48:00.000Z",
-   "category": "PADDOCK",
-   "title": "Isack Hadjar – Espoirs et désespoir à Abou Dhabi",
-   "summary": "Si vous attendez des hurlements ou un pilote sautillant dans tous les sens, avec Isack Hadjar, vous êtes mal tombés. Non, le jeune homme n’est pas un bloc de glace sans émotion comme Kimi Räikkönen, ni un taiseux comme Oscar Piastri. Lui, c’est encore autre…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/isack-hadjar-espoirs-et-desespoir-a-abou-dhabi.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1487.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T16:18:01.779Z"
-  },
-  {
-   "id": "news_15embrs",
-   "timestamp": "2026-12-08T15:44:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 dit adieu à la W17 avec près de 2000 kms à Abu Dhabi",
-   "summary": "Mercedes F1 a disputé ce mardi sa dernière séance avec la W17, monoplace au succès complet cette année puisqu'elle a permis à l'équipe de remporter les deux titres. Les deux titulaires se sont relayés au volant dans le cadre de la journée de tests avec…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-dit-adieu-a-la-w17-avec-pres-de-2000-kms-a-abu-dhabi,214216.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460904_hires.jpg",
-   "impact": null,
    "firstSeen": "2026-12-08T16:18:01.779Z"
   }
  ]
