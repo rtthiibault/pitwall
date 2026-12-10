@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T07:56:21.722Z",
+ "updated": "2026-12-10T08:26:26.845Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T08:26:21.722Z",
+ "next": "2026-12-10T08:56:26.845Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 93
+   "n": 95
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_p26hel",
+   "timestamp": "2026-12-10T08:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mekies révèle que Lambiase aurait de toute façon fini par quitter Verstappen",
+   "summary": "Laurent Mekies a rendu un vibrant hommage à la relation exceptionnelle nouée entre Max Verstappen et Gianpiero Lambiase, qui ont conclu leur collaboration par une ultime victoire lors du Grand Prix d'Abu Dhabi. Le directeur de Red Bull Racing a officiellement…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mekies-revele-que-lambiase-aurait-de-toute-facon-fini-par-quitter-verstappen,214190.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_317_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T08:26:26.845Z"
+  },
   {
    "id": "news_zt2wsi",
    "timestamp": "2026-12-10T07:25:00.000Z",
@@ -911,19 +924,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_1_-5.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T13:17:05.313Z"
-  },
-  {
-   "id": "news_izvpx1",
-   "timestamp": "2026-12-08T12:18:34.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi Lambiase s'est excusé auprès de Verstappen avant leur dernière course",
-   "summary": "Juste après le Grand Prix d'Abu Dhabi, dernière course en Formule 1 pour l'un des duos pilote-ingénieur de course les plus victorieux de ces dernières décennies, Max Verstappen a eu le sourire : \"J'ai gagné la première course avec lui, et la dernière. C'est…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-gianpiero-lambiase-excuse-max-verstappen-avant-derniere-course/10881471/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T12:47:00.455Z"
   }
  ]
 }
