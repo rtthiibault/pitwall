@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T15:57:51.738Z",
+ "updated": "2026-12-10T16:28:11.687Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T16:27:51.738Z",
+ "next": "2026-12-10T16:58:11.687Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 94
+   "n": 93
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1wblgb5",
+   "timestamp": "2026-12-10T16:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Test d’Abou Dhabi : Journée contrariée pour Leclerc et Hamilton chez Ferrari, Beganovic enchaîne les tours",
+   "summary": "Ferrari n’a pas refermé sa saison 2026 de la meilleure des manières. Lors du test d’après-saison organisé mardi sur le circuit de Yas Marina, la Scuderia Ferrari alignait deux monoplaces. La première, partagée entre Charles Leclerc le matin et Lewis Hamilton…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/test-dabou-dhabi-journee-contrariee-pour-leclerc-et-hamilton-chez-ferrari-beganovic-enchaine-les-tours.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Charles-Leclerc.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T16:28:11.687Z"
+  },
   {
    "id": "news_1h00lpm",
    "timestamp": "2026-12-10T15:21:00.000Z",
@@ -869,19 +882,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_19_.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T18:18:29.814Z"
-  },
-  {
-   "id": "news_awa9kx",
-   "timestamp": "2026-12-08T17:11:29.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull conclut positivement la saison par 'une journée très importante' à Abu Dhabi",
-   "summary": "Red Bull a conclu sa saison 2026 en tête du classement des essais d'après-saison, après avoir signé la pole position et gagné la course au Grand Prix d'Abu Dhabi le week-end dernier. Sur le même circuit de Yas Marina, Isack Hadjar a conclu la journée en tête…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-conclut-positivement-la-saison-par-une-journee-tres-importante-a-abu,214223.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460903_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-08T17:48:25.012Z"
   }
  ]
 }
