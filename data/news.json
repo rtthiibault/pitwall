@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T07:26:18.554Z",
+ "updated": "2026-12-10T07:56:21.722Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-10T07:56:18.554Z",
+ "next": "2026-12-10T08:26:21.722Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_zt2wsi",
+   "timestamp": "2026-12-10T07:25:00.000Z",
+   "category": "PADDOCK",
+   "title": "Villeneuve : Leclerc a laissé Hamilton lui prendre le pouvoir chez Ferrari",
+   "summary": "Jacques Villeneuve estime que Charles Leclerc s'est laissé déborder par Lewis Hamilton dans la lutte d'influence qui oppose désormais les deux pilotes au sein de Ferrari. Le champion du monde 1997 considère que le Britannique, retrouvé sur le plan sportif en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/villeneuve-leclerc-a-laisse-hamilton-lui-prendre-le-pouvoir-chez-ferrari,214263.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_7_-27.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-10T07:56:21.722Z"
+  },
   {
    "id": "news_ecayt8",
    "timestamp": "2026-12-10T06:48:00.000Z",
@@ -911,31 +924,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg",
    "impact": null,
    "firstSeen": "2026-12-08T12:47:00.455Z"
-  },
-  {
-   "id": "news_w0l3dg",
-   "timestamp": "2026-12-08T11:50:00.000Z",
-   "category": "PADDOCK",
-   "title": "La dernière journée d'essais de Ferrari vire au cauchemar à Abu Dhabi",
-   "summary": "La dernière journée d'essais de la saison 2026 de Formule 1 tourne pour le moment au cauchemar pour Ferrari à Abu Dhabi. Charles Leclerc a perdu près de deux heures de roulage ce matin à la suite d'une défaillance de son groupe propulseur, avant que Lewis…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-derniere-journee-d-essais-de-ferrari-vire-au-cauchemar-a-abu-dhabi,214210.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460955_hires.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "ferrari"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": -1,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.04,
-    "impactLabel": "Aéro -1 pts | Cotes +4%"
-   },
-   "firstSeen": "2026-12-08T12:16:51.729Z"
   }
  ]
 }
