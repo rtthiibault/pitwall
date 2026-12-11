@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T06:31:06.483Z",
+ "updated": "2026-12-11T07:01:11.681Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T07:01:06.483Z",
+ "next": "2026-12-11T07:31:11.681Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 86
+   "n": 88
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1fn1gbd",
+   "timestamp": "2026-12-11T06:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le retrait de Lawrence et Lance Stroll réclamé, le 'règne de la terreur' doit cesser chez Aston Martin F1",
+   "summary": "Ralf Schumacher a dressé un constat particulièrement sévère de la situation d'Aston Martin F1 à l'issue d'une saison 2026 catastrophique pour l'écurie britannique. Réagissant au départ de Mike Krack après cinq années passées au sein de la structure de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-retrait-de-lawrence-et-lance-stroll-reclame-le-regne-de-la-terreur-doit,214284.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1444145_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T07:01:11.681Z"
+  },
   {
    "id": "news_1qsvfi6",
    "timestamp": "2026-12-11T06:08:00.000Z",
@@ -76,7 +89,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T06:31:06.483Z"
+   "firstSeen": "2026-12-11T07:01:11.681Z"
   },
   {
    "id": "news_15hqjbw",
@@ -881,32 +894,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1461263_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T06:20:38.689Z"
-  },
-  {
-   "id": "news_1yne3tz",
-   "timestamp": "2026-12-08T20:32:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "McLaren F1 ne lâche rien et conteste officiellement la pénalité de Norris",
-   "summary": "McLaren F1 n'a pas renoncé à récupérer la troisième place du championnat du monde des constructeurs 2026. L'écurie de Woking a officiellement confirmé ce mardi soir avoir déposé une demande de droit de révision concernant la pénalité de cinq secondes infligée…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-ne-lache-rien-et-conteste-officiellement-la-penalite-de-norris,214233.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_165_-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "norris"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-08T21:19:13.221Z"
   }
  ]
 }
