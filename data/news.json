@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T18:03:26.970Z",
+ "updated": "2026-12-11T18:33:30.871Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T18:33:26.970Z",
+ "next": "2026-12-11T19:03:30.871Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 78
+   "n": 77
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_zy4yf7",
+   "timestamp": "2026-12-11T17:50:26.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton révèle les coulisses de son arrivée spectaculaire à Monza en Ferrari F40",
+   "summary": "Lewis Hamilton avait particulièrement soigné son arrivée dans le paddock du Grand Prix d'Italie en septembre dernier, en prenant le volant de sa Ferrari F40 dans une tenue vestimentaire rendant hommage à l'élégance italienne. Le septuple champion du monde de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-revele-les-coulisses-de-son-arrivee-spectaculaire-a-monza-en-ferrari,214322.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1431905_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T18:33:30.871Z"
+  },
   {
    "id": "news_1hknmzr",
    "timestamp": "2026-12-11T17:01:00.000Z",
@@ -905,19 +918,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/imsa/news/max-verstappen-devoile-livree-24h-daytona-2027/10881835/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgwV7Y/s6/la-livree-de-la-mercedes-de-ma.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T16:53:02.402Z"
-  },
-  {
-   "id": "news_snui8p",
-   "timestamp": "2026-12-09T16:26:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Une série concurrente à la F1 avec des moteurs V10 se prépare, des débuts espérés en 2028",
-   "summary": "Une nouvelle série de monoplaces propulsée par un V10 appelée Formula VX, ou FVX, a été annoncée avec un ancien de la F1 à la tête du projet. C'est en effet Geoff Willis qui supervise ce projet, et les personnes qui sont à la tête de l'entreprise visent à lui…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-serie-concurrente-a-la-f1-avec-des-moteurs-v10-se-prepare-des-debuts,214259.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_34153_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T16:53:02.402Z"
   }
