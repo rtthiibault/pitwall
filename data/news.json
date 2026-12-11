@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T13:02:27.093Z",
+ "updated": "2026-12-11T13:32:30.855Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T13:32:27.093Z",
+ "next": "2026-12-11T14:02:30.855Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_v3baeu",
+   "timestamp": "2026-12-11T13:00:02.000Z",
+   "category": "PADDOCK",
+   "title": "Les trois facteurs qui ont privé Antonelli de la victoire à Abu Dhabi",
+   "summary": "Kimi Antonelli aurait-il pu signer une 11e victoire en Grand Prix dans sa saison 2026, achevée par un titre mondial en Formule 1 ? Sans deux arrêts au stand qui ont compromis une situation pourtant idéale au départ, le pilote Mercedes en aurait eu une réelle…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/trois-facteurs-prive-antonelli-victoire-abu-dhabi/10882207/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7QEMy6/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "antonelli"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mercedes"
+   },
+   "firstSeen": "2026-12-11T13:32:30.855Z"
+  },
   {
    "id": "news_1mtmj85",
    "timestamp": "2026-12-11T11:15:00.000Z",
@@ -245,7 +271,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T13:02:27.093Z"
+   "firstSeen": "2026-12-11T13:32:30.855Z"
   },
   {
    "id": "news_15hqjbw",
@@ -879,19 +905,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pirelli-perd-un-autre-responsable-majeur-de-son-programme-en-formule-1,214246.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_20_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T12:52:21.995Z"
-  },
-  {
-   "id": "news_1fo6duc",
-   "timestamp": "2026-12-09T12:42:24.000Z",
-   "category": "PADDOCK",
-   "title": "F1 2027 : tous les horaires des Grands Prix et des sprints",
-   "summary": "Les horaires de départ de la saison 2027 de Formule 1 ont été dévoilés, alors que la discipline se prépare à organiser pour la première fois un championnat comportant 10 courses sprint. Après avoir déjà présenté le calendrier 2027, marqué par le retour du…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/f1-2027-horaires-tous-les-grands-prix/10881764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7b4bO0/s6/l-horloge-tag-heuer-dans-la-vo-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T12:52:21.995Z"
   }
