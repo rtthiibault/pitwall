@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T08:31:25.388Z",
+ "updated": "2026-12-11T09:01:54.097Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T09:01:25.388Z",
+ "next": "2026-12-11T09:31:54.097Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_urtg2x",
+   "timestamp": "2026-12-11T08:57:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Éviter un accident ou risquer une pénalité : le jugement difficile de l'incident entre Norris et Russell",
+   "summary": "Allan McNish, directeur sportif d'Audi F1, a livré son analyse de l'incident controversé entre Lando Norris et George Russell lors du Grand Prix d'Abu Dhabi, alors que McLaren s'apprête à défendre à 11 heures sa demande de droit de révision auprès de la FIA…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/eviter-un-accident-ou-risquer-une-penalite-le-jugement-difficile-de-l-incident,214302.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/norris-russell.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T09:01:54.097Z"
+  },
+  {
+   "id": "news_9ewii9",
+   "timestamp": "2026-12-11T08:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Test d’Abou Dhabi : Cadillac termine sa première saison par une journée sans accroc",
+   "summary": "Cadillac a terminé sa saison inaugurale en Formule 1 sur une journée sans fausse note. Lors du test d’après-saison organisé mardi sur le circuit de Yas Marina, chaque écurie alignait deux monoplaces. La première servait à évaluer les gommes que Pirelli prépare…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/test-dabou-dhabi-cadillac-termine-sa-premiere-saison-par-une-journee-sans-accroc.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Felipe-Drugovich-Abou-Dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T09:01:54.097Z"
+  },
   {
    "id": "news_bo80b8",
    "timestamp": "2026-12-11T08:13:00.000Z",
@@ -154,7 +180,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T08:31:25.388Z"
+   "firstSeen": "2026-12-11T09:01:54.097Z"
   },
   {
    "id": "news_15hqjbw",
@@ -868,32 +894,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458887_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T10:51:40.632Z"
-  },
-  {
-   "id": "news_1htmiqu",
-   "timestamp": "2026-12-09T09:38:00.000Z",
-   "category": "PADDOCK",
-   "title": "Avec Hamilton et Leclerc, Alesi s'inquiète d'une fracture chez les fans de Ferrari",
-   "summary": "Jean Alesi s'inquiète des conséquences de la difficile saison 2026 de Ferrari sur l'unité de ses supporters, alors que la gestion de Lewis Hamilton et Charles Leclerc par Frédéric Vasseur fait l'objet de critiques croissantes. L'ancien pilote de la Scuderia…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/avec-hamilton-et-leclerc-alesi-s-inquiete-d-une-fracture-chez-les-fans-de,214247.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460256_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T09:51:28.915Z"
-  },
-  {
-   "id": "news_d8quhr",
-   "timestamp": "2026-12-09T09:31:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Mercedes : Les ténors ferment le ban",
-   "summary": "Il se tient debout face au podium suspendu, entouré de son père Marco, de sa mère Veronica et de sa petite sœur Maggie. Soudain, le circuit de Yas Marina est plongé dans l’obscurité. La lumière revient alors que le trio de chanteurs italiens Il Volo, troisième…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/mercedes-les-tenors-ferment-le-ban.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/mercedes-tenors.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T09:51:28.915Z"
   }
  ]
 }
