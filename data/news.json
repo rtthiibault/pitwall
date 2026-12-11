@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T14:32:55.547Z",
+ "updated": "2026-12-11T15:02:59.578Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T15:02:55.547Z",
+ "next": "2026-12-11T15:32:59.578Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 84
+   "n": 85
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_10fxhpq",
+   "timestamp": "2026-12-11T14:39:22.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes fête ses titres en Malaisie avec Petronas",
+   "summary": "Avant de partir en vacances, Mercedes avait un dernier rendez-vous en Malaisie. L’écurie de Brackley a fêté ce jeudi 11 décembre à Kuala Lumpur sa saison 2026, couronnée par le titre mondial pilotes de Kimi Antonelli et par une neuvième couronne constructeurs…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mercedes-fete-ses-titres-en-malaisie-avec-petronas.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/M663743_PETRONAS_Demo__2026.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T15:02:59.578Z"
+  },
+  {
+   "id": "news_1ua40dl",
+   "timestamp": "2026-12-11T14:34:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Une voix emblématique de la Formule 1 quitte le paddock après plus de 30 ans",
+   "summary": "L'une des voix les plus familières du paddock de la Formule 1 s'apprête à tirer sa révérence. Tom Clarkson, journaliste et présentateur britannique qui officiait notamment lors des conférences de presse officielles de la FIA et à la présentation des podcasts…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-voix-emblematique-de-la-formule-1-quitte-le-paddock-apres-plus-de-30-ans,214287.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1389663_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T15:02:59.578Z"
+  },
   {
    "id": "news_1j8sfds",
    "timestamp": "2026-12-11T13:49:00.000Z",
@@ -894,32 +920,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren2_171_.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T15:22:46.033Z"
-  },
-  {
-   "id": "news_1des7n6",
-   "timestamp": "2026-12-09T14:13:00.000Z",
-   "category": "PADDOCK",
-   "title": "Tsolov chez Red Bull, Dunne sans baquet en F1 : l'éternel paradoxe de la F2",
-   "summary": "Nikola Tsolov ne semble pas particulièrement affecté par la perte du titre de champion de Formule 2 face à Alex Dunne lors de la finale de la saison à Abu Dhabi. Le jeune pilote bulgare préfère relativiser cet échec en rappelant qu'aucun des champions du monde…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/tsolov-chez-red-bull-dunne-sans-baquet-en-f1-l-eternel-paradoxe-de-la-f2,214249.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_5_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T14:22:35.875Z"
-  },
-  {
-   "id": "news_1w9t722",
-   "timestamp": "2026-12-09T14:00:05.000Z",
-   "category": "PADDOCK",
-   "title": "Russell encouragé par sa forme de fin de saison malgré des résultats mitigés",
-   "summary": "George Russell estime que les progrès réalisés lors des \"cinq derniers Grands Prix\" d'une saison 2026 de Formule 1 très difficile ont été éclipsés par le resserrement de la hiérarchie. Le pilote Mercedes a terminé troisième du championnat, à 148 points de son…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/george-russell-encourage-forme-fin-saison-2026/10881763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T14:22:35.875Z"
   }
  ]
 }
