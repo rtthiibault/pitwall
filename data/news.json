@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T15:33:03.534Z",
+ "updated": "2026-12-11T16:03:09.733Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T16:03:03.534Z",
+ "next": "2026-12-11T16:33:09.733Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 84
+   "n": 85
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1umqmaw",
+   "timestamp": "2026-12-11T15:35:03.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull doit corriger un sérieux problème de \"dégradation\" cet hiver",
+   "summary": "Quand Max Verstappen a expliqué, après les qualifications du Grand Prix d'Italie en septembre, que sa voiture lui donnait l'impression d'être \"faite en papier\", il cherchait à décrire un problème technique qui contrarie Red Bull depuis des mois, et qui a…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/red-bull-serieux-probleme-degradation-corriger/10882096/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T16:03:09.733Z"
+  },
+  {
+   "id": "news_1wbboi7",
+   "timestamp": "2026-12-11T15:27:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "La FIA aurait placé les motoristes F1 face à un ultimatum pour le retour des V8",
+   "summary": "L'accord trouvé entre la FIA et les motoristes de Formule 1 concernant l'introduction d'une nouvelle génération de moteurs V8 en 2030 aurait été précipité par une menace de Mohammed Ben Sulayem d'abandonner totalement la technologie hybride. Le président de la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-fia-aurait-place-les-motoristes-f1-face-a-un-ultimatum-pour-le-retour-des-v8,214124.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_107_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T16:03:09.733Z"
+  },
   {
    "id": "news_10fxhpq",
    "timestamp": "2026-12-11T14:39:22.000Z",
@@ -894,32 +920,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612090012.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T15:52:50.488Z"
-  },
-  {
-   "id": "news_1sbsgxf",
-   "timestamp": "2026-12-09T15:19:00.000Z",
-   "category": "PADDOCK",
-   "title": "Leonardo Fornaroli s’est offert une vraie journée de F1 pour boucler 2026",
-   "summary": "Le rideau est tombé sur la saison 2026 de McLaren à Yas Marina, théâtre du Grand Prix d’Abou Dhabi mais aussi des derniers essais de la saison disputés ce mardi 8 décembre, dominés par Isack Hadjar (Red Bull). Pour cette ultime sortie de la MCL40, l’écurie de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/leonardo-fornaroli-sest-offert-une-vraie-journee-de-f1-pour-boucler-2026.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/fornaroli-abou-dhabi.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T15:22:46.033Z"
-  },
-  {
-   "id": "news_xbowec",
-   "timestamp": "2026-12-09T15:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Stella attribue la déception de McLaren F1 aux 'trois mois de retard' pris en 2025",
-   "summary": "McLaren F1 a marqué des progrès cette année, passant d'un début de saison avec un manque de performance et de fiabilité à une dernière partie durant laquelle le team a gagné des courses et joué des séries de podiums. Andrea Stella, le directeur de l'équipe…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stella-attribue-la-deception-de-mclaren-f1-aux-trois-mois-de-retard-pris-en,214227.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren2_171_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T15:22:46.033Z"
   }
  ]
 }
