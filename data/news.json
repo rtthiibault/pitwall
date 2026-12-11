@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T11:02:10.902Z",
+ "updated": "2026-12-11T11:32:15.347Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T11:32:10.902Z",
+ "next": "2026-12-11T12:02:15.347Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1mtmj85",
+   "timestamp": "2026-12-11T11:15:00.000Z",
+   "category": "PADDOCK",
+   "title": "Junior Mercedes et vainqueur à Macao, Kenzo Craigie promu en Formule Régionale européenne",
+   "summary": "La trajectoire était écrite. Membre de l’académie Mercedes depuis l’âge de 12 ans, Kenzo Craigie va déjà découvrir la Formule Régionale européenne aux côtés de l’équipe française R-ace GP. Vainqueur de la Coupe du Monde de F4 dans les rues de Macao en…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/monoplace/frec/junior-mercedes-et-vainqueur-a-macao-kenzo-craigie-promu-en-formule-regionale-europeenne.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Kenzo-Craigie-FIA.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T11:32:15.347Z"
+  },
+  {
+   "id": "news_yk3sdl",
+   "timestamp": "2026-12-11T11:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "Daytona – J1 : Triplé Cadillac, Norman Nato le plus rapide",
+   "summary": "Six semaines avant les 24 Heures de Daytona, la première vraie journée de roulage sur l’anneau floridien a tourné à l’avantage de Cadillac. Au volant de la V-Series.R n°40 de Wayne Taylor Racing, Norman Nato a bouclé un tour en 1:36.860 au cours de la deuxième…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/endurance/daytona-j1-triple-cadillac-norman-nato-le-plus-rapide.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Badraoui-IMSA-DISTest-12-10-26-504881.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T11:32:15.347Z"
+  },
   {
    "id": "news_2pwggb",
    "timestamp": "2026-12-11T10:29:00.000Z",
@@ -219,7 +245,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T11:02:10.902Z"
+   "firstSeen": "2026-12-11T11:32:15.347Z"
   },
   {
    "id": "news_15hqjbw",
@@ -868,32 +894,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6n7b4bO0/s6/l-horloge-tag-heuer-dans-la-vo-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T12:52:21.995Z"
-  },
-  {
-   "id": "news_7z9224",
-   "timestamp": "2026-12-09T11:56:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La F1 dévoile les horaires des 24 Grands Prix de 2027",
-   "summary": "La FIA a officialisé les horaires de départ des 24 Grands Prix qui composeront le calendrier du championnat du monde de Formule 1 en 2027. La saison débutera le dimanche 14 mars à Bahreïn pour s'achever le dimanche 12 décembre à Abu Dhabi, avec notamment le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-devoile-les-horaires-des-24-grands-prix-de-2027,214256.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460347_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T12:21:54.972Z"
-  },
-  {
-   "id": "news_1logol",
-   "timestamp": "2026-12-09T11:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli devra payer pour avoir son propre trophée de champion du monde de F1",
-   "summary": "Sacré champion du monde de Formule 1 il y a plus d'un mois au Mexique, Andrea Kimi Antonelli n'a toujours pas reçu le prestigieux trophée récompensant son premier titre mondial. Le jeune pilote Mercedes devra patienter jusqu'à samedi prochain, lors du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-devra-payer-pour-avoir-son-propre-trophee-de-champion-du-monde-de-f1,214186.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1449962_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T11:21:45.310Z"
   }
  ]
 }
