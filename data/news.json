@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T17:03:18.207Z",
+ "updated": "2026-12-11T17:33:22.464Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T17:33:18.207Z",
+ "next": "2026-12-11T18:03:22.464Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 81
+   "n": 78
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1hknmzr",
+   "timestamp": "2026-12-11T17:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren F1 devient la première écurie de course milliardaire en dollars selon Brown",
+   "summary": "McLaren serait devenue la première écurie de sport automobile à atteindre le milliard de dollars de chiffre d'affaires, soit environ 920 millions d'euros, selon son directeur général Zak Brown. Dix ans après son arrivée à la tête de la structure de Woking…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-devient-la-premiere-ecurie-de-course-milliardaire-en-dollars-selon,214300.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_43_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T17:33:22.464Z"
+  },
   {
    "id": "news_z32wil",
    "timestamp": "2026-12-11T16:08:00.000Z",
@@ -907,19 +920,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_34153_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T16:53:02.402Z"
-  },
-  {
-   "id": "news_124mpat",
-   "timestamp": "2026-12-09T15:55:52.000Z",
-   "category": "PADDOCK",
-   "title": "La livrée de Verstappen Racing pour Daytona dévoilée",
-   "summary": "La Mercedes-AMG n°03, que se partageront Max Verstappen, Jules Gounon et Dani Juncadella lors des 24 Heures de Daytona en janvier prochain, a été dévoilée sur le tracé floridien. Le design, qui met évidemment Red Bull en partenaire principal, reprend cette…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/endurance/la-livree-de-verstappen-racing-pour-daytona-devoilee.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/SI202612090002-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T16:22:55.874Z"
   }
  ]
 }
