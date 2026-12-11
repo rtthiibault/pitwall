@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T21:04:07.682Z",
+ "updated": "2026-12-11T21:34:12.275Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T21:34:07.682Z",
+ "next": "2026-12-11T22:04:12.275Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_xkxnh3",
+   "timestamp": "2026-12-11T21:09:16.000Z",
+   "category": "PADDOCK",
+   "title": "Colton Herta renonce à la F1 : \"La porte est fermée\"",
+   "summary": "Après une saison 2026 passée avec la Formule 1 en ligne de mire, Colton Herta tourne la page et repart de zéro avec la Chevrolet Menards n°22 de Team Penske, quatrième voiture engagée par l'équipe aux 500 Miles d'Indianapolis 2027. Plutôt que de patienter dans…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/indycar/news/colton-herta-renonce-reve-f1-porte-fermee/10882352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T21:34:12.275Z"
+  },
   {
    "id": "news_zy4yf7",
    "timestamp": "2026-12-11T17:50:26.000Z",
@@ -907,19 +920,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_270_.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T17:23:06.789Z"
-  },
-  {
-   "id": "news_1qi730c",
-   "timestamp": "2026-12-09T16:45:53.000Z",
-   "category": "PADDOCK",
-   "title": "Max Verstappen dévoile sa livrée pour les 24 Heures de Daytona",
-   "summary": "Max Verstappen a dévoilé la livrée qui habillera sa Mercedes-AMG GT3 aux 24 Heures de Daytona 2027. La présentation a lieu une semaine après l'annonce de l'engagement du quadruple champion du monde de Formule 1 pour la manche d'ouverture de l'IMSA, du 28 au 31…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/imsa/news/max-verstappen-devoile-livree-24h-daytona-2027/10881835/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwV7Y/s6/la-livree-de-la-mercedes-de-ma.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T16:53:02.402Z"
   }
  ]
 }
