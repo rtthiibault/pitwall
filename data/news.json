@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T08:01:20.934Z",
+ "updated": "2026-12-11T08:31:25.388Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T08:31:20.934Z",
+ "next": "2026-12-11T09:01:25.388Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 87
+   "n": 88
   },
   {
    "name": "F1i",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_bo80b8",
+   "timestamp": "2026-12-11T08:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen se présente comme le nouveau 'chef d'orchestre' de Red Bull",
+   "summary": "Max Verstappen estime que Red Bull Racing a retrouvé son unité après les conflits internes qui avaient marqué les dernières années de Christian Horner à la tête de l'écurie. Le quadruple champion du monde de Formule 1 reconnaît avoir pris conscience des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-se-presente-comme-le-nouveau-chef-d-orchestre-de-red-bull,214273.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_198_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T08:31:25.388Z"
+  },
+  {
    "id": "news_njqno9",
    "timestamp": "2026-12-11T08:00:00.000Z",
    "category": "RÈGLEMENT",
@@ -38,6 +51,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bearman-Abou-Dhabi.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T08:01:20.934Z"
+  },
+  {
+   "id": "news_9i7w4h",
+   "timestamp": "2026-12-11T08:00:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Un bon point final pour Haas au Grand Prix d’Abou Dhabi",
+   "summary": "Pour la deuxième fois en trois ans, Esteban Ocon manquait à l’appel à Abou Dhabi. Remercié par Alpine avant la dernière manche fin 2024, mis au ban par Haas dès le Mexique cette année : pour des raisons diverses, le Normand n’a pas toujours pu profiter du feu…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/un-bon-point-final-pour-haas-au-grand-prix-dabou-dhabi.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bearman-Abou-Dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T08:31:25.388Z"
   },
   {
    "id": "news_qec62k",
@@ -128,7 +154,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T08:01:20.934Z"
+   "firstSeen": "2026-12-11T08:31:25.388Z"
   },
   {
    "id": "news_15hqjbw",
@@ -868,32 +894,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/mercedes-tenors.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T09:51:28.915Z"
-  },
-  {
-   "id": "news_y5xtc2",
-   "timestamp": "2026-12-09T08:57:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La FIA s'immisce dans le dossier Cadillac F1 et veut que General Motors en prenne le contrôle",
-   "summary": "Mohammed Ben Sulayem a apporté son soutien à Toto Wolff et Zak Brown concernant les inquiétudes suscitées par une éventuelle revente des parts détenues par TWG au sein de l'écurie Cadillac F1, après seulement une saison de présence dans la catégorie reine. Le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-fia-s-immisce-dans-le-dossier-cadillac-f1-et-veut-que-general-motors-en,214211.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_16_-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T09:21:24.274Z"
-  },
-  {
-   "id": "news_1u8qbi6",
-   "timestamp": "2026-12-09T08:14:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari ne comprend toujours pas ce qui a fait chuter sa performance en fin de saison",
-   "summary": "Charles Leclerc souhaite que Ferrari comprenne au cours de l'hiver les raisons pour lesquelles les bonnes sensations éprouvées au volant de la SF-26 ne se sont pas traduites par des performances convaincantes lors des dernières courses de la saison 2026 de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-ne-comprend-toujours-pas-ce-qui-a-fait-chuter-sa-performance-en-fin-de,214241.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli_14_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T08:51:19.677Z"
   }
  ]
 }
