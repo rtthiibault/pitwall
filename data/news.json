@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T06:01:02.467Z",
+ "updated": "2026-12-11T06:31:06.483Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T06:31:02.467Z",
+ "next": "2026-12-11T07:01:06.483Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 87
+   "n": 86
   },
   {
    "name": "F1i",
@@ -27,6 +27,45 @@
  ],
  "items": [
   {
+   "id": "news_1qsvfi6",
+   "timestamp": "2026-12-11T06:08:00.000Z",
+   "category": "PADDOCK",
+   "title": "Les excuses de Lambiase à Verstappen avant leur ultime victoire en F1",
+   "summary": "Gianpiero Lambiase a révélé avoir présenté ses excuses à Max Verstappen avant le départ du Grand Prix d'Abu Dhabi, tant leur dernier week-end de collaboration semblait prendre une tournure éloignée de celle dont ils avaient rêvé. Le Néerlandais est néanmoins…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-excuses-de-lambiase-a-verstappen-avant-leur-ultime-victoire-en-f1,214297.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_254_.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-11T06:31:06.483Z"
+  },
+  {
+   "id": "news_15g7zuz",
+   "timestamp": "2026-12-11T06:00:04.000Z",
+   "category": "TECHNIQUE",
+   "title": "Pourquoi Alonso veut croire à un rebond d'Aston Martin en 2027",
+   "summary": "Quand Fernando Alonso est descendu de son AMR26 à Abu Dhabi, après sa 16e place, il n'a affiché ni soulagement ni satisfaction d'avoir au moins vu le drapeau à damier. Ce n'était pourtant que la sixième fois de la saison que les deux Aston Martin terminaient…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pourquoi-fernando-alonso-croire-rebond-aston-martin-2027/10881829/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNO9G2/s6/fernando-alonso-aston-martin-r-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T06:31:06.483Z"
+  },
+  {
    "id": "news_11rjr4k",
    "timestamp": "2026-12-10T17:32:00.000Z",
    "category": "RÈGLEMENT",
@@ -37,7 +76,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T06:01:02.467Z"
+   "firstSeen": "2026-12-11T06:31:06.483Z"
   },
   {
    "id": "news_15hqjbw",
@@ -867,45 +906,6 @@
     "impactLabel": "Cotes +6%",
     "teamId": "mclaren"
    },
-   "firstSeen": "2026-12-08T21:19:13.221Z"
-  },
-  {
-   "id": "news_17zjptu",
-   "timestamp": "2026-12-08T20:20:42.000Z",
-   "category": "RÈGLEMENT",
-   "title": "McLaren demande la révision de la pénalité de Norris à Abu Dhabi",
-   "summary": "McLaren a officiellement demandé un droit de révision de la décision des commissaires d'infliger cinq secondes de pénalité à Lando Norris au Grand Prix d'Abu Dhabi. Cette sanction a coûté à l'écurie la troisième place du championnat constructeurs. L'écurie de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mclaren-demande-revision-penalite-norris-abu-dhabi/10881652/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyMD0/s6/lando-norris-mclaren.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "norris"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-08T20:49:09.497Z"
-  },
-  {
-   "id": "news_lo3jq4",
-   "timestamp": "2026-12-08T20:05:00.000Z",
-   "category": "PADDOCK",
-   "title": "Herta rebondit chez Penske pour les 500 Miles d'Indianapolis, les liens avec Cadillac rompus ?",
-   "summary": "Le Team Penske a créé la surprise en annonçant le recrutement de Colton Herta pour disputer les 500 Miles d'Indianapolis en 2027, au volant d'une quatrième monoplace engagée par la prestigieuse écurie américaine. Après avoir quitté l'IndyCar pour tenter une…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/herta-rebondit-chez-penske-pour-les-500-miles-d-indianapolis-les-liens-avec,214232.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_17_-6.jpg",
-   "impact": null,
    "firstSeen": "2026-12-08T21:19:13.221Z"
   }
  ]
