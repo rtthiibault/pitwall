@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T12:02:19.462Z",
+ "updated": "2026-12-11T12:32:23.394Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T12:32:19.462Z",
+ "next": "2026-12-11T13:02:23.394Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -245,7 +245,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T12:02:19.462Z"
+   "firstSeen": "2026-12-11T12:32:23.394Z"
   },
   {
    "id": "news_15hqjbw",
