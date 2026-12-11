@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T10:02:02.868Z",
+ "updated": "2026-12-11T10:32:07.081Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T10:32:02.868Z",
+ "next": "2026-12-11T11:02:07.081Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_2pwggb",
+   "timestamp": "2026-12-11T10:29:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen tempère les éloges de Wolff envers Antonelli et tacle Russell",
+   "summary": "Max Verstappen a tenu à relativiser les déclarations de Toto Wolff, qui avait présenté Kimi Antonelli comme le représentant d'une nouvelle génération de champions du monde de Formule 1, davantage guidée par des valeurs d'humilité, d'intégrité et de respect. Le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-tempere-les-eloges-de-wolff-envers-antonelli-et-tacle-russell,214305.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458685_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T10:32:07.081Z"
+  },
   {
    "id": "news_19j7rn4",
    "timestamp": "2026-12-11T09:51:54.000Z",
@@ -206,7 +219,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T10:02:02.868Z"
+   "firstSeen": "2026-12-11T10:32:07.081Z"
   },
   {
    "id": "news_15hqjbw",
@@ -879,19 +892,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-devra-payer-pour-avoir-son-propre-trophee-de-champion-du-monde-de-f1,214186.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1449962_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T11:21:45.310Z"
-  },
-  {
-   "id": "news_qtqhtu",
-   "timestamp": "2026-12-09T11:07:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari : Échange de civilités",
-   "summary": "Ils auraient voulu donner le change qu’ils ne s’y seraient pas mieux pris. À Yas Marina, Charles Leclerc et Lewis Hamilton ont été sages comme des images, obéissant au doigt et à l’œil aux ordres venus du muret. Au Monégasque qui répondait dans la seconde à…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/ferrari-echange-de-civilites.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/ferrari-civilites.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T11:21:45.310Z"
   }
