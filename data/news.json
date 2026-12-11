@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T07:31:16.906Z",
+ "updated": "2026-12-11T08:01:20.934Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T08:01:16.906Z",
+ "next": "2026-12-11T08:31:20.934Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 86
+   "n": 87
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_njqno9",
+   "timestamp": "2026-12-11T08:00:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Un bon point final pour Haas au Grand Prix d’Abou Dhabi",
+   "summary": "Pour la deuxième fois en trois ans, Esteban Ocon manquait à l’appel à Abou Dhabi. Remercié par Alpine avant la dernière manche fin 2024, mis au ban par Haas dès le Mexique cette année : pour des raisons diverses, le Normand n’a pas toujours pu profiter du feu…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/?p=713670",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bearman-Abou-Dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T08:01:20.934Z"
+  },
+  {
+   "id": "news_qec62k",
+   "timestamp": "2026-12-11T07:36:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes F1 se prépare à affronter une Red Bull 'impressionnante' en 2027",
+   "summary": "Le directeur adjoint de l'équipe Mercedes F1, Bradley Lord, a rejeté l'idée que le renouveau de Red Bull lors de la seconde moitié de la saison de F1 soit une source d'inquiétude, mais maintient que remporter les deux titres ne garantit rien pour l'année…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-se-prepare-a-affronter-une-red-bull-impressionnante-en-2027,214277.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_47_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T08:01:20.934Z"
+  },
   {
    "id": "news_10bkt52",
    "timestamp": "2026-12-11T07:00:03.000Z",
@@ -102,7 +128,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T07:31:16.906Z"
+   "firstSeen": "2026-12-11T08:01:20.934Z"
   },
   {
    "id": "news_15hqjbw",
@@ -868,32 +894,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli_14_.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T08:51:19.677Z"
-  },
-  {
-   "id": "news_17ezklv",
-   "timestamp": "2026-12-09T07:29:31.000Z",
-   "category": "PADDOCK",
-   "title": "Marko remet Hamilton à sa place après ses déclarations sur Hadjar",
-   "summary": "Helmut Marko n'a guère apprécié les remarques de Lewis Hamilton concernant sa gestion des jeunes pilotes chez Red Bull Racing. Le septuple champion du monde de Formule 1 avait suggéré, après la première pole position en carrière d'Isack Hadjar à Abu Dhabi, que…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/marko-remet-hamilton-a-sa-place-apres-ses-declarations-sur-hadjar,214236.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_155_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T07:51:09.934Z"
-  },
-  {
-   "id": "news_93tu21",
-   "timestamp": "2026-12-09T06:42:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren engage la fille de Mika Häkkinen en F1 Academy... mais n'aura aucun jeune pilote en F2 ou en F3 !",
-   "summary": "McLaren F1 a décidé de restructurer son programme de développement de jeunes pilotes pour la saison 2027, en adoptant une stratégie davantage tournée vers le long terme. Pour la première fois depuis 2022, l'écurie de Woking ne soutiendra aucun pilote évoluant…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-engage-la-fille-de-mika-hakkinen-en-f1-academy-mais-n-aura-aucun-jeune,214229.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/eh_1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T07:21:04.909Z"
   }
  ]
 }
