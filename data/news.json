@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T14:02:36.601Z",
+ "updated": "2026-12-11T14:32:55.547Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T14:32:36.601Z",
+ "next": "2026-12-11T15:02:55.547Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -11,8 +11,8 @@
   },
   {
    "name": "Nextgen-Auto",
-   "ok": false,
-   "err": "HTTP 415"
+   "ok": true,
+   "n": 84
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1j8sfds",
+   "timestamp": "2026-12-11T13:49:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Mercedes F1 et Antonelli parachèvent leur domination avec deux nouvelles récompenses",
+   "summary": "Déjà couronnés champions du monde des constructeurs et des pilotes en Formule 1 cette saison, dans l'attente de leurs trophées au gala de la FIA dans quelques heures, Mercedes F1 et Kimi Antonelli ont également remporté les deux trophées décernés par DHL à…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-et-antonelli-parachevent-leur-domination-avec-deux-nouvelles,214192.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes4_10_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T14:32:55.547Z"
+  },
   {
    "id": "news_v3baeu",
    "timestamp": "2026-12-11T13:00:02.000Z",
@@ -51,6 +64,58 @@
     "teamId": "mercedes"
    },
    "firstSeen": "2026-12-11T13:32:30.855Z"
+  },
+  {
+   "id": "news_4l4cn5",
+   "timestamp": "2026-12-11T12:57:00.000Z",
+   "category": "PADDOCK",
+   "title": "Sainz révèle le moment qui le rend 'fier' au milieu d'une année 2026 'difficile'",
+   "summary": "Carlos Sainz est revenu sur sa saison 2026 et a choisi son ultime arrivée dans les points de la saison à Las Vegas comme moment fort de ce qui a été une année longue et difficile pour Williams F1. Après être remontée à une solide cinquième place en 2025, les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-revele-le-moment-qui-le-rend-fier-au-milieu-d-une-annee-2026-difficile,214293.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1454730_hires.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "sainz"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "williams"
+   },
+   "firstSeen": "2026-12-11T14:32:55.547Z"
+  },
+  {
+   "id": "news_1ggcms1",
+   "timestamp": "2026-12-11T12:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren F1 ne voit que des avantages à avoir arraché Lambiase à Red Bull",
+   "summary": "Zak Brown se réjouit déjà de ce que Gianpiero Lambiase pourra apporter à McLaren F1 lorsqu'il rejoindra l'écurie de Woking, mais le directeur général de la structure britannique reconnaît également que ce recrutement présente un avantage indirect : celui de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-ne-voit-que-des-avantages-a-avoir-arrache-lambiase-a-red-bull,214242.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1449920_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T14:32:55.547Z"
+  },
+  {
+   "id": "news_1239hi9",
+   "timestamp": "2026-12-11T11:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le géant américain de l'UFC et du WWE intéressé par le rachat de la F1 ?",
+   "summary": "La Formule 1 pourrait-elle connaître un nouveau changement de propriétaire près de dix ans après son rachat par Liberty Media ? Selon le média économique américain Semafor, TKO Group Holdings, la société qui contrôle notamment l'UFC et la WWE, aurait entamé…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-geant-americain-de-l-ufc-et-du-wwe-interesse-par-le-rachat-de-la-f1,214308.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1439477_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T14:32:55.547Z"
   },
   {
    "id": "news_1mtmj85",
@@ -259,19 +324,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lNO9G2/s6/fernando-alonso-aston-martin-r-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T06:31:06.483Z"
-  },
-  {
-   "id": "news_11rjr4k",
-   "timestamp": "2026-12-10T17:32:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Le calendrier du Championnat d’Europe de la Montagne dévoilé",
-   "summary": "On en sait plus sur le programme sportif 2027 des pilotes du Championnat d’Europe de la Montagne, et notamment du Français Kévin Petit. Réunie en Conseil Mondial cette semaine à Shanghaï, la FIA a profité de l’occasion pour officialiser de nombreuses…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T14:02:36.601Z"
   },
   {
    "id": "news_15hqjbw",
@@ -868,45 +920,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T14:22:35.875Z"
-  },
-  {
-   "id": "news_hcu0dk",
-   "timestamp": "2026-12-09T13:29:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 reconnaît s'être trompée dans le développement de sa W17",
-   "summary": "Mercedes F1 a reconnu avoir emprunté une mauvaise direction dans le développement de sa W17 avec les évolutions introduites lors du Grand Prix de Malaisie. Bradley Lord, directeur adjoint de l'écurie allemande, a expliqué que si ces nouveautés avaient…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-reconnait-s-etre-trompee-dans-le-developpement-de-sa-w17,214252.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_6_-9.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T13:52:31.489Z"
-  },
-  {
-   "id": "news_hx4c8f",
-   "timestamp": "2026-12-09T12:48:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pierre Gasly, à 200 à l’heure",
-   "summary": "600 Grands Prix à eux trois, et surtout une place de choix dans l’histoire de la Formule 1 française. Pierre Gasly a eu la chance de fêter son 200e départ dans la catégorie-reine aux côtés de Jean Alesi, l’homme aux 201 GP, et d’Alain Prost, dont le compteur…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-a-200-a-lheure.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/pierre-gasly-200.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T12:52:21.995Z"
-  },
-  {
-   "id": "news_f9p8h0",
-   "timestamp": "2026-12-09T12:45:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pirelli perd un autre responsable majeur de son programme en Formule 1",
-   "summary": "Les spéculations concernant un éventuel retrait de Pirelli de la Formule 1 à l'issue de la saison 2028 se sont intensifiées avec le départ annoncé d'un autre responsable important du programme du manufacturier italien dans la catégorie reine. Simone Berra…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pirelli-perd-un-autre-responsable-majeur-de-son-programme-en-formule-1,214246.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_20_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T12:52:21.995Z"
   }
  ]
 }
