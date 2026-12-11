@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T09:31:58.582Z",
+ "updated": "2026-12-11T10:02:02.868Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-11T10:01:58.582Z",
+ "next": "2026-12-11T10:32:02.868Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 87
+   "n": 88
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_19j7rn4",
+   "timestamp": "2026-12-11T09:51:54.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren \"mise tout\" sur le V8 Mercedes en 2030",
+   "summary": "Zak Brown se dit confiant dans la capacité de son équipe à conserver son moteur Mercedes en 2030, alors que la marque allemande devra délaisser au moins une écurie cliente. Réuni jeudi à Shanghai, le Conseil mondial du Sport automobile de la FIA a validé le…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mclaren-mise-tout-moteur-v8-mercedes-2030/10882157/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQ1z30/s6/george-russell-mercedes-oscar-.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T10:02:02.868Z"
+  },
+  {
+   "id": "news_nqqv48",
+   "timestamp": "2026-12-11T09:40:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari et Hamilton ont enfin trouvé une meilleure manière de travailler ensemble",
+   "summary": "Frédéric Vasseur estime que Lewis Hamilton a franchi un cap considérable lors de sa deuxième saison sous les couleurs de Ferrari, prenant notamment pour référence les difficultés rencontrées par le septuple champion du monde en qualifications à la fin de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-et-hamilton-ont-enfin-trouve-une-meilleure-maniere-de-travailler,214303.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_14_-9.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-11T10:02:02.868Z"
+  },
   {
    "id": "news_urtg2x",
    "timestamp": "2026-12-11T08:57:00.000Z",
@@ -180,7 +206,7 @@
    "url": "https://www.autohebdo.fr/actualites/autres-courses/le-calendrier-du-championnat-deurope-de-la-montagne-devoile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/calendrier-ehc-2027.jpg",
    "impact": null,
-   "firstSeen": "2026-12-11T09:31:58.582Z"
+   "firstSeen": "2026-12-11T10:02:02.868Z"
   },
   {
    "id": "news_15hqjbw",
@@ -868,32 +894,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/ferrari-civilites.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T11:21:45.310Z"
-  },
-  {
-   "id": "news_14uvg3k",
-   "timestamp": "2026-12-09T10:41:16.000Z",
-   "category": "PADDOCK",
-   "title": "À Abu Dhabi, Hamilton a eu la preuve qu'il peut lutter proprement avec Leclerc",
-   "summary": "Lewis Hamilton estime que le Grand Prix d'Abu Dhabi a clairement montré qu'il pouvait se battre loyalement avec son coéquipier chez Ferrari, Charles Leclerc, malgré plusieurs incidents survenus en 2026. Dimanche à Yas Marina, le septuple champion du monde a…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/hamilton-gp-abu-dhabi-montre-lutter-proprement-leclerc-ferrari/10881644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2eZxJ8KY/s6/lewis-hamilton-ferrari-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T10:51:40.632Z"
-  },
-  {
-   "id": "news_d95bwa",
-   "timestamp": "2026-12-09T10:23:00.000Z",
-   "category": "PADDOCK",
-   "title": "Alpine F1 : Briatore veut passer à la vitesse supérieure et chatouiller les top teams en 2027",
-   "summary": "Flavio Briatore estime qu'Alpine F1 se rapproche désormais du niveau nécessaire pour rivaliser avec les meilleures écuries de Formule 1, après avoir redressé la barre à l'issue d'une saison 2025 désastreuse. Sixième du championnat du monde des constructeurs…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alpine-f1-briatore-veut-passer-a-la-vitesse-superieure-et-chatouiller-les-top,214244.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458887_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T10:51:40.632Z"
   }
  ]
 }
