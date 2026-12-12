@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T14:37:32.624Z",
+ "updated": "2026-12-12T15:07:37.122Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T15:07:32.624Z",
+ "next": "2026-12-12T15:37:37.122Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 69
+   "n": 70
   },
   {
    "name": "F1i",
@@ -26,6 +26,44 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ywi3c0",
+   "timestamp": "2026-12-12T15:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Max Verstappen enterre sa Red Bull 2026 : « Je ne toucherai plus jamais à cette voiture »",
+   "summary": "On aurait pu croire qu’une victoire arrachée dans l’avant-dernier tour, au terme d’une remontée spectaculaire face à Oscar Piastri, adoucirait un peu son jugement. Il n’en a rien été. À Yas Marina, après son sixième succès sur le tracé émirati, Max Verstappen…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/max-verstappen-enterre-sa-red-bull-2026-je-ne-toucherai-plus-jamais-a-cette-voiture.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Max-Verstappen-conference-de-presse.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T15:07:37.122Z"
+  },
+  {
+   "id": "news_1lmrdmx",
+   "timestamp": "2026-12-12T14:41:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Watanabe regrette de quitter Honda F1 au plus mauvais moment",
+   "summary": "Koji Watanabe n'a pas caché sa peine au moment de quitter ses fonctions de président de Honda Racing Corporation, alors que le constructeur japonais vient de connaître une saison particulièrement difficile pour sa première année de collaboration avec Aston…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/watanabe-regrette-de-quitter-honda-f1-au-plus-mauvais-moment,214317.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_26_-5.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "aston_martin"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-12-12T15:07:37.122Z"
+  },
   {
    "id": "news_1mv7ode",
    "timestamp": "2026-12-12T13:53:00.000Z",
@@ -883,32 +921,6 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-12-10T15:57:51.738Z"
-  },
-  {
-   "id": "news_37a39l",
-   "timestamp": "2026-12-10T15:15:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren vend sa F1 2027 plus de 9 millions de dollars… avant même qu’elle ne roule !",
-   "summary": "McLaren a récidivé. Trois jours après le Grand Prix d’Abou Dhabi, la vente organisée par RM Sotheby’s dans le cadre de l’Abu Dhabi Collectors’ Week a vu partir la MCL41, la monoplace que l’écurie de Woking alignera en 2027, pour 9 005 000 dollars, taxes et…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-vend-sa-f1-2027-plus-de-9-millions-de-dollars-avant-meme-quelle-ne-roule.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/encheres-mclaren.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T15:27:47.286Z"
-  },
-  {
-   "id": "news_11xiwfe",
-   "timestamp": "2026-12-10T14:44:24.000Z",
-   "category": "PADDOCK",
-   "title": "\"C'est mon dernier contrat\" : pourquoi Pérez quittera la F1 en 2029",
-   "summary": "À contre-courant des pilotes qui cherchent à prolonger leur carrière jusqu'à la quarantaine, Sergio Pérez ne compte pas rester en Formule 1 au-delà de son contrat actuel chez Cadillac. Avant le Grand Prix de Mexico, Pérez a annoncé une prolongation qui le…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/sergio-perez-dernier-contrat-fin-cadillac-2029/10881942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6Alvv7oY/s6/sergio-perez-cadillac-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T14:57:43.113Z"
   }
  ]
 }
