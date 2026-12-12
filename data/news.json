@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T17:37:59.511Z",
+ "updated": "2026-12-12T18:08:18.553Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T18:07:59.511Z",
+ "next": "2026-12-12T18:38:18.553Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5bn9lx",
+   "timestamp": "2026-12-12T17:53:45.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Antonelli a reçu son trophée, Wolff taquine Ben Sulayem",
+   "summary": "Toto Wolff, devait recevoir un trophée lors de la cérémonie de remise des prix de la FIA, à Shanghai. Mais avant cela, il avait lui-même un présent à offrir : un piston usagé du moteur Mercedes qui avait permis à George Russell de s'imposer à Singapour l'an…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/antonelli-trophee-gala-fia-wolff-ben-sulayem/10882501/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2QedkEA2/s6/hzwqp2hw8aaau-t-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T18:08:18.553Z"
+  },
+  {
+   "id": "news_znnf7v",
+   "timestamp": "2026-12-12T17:44:55.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Wolff célèbre le sacre de Mercedes F1 et prévient déjà ses adversaires",
+   "summary": "Toto Wolff a tenu à saluer l'extraordinaire effort collectif qui a permis à Mercedes F1 de retrouver le sommet de la Formule 1 à l'occasion de la cérémonie de remise des prix de la FIA organisée ce samedi à Shanghai. Le directeur de l'écurie allemande a…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-celebre-le-sacre-de-mercedes-f1-et-previent-deja-ses-adversaires,214337.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/m663832.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T18:08:18.553Z"
+  },
   {
    "id": "news_t04mwl",
    "timestamp": "2026-12-12T16:56:00.000Z",
@@ -870,32 +896,6 @@
     "teamId": "mclaren"
    },
    "firstSeen": "2026-12-10T17:58:29.502Z"
-  },
-  {
-   "id": "news_f6jr6v",
-   "timestamp": "2026-12-10T16:50:03.000Z",
-   "category": "PADDOCK",
-   "title": "Jonathan Wheatley nommé Team Principal d’Aston Martin",
-   "summary": "La nouvelle était attendue, elle est désormais officielle : Jonathan Wheatley rejoindra Aston Martin à compter du 1er janvier prochain en qualité de Team Principal. Le Britannique était libre de tout contrat depuis son départ soudain d’Audi en début d’année…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/jonathan-wheatley-nomme-team-principal-daston-martin.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/2de0f9e2-92c3-38dc-1192-d1c0ab47b106.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T16:58:22.188Z"
-  },
-  {
-   "id": "news_cnlkop",
-   "timestamp": "2026-12-10T16:42:26.000Z",
-   "category": "PADDOCK",
-   "title": "Officiel : Wheatley devient team principal d'Aston Martin F1",
-   "summary": "Aston Martin F1 a annoncé aujourd'hui la nomination de Jonathan Wheatley au poste de team principal, à compter du 1er janvier 2027. Le Britannique avait quitté Audi précipitamment en mars après avoir été chez Red Bull pendant de nombreuses années, et le départ…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-wheatley-devient-team-principal-d-aston-martin-f1,214295.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/1a139652-e186-100a-1c36-333fcd2f7e66.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T16:58:22.188Z"
   }
  ]
 }
