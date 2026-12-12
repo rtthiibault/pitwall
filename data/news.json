@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T06:36:00.978Z",
+ "updated": "2026-12-12T07:06:20.295Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T07:06:00.978Z",
+ "next": "2026-12-12T07:36:20.295Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 74
+   "n": 73
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_lzquuk",
+   "timestamp": "2026-12-12T06:33:00.000Z",
+   "category": "PADDOCK",
+   "title": "Wheatley et Newey veulent reformer leur tandem gagnant chez Aston Martin F1",
+   "summary": "Jonathan Wheatley entend s'appuyer sur la relation de confiance et la compréhension mutuelle développées avec Adrian Newey durant leurs dix-huit années de collaboration chez Red Bull Racing pour mener à bien sa nouvelle mission à la tête d'Aston Martin F1. Le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wheatley-et-newey-veulent-reformer-leur-tandem-gagnant-chez-aston-martin-f1,214321.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/04_conormcdphoto-z91_0988-edit__1__14x12_v3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T07:06:20.295Z"
+  },
   {
    "id": "news_h2eoh7",
    "timestamp": "2026-12-12T06:00:00.000Z",
@@ -881,32 +894,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2763-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-09T18:23:32.402Z"
-  },
-  {
-   "id": "news_1sjde4q",
-   "timestamp": "2026-12-09T18:02:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "McLaren F1 sera fixée vendredi sur sa contestation de la pénalité de Norris",
-   "summary": "McLaren F1 sera fixée vendredi sur la recevabilité de sa demande de droit de révision concernant la pénalité infligée à Lando Norris à l'issue du Grand Prix d'Abu Dhabi. La FIA a officiellement convoqué les représentants de l'écurie de Woking pour une audience…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-sera-fixee-vendredi-sur-sa-contestation-de-la-penalite-de-norris,214261.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_116_-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "norris"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-09T18:53:37.440Z"
   }
  ]
 }
