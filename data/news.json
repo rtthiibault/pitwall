@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T05:35:42.704Z",
+ "updated": "2026-12-12T06:05:56.633Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T06:05:42.704Z",
+ "next": "2026-12-12T06:35:56.633Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,12 +12,12 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 75
+   "n": 76
   },
   {
    "name": "F1i",
-   "ok": false,
-   "err": "fetch failed"
+   "ok": true,
+   "n": 30
   },
   {
    "name": "AutoHebdo",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_h2eoh7",
+   "timestamp": "2026-12-12T06:00:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "La FIA lance le Global Kart, un kart de compétition à moins de 4 000 euros, avec Kimi Antonelli comme ambassadeur",
+   "summary": "La FIA s’attaque au coût du karting. En marge de la semaine des Assemblées Générales organisée à Shanghai, son président Mohammed Ben Sulayem a dévoilé le Global Kart, un nouveau kart de compétition conçu pour faire baisser la facture des jeunes pilotes. Livré…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/autres-courses/la-fia-lance-le-global-kart-un-kart-de-competition-a-moins-de-4-000-euros-avec-kimi-antonelli-comme-ambassadeur.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/fia-global-kart.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T06:05:56.633Z"
+  },
+  {
+   "id": "news_1awcpmu",
+   "timestamp": "2026-12-12T05:48:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Gala FIA 2026 : à quelle heure et comment suivre le sacre d'Antonelli ?",
+   "summary": "Kimi Antonelli recevra officiellement son trophée de champion du monde de Formule 1 ce samedi, à l'occasion de la traditionnelle cérémonie de remise des prix de la FIA, organisée cette année à Shanghai. Pour la première fois de son histoire, la Chine…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gala-fia-2026-a-quelle-heure-et-comment-suivre-le-sacre-d-antonelli,214323.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/52553687934_e6b2b15ece_6k.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T06:05:56.633Z"
+  },
   {
    "id": "news_xkxnh3",
    "timestamp": "2026-12-11T21:09:16.000Z",
@@ -881,45 +907,6 @@
     "teamId": "mclaren"
    },
    "firstSeen": "2026-12-09T18:53:37.440Z"
-  },
-  {
-   "id": "news_1rznsi6",
-   "timestamp": "2026-12-09T17:27:08.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Pénalité de Norris : la FIA fixe une date pour étudier la demande de McLaren",
-   "summary": "La FIA a confirmé avoir reçu la demande de droit de révision déposée par McLaren concernant la pénalité de cinq secondes infligée à Lando Norris au Grand Prix d'Abu Dhabi. L'audience est programmée le vendredi 11 décembre. Norris a terminé quatrième à Yas…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/fia-fixe-date-examen-contestation-mclaren-abu-dhabi/10881850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NoVQX0/s6/lando-norris-mclaren-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "norris"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-09T17:53:11.428Z"
-  },
-  {
-   "id": "news_111tbvn",
-   "timestamp": "2026-12-09T17:17:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Red Bull Powertrains voulait 'surprendre' pour ses débuts, Ford salue son partenaire",
-   "summary": "Red Bull Powertrains et Ford arrivent au terme de leur première saison en tant que motoristes associés en F1, alors que le V6 hybride qu'ils ont produit a disputé les 23 courses de la saison avec un certain succès. Malgré les craintes d'une première saison…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-powertrains-voulait-surprendre-pour-ses-debuts-ford-salue-son,214033.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_270_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-09T17:23:06.789Z"
   }
  ]
 }
