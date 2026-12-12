@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T05:05:38.489Z",
+ "updated": "2026-12-12T05:35:42.704Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T05:35:38.489Z",
+ "next": "2026-12-12T06:05:42.704Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -16,8 +16,8 @@
   },
   {
    "name": "F1i",
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "err": "fetch failed"
   },
   {
    "name": "AutoHebdo",
