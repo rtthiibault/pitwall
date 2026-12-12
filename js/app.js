@@ -429,7 +429,7 @@
   // visuel d'une dépêche : photo de l'article, sinon portrait du pilote cité, sinon monoplace de l'écurie
   function pwVisual(x, cls = '') {
     const t = pwTags(x);
-    if (x.image && /^https:\/\//.test(x.image)) return `<img class="pw-img ${cls}" ${F1.arcade.enabled()?'data-editor':'src'}="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.classList.add('ko')">`;
+    if (x.image && /^https:\/\//.test(x.image)) return `<img class="pw-img ${cls}" src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.classList.add('ko')">`;
     const d = t.drivers[0], pt = d && F1.visuals.portrait(d);
     if (pt) return `<img class="pw-img portrait ${cls}" src="${esc(pt.img)}" alt="" loading="lazy" onerror="this.classList.add('ko')">`;
     if (t.teams[0]) return `<div class="pw-car ${cls}">${F1.visuals.car(t.teams[0], { view: 'side', shadow: false })}</div>`;
@@ -446,7 +446,7 @@
       <div class="pwr-card"><div class="pwr-main"><header class="pdw-meta"><span class="pdw-cat ${cc}">${cl}</span><span>${esc(x.source)}</span>${pwIsNew(x) ? '<span class="pw-new">Nouveau</span>' : ''}</header>
         <h3>${esc(x.title)}</h3>${x.summary ? `<p>${esc(x.summary)}</p>` : ''}<div class="pw-tags">${pwTagChips(x)}</div>${pwImpact(x)}
         <a class="pdw-src" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Lire sur ${esc(x.source)} ↗</a>${hub.bookmark(x)}</div>
-        <div class="pwr-vis ${x.image?'':'arc-only'}">${x.image ? pwVisual(x):''}${F1.arcade.thumb(F1.arcade.story(x,t))}</div></div></article>`;
+        ${x.image ? `<div class="pwr-vis">${pwVisual(x)}</div>` : ''}</div></article>`;
   }
   // filtres du fil (catégorie, écurie, recherche) appliqués sans recharger la page
   function pwApply() {
@@ -1112,8 +1112,8 @@
           <img src="assets/photos/${key}.jpg" loading="lazy" alt="">
           <span><b>${p.title}</b><br><span class="muted">© ${p.by} · Voir sur Commons ↗</span></span>
         </a>`).join('')}</div>
-      <h3>Illustrations et portraits</h3>
-      <p class="pit-license muted">Les scènes en pixel art sont des illustrations de jeu. Les trois affiches des modes proviennent de Pitwall. Les portraits de Wikimedia Commons reçoivent un filtre de couleur et de résolution en mode pixel art. Chaque crédit renvoie au fichier source et à sa licence.</p>
+      <h3>Affiches et typographie</h3>
+      <p class="pit-license muted">Pitwall a fourni les affiches des modes Pronostics et ligues, F1 Manager et Carrière.</p>
       <a class="pit-link" href="assets/hub/Silkscreen-OFL.txt">Silkscreen · licence OFL</a>
       <h3>Portraits des pilotes</h3>
       <div style="display:grid;gap:8px;font-size:13px">${ids.map((id) => { const p = all[id]; const d = hub.driver(id) || { given: '', family: id }; return `<div class="row" style="flex-wrap:nowrap">${ava(id)}<div><b>${esc(d.given + ' ' + d.family)}</b><br><span class="muted">© ${esc(p.artist || 'voir la page du fichier')} · ${esc(p.license || 'licence libre')} · <a href="${esc(p.page || p.file || p.wiki || '#')}" target="_blank" rel="noopener" style="text-decoration:underline">source</a></span></div></div>`; }).join('') || '<span class="muted">Aucun portrait chargé.</span>'}</div>
@@ -2460,7 +2460,7 @@
     let streams = '';
     for (let i = 0; i < 16; i++) streams += `<i style="top:${6 + i * 5.8}%;animation-delay:${(i * 0.137) % 0.9}s;animation-duration:${0.55 + (i % 4) * 0.12}s"></i>`;
     ov.innerHTML = `<div class="tunnel-box" style="--cc:${cat.color}"><div class="tunnel-h">🌬️ Soufflerie · ${Math.round(res.chance * 100)} % de réussite</div>
-      <div class="tunnel"><div class="air">${streams}</div><div class="tunnel-part">${F1.arcade.enabled() ? F1.lab.sprite(p.id,Math.min(MG().MAX_LV,res.level+(res.ok?0:1))) : rdIcon(p.id, '#fff')}</div></div>
+      <div class="tunnel"><div class="air">${streams}</div><div class="tunnel-part">${lowMode() ? rdIcon(p.id, '#fff') : F1.lab.sprite(p.id,Math.min(MG().MAX_LV,res.level+(res.ok?0:1)))}</div></div>
       <div class="gauge"><div class="gauge-zone" style="width:${res.chance * 100}%"></div><div class="needle"></div></div>
       <div class="tunnel-res">Mesures en cours…</div></div>`;
     document.body.appendChild(ov);
@@ -4089,9 +4089,8 @@
           <label class="muted" style="font-size:13px;font-weight:700">Pseudo</label><div class="row" style="flex-wrap:nowrap;gap:6px"><input class="field" id="nameIn" maxlength="24" value="${esc(name)}"><button class="btn sm" data-action="rename">Enregistrer</button></div>
           <small class="muted">${so.me ? 'Affiché dans tes ligues et les classements.' : 'Il servira de pseudo en ligne quand tu créeras ton profil joueur.'}</small>
           <a class="btn sm ghost" href="#/profil" style="justify-self:start">Changer de photo de profil</a></div>
-        <div class="card set-c"><h3>Affichage</h3>
-          ${F1.arcade.toggle()}
-          <small>Décors illustrés et portraits façon jeu vidéo. Désactive ce mode pour retrouver les photos.</small>
+        <div class="card set-c"><h3>Navigation</h3>
+          <small>Épingle jusqu’à cinq pages sur l’accueil. Le raccourci Alt + K ouvre ce menu depuis le site.</small>
           ${F1.arcade.control()}</div>
         <div class="card set-c"><h3>Sons</h3>
           ${tg('sound', !F1.sfx || F1.sfx.enabled(), 'Sons du jeu', 'Boutons, gains, feux de départ, radio, arrêts au stand, arrivée')}

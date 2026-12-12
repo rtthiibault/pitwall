@@ -142,11 +142,11 @@ Les sources vectorielles se trouvent dans `scripts/brand.mjs`. Pour régénérer
 
 À l’ouverture du site, cinq colonnes de feux s’allument puis s’éteignent ensemble. Un clic ou la touche Échap passe l’introduction. Elle est raccourcie au rechargement du même onglet et reste statique avec l’option de réduction des animations. La navigation interne garde la page ouverte. Le calcul des cotes au démarrage utilise un Web Worker pour laisser l’animation fluide. Si le navigateur le bloque, le moteur effectue les mêmes calculs localement sur le fil principal.
 
-## Affichage pixel art et raccourcis
+## Photos et raccourcis
 
-Les 17 décors de jeu de `assets/arcade/` ont été créés avec un générateur d’images en prenant les trois affiches fournies comme références. Ces illustrations accompagnent les rubriques et les dépêches. Elles ne documentent pas l’événement. Les flèches sur le visuel d’accueil permettent de choisir entre quatre ambiances. La police [Silkscreen](assets/hub/Silkscreen-OFL.txt) accompagne les libellés de jeu.
+La page d’accueil affiche par défaut Charles Leclerc à Spielberg en 2023. Les flèches permettent de passer à Singapour, Zandvoort et Monza. Un clic sur la légende ouvre les crédits. Les portraits et les photos de course sont affichés sans filtre. Les actualités reprennent les images des éditeurs lorsqu’elles sont disponibles.
 
-Le bouton **Raccourcis** ou **Alt + K** ouvre les cinq rubriques du site. Une étoile ajoute un accès direct sur l’accueil, dans la limite de cinq. Le choix du décor, les raccourcis, le bilan repliable de l’équipe et l’affichage pixel art restent dans ce navigateur. Les paramètres et le menu Raccourcis permettent de retrouver les photos. Le filtre sur les portraits locaux est appliqué à l’écran et les originaux de Wikimedia Commons restent disponibles dans les crédits.
+Le bouton **Raccourcis** ou **Alt + K** ouvre les cinq rubriques du site. Une étoile ajoute un accès direct sur l’accueil, dans la limite de cinq. Le navigateur mémorise la photo choisie, les raccourcis et l’état du bilan de l’équipe. La police [Silkscreen](assets/hub/Silkscreen-OFL.txt) accompagne les libellés de l’atelier et du garage.
 
 ## Comparer les pièces de R&D
 
@@ -240,7 +240,7 @@ node scripts/test-tracks.cjs
 node scripts/test-arcade.cjs
 ```
 
-Le test Arcade vérifie les raccourcis, le garage, le mode photo et le changement de niveau sur des profils locaux avec et sans WebGL. Pour régénérer les six vues de chaque pièce avec Playwright, lancez `node scripts/render-parts.cjs`. La commande accepte aussi des identifiants tels que `node scripts/render-parts.cjs fw_main turbo`.
+Le test Arcade vérifie les raccourcis, le garage, la galerie photo et le changement de niveau sur des profils locaux avec et sans WebGL. Pour régénérer les six vues de chaque pièce avec Playwright, lancez `node scripts/render-parts.cjs`. La commande accepte aussi des identifiants tels que `node scripts/render-parts.cjs fw_main turbo`.
 
 Le test des circuits vérifie les 24 cartes, les commandes de la maquette et une course dans un profil local, avec et sans WebGL. Pour mettre à jour les aperçus après une modification de la géométrie ou de l’éclairage, exécutez `node scripts/render-tracks.cjs` avec le serveur en marche. Ajoutez un ou plusieurs identifiants pour limiter le travail, par exemple `node scripts/render-tracks.cjs spa monaco`.
 
@@ -256,7 +256,7 @@ Si Chromium est déjà installé, vous pouvez définir `CHROMIUM_PATH` au lieu d
 | `css/hub.css` | Identité visuelle, grilles et navigation mobile |
 | `scripts/test-hub.cjs` | Parcours de régression dans Chromium avec Playwright |
 | `js/season2027.js` | Calendrier et grille 2027 intégrés |
-| `js/arcade.js`, `css/arcade.css` | Décors, raccourcis et affichage pixel art |
+| `js/arcade.js`, `css/arcade.css` | Raccourcis, garage et bilan repliable |
 | `js/components.js`, `js/lab.js`, `js/workshop.js` | Géométrie, comparateur et rendu 3D de la R&D |
 | `js/car3d.js` | Rendu 3D des monoplaces (Three.js, modèle GLB) |
 | `assets/f1-2026.glb` | Modèle 3D de la monoplace |

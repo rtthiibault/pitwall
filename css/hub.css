@@ -149,13 +149,22 @@ html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
   position: absolute; z-index: -2; right: -20%; width: 92%; height: 100%; object-fit: cover;
   mask-image: linear-gradient(90deg, transparent, black 27%);
 }
+/* Les vues de côté laissent davantage de place au nez et à l’aileron. */
+.pit-scene[src$="/singapour.jpg"], .pit-scene[src$="/monza.jpg"] { width: 73%; right: -7%; object-position: 58% center }
+.pit-scene[src$="/zandvoort.jpg"] { width: 77%; right: -13%; object-position: center 70% }
 .pit-photo::after {
   position: absolute; inset: 0; content: ''; z-index: -1;
   background: linear-gradient(90deg, #090a0d 25%, #090a0dd9 34%, transparent 58%),
               linear-gradient(0deg, #090a0dee, transparent 26%, transparent 75%, #090a0d7a);
 }
+.pit-gallery {
+  pointer-events: auto; position: absolute; bottom: 12px; right: 3.2%; display: flex; align-items: center;
+  background: #090a0d99; border: 1px solid #ffffff20; border-radius: 9px;
+}
+.pit-gallery [data-pit] { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; color: white }
+.pit-gallery [data-pit]:hover { background: #ffffff20 }
+.pit-gallery [data-pit] .pit-i { width: 16px }
 .pit-credit {
-  pointer-events: auto; position: absolute; bottom: 12px; right: 3.2%;
   display: flex; align-items: center; padding: 8px; font-size: 12px; color: #c2c3ca;
   font-weight: 500; text-shadow: 0 1px 3px #000;
 }
@@ -170,8 +179,10 @@ html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
 @media (max-width: 700px) {
   .pit-photo { position: relative; height: 49vw; margin: -4px calc(50% - 50vw) 8px }
   .pit-scene { width: 128%; right: -21%; mask-image: linear-gradient(180deg, transparent, black 22% 76%, transparent) }
+  .pit-scene:not([src$="/spielberg.jpg"]) { width: 100%; right: 0 }
   .pit-photo::after, .pit-credit span { display: none }
-  .pit-credit { bottom: 0; right: 3%; font-size: 10px; padding: 3px 8px }
+  .pit-gallery { bottom: 0; right: 3% }
+  .pit-credit { font-size: 11px; padding: 6px }
   .pit-credit .pit-i { width: 13px; margin-right: 5px }
 }
 .pit-hero .pit-wrap { padding: clamp(38px, 3.2vw, 60px) 0 }

@@ -198,8 +198,7 @@
       const topic = team ? F1.teamShort(team) : x.category || 'Paddock';
       return `<article class="pit-story"><a href="${url(x.url)}" target="_blank" rel="noopener noreferrer">
         <div class="pit-shot">${storyArt(team, tags, i)}
-          ${url(x.image) !== '#' ? `<img loading="lazy" ${arcade.enabled()?'data-editor':'src'}="${url(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
-          ${arcade.thumb(arcade.story(x,tags,i))}
+          ${url(x.image) !== '#' ? `<img loading="lazy" src="${url(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
           <span style="--team:${team ? F1.teamColor(team) : 'var(--red)'}">${esc(topic)}</span>
         </div><div class="pit-by">${esc(x.source)} <span>·</span> ${icon('clock')}${pwAgo(Date.parse(x.timestamp))}</div>
         <h3>${esc(x.title)}</h3></a>${bookmark(x)}</article>`;
@@ -224,7 +223,30 @@
       const start = first.getMonth() === r.date.getMonth() ? first.getDate() : day(first);
       return (first.toDateString() === r.date.toDateString() ? '' : start + ' – ') + time(r.date, { day: 'numeric', month: 'long', year: 'numeric' });
     }
+    const gallery = [
+      ['spielberg', 'Spielberg 2023'], ['singapour', 'Singapour 2026'],
+      ['zandvoort', 'Zandvoort 2026'], ['monza', 'Monza 2026']
+    ];
+    let photoIndex = 0;
+    try {
+      const key = localStorage.getItem('pitwall:photo');
+      photoIndex = Math.max(0, gallery.findIndex(([id]) => id === key));
+    } catch { /* navigation privée */ }
+    function photoCredit() {
+      const [key, label] = gallery[photoIndex];
+      return `${icon('camera')}${label}<span> · © ${photos[key].by}</span>`;
+    }
+    function changePhoto(step) {
+      photoIndex = (photoIndex + step + gallery.length) % gallery.length;
+      const [key] = gallery[photoIndex];
+      const img = $('.pit-scene');
+      img.alt = photos[key].title;
+      img.src = `assets/photos/${key}.jpg`;
+      $('.pit-credit').innerHTML = photoCredit();
+      try { localStorage.setItem('pitwall:photo', key); } catch { /* navigation privée */ }
+    }
     function hero(s) {
+      const [key] = gallery[photoIndex];
       const r = s.pending || s.next || s.lastDone;
       if (!r) return empty('Le prochain calendrier sera publié ici.');
       const next = r === s.next;
@@ -234,10 +256,12 @@
         <div class="pit-kicker"><span>${phase}</span><i></i>Manche ${pad(r.round)} / ${s.races.length}</div>
         <h1 class="${place.length > 13 ? 'long' : ''}">Grand Prix<br>${esc(place)} ${flag(r)}</h1>
         <div class="pit-photo">
-          ${arcade.hero(photos.spielberg.title)}
-          <button type="button" class="pit-credit" data-action="credits" aria-label="Voir les crédits photos">
-            ${icon('camera')}Crédits
-          </button>
+          <img class="pit-scene" fetchpriority="high" src="assets/photos/${key}.jpg" alt="${photos[key].title}">
+          <div class="pit-gallery">
+            <button type="button" data-pit="photo-prev" aria-label="Photo précédente">${icon('prev')}</button>
+            <button type="button" class="pit-credit" data-action="credits" title="Voir les crédits photos" aria-live="polite">${photoCredit()}</button>
+            <button type="button" data-pit="photo-next" aria-label="Photo suivante">${icon('next')}</button>
+          </div>
         </div>
         <div class="pit-when"><span>${icon('calendar')}${dateRange(r)}</span><i></i>${F1.atlas.has(r.circuitId)?`<button class="pw-hero-pin" data-atlas="${r.circuitId}">${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)} <b>3D</b></button>`:`<span>${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)}</span>`}</div>
         ${next ? `<div class="pit-count" data-cd="${r.date.getTime()}" aria-label="Compte à rebours avant le départ${estimate(s) ? ' estimé' : ''}" title="Départ${estimate(s) ? ' estimé' : ''} à ${time(r.date)}">
@@ -706,6 +730,8 @@
       if (!el) return;
       switch (el.dataset.pit) {
         case 'search': search(); break;
+        case 'photo-prev': changePhoto(-1); break;
+        case 'photo-next': changePhoto(1); break;
         case 'team-prev': changeTeam(-1); break;
         case 'team-next': changeTeam(1); break;
         case 'close': $('#finder').close(); break;

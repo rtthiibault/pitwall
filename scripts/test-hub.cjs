@@ -136,6 +136,12 @@ async function check(browser, width) {
   await page.locator('[data-duel]').first().selectOption('leclerc');
   await page.waitForURL(/duel\/2026\/leclerc\//);
   await go('pilotes/2027', '.pit-entrant');
+  const portraits = await page.locator('.pit-entrant .pit-face img').evaluateAll((images) => Promise.all(images.map(async img => {
+    img.loading = 'eager';
+    await img.decode();
+    return img.getAttribute('src').startsWith('assets/portraits/') && getComputedStyle(img).content === 'normal';
+  })));
+  assert.ok(portraits.length && portraits.every(Boolean));
   const numbers = await page.locator('.pit-entrant').evaluateAll((items) => items.map((item) => {
     const d = F1.state.season.drivers.get(item.hash.split('/')[2]);
     const drawing = F1.num.glyph(d.number, d.teamId);

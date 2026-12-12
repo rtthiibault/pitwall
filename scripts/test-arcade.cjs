@@ -10,9 +10,10 @@ async function check(gl) {
     p.setDefaultTimeout(60000);
     const errors=[];
     p.on('pageerror',e=>{errors.push(e.message);console.log(e.message);});
-    p.on('response',r=>{if(r.status()>=400&&/\/(parts|arcade)\//.test(r.url()))errors.push(r.url());});
+    p.on('response',r=>{if(r.status()>=400&&/\/(parts|photos|portraits)\//.test(r.url()))errors.push(r.url());});
     await p.route('**/*',r=>{
       const u=new URL(r.request().url());
+      if(u.pathname.includes('/assets/arcade/'))errors.push(r.request().url());
       if(u.origin!==root.origin||u.pathname.endsWith('.glb'))return r.abort();
       return r.continue();
     });
@@ -31,20 +32,39 @@ async function check(gl) {
       if(!gl)await p.waitForFunction(()=>document.querySelector('.lab-change')?.textContent.includes('Vues fixes'));
       await p.locator('#rdLab').evaluate(el=>el.scrollIntoView({block:'start'}));
     };
+    // Un ancien choix de décor ne doit jamais masquer les photos.
+    await p.addInitScript(()=>{
+      localStorage.setItem('pitwall:arcade:active','true');
+      localStorage.setItem('pitwall:arcade:hero','"nuit"');
+    });
     await p.goto(root.href,{waitUntil:'domcontentloaded'});
     await wait();
-    await p.click('[data-arc=next]');
-    assert.match(await p.getAttribute('.pit-scene','src'),/nuit/);
+    const checkPhoto=async(key,author)=>{
+      assert.equal(await p.getAttribute('.pit-scene','src'),'assets/photos/'+key+'.jpg');
+      await p.locator('.pit-scene').evaluate(img=>img.decode());
+      assert.ok((await p.textContent('.pit-credit')).includes(author));
+    };
+    await checkPhoto('spielberg','Lukas Raich');
+    await shot('photo-home');
+    for(const [key,author] of [['singapour','Liauzh'],['zandvoort','Steffen Prößdorf'],['monza','Gzzz'],['spielberg','Lukas Raich'],['singapour','Liauzh']]){
+      await p.click('[data-pit=photo-next]');
+      await checkPhoto(key,author);
+    }
     await p.click('.pit-flash .arc-open');
+    for(let i=0;i<5;i++){
+      await p.click('[data-arc=group][data-group="'+i+'"]');
+      const thumbs=await p.locator('.arc-tile img').evaluateAll(imgs=>Promise.all(imgs.map(async img=>{
+        img.loading='eager';await img.decode();
+        return img.getAttribute('src');
+      })));
+      assert.ok(thumbs.length&&thumbs.every(src=>/^assets\/photos\/[a-z]+\.jpg$/.test(src)));
+    }
     await p.click('[data-arc=group][data-group="2"]');
     await p.click('[data-path="manager/rd"]');
-    await p.click('#arc-menu .arc-switch');
-    assert.match(await p.getAttribute('.pit-scene','src'),/spielberg/);
-    await p.click('#arc-menu .arc-switch');
     await p.waitForTimeout(250);await shot('arc-launcher');
     await p.keyboard.press('Escape');
     await p.reload({waitUntil:'domcontentloaded'});await wait();
-    assert.match(await p.getAttribute('.pit-scene','src'),/nuit/);
+    await checkPhoto('singapour','Liauzh');
     await p.click('.arc-pins a[href="#/manager/rd"]');
     await lab();
     assert.equal(await p.locator('[data-action=rd-buy]').count(),0);
@@ -150,7 +170,8 @@ async function check(gl) {
     await p.keyboard.press('Escape');
     await p.evaluate(()=>{location.hash='#/';});
     await p.waitForSelector('.pit-hero');
-    await p.click('[data-arc=previous]');
+    await p.click('[data-pit=photo-prev]');
+    await checkPhoto('spielberg','Lukas Raich');
     await p.waitForTimeout(350);
     await shot('arc-phone');
     for (const selector of ['.pw-model','.pw-poster img']) {
@@ -162,7 +183,7 @@ async function check(gl) {
       assert.ok(count>=3);
     }
     assert.deepEqual(errors,[]);
-    console.log('Arcade, garage et comparateur validés',gl?'sous WebGL':'sans WebGL');
+    console.log('Photos, raccourcis, garage et comparateur validés',gl?'sous WebGL':'sans WebGL');
   } finally {await b.close();}
 }
 (async()=>{await check(false);await check(true);})().catch(err=>{console.error(err);process.exitCode=1;});

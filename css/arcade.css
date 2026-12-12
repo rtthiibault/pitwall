@@ -21,7 +21,7 @@
 #app .hq :is(.lab,.lab-views) :focus-visible{outline:2px solid #ffcf82;outline-offset:1px}
 .lab{isolation:isolate;border:1px solid #435877;border-radius:15px;overflow:hidden;background:#101729;box-shadow:0 12px 36px #0002}
 .lab-header{position:relative;display:flex;align-items:center;gap:12px;padding:17px 20px;isolation:isolate;background:#101729}
-.lab-header::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0d162a 24%,#0d162a90 65%,#0d162a10),url(../assets/arcade/atelier.webp) right 48% / 65% auto no-repeat}
+.lab-header::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0d162a 24%,#0d162a90 65%,#0d162a10),url(../assets/photos/antonelli.jpg) right 48% / 65% auto no-repeat}
 .lab-header>div{width:min(540px,70%);min-width:0}
 #app .hq .lab-header button{background:#10182bd9;border-color:#aec6f355;width:39px;height:40px;padding:0!important;font-size:26px!important;flex:none}
 .lab-header small,.lab-tag,.lab-foot small{display:block;color:var(--ice-px);font:var(--pixel);letter-spacing:-.035em;text-transform:uppercase}
@@ -105,7 +105,7 @@
 #arc-menu{box-sizing:border-box;width:min(940px,94vw);max-width:96vw;max-height:88dvh;margin:auto;padding:clamp(16px,2.4vw,32px);background:linear-gradient(132deg,#182645,#0b101e 64%);border-radius:16px;border:1px solid #52668a;color:#fff;box-shadow:0 20px 70px #000b;overscroll-behavior:contain}
 #arc-menu::backdrop{background:#010613bf;backdrop-filter:blur(8px)}
 body:has(#arc-menu[open]){overflow:hidden}
-#arc-menu :is(header,nav),.arc-switch,.arc-pins,.arc-pins a{display:flex;align-items:center;gap:10px}
+#arc-menu :is(header,nav),.arc-pins,.arc-pins a{display:flex;align-items:center;gap:10px}
 #arc-menu h2{margin:0 auto 0 0;font:900 italic clamp(20px,3vw,34px)/1 Archivo;letter-spacing:-.03em}
 #arc-menu button{border:0;cursor:pointer;background:#ffffff0e;color:#f1f3fc;font:650 14px Archivo;padding:11px 15px;border-radius:7px}
 #arc-menu header button{font:400 24px/1 Archivo;height:36px;width:36px;padding:0}
@@ -129,13 +129,6 @@ body:has(#arc-menu[open]){overflow:hidden}
 .arc-pins a{font:650 13px Archivo;border:1px solid #ffffff18;padding-right:13px;border-radius:7px;background:#141d2e;color:#ecf0ff;overflow:hidden}
 .arc-pins a:hover{border-color:var(--gold-px)}
 .arc-pins img{width:55px;height:36px;object-fit:cover}
-.arc-switch{font:var(--pixel);color:#ffeac4;cursor:pointer;position:relative;gap:6px;width:fit-content}
-.arc-switch input{position:absolute;opacity:0}
-.arc-switch i{display:block;width:34px;background:#414b60;border-radius:4px;padding:4px}
-.arc-switch i:before{content:'';display:block;width:11px;height:11px;background:white;border-radius:2px;transition:transform .18s}
-.arc-switch input:focus-visible+i{outline:2px solid #fff;outline-offset:2px}
-.arc-switch input:checked+i{background:#b21532}
-.arc-switch input:checked+i:before{transform:translateX(15px)}
 @media(max-width:980px){
   .arc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   #app :is(.pw-sections,.pit-flash) .arc-open span{display:none}
@@ -146,150 +139,47 @@ body:has(#arc-menu[open]){overflow:hidden}
   .arc-tile b{font-size:14px;padding-inline:8px}
   #arc-menu header{flex-wrap:wrap;gap:6px}
   #arc-menu nav button{font-size:12px;padding:9px}
-  #arc-menu .arc-switch{font-size:11px}
   #arc-menu p{font-size:13px}
   .arc-pins{flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px}
   .arc-pins a{flex:none}
   #app .arc-pins{margin-block:14px -5px}
 }
 
-/* Pixel art activé par défaut. Les visuels du joueur et les numéros gardent leur dessin. */
-html:not(.arcade) :is(.arc-gallery,.arc-only,.arc-zones,.pit-shot .arc-shot,.pwr-vis .arc-shot),
-.arcade :is(.pit-game-art),.arcade :is(.pit-shot,.pwr-vis):has(.arc-shot)>img:not(.arc-shot),.arcade .pit-shot .pit-press{display:none}
-.arcade .arc-face{content:var(--portrait);image-rendering:pixelated}
-.arcade .pwr-vis .arc-shot{width:100%;height:100%;object-fit:cover}
-.arcade #app .pit-shot .arc-shot{image-rendering:auto;transition:transform .32s ease}
-.arcade #app .pit-story:hover .arc-shot{transform:scale(1.05)}
-.arcade body{--edge:#b6caf522;--shade-px:#141d31}
-.arcade body:not(.on-mgr){background:radial-gradient(ellipse at 63% 0,#1725457d,transparent 58rem),#090e1b}
-.arcade .topbar{background:linear-gradient(180deg,#121a2bf5,#090f1ffb);border-bottom-color:#94b1ed29}
-.arcade #bottomnav{background:#0b1120fa;border-top-color:#94b1ed29}
-.arcade #app :is(.pit-hero,.pit-hero .pit-wrap){background-color:#0a1020}
-.arcade #app .pit-hero .pit-wrap{background-color:transparent}
-.arcade #app .pit-hero{position:relative}
-.arcade .pit-hero .pit-scene{right:0;width:74%;object-position:center 55%;mask-image:none}
-.arcade .pit-photo::after{background:linear-gradient(90deg,#0a1020 26%,#0a1020e8 32%,#0a102098 40%,transparent 58%),linear-gradient(0deg,#080e1dc7,transparent 25%)}
-.arcade #app .pit-hero h1{color:#fff3d4;text-shadow:0 5px #263054,0 8px 25px #050920}
-.arcade #app :is(.pit-kicker,.pit-over,.pit-count small,.pit-flash b,.pit-year,.box-crumb,.crx-kicker){font:var(--pixel)!important;letter-spacing:-.03em}
-.arcade #app .pit-kicker span,.arcade #app .pit-flash b{color:#ff6969}
-.arcade #app .pit-hero .pit-count{gap:10px}
-.arcade #app .pit-count div{border-top:2px solid #506083;border-bottom:3px solid #26385d;background:linear-gradient(#1e2b47,#121d35);padding:10px 8px 8px;min-width:80px;border-radius:5px;box-shadow:0 3px 0 #020614}
-.arcade #app .pit-count div::before{display:none}
-.arcade #app .pit-count small{font-size:11px!important;letter-spacing:-.04em;color:#c5d5ef}
-.arcade #app .pit-hero .pit-btn{box-shadow:inset 0 2px 0 #ffffff31,inset 0 -4px 0 #07091340,0 3px 0 #080b14;border-radius:6px}
-.arcade #app .pit-hero .pit-btn:not(.alt){background:#e82139}
-.arcade #app .pit-hero .pit-btn:hover{transform:translateY(-2px);filter:brightness(1.13)}
-.arcade .pit-credit,.arc-gallery{pointer-events:auto;background:#080e1cc7;backdrop-filter:blur(6px);position:absolute;border:1px solid #ffffff40;bottom:15px;right:3.2%;color:white;border-radius:7px;display:flex;align-items:center;height:35px}
-.arcade .pit-credit{padding:0 10px}
-.arc-gallery{right:calc(3.2% + 93px);gap:10px}
-.arc-gallery button{width:32px;height:100%;background:transparent;color:#fff;border:0;font:500 24px/1 Archivo}
-.arc-gallery button:hover{color:var(--gold-px)}
-.arc-scene-name{font:var(--pixel);color:#ffe0a2;font-size:12px}
-.arcade .pit-flash{background:#141c2e;border-color:#263655}
-.arcade #app :is(.pit-title h2,.market-head h1,.pit-heading h1,.ach-hero h1,.pp-l h1,.pf-hero h1){color:#fff4db;text-shadow:0 3px #202d49}
-.arcade #app .pit-title h2::before{width:.9em;height:.69em;transform:skew(-22deg);background:conic-gradient(var(--signal,#ff3443) 25%,transparent 0 50%,var(--signal,#ff3443) 0 75%,transparent 0) 0 0/50% 100%}
-.arcade #app :is(.pit-panel,.pit-mini-box,.pit-table,.pit-round,.pw-stop,.set-c,.card,.pwr-card,.pf-kpi,.ntf-i,.ach){background-color:#121b2c;border-color:#91adff24}
-.arcade #app :is(.pit-story .pit-shot,.pit-entrant,.pit-round,.pw-poster,.pw-stop){border:1px solid #abc8fa38;box-shadow:0 4px 0 #030816}
-.arcade #app :is(.pit-story:hover .pit-shot,.pit-entrant:hover,.pit-round:hover,.pw-poster:hover,.pw-stop:hover){border-color:var(--signal);box-shadow:0 4px 0 var(--signal)}
-.arcade #app :is(.pit-profile,.pit-showcase,.pit-entrant){background:linear-gradient(105deg,#0b1325 5%,color-mix(in srgb,var(--team) 35%,#0b1325) 100%),#131a2d}
-.arcade #app :is(.pit-profile,.pit-showcase,.pit-entrant)::after{inset:0;background:linear-gradient(110deg,#0b1325 15%,#0b132557),url(../assets/arcade/box.webp) center/cover;opacity:.46}
-.arcade #app :is(.pit-profile,.pit-entrant):has(.pit-face)::after{background-image:linear-gradient(110deg,#0b1325 24%,#0b132577),url(../assets/arcade/damier.webp)}
-.arcade #app .pit-opponents em{font:400 38px Silkscreen;color:#ffd577;text-shadow:2px 3px #af282e}
-.arcade #app .pit-challenge{background:linear-gradient(90deg,#101934,#121a3399),url(../assets/arcade/pronos.webp) right 52% / 65% auto no-repeat,#13192a}
-.arcade #app .pit-showcase .pit-car{filter:drop-shadow(0 10px 15px #020617bf)}
-.arcade #app .pw-sections a[aria-current]{background:linear-gradient(#273655,#1b2847);box-shadow:inset 0 -3px var(--signal);color:#fff3d4}
-.arcade #app :is(.pit-heading,.market-head):not(.pit-profile *),
-.arcade #app :is(.pp-hero,.pf-hero,.ach-hero,.hq .crx-head,.hq .box){
-  background:linear-gradient(100deg,#0b1429 15%,#0c152bea 31%,#0c152b63 58%,#070d2161),
-    var(--arc-scene) right 52% / 68% auto no-repeat,#0b1429!important;
-  border:1px solid #b1caff35;box-shadow:0 5px 0 #050912}
-.arcade #app :is(.pit-heading,.market-head):not(.pit-profile *){min-height:clamp(132px,13vw,192px)}
-.arcade #app :is(.pit-heading,.market-head):not(.pit-profile *)::after{display:none}
-.arcade #app :is(.pit-heading,.market-head):not(.pit-profile *)::before{background:linear-gradient(115deg,#18284c77,transparent 60%);border-left:5px solid var(--signal)}
-.arcade #app :is(.market-head,.pit-heading,.pf-hero,.pp-hero,.ach-hero,.hq .box,.crx-head) :is(.muted,p,.pit-link,.pit-over,.pp-lvl){text-shadow:0 1px 3px #010613,0 2px 12px #010613}
-.arcade #app :is(.market-head,.ach-hero) :is(.muted,p){color:#dde7f7}
-.arcade #app :is(.market-head,.pit-heading) .pit-link{color:white;background:#070f23db;border:1px solid #a8c0ec73;border-radius:7px;padding:9px 13px}
-.arcade #app :is(.pf-hero,.ach-hero,.pp-hero){border-radius:15px;overflow:hidden;background-image:linear-gradient(100deg,#0b1429 15%,#0c152be0 33%,#0c152b59 68%,#070d2180),var(--arc-scene)!important}
-@media(max-width:1050px){
-  .arcade .pit-hero .pit-scene{width:68%}
-  .arcade .pit-photo::after{background:linear-gradient(90deg,#0a1020 32%,#0a1020ac 45%,transparent 68%),linear-gradient(0deg,#080e1d99,transparent 30%)}
-  .arcade #app .pit-count div{min-width:71px}
-}
-@media(max-width:760px){
-  .arcade #app :is(.pit-heading,.market-head):not(.pit-profile *),.arcade #app :is(.pp-hero,.pf-hero,.ach-hero,.hq .crx-head,.hq .box){
-    background:linear-gradient(100deg,#091326fa,#091326ae 57%,#0b152a55),var(--arc-scene) 62% center / cover no-repeat!important}
-  .arcade #app .pit-over{font-size:11px!important}
-}
-@media(max-width:700px){
-  .arcade #app .pit-kicker{font-size:clamp(10px,2.8vw,13px)!important;gap:8px}
-  .arcade .pit-hero .pit-scene{width:100%;object-position:center 60%;mask-image:linear-gradient(transparent,#000 17% 83%,transparent)}
-  .arcade .pit-photo{height:55vw}
-  .arcade .pit-credit,.arc-gallery{bottom:3px;height:31px}
-  .arcade .pit-credit{padding:0 7px;font-size:11px}
-  .arc-gallery{right:auto;left:3%;gap:3px}
-  .arc-scene-name{font-size:10px}
-  .arcade #app .pit-hero h1{margin-bottom:3px}
-  .arcade #app .pit-hero .pit-count{gap:6px;margin-block:16px}
-  .arcade #app .pit-count div{min-width:min(21vw,75px);padding:7px 3px}
-  .arcade #app .pit-count small{font-size:10px!important}
-}
-
 /* Quartier général, ateliers, sous-menus et course */
-.arcade #app .hq .box::before{background:linear-gradient(112deg,color-mix(in srgb,var(--tc) 44%,#101934),#091228cc)!important;width:52%}
-.arcade #app .hq .box::after{width:52%;background:var(--tc)!important}
-.arcade #app .hq .box-team{color:white!important}
-.arcade #app .hq .box-bignum{opacity:.68}
-.arcade #app .hq .box-spot{background:linear-gradient(transparent 40%,#04112380 84%,#030714af)}
-.arcade #app .hq .box-floor{opacity:.35}
-.arcade #app .hq :is(.crx-nav,.hq-rail,.hq-hud){background:linear-gradient(105deg,#182339,#101727)!important}
-.arcade #app .hq .hq-rail a.on{background:linear-gradient(90deg,#ffdfa4,#ffefcf)!important;color:#151c2d!important;box-shadow:inset 4px 0 #ff7849}
-.arcade #app .hq :is(.crx-nav,.hq-rail) a:not(.on):hover{background:#ffffff12;color:#fff4dc}
-.arcade #app .hq :is(.crx-stat,.crx-ring,.pc-wallet){background:#070e20dc!important}
-.arcade #app .hq :is(.mintro,.wk-banner,.crx-gp,.crx-panel,.mg-panel,.crx-step,.pnl,.howto,.lrow,.mcard,.tj,.crx-offer,.sp-card,.crx-card,.crx-merc){background:linear-gradient(115deg,#18233a,#111828)!important;border-color:#a6c4ff24!important}
-.arcade #app .hq :is(.mcard,.sp-card,.crx-offer):hover{border-color:color-mix(in srgb,var(--tc) 58%,#8199c0)!important}
-.arcade #app .hq :is(.own,.now){box-shadow:inset 3px 0 var(--tc,#ffcc76);border-left-color:var(--tc)!important}
-.arcade #app .hq :is(.mintro,.wk-banner,.crx-gp,.go){background:linear-gradient(110deg,#141f37 30%,#0d1629bf),url(../assets/arcade/nuit.webp) right 62% / 65% auto no-repeat,#11182d!important}
-.arcade #app .hq :is(.crx-prep,.pdw-hero){background:linear-gradient(110deg,#141f37 45%,#101830ab),var(--arc-scene) right center/60% auto no-repeat,#101529!important}
-.arcade #app .hq .mintro small,.arcade #app .hq .rd-branch small,.arcade .race-full .race-lap{font:var(--pixel)!important;color:#ffdd96}
-.arcade #app .hq .garage-scene{border-radius:14px!important;overflow:hidden}
-.arcade #app .hq .garage-scene .scene-in{min-width:0;background:linear-gradient(#050c2033,transparent 58%,#040c1f96),url(../assets/arcade/box.webp) center 61%/cover}
-.arcade #app .hq .garage-scene .scene-in>svg{visibility:hidden}
-.arcade #app .hq .garage-scene .garage-cap{right:50%;transform:translateX(50%);white-space:nowrap;top:10px;background:#070e20d9!important;border-color:#ffffff30}
-.arcade #app .hq .garage-scene .garage-car2{bottom:4%!important;width:55%!important}
+#app .hq :is(.crx-nav,.hq-rail,.hq-hud){background:linear-gradient(105deg,#182339,#101727)!important}
+#app .hq .hq-rail a.on{background:linear-gradient(90deg,#ffdfa4,#ffefcf)!important;color:#151c2d!important;box-shadow:inset 4px 0 #ff7849}
+#app .hq :is(.crx-nav,.hq-rail) a:not(.on):hover{background:#ffffff12;color:#fff4dc}
+#app .hq :is(.crx-stat,.crx-ring,.pc-wallet){background:#070e20dc!important}
+#app .hq :is(.mintro,.wk-banner,.crx-gp,.crx-panel,.mg-panel,.crx-step,.pnl,.howto,.lrow,.mcard,.tj,.crx-offer,.sp-card,.crx-card,.crx-merc){background:linear-gradient(115deg,#18233a,#111828)!important;border-color:#a6c4ff24!important}
+#app .hq :is(.mcard,.sp-card,.crx-offer):hover{border-color:color-mix(in srgb,var(--tc) 58%,#8199c0)!important}
+#app .hq :is(.own,.now){box-shadow:inset 3px 0 var(--tc,#ffcc76);border-left-color:var(--tc)!important}
+#app .hq .garage-scene{border-radius:14px!important;overflow:hidden}
+#app .hq .garage-scene .scene-in{min-width:0}
+#app .hq .garage-scene .garage-cap{right:50%;transform:translateX(50%);white-space:nowrap;top:10px;background:#070e20d9!important;border-color:#ffffff30}
+#app .hq .garage-scene .garage-car2{bottom:4%!important;width:55%!important}
 .arc-zones{position:absolute;inset:20% 3% 18%;display:grid;grid-template-columns:repeat(2,1fr);align-content:space-between;pointer-events:none}
-.arcade #app .hq .arc-zones button{pointer-events:auto;display:flex;align-items:center;text-align:left;gap:8px;justify-self:start;padding:9px!important;border-radius:8px!important;background:#0b1528e8;color:#fff;font-size:13px;border:1px solid #ffffff59;box-shadow:0 6px 12px #070d21a6}
-.arcade #app .hq .arc-zones button:nth-child(2n){justify-self:end}
+#app .hq .arc-zones button{pointer-events:auto;display:flex;align-items:center;text-align:left;gap:8px;justify-self:start;padding:9px!important;border-radius:8px!important;background:#0b1528e8;color:#fff;font-size:13px;border:1px solid #ffffff59;box-shadow:0 6px 12px #070d21a6}
+#app .hq .arc-zones button:nth-child(2n){justify-self:end}
 .arc-zones i{font:var(--pixel);background:#243452;color:var(--gold-px);border-radius:4px;padding:7px}
 .arc-zones small{display:block;color:#b8c5da;font-size:11px;margin-top:3px}
-.arcade #app .hq .arc-zones button:is([aria-pressed=true],:hover){border-color:var(--gold-px);transform:translateY(-2px)}
-.arcade #app .hq .arc-zones button:is([aria-pressed=true],:hover) i{color:#17223c;background:var(--gold-px)}
-.arcade #app .hq .rd-tabs button{scroll-margin:110px 0}
-.arcade #app .hq .wall2{border-radius:14px!important}
-.arcade #app .hq .wall2-bays{background:linear-gradient(#060e1f70,#0c1024ab),url(../assets/arcade/muret.webp) center 47%/cover}
-.arcade #app .hq .wbay{background:linear-gradient(135deg,#10213cf0,#0e1327f2)!important;border:1px solid #829bd34a!important;border-radius:9px!important}
-.arcade #app .hq .wbay:is(.sel,:hover){border-color:#65e8ff!important;box-shadow:inset 0 3px #65e8ff}
-.arcade #app .hq .wbay-scr{shape-rendering:crispEdges}
-.arcade #app .hq .wall2-track{background:linear-gradient(#090c1d47,#070e1c91),url(../assets/arcade/box.webp) center 69%/cover!important}
-.arcade #app .hq .wall2-svg{display:none}
-.arcade #modal .race-full .race-h{background:linear-gradient(90deg,#0b1429 10%,#0b1429c4 48%,#0b1429 95%),url(../assets/arcade/duel.webp) center 45% / cover}
-.arcade #modal .race-full .race-lap b{font:bold 20px Archivo;color:white}
-.arcade .tunnel-box{background:linear-gradient(110deg,#0d1931 10%,#111b30da),url(../assets/arcade/atelier.webp) center/cover}
+#app .hq .arc-zones button:is([aria-pressed=true],:hover){border-color:var(--gold-px);transform:translateY(-2px)}
+#app .hq .arc-zones button:is([aria-pressed=true],:hover) i{color:#17223c;background:var(--gold-px)}
+#app .hq .rd-tabs button{scroll-margin:110px 0}
+#app .hq .wall2{border-radius:14px!important}
+#app .hq .wbay{background:linear-gradient(135deg,#10213cf0,#0e1327f2)!important;border:1px solid #829bd34a!important;border-radius:9px!important}
+#app .hq .wbay:is(.sel,:hover){border-color:#65e8ff!important;box-shadow:inset 0 3px #65e8ff}
+#modal .race-full .race-lap b{font:bold 20px Archivo;color:white}
 #app .hq .lab-levels button[aria-pressed=true]:not(:disabled):hover{color:#1b2435;background:#ffe5af}
 @media(max-width:900px){
-  .arcade #app .hq .garage-scene .scene-in{padding-top:45px;padding-bottom:8px}
-  .arcade #app .hq .garage-scene .garage-car2{width:67%!important;bottom:128px!important}
+  #app .hq .garage-scene .scene-in{padding-top:45px;padding-bottom:8px}
+  #app .hq .garage-scene .garage-car2{width:67%!important;bottom:128px!important}
   .arc-zones{position:relative;inset:auto;gap:6px;padding:8px}
-  .arcade #app .hq .arc-zones button{width:100%;padding:7px!important;font-size:12px;gap:5px}
+  #app .hq .arc-zones button{width:100%;padding:7px!important;font-size:12px;gap:5px}
   .arc-zones i{padding:5px;font-size:11px}
-  .arcade #app .hq .garage-scene .garage-cap{font-size:12px!important}
-  .arcade #app .hq .garage-scene .scene-in{background-position:center 45%}
-}
-@media(max-width:760px){
-  .arcade #app .hq .box::before{width:100%;opacity:.45}
-  .arcade #app .hq .box-crumb{font-size:11px!important}
+  #app .hq .garage-scene .garage-cap{font-size:12px!important}
 }
 @media(prefers-reduced-motion:reduce){
-  #app :is(.lab *,.arc-shot,.arc-switch i:before),#arc-menu *{transition:none!important}
+  #app .lab *,#arc-menu *{transition:none!important}
 }
 
 /* Le bilan complet reste accessible dans tous les sous-menus. */
