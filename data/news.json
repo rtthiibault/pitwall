@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T11:06:49.995Z",
+ "updated": "2026-12-12T11:36:53.638Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T11:36:49.995Z",
+ "next": "2026-12-12T12:06:53.638Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1wru2cr",
+   "timestamp": "2026-12-12T11:27:57.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren répond à la FIA suite au rejet de son droit de révision",
+   "summary": "L’écurie McLaren a publié un communiqué de presse ce samedi 12 décembre, suite à la décision par les commissaires du Grand Prix d’Abou Dhabi de rejeter la demande de droit de révision qu’elle avait déposée, concernant la pénalité infligée à Lando Norris en fin…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/actu-auto/mclaren-repond-a-la-fia-suite-au-rejet-de-son-droit-de-revision.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_797-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T11:36:53.638Z"
+  },
+  {
+   "id": "news_1tqbui8",
+   "timestamp": "2026-12-12T11:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Wolff refuse encore de qualifier Antonelli de talent générationnel",
+   "summary": "Devenu le plus jeune champion du monde de l'histoire de la Formule 1 au terme d'une saison 2026 durant laquelle il aura dépassé toutes les attentes, Kimi Antonelli peut-il déjà être considéré comme un talent générationnel ? Malgré la précocité des succès de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-refuse-encore-de-qualifier-antonelli-de-talent-generationnel,214050.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_34_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T11:36:53.638Z"
+  },
   {
    "id": "news_vr280u",
    "timestamp": "2026-12-12T10:31:00.000Z",
@@ -883,32 +909,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126014_1496.jpg",
    "impact": null,
    "firstSeen": "2026-12-10T11:57:13.381Z"
-  },
-  {
-   "id": "news_kyqgyl",
-   "timestamp": "2026-12-10T11:00:03.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Vasseur trouve \"assez évident\" de savoir où Ferrari doit progresser pour 2027",
-   "summary": "Fred Vasseur a jugé \"assez évident\", pour Ferrari, de cibler ses points faibles en vue de la saison 2027, la transition étant beaucoup plus simple qu'en 2026. Cette année, la Formule 1 a introduit une profonde refonte réglementaire, avec d'importants…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/vasseur-assez-evident-savoir-ou-ferrari-doit-progresser-2027/10881824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP74krG2/s6/lewis-hamilton-ferrari.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T11:27:09.203Z"
-  },
-  {
-   "id": "news_1kgp4wh",
-   "timestamp": "2026-12-10T10:58:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Officiel : la F1 valide les V8 pour 2030 et dévoile les premières caractéristiques officielles du moteur",
-   "summary": "Le Conseil mondial du sport automobile de la FIA a officiellement approuvé ce jeudi à Shanghai le cadre réglementaire des futurs groupes propulseurs de Formule 1 qui entreront en vigueur en 2030. La catégorie reine retrouvera des moteurs V8, avec une…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-la-f1-valide-les-v8-pour-2030-et-devoile-les-premieres,214282.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_1_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T11:27:09.203Z"
   }
  ]
 }
