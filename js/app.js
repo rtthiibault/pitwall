@@ -2363,16 +2363,14 @@
     const owned = m.parts || {};
     const all = MG().RD_PARTS;
     let sel = S.rdSel && MG().RD_BY_ID.get(S.rdSel);
-    if (!sel || sel.cat !== cat.id || (!ch && MG().partState(sel,owned) === 'unknown')) sel = all.find(p => p.cat === cat.id);
+    if (!sel || sel.cat !== cat.id) sel = all.find(p => p.cat === cat.id);
     S.rdSel = sel.id;
     const labMode = !ch || !S.rdView || S.rdView === 'parts';
-    const lab = () => MG().partState(sel, owned) === 'unknown'
-      ? `<div class="lab-mystery">Développez les pièces précédentes pour révéler cette maquette. <button data-action="rd-sel" data-p="">Retour à la première pièce</button></div>`
-      : F1.lab.markup(sel,ctx,{esc,fxVal,labels:FX_LBL,durTxt});
+    const lab = () => F1.lab.markup(sel,ctx,{esc,fxVal,labels:FX_LBL,durTxt});
     if (!ch) return `<div class="rd-head"><div><h2 class="rd-title">Atelier R&D</h2>
       <div class="rd-tabs" id="rdTabs">${cats.map(c => `<button class="rd-tab ${c===cat?'on':''}" data-action="rd-cat" data-c="${c.id}">${esc(c.name)}</button>`).join('')}</div></div></div>
       <div id="rdLab">${lab()}</div>
-      <div class="lab-invite">Explore les premières pièces. Choisis une équipe pour commencer le développement.
+      <div class="lab-invite">Explore les ${all.length} pièces et leurs niveaux. Choisis une équipe pour commencer le développement.
         <a class="btn" href="#/manager/chassis">Voir les châssis</a></div>`;
     // pièce conseillée pour le prochain GP : meilleur gain d'indice par PitCoin parmi les pièces disponibles
     const LV = (p) => MG().partLevel(owned, p.id);
@@ -2393,17 +2391,17 @@
       const pk = MG().branchPackage(cat.id, br, owned);
       const cards = list.map((p, idx) => {
         const st = MG().partState(p, owned);
-        const unknown = st === 'unknown', lv = LV(p), max = lv >= MG().MAX_LV;
+        const locked = st === 'unknown' || st === 'locked', lv = LV(p), max = lv >= MG().MAX_LV;
         const cost = nextCost(p);
         const can = (st === 'available' || st === 'done') && !max && cost <= m.pc + 1e-9;
         const inJob = F1.store.jobOf(p.id);
-        return `<button class="rd-card ${st} ${max ? 'max' : ''} ${inJob ? 'job' : ''} ${sel && sel.id === p.id ? 'sel' : ''} ${reco && reco.id === p.id ? 'reco' : ''}" data-action="rd-sel" data-p="${p.id}" style="--cc:${cat.color}"><span class="rd-idx">${String(idx + 1).padStart(2, '0')}</span>
-          ${inJob ? `<span class="rd-badge job">⏳ ${MG().LV_NAME[inJob.lv]}</span>` : max ? '<span class="rd-badge ok">MAX</span>' : lv ? `<span class="rd-badge ok">${MG().LV_NAME[lv]}</span>` : st === 'locked' ? '<span class="rd-badge">🔒</span>' : reco && reco.id === p.id ? '<span class="rd-badge reco">Conseillé</span>' : ''}
+        return `<button class="rd-card ${locked ? 'locked' : st} ${max ? 'max' : ''} ${inJob ? 'job' : ''} ${sel && sel.id === p.id ? 'sel' : ''} ${reco && reco.id === p.id ? 'reco' : ''}" data-action="rd-sel" data-p="${p.id}" style="--cc:${cat.color}"><span class="rd-idx">${String(idx + 1).padStart(2, '0')}</span>
+          ${inJob ? `<span class="rd-badge job">⏳ ${MG().LV_NAME[inJob.lv]}</span>` : max ? '<span class="rd-badge ok">MAX</span>' : lv ? `<span class="rd-badge ok">${MG().LV_NAME[lv]}</span>` : locked ? '<span class="rd-badge">🔒</span>' : reco && reco.id === p.id ? '<span class="rd-badge reco">Conseillé</span>' : ''}
           ${!max && lv && reco && reco.id === p.id ? '<span class="rd-badge reco" style="top:38px">Conseillé</span>' : ''}
-          <div class="rd-art">${unknown ? '<div class="rd-q">?</div>' : F1.lab.sprite(p.id, Math.min(MG().MAX_LV,lv+1))}</div>
-          <div class="rd-name">${unknown ? 'Amélioration inconnue' : esc(p.name)}</div>
-          <div class="rd-cat">${unknown ? `${cat.icon} ${esc(cat.name)}` : pips(lv)}</div>
-          <div class="rd-foot">${max ? '<span class="muted">Spécification max</span>' : unknown || st === 'locked' ? '<span class="muted">—</span>' : `<b class="${can ? '' : 'muted'}">${pcoin}${cost}</b><small class="muted"> → ${MG().LV_NAME[lv + 1]}</small>`}</div></button>`;
+          <div class="rd-art">${F1.lab.sprite(p.id, Math.min(MG().MAX_LV,lv+1))}</div>
+          <div class="rd-name">${esc(p.name)}</div>
+          <div class="rd-cat">${pips(lv)}</div>
+          <div class="rd-foot">${max ? '<span class="muted">Spécification max</span>' : locked ? '<span class="muted">Verrouillée</span>' : `<b class="${can ? '' : 'muted'}">${pcoin}${cost}</b><small class="muted"> → ${MG().LV_NAME[lv + 1]}</small>`}</div></button>`;
       }).join('<span class="rd-link"></span>');
       const pkTxt = pk.minL >= MG().MAX_LV ? `📦 Package ${MG().LV_NAME[pk.minL]} complet · ${FX_LBL[pk.key]} ${fxVal(pk.key, pk.bonus)}`
         : `📦 Package ${MG().LV_NAME[pk.minL + 1]} : toutes les pièces ${MG().LV_NAME[pk.minL + 1]} → ${FX_LBL[pk.key]} ${fxVal(pk.key, pk.next)}${pk.bonus ? ` <span class="muted">(actuel ${fxVal(pk.key, pk.bonus)})</span>` : ''}`;
@@ -2414,11 +2412,11 @@
     {
       const st = MG().partState(sel, owned);
       const g = gainOf(sel);
-      detail = `<div class="rd-detail" style="--cc:${cat.color}"><div class="row" style="flex-wrap:nowrap;align-items:start"><div class="rd-art sm">${st==='unknown'?'?':F1.lab.sprite(sel.id,LV(sel))}</div>
-          <div style="flex:1;min-width:0"><div class="muted upper" style="font-size:11px;font-weight:700">${cat.icon} ${esc(cat.name)} · ${esc(sel.br)}</div><h3 style="font-size:20px;margin:2px 0 6px">${st === 'unknown' ? 'Amélioration inconnue' : esc(sel.name)}</h3>
-          <div class="muted" style="font-size:14px">${st === 'unknown' ? 'Développez les pièces précédentes de cette branche pour la découvrir.' : esc(sel.desc)}</div></div>
+      detail = `<div class="rd-detail" style="--cc:${cat.color}"><div class="row" style="flex-wrap:nowrap;align-items:start"><div class="rd-art sm">${F1.lab.sprite(sel.id,LV(sel))}</div>
+          <div style="flex:1;min-width:0"><div class="muted upper" style="font-size:11px;font-weight:700">${cat.icon} ${esc(cat.name)} · ${esc(sel.br)}</div><h3 style="font-size:20px;margin:2px 0 6px">${esc(sel.name)}</h3>
+          <div class="muted" style="font-size:14px">${esc(sel.desc)}</div></div>
           </div>
-        ${st === 'unknown' ? '' : (() => {
+        ${(() => {
           const lv = LV(sel), max = lv >= MG().MAX_LV, nl = lv + 1;
           const cost = nextCost(sel), half = Math.round(cost / 2), fails = (m.fails || {})[sel.id] || 0, ch2 = Math.min(0.95, MG().tunnelChance(fails) + ctx.tb.tunnel);
           const step = max ? 0 : MG().LV_GAIN[lv];
@@ -2435,15 +2433,15 @@
         })()}</div>`;
     }
     const cmp = MG().STATS.map((st) => `<div class="cmp-row"><span>${st.icon} ${st.short}</span><div class="cmp-bars"><i class="me" style="width:${Math.min(100, car[st.k])}%"></i><i class="bot" style="width:${Math.min(100, botAvg(st.k))}%"></i></div><b class="num">${Math.round(car[st.k])}<small class="muted"> / ${Math.round(botAvg(st.k))}</small></b></div>`).join('');
-    const showId = sel && MG().partState(sel, owned) !== 'unknown' ? sel.id : '';
+    const showId = sel.id;
     const puMode = S.rdView === 'pu';
     const carHtml = labMode ? '' : puMode ? `<div class="pu3d" id="pu3d" data-part="${showId}"></div>` : F1.visuals.car(ch.id, { live: true, view: '34', sponsor: livery(m) }).replace('class="car3d', `data-workshop="1" ${showId ? `data-part="${showId}" ` : ''}class="car3d`);
     const viewSw = `<div class="lab-views">${[['parts','Pièces 3D'],['car','Monoplace'],['pu','Moteur éclaté']].map(([v,label])=>`<button data-action="rd-view" data-v="${v}" aria-pressed="${(S.rdView || 'parts')===v}">${label}</button>`).join('')}</div>`;
 
-    return `<div class="rd-head"><div><h2 class="rd-title">Atelier R&D</h2><div class="rd-tabs" id="rdTabs">${tabs}</div></div>
+    return `<div class="rd-head"><div><div class="rd-toolbar"><h2 class="rd-title">Atelier R&D</h2>${viewSw}</div><div class="rd-tabs" id="rdTabs">${tabs}</div></div>
         <div class="rd-kpis" id="rdKpis"><div><small>Note voiture</small><b>${MG().carRating(car)}</b></div><div><small>Niveaux R&D</small><b>${all.reduce((a, p) => a + LV(p), 0)}/${all.length * MG().MAX_LV}</b></div><div><small>R&D investie</small><b>${fmtPC(m.rdSpent)}</b></div><div><small>PitCoins</small><b>${fmtPC(m.pc)}</b></div></div></div>
-      ${viewSw}${labMode ? `<div id="rdLab">${lab()}</div>` : `<div class="rd-stage" style="--cc:${cat.color}"><div class="stage-glow" style="--tc:${cat.color}"></div>${carHtml}
-        <div class="rd-stage-cap" id="rdCap">${sel && MG().partState(sel, owned) !== 'unknown' ? `<span class="pulse-dot"></span><b>${esc(sel.name)}</b>` : `<span class="muted">${puMode ? '⟲ Groupe propulseur 2026 en vue éclatée · cliquez une étiquette ou une pièce' : `⟲ Faites pivoter votre ${esc(ch.name)} · sélectionnez une pièce pour zoomer`}</span>`}</div></div>
+      ${labMode ? `<div id="rdLab">${lab()}</div>` : `<div class="rd-stage" style="--cc:${cat.color}"><div class="stage-glow" style="--tc:${cat.color}"></div>${carHtml}
+        <div class="rd-stage-cap" id="rdCap"><span class="pulse-dot"></span><b>${esc(sel.name)}</b></div></div>
       `}
       <div id="rdDetail">${detail}</div>
       <div id="rdJobs">${rdJobsHtml(m)}</div>
@@ -2680,31 +2678,31 @@
 
   // Mise à jour partielle de la page R&D (sans recharger la voiture 3D) puis zoom sur la pièce
   function rdBind() {
-    F1.lab.bind({economy:lowMode(), onPart:rdSelect});
+    F1.lab.bind({economy:lowMode(),onPart:rdSelect});
   }
-  function rdSelect(id) {
-    S.rdSel = id || null;
-    rdRefresh();
+  function rdSelect(id,reset=true) {
+    const part=MG().RD_BY_ID.get(id);
+    if (!part) return;
+    S.rdSel = id;
+    S.rdCat = part.cat;
+    rdRefresh(reset);
     const area = $('#rdLab') || $('.rd-stage');
-    if (area && !area.querySelector('dialog[open]') && area.getBoundingClientRect().top < 70) area.scrollIntoView({block:'start'});
+    if (area && !area.querySelector('dialog[open]')) {
+      const {top,bottom}=area.getBoundingClientRect();
+      if (top < 70 || (top > 105 && bottom > innerHeight - 60)) area.scrollIntoView({block:'start'});
+    }
   }
-  function rdRefresh() {
+  function rdRefresh(reset=false) {
     const tmp = document.createElement('div');
     tmp.innerHTML = mgrRD(mgrCtx());
-    const current = $('#rdLab'), next = tmp.querySelector('#rdLab');
-    const signature = area => area.querySelector('.lab')?.dataset.render;
-    if (current && next && signature(current) !== signature(next)) {
-      const large = current.querySelector('.lab-zoom[open]');
-      current.replaceWith(next);
-      rdBind();
-      if (large) next.querySelector('[data-lab=expand]')?.click();
-    }
+    const next = tmp.querySelector('#rdLab .lab');
+    if (next) F1.lab.refresh(next,reset);
     for (const id of ['rdTabs', 'rdKpis', 'rdCap', 'rdJobs', 'rdDetail', 'rdTree', 'rdBottom']) { const a = $('#' + id), b = tmp.querySelector('#' + id); if (a && b) a.innerHTML = b.innerHTML; }
     centerTabs();
     const st = $('.rd-stage'); const nst = tmp.querySelector('.rd-stage'); if (st && nst) st.style.cssText = nst.style.cssText;
     const el = $('.rd-stage .car3d');
     const p = S.rdSel && MG().RD_BY_ID.get(S.rdSel);
-    const id = p && MG().partState(p, F1.store.mgr().parts) !== 'unknown' ? p.id : '';
+    const id = p?.id || '';
     if (el) { el.dataset.part = id; if (el.__car3d) el.__car3d.part(id || null); }
     const pu = $('#pu3d'); if (pu) { pu.dataset.part = id; if (pu.__pu) pu.__pu.part(id || null); }
     const pc = $(".hq-hud b"); if (pc) pc.innerHTML = fmtPC(F1.store.mgr().pc);
@@ -2885,7 +2883,7 @@
         F1.car3d?.prepare();
       }
       // clic sur une étiquette : sélectionne la première pièce de R&D liée à cet organe
-      pu.addEventListener('click', (e) => { const t = e.target.closest('.pu-tag'); if (!t) return; const p = MG().RD_PARTS.find((x) => F1.car3d.PU_OF[x.id] === t.dataset.pu && MG().partState(x, F1.store.mgr().parts) !== 'unknown'); if (p) { S.rdCat = p.cat; S.rdSel = p.id; rdRefresh(); } else if (pu.__pu) pu.__pu.part(t.dataset.pu); });
+      pu.addEventListener('click', (e) => { const t = e.target.closest('.pu-tag'); if (!t) return; const p = MG().RD_PARTS.find((x) => F1.car3d.PU_OF[x.id] === t.dataset.pu); if (p) { S.rdCat = p.cat; S.rdSel = p.id; rdRefresh(); } else if (pu.__pu) pu.__pu.part(t.dataset.pu); });
     }
     bindSetup();
     const board = $('#mgrBoard');
@@ -4301,7 +4299,7 @@
       case 'mate-release': { const ctx = mgrCtx(); if (!confirm(`Libérer ${ctx.m.mate.name} ? Vous récupérez ${resaleM(ctx)} PitCoins (un seul changement de coéquipier par jour).`)) break; let g; try { g = F1.store.releaseMate(resaleM(ctx)); } catch (err) { toast('⚠️', esc(err.message), 'err'); break; } toast('🤝', `Coéquipier libéré : +${fmtPC(g)}`, 'win'); F1.social.sync(); route(); break; }
       case 'sp-sign': { try { const t = F1.store.signSponsor(a.dataset.id, a.dataset.slot); const sp = MG().SPONSOR_BY_ID.get(a.dataset.id); toast('💼', `Contrat signé avec <b>${esc(sp.name)}</b> : +${t.sign} PitCoins de prime de signature`, 'win'); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'm-buy-c': { const ctx = mgrCtx(); const c = ctx.mk.byChassis.get(a.dataset.id); if (ctx.m.chassis && ctx.m.rdSpent > 0 && !confirm('Changer d\'équipe : chaque pièce de R&D garde la moitié de ses niveaux. Continuer ?')) break; try { F1.store.buyChassis(c, resaleC(ctx)); toast('🏎️', `Vous prenez la direction de <b>${esc(c.name)}</b> !`, 'win'); confetti(80); showAchievements(); F1.social.sync(); route(); setTimeout(() => openNumberPicker(true), 350); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
-      case 'rd-cat': S.rdCat = a.dataset.c; S.rdSel = null; rdRefresh(); break;
+      case 'rd-cat': S.rdCat = a.dataset.c; S.rdSel = null; rdRefresh(true); break;
       case 'series': setSeries(a.dataset.s); break;
       case 'rd-view': {
         const top = a.getBoundingClientRect().top;

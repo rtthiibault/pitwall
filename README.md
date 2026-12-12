@@ -48,7 +48,7 @@ Pitwall est un site francophone pour suivre les Grands Prix et jouer entre amis.
   - **65 pièces en 16 branches** (325 niveaux) : groupe propulseur détaillé (plenum, échangeur, injection, collecteurs, soupape de décharge, embrayage, rapports, arbres de transmission, lubrification, récupération d'énergie…), flux aérodynamiques, liaisons au sol, fluides et sécurité.
   - **Groupe propulseur en vue éclatée** (`mountPU` dans `js/car3d.js`) : V6, collecteurs, turbo, plenum carbone, batterie, MGU-K, boîte et différentiel modélisés en 3D, avec étiquettes cliquables.
   - Détail historique : **38 pièces en 10 branches** à l'origine (`RD_PARTS` dans `js/manager.js`) : aileron avant, volet Gurney, fond plat, diffuseur, rétroviseurs, jantes, aileron arrière actif, suspensions, freins, V6 turbo, MGU-K, batterie, radiateurs…
-  - **Déblocage** : les pièces d'une branche se débloquent dans l'ordre. Au-delà de la prochaine pièce, elles restent des « Améliorations inconnues ».
+  - Les 65 pièces sont visibles dès le départ. Pour les **débloquer**, suivez l’ordre de chaque branche.
   - **Effets** : chaque pièce ajoute des points de Vitesse, d'Appui ou de Fiabilité.
   - **Conseil** : la pièce au meilleur rapport gain/prix pour le prochain GP est signalée.
   - **Voiture 3D** : votre monoplace s'affiche en haut de la page. Quand on sélectionne une pièce, la caméra zoome dessus (point `focus` de chaque pièce), avec un repère lumineux.
@@ -150,9 +150,10 @@ Le bouton **Raccourcis** ou **Alt + K** ouvre les cinq rubriques du site. Une é
 
 ## Comparer les pièces de R&D
 
-- Ouvrez `#/manager/rd`, ou le bureau d’études après signature en Carrière. Sans écurie, le Manager donne accès à un aperçu sans achat. Les pièces à découvrir suivent la progression de la branche.
+- Ouvrez `#/manager/rd`, ou le bureau d’études après signature en Carrière. Le catalogue de l’atelier affiche les 65 pièces, même sans écurie. Sur téléphone, ouvrez **Voir les 65 pièces**. La recherche couvre les cinq catégories. Les filtres permettent de retrouver les pièces à développer ou celles déjà équipées.
+- Consultez librement les maquettes, y compris les pièces verrouillées. Un bouton indique quelle pièce développer en premier et ouvre directement sa fiche. Les règles d’achat et les coûts restent identiques.
 - Dans **Pièces 3D**, choisissez un composant et un niveau de série à Mk V. Le banc affiche les bonus cumulés de la pièce, le tarif de développement sûr avec la remise de l’équipe et le temps de fabrication cumulé. La prévisualisation ne dépense aucun PitCoin. Le développement se fait niveau par niveau sous la maquette.
-- Faites glisser la pièce ou utilisez les flèches du clavier pour tourner les deux vues ensemble. **Comparer** masque ou rétablit la référence. **Vue éclatée** sépare les éléments, **Agrandir** ouvre une vue verticale sur téléphone. Les vues Monoplace et Moteur éclaté restent disponibles avec une équipe.
+- Faites glisser la pièce ou utilisez les flèches du clavier pour tourner les deux vues ensemble. **Comparer** masque ou rétablit la référence. **Vue éclatée** sépare les éléments, **Agrandir** ouvre une vue verticale sur téléphone. Le catalogue reste accessible dans la vue agrandie. Un changement de pièce conserve le cadrage et la vue éclatée. Les vues Monoplace et Moteur éclaté restent disponibles avec une équipe.
 - `js/components.js` construit 65 maquettes stylisées pour le jeu. Les changements de forme matérialisent les paliers, sans prétention de reproduire des spécifications industrielles. `js/workshop.js` utilise un seul contexte WebGL pour les deux versions. Le mode économie et les appareils sans WebGL utilisent les mêmes géométries en vues fixes.
 
 ## Circuits et illustrations
