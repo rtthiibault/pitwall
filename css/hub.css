@@ -1,0 +1,479 @@
+/* Pitwall — navigation, rédaction et données de course */
+@font-face { font-family: Archivo; src: url(../assets/hub/archivo-latin-standard-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap }
+@font-face { font-family: Archivo; src: url(../assets/hub/archivo-latin-standard-italic.woff2) format('woff2'); font-weight: 100 900; font-style: italic; font-stretch: 62% 125%; font-display: swap }
+:root {
+  --bg: #0c0d11; --bg2: #111217; --bg3: #1d1f25; --text: #f7f8fb; --dim: #90949f; --muted: #a7abb6;
+  --line: #27292f; --line2: #393c46; --panel: #15161c; --card: var(--panel); --raised: #22242b;
+  --l0: var(--bg); --l1: var(--panel); --l2: #1a1b22; --l3: #292b34;
+  --red: #f92432; --red2: #ff4651; --pw: #ff4651; --pw-dim: #fa27351f; --pw-line: #f9243255;
+  --gutter: clamp(24px, 5.55vw, 100px); --wrap: min(1360px, 100% - var(--gutter) * 2);
+  --bar: 74px; --gap: clamp(20px, 2.4vw, 42px);
+}
+body.on-home { --hm-bg: var(--bg); background: var(--bg) !important }
+body:not(.on-mgr):not(.has-slip) main#app { width: var(--wrap); max-width: none; padding: 46px 0 32px }
+body.on-home main#app { padding: 0 0 40px !important; width: auto !important; max-width: none }
+.pit-wrap { width: var(--wrap); margin: 0 auto }
+.pit-loading, .pit-empty { text-align: center; padding: 64px 14px; color: var(--muted) }
+.pit-empty button { color: white; text-decoration: underline }
+.pit-i { width: 20px; height: 20px; flex: none; vertical-align: middle }
+:where(a, summary, button, select, input):focus-visible { outline: 2px solid #fff; outline-offset: 3px }
+html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
+#masthead { position: sticky; top: 0; z-index: 85; background: #0b0c10; border-bottom: 1px solid #ffffff15 }
+.pit-bar, #pitNav, .pit-tools, .pit-brand, #pitNav summary, .pit-tools > * { display: flex; align-items: center }
+.pit-bar { height: var(--bar); justify-content: space-between; gap: 20px }
+.pit-brand { gap: 7px; color: white; font-size: clamp(21px, 1.94vw, 31px); text-transform: uppercase; font-style: italic; font-weight: 900; font-variation-settings: 'wdth' 124; letter-spacing: -.055em; text-decoration: none }
+.pit-brand img { width: 1.67em }
+#pitNav { gap: clamp(16px, 1.95vw, 35px); height: 100%; color: #c5c6cd; font-size: clamp(14px, 1.05vw, 16px); font-weight: 550 }
+#pitNav > a, #pitNav details, #pitNav summary { height: 100%; position: relative; display: flex; align-items: center; gap: 5px }
+#pitNav summary { list-style: none; cursor: pointer }
+#pitNav summary::-webkit-details-marker { display: none }
+#pitNav summary svg { width: 14px; transition: transform .2s }
+#pitNav details[open] summary svg { transform: rotate(180deg) }
+#pitNav :is(summary, a):hover, #pitNav .active, #pitNav details:has(.active) summary, #pitNav details[open] summary { color: white }
+#pitNav > .active::after, #pitNav details:has(.active) summary::after { content: ''; position: absolute; inset: auto 0 -1px; background: var(--red); height: 3px }
+.pit-menu > div { position: absolute; top: calc(100% - 4px); right: -16px; border: 1px solid var(--line); padding: 8px; width: 236px; background: #18191f; box-shadow: 0 18px 40px #0008; border-radius: 12px }
+.pit-menu a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 14px; border-radius: 6px }
+.pit-menu a:hover { background: var(--line) }
+.pit-menu i { font-style: normal; color: var(--red2) }
+.pit-tools { gap: clamp(8px, 1.14vw, 22px) }
+.pit-tools > * { height: 40px; padding: 0; justify-content: center; position: relative; min-width: 28px }
+.pit-tools svg { width: 22px; height: 22px }
+.pit-tools > :hover { color: var(--red2) }
+#masthead #avatar { background: #202127; border: 1px solid #383941; border-radius: 50%; width: 38px; height: 38px; font-weight: bold; color: #fff; box-shadow: none; margin-left: 6px }
+#masthead #avatar::before, #masthead #avatar::after, #masthead .av-badge, #masthead #wallet, #mobileNav, #masthead .pit-more { display: none }
+#avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 50% }
+#pitBell.has-news::after { content: ''; position: absolute; background: var(--red); border: 2px solid var(--bg); width: 7px; height: 7px; top: 5px; right: 3px; border-radius: 50% }
+body[data-page*="paris"] #masthead #wallet { display: flex; color: var(--gold); gap: 3px; white-space: nowrap; font-size: 13px }
+#finder { width: min(660px, 92vw); margin: 12vh auto 0; padding: 0; background: #18191f; border: 1px solid var(--line2); border-radius: 16px; color: #fff; box-shadow: 0 32px 120px #000b }
+#finder::backdrop { background: #020307b5; backdrop-filter: blur(7px) }
+#finder > div, #finder a { display: flex; gap: 14px; padding: 18px 22px; align-items: center; border-bottom: 1px solid var(--line) }
+#finder section { max-height: 60dvh; overflow-y: auto }
+#finder input, #finder span { min-width: 0; flex: 1; background: none; color: #fff; border: none; outline: none; font-size: 16px }
+#finder small, #finder a svg { color: var(--muted) }
+#finder a:hover, #finder a:focus-visible { background: #262831 }
+
+/* Prochain départ */
+.pit-hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: clamp(465px, 35.2vw, 630px); background: #090a0d; overflow: hidden }
+.pit-hero::before, .pit-hero::after { position: absolute; inset: 0; content: ''; z-index: -1 }
+.pit-hero::before { background: url(../assets/hub/sakhir.webp) center right / cover no-repeat }
+.pit-hero::after { background: linear-gradient(90deg, #090a0eee, #07080cb5 25%, #06080c1a 53%, transparent 75%), linear-gradient(0deg,#07080eb0,transparent 23%) }
+.pit-hero .pit-wrap { padding: clamp(38px, 3.2vw, 60px) 0 }
+.pit-kicker, .pit-over, .pit-flash b, .pit-shot > span, .pit-year { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; font-weight: 750 }
+.pit-kicker, .pit-kicker span, .pit-when, .pit-when span, .pit-count, .pit-actions, .pit-btn, .pit-link, .pit-flash .pit-wrap, .pit-flash b, #pitFlash, .pit-by { display: flex; align-items: center }
+.pit-kicker { gap: 15px; color: #c6c7d0 }
+.pit-kicker span { gap: 12px; color: #ff414b }
+.pit-kicker span::before { content: ''; width: 23px; height: 13px; transform: skew(-25deg); background: repeating-linear-gradient(90deg,var(--red) 0 5px,transparent 5px 8px) }
+.pit-kicker i, .pit-when i { height: 13px; width: 1px; background: #ffffff52 }
+.pit-hero h1 { margin: 22px 0 17px -2px; font-size: clamp(63px, 5.4vw, 99px); line-height: .91; font-weight: 900; text-transform: uppercase; font-style: italic; color: white; letter-spacing: -.043em; font-variation-settings: 'wdth' 102 }
+.pit-hero h1.long { font-size: clamp(42px, 4vw, 72px); max-width: 54% }
+.pit-flag { width: 1.6em; border-radius: 3px; vertical-align: middle; object-fit: cover; aspect-ratio: 5/3; box-shadow: 0 0 0 1px #ffffff18 }
+.pit-hero h1 .pit-flag { width: .63em; vertical-align: .13em; transform: skewX(-10deg) }
+.pit-when { gap: 16px; font-size: clamp(14px, 1.12vw, 18px); font-weight: 500; color: #e2e2e7 }
+.pit-when span { gap: 8px }
+.pit-when svg { width: 17px; color: #bdc0cb }
+.pit-count { margin: clamp(21px, 1.85vw, 33px) 0; gap: clamp(23px, 2.1vw, 42px); width: max-content }
+.pit-count div { position: relative; text-align: center; min-width: 54px }
+.pit-count b { font-size: clamp(32px, 2.62vw, 47px); line-height: 1; font-weight: 800; font-variation-settings: 'wdth' 114; font-variant-numeric: tabular-nums; letter-spacing: -.035em }
+.pit-count small { display: block; margin-top: 5px; font-size: 10px; color: #b6b8c2; text-transform: uppercase; font-weight: 650; letter-spacing: .12em }
+.pit-count div + div::before { content: ':'; position: absolute; left: calc(clamp(23px, 2.1vw, 42px) * -.5); transform: translateX(-50%); top: 0; line-height: 1.08; font-size: clamp(26px, 2vw, 38px); color: var(--red); font-weight: 800 }
+.pit-actions { gap: 12px; flex-wrap: wrap }
+.pit-btn { display: inline-flex; gap: 11px; justify-content: center; border-radius: 8px; font-size: 15px; font-weight: 680; padding: 0 21px; min-height: 46px; background: #ed1927; color: #fff; border: 1px solid transparent; transition: background .2s, border-color .2s }
+.pit-btn:hover { background: #ff3440 }
+.pit-btn.alt { background: #16171d9c; border-color: #ffffff45; backdrop-filter: blur(10px) }
+.pit-btn.alt:hover { background: #32343e }
+.pit-btn svg { width: 18px }
+.pit-flash { background: #16171d; border-block: 1px solid #ffffff12 }
+.pit-flash .pit-wrap { height: 51px }
+.pit-flash b { color: var(--red2); gap: 8px; white-space: nowrap; font-size: 13px; letter-spacing: .07em; font-weight: 850; font-style: italic }
+.pit-flash b svg { fill: currentColor; width: 18px }
+#pitFlash { min-width: 0; flex: 1; gap: 13px; margin: 0 20px; padding-left: 20px; border-left: 1px solid #ffffff2e; font-size: 14px; font-weight: 520 }
+#pitFlash time, .pit-brief time { font-size: 13px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums }
+#pitFlash a { overflow: hidden; white-space: nowrap; text-overflow: ellipsis }
+.pit-flash button { width: 36px; height: 34px; padding: 0; color: #dfdfe5 }
+.pit-flash button + button { margin-right: -8px }
+.pit-flash button svg { width: 17px }
+.pit-flash button:hover, #pitFlash a:hover, .pit-brief:hover { color: var(--red2) }
+
+/* Une et classements */
+.pit-home { display: grid; gap: 54px; margin-top: clamp(30px, 2.7vw, 48px) }
+.pit-columns { display: grid; grid-template-columns: minmax(0, 2.08fr) minmax(310px, 1fr); gap: var(--gap) }
+.pit-title, .pit-heading, .pit-mini-row, .pit-brief, .pit-reward { display: flex; align-items: center; justify-content: space-between; gap: 14px }
+.pit-title { margin-bottom: 21px }
+.pit-title h2, .pit-heading h1, .pit-tile h3 { margin: 0; text-transform: uppercase; font-style: italic; font-weight: 900; letter-spacing: -.025em; font-variation-settings: 'wdth' 108; line-height: 1.07 }
+.pit-title h2 { display: flex; gap: 13px; align-items: center; font-size: clamp(23px, 1.86vw, 32px) }
+.pit-title h2::before { content: ''; width: 6px; height: .88em; background: var(--red); transform: skew(-16deg); margin-left: 3px }
+.pit-link { display: inline-flex; color: #e5e6ed; font-size: 14px; gap: 8px; font-weight: 600; white-space: nowrap }
+.pit-link svg { color: var(--red2); width: 18px; transition: transform .18s }
+.pit-link:hover svg { transform: translateX(4px) }
+.pit-stories, .pit-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px }
+.pit-home .pit-stories { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 24px }
+.pit-story, .pit-shot, .pit-tile { position: relative; min-width: 0 }
+.pit-shot, .pit-tile { overflow: hidden; border-radius: 12px; aspect-ratio: 16/9; background: var(--panel) }
+.pit-shot img, .pit-art { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; transition: transform .4s ease }
+.pit-art { background: url(../assets/hub/paddock.webp) top left / 201% 201% no-repeat }
+.pit-art.a1 { background-position: top right }
+.pit-art.a2 { background-position: bottom left }
+.pit-art.a3 { background-position: bottom right }
+.pit-story a:hover :is(img, .pit-art), .pit-tile:hover .pit-art { transform: scale(1.05) }
+.pit-shot > span, .pit-mark { border: 1px solid #ffffff26; background: #090b11c9; position: absolute; top: 14px; backdrop-filter: blur(6px); color: white }
+.pit-shot > span { left: 14px; padding: 5px 9px; font-size: 11px; letter-spacing: .06em; border-radius: 5px; display: flex; align-items: center; gap: 7px }
+.pit-shot > span::before { content: ''; width: 4px; background: var(--team); height: 11px; transform: skew(-12deg) }
+.pit-mark { display: inline-grid; place-items: center; width: 33px; height: 33px; border-radius: 50%; right: 14px }
+.pit-mark:hover, .pit-mark[aria-pressed=true] { background: var(--red); color: #fff }
+.pit-mark svg { width: 16px }
+.pit-mark[aria-pressed=true] svg { fill: currentColor }
+.pit-by { font-size: 13px; color: var(--muted); margin: 15px 0 6px; gap: 6px }
+.pit-by svg { width: 14px }
+.pit-story h3, .pit-round h3 { margin: 0; font-size: clamp(18px, 1.44vw, 24px); font-weight: 720; line-height: 1.24; letter-spacing: -.02em }
+.pit-brief { padding: 15px 0; border-top: 1px solid var(--line); font-size: 15px; font-weight: 550 }
+.pit-brief span { flex: 1 }
+.pit-brief svg { width: 16px; color: var(--muted) }
+.pit-year { color: #b8bac5; font-size: 14px; letter-spacing: .04em }
+.pit-mini-box, .pit-panel, .pit-round, .pit-reward { background: #15161c; border: 1px solid var(--line); border-radius: 12px; overflow: hidden }
+.pit-tabs { display: flex; border-bottom: 1px solid var(--line); align-items: stretch }
+.pit-tabs > * { flex: 1; padding: 14px 8px; font-size: 15px; text-align: center; color: var(--muted); font-weight: 600; background: #101116 }
+.pit-tabs :is([aria-pressed=true], .sel) { box-shadow: inset 0 -3px var(--red); color: white; background: #1d1e25 }
+.pit-tabs > :hover { color: white }
+.pit-mini-row { padding: 12px 19px; border-bottom: 1px solid var(--line) }
+.pit-mini-row em { font-size: 18px; font-weight: 800; color: white; min-width: 17px; text-align: center }
+.pit-person { display: inline-flex; gap: 12px; align-items: center; flex: 1; color: white; font-weight: 670; font-size: 15px; line-height: 1.27 }
+.pit-person::before { content: ''; width: 3px; height: 30px; border-radius: 2px; background: var(--team) }
+.pit-person:hover { color: var(--team) }
+.pit-face { position: relative; border-radius: 50%; width: 38px; height: 38px; flex: none; display: inline-grid; place-items: center; overflow: hidden; font-size: 11px; background: color-mix(in srgb, var(--team) 23%, #161821); color: white }
+.pit-face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30% }
+.pit-person small { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; font-weight: 500 }
+.pit-mini-row b { font-weight: 750; font-size: 17px; white-space: nowrap }
+.pit-mini-row b small { font-size: 11px; font-weight: 500; text-transform: uppercase; color: var(--muted) }
+.pit-mini-box > .pit-link { display: flex; padding: 15px; justify-content: center }
+
+/* Dossiers, tableaux et itinéraires d'une saison */
+#masthead #avatar.ring { box-shadow: none !important; border: 1px solid #44454e !important }
+#masthead #avatar.ring:has(img) { border-color: var(--lr) !important }
+.pit-count small, .pit-round small, .pit-metrics small, .pit-ident small { text-transform: uppercase !important; letter-spacing: .09em !important }
+.pit-hero h1 { line-height: .98 }
+.pit-hero::before { background-size: max(100%, 1120px) auto; background-position: 76% center }
+.pit-hero::after { background: linear-gradient(90deg, #090a0efa, #07080cbe 25%, #06080c20 52%, transparent 70%), linear-gradient(0deg,#090a0e 0%, transparent 16%, transparent 90%, #07080b44) }
+.pit-hero .pit-count { align-items: flex-start }
+.pit-count div { min-width: 62px }
+.pit-count div:first-child { margin-left: -5px }
+.pit-home, .pit-grid > *, .pit-columns > * { min-width: 0 }
+.pit-heading { margin-bottom: 32px; flex-wrap: wrap }
+.pit-heading h1, body main .market-head h1 { font-size: clamp(32px,3.8vw,62px) !important; overflow-wrap: anywhere; font-weight: 900; font-style: italic !important; text-transform: uppercase !important; letter-spacing: -.035em !important; font-variation-settings: 'wdth' 106 !important }
+.pit-heading .pit-flag { width: 1.15em; vertical-align: .02em; transform: skew(-9deg) }
+.pit-over { color: #ff5059; margin-bottom: 12px }
+.pit-over a:hover { color: #fff }
+.pit-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; justify-content: space-between; margin-bottom: 24px }
+.pit-options { display: inline-flex; gap: 3px; border: 1px solid var(--line); padding: 4px; background: #131419; border-radius: 10px; font-size: 14px; color: var(--muted); font-weight: 600; max-width: 100%; overflow: auto }
+.pit-options > * { padding: 8px 17px; white-space: nowrap; border-radius: 6px }
+.pit-options > :hover { color: #fff }
+.pit-options :is(.sel, [aria-pressed=true]) { color: white; background: #30313b }
+.pit-note { font-size: 14px; color: var(--muted); margin: 14px 0 22px }
+.pit-title .pit-note { margin: 0 }
+.pit-round, .pit-entrant { transition: border-color .2s, transform .2s }
+.pit-round { padding: 20px 22px 0; background: radial-gradient(ellipse at 92% 10%, #22252f, var(--panel) 64%) }
+.pit-round:hover, .pit-entrant:hover { border-color: var(--team, var(--red)); transform: translateY(-2px) }
+.pit-round > div, .pit-round b, .pit-round h3, .pit-ident, .pit-entrant h3, .pit-tile h3 { display: flex; justify-content: space-between; align-items: center; gap: 10px }
+.pit-round > div:first-child { align-items: flex-start; margin-bottom: 19px }
+.pit-round small { color: var(--muted); font-size: 11px; font-weight: 700 }
+.pit-round strong { color: #ff5761; display: block; padding-top: 5px }
+.pit-round .pit-track { width: 45%; height: 94px }
+.pit-track { display: block; color: #e8ebf3; filter: drop-shadow(0 3px 4px #000b) }
+.pit-round h3 { justify-content: flex-start; font-size: clamp(17px, 1.35vw, 22px) }
+.pit-round p, .pit-entrant p { color: var(--muted); margin: 6px 0 16px; font-size: 14px }
+.pit-round > div:last-child { padding: 13px 0; border-top: 1px solid var(--line2); font-size: 14px; color: #dbdce3 }
+.pit-round > div:last-child svg { width: 17px; color: var(--red2) }
+.pit-round b { gap: 5px }
+.pit-tile { isolation: isolate; display: flex; flex-direction: column; justify-content: end; padding: 24px }
+.pit-tile .pit-art, .pit-tile::after { z-index: -1 }
+.pit-tile::after { position: absolute; content: ''; inset: 0; background: linear-gradient(0deg,#090a0ef7,#090a0eb5 30%,transparent 80%) }
+.pit-tile h3 { font-size: clamp(19px, 1.7vw, 27px) }
+.pit-tile span { color: #dedfe4; font-size: 14px; margin-top: 8px }
+body[data-page="communaute"] .pit-actions { gap: 24px; margin: 0 0 36px }
+.pit-reward { padding: 12px 20px; margin: 20px auto 0; font-weight: 600; color: #e7e8ee }
+.pit-reward .amt { color: var(--gold) }
+.pit-week { margin-bottom: 44px }
+.pit-session { display: flex; width: 100%; align-items: center; gap: 14px; text-align: left; padding: 18px 22px }
+.pit-session + .pit-session { border-top: 1px solid var(--line) }
+button.pit-session:hover { background: var(--raised) }
+.pit-session span { color: var(--muted); flex-basis: 110px; font-size: 14px }
+.pit-session b { flex: 1; font-weight: 650; font-size: 17px }
+.pit-session strong { color: #ff5360 }
+.pit-session svg { color: var(--muted); width: 15px }
+.pit-session time { font-weight: 650; font-variant-numeric: tabular-nums }
+.pit-circuit { align-self: start; padding: 24px; background: linear-gradient(#ffffff06 1px, transparent 1px),linear-gradient(90deg, #ffffff06 1px, transparent 1px), radial-gradient(ellipse at top, #252733, var(--panel) 70%); background-size: 24px 24px,24px 24px, auto }
+.pit-circuit .pit-track { width: 85%; height: 178px; margin: 12px auto 25px }
+.pit-circuit h3 { font-weight: 750; margin: 0; font-size: 21px; line-height: 1.25 }
+.pit-circuit span { color: var(--muted) }
+.pit-metrics { display: flex; flex-wrap: wrap; border-block: 1px solid var(--line); margin: 16px 0 24px }
+.pit-metrics > div { flex: 1; min-width: 110px; padding: 18px 14px 18px 0 }
+.pit-metrics small { color: var(--muted); font-size: 11px; font-weight: 650 }
+.pit-metrics b { display: block; font-size: clamp(19px, 1.7vw, 26px); letter-spacing: -.02em; font-weight: 750 }
+.pit-circuit .pit-metrics { border-bottom: 0; margin-bottom: 0 }
+.pit-circuit .pit-metrics > div { padding-bottom: 0 }
+.pit-table { overflow: auto; border-radius: 12px; border: 1px solid var(--line); font-variant-numeric: tabular-nums; background: var(--panel) }
+.pit-table table { width: 100%; text-align: left; white-space: nowrap; border-collapse: collapse }
+.pit-table tr { border-bottom: 1px solid var(--line) }
+.pit-table tr:last-child { border-bottom: 0 }
+.pit-table th, .pit-table td { padding: 12px clamp(12px,1.3vw,24px) }
+.pit-table th { font-size: 13px; font-weight: 600; color: var(--muted); background: #1d1e26 }
+.pit-table td { font-size: 15px; color: #dcdee7 }
+.pit-table td:first-child { font-weight: 750; color: #fff }
+.pit-table td:first-child svg.pit-i { width: 14px; color: var(--red2) }
+.pit-table :is(td,th):nth-child(n+3) { text-align: right }
+.pit-table td b { color: #fff; font-weight: 780; font-size: 17px }
+.pit-table tbody tr:hover { background: #20232c }
+.pit-chart, .pit-block { margin-top: 46px }
+.pit-chart .pit-panel { padding: 20px }
+
+/* Pilotes et écuries */
+.pit-entrant, .pit-profile { padding: 24px; background: linear-gradient(125deg,var(--panel) 31%,color-mix(in srgb,var(--team) 16%,var(--panel))); border: 1px solid var(--line); border-top: 3px solid var(--team); border-radius: 12px; overflow: hidden }
+.pit-entrant p { margin-bottom: 0 }
+.pit-ident { font-weight: 650 }
+.pit-ident small { font-size: 12px; color: #d3d5de }
+.pit-entry, .pit-car { display: flex; align-items: center; position: relative; margin: 18px auto; height: 130px }
+.pit-entry .pit-face { width: 126px; height: 126px; font-size: 22px; box-shadow: 0 0 0 3px var(--team); z-index: 1 }
+.pit-entry em { position: absolute; right: 2%; font-weight: 900; font-size: clamp(92px, 9.5vw, 145px); line-height: 1; color: transparent; -webkit-text-stroke: 1.5px var(--team); opacity: .75; letter-spacing: -.05em }
+.pit-car svg.car { width: 100%; height: auto }
+.pit-entrant h3 { font-size: 23px; margin: 0; line-height: 1.16 }
+.pit-profile { display: grid; grid-template-columns: 1.65fr 1fr; align-items: center; gap: 24px; padding: clamp(24px, 3vw, 55px); margin-bottom: 42px }
+.pit-profile .pit-car, .pit-profile .pit-entry { width: 100%; margin: 0 }
+.pit-profile .pit-actions { gap: 18px }
+.pit-duel { padding: 30px clamp(20px, 6vw, 100px); text-align: center; max-width: 1050px; margin: auto; background: radial-gradient(ellipse at 0 0, color-mix(in srgb,var(--left) 18%,transparent), transparent 49%),radial-gradient(ellipse at 100% 0, color-mix(in srgb,var(--right) 18%,transparent), transparent 49%), var(--panel) }
+.pit-opponents { display: grid; grid-template-columns: 1fr 54px 1fr; gap: 16px; align-items: center; margin-bottom: 26px }
+.pit-opponents > div { min-width: 0 }
+.pit-opponents span { display: block; margin: 8px auto; font-size: 14px; font-weight: 700 }
+.pit-opponents .pit-face { width: 112px; height: 112px; box-shadow: 0 0 0 3px var(--team) }
+.pit-opponents select { max-width: 100%; color: white; font-size: 17px; padding: 10px; border-radius: 8px; background: var(--bg2); border: 1px solid var(--line2); cursor: pointer; font-weight: 650 }
+.pit-opponents em { font-size: 32px; font-weight: 900 }
+.pit-pair { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 5px; font-size: 15px; font-weight: 600; color: var(--muted); margin: 12px 0 }
+.pit-pair b { text-align: left; font-size: 21px; font-weight: 700 }
+.pit-pair b:last-of-type { text-align: right }
+.pit-pair .best { color: #fff }
+.pit-pair i { grid-column: 1 / -1; height: 5px; background: linear-gradient(to right, var(--left) calc(var(--share) - 2px),transparent calc(var(--share) - 2px) calc(var(--share) + 2px),var(--right) calc(var(--share) + 2px)); border-radius: 4px }
+
+/* Harmonisation du fil, des ligues, des jeux et des comptes */
+.pdw-page .pit-stories { margin: 28px 0 42px }
+.pdw-page .pit-mark { position: static; margin-left: 12px }
+.pdw-page .pit-story .pit-mark { position: absolute }
+.pdw-page .pw-day-h { top: var(--bar) }
+.pdw-page .pwr-vis:has(.ko) { display: none }
+.pdw-page .pwr-card:has(.ko) { grid-template-columns: 1fr }
+main .market-head h1 { font-size: clamp(30px, 3.2vw, 52px) !important }
+body main :is(.card, .db-card, .notice, .table-wrap, .field, .seg) { border-radius: 10px !important }
+body main .btn:not(.ghost):not(.sm):not(.block):not(.gold) { clip-path: none; border-radius: 8px !important }
+body main .section-h h2 { font-weight: 800 !important; font-style: italic !important; font-variation-settings: 'wdth' 105 }
+body main .section-h h2::before { border-radius: 0; transform: skew(-16deg) }
+#app.fade-in > * { animation: none }
+#footer { color: var(--muted); padding-block: 36px 80px }
+.pit-foot .pit-brand { margin: 0 auto 20px; justify-content: center; color: white; text-decoration: none }
+.pit-foot nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 24px; margin-bottom: 24px; font-size: 14px; font-weight: 550 }
+.pit-foot nav a { text-decoration: none }
+.pit-foot a:hover { color: white }
+
+
+@media (min-width: 1800px) {
+  .pit-hero::before { background-size: 1890px auto; background-position: center; mask-image: linear-gradient(90deg, transparent, black 16% 95%, transparent) }
+}
+@media (max-width: 1240px) {
+  :root { --gutter: 3.8vw }
+  #pitNav { gap: 1.65vw }
+  .pit-tools { gap: 10px }
+  .pit-hero h1 { font-size: 5.55vw }
+  .pit-hero::before { background-position: 70% center }
+  .pit-hero::after { background: linear-gradient(90deg, #090a0efa, #07080cbe 25%, #06080c20 55%, transparent 70%), linear-gradient(0deg,#090a0e 4%, transparent 22%, transparent 80%, #090a0e 96%) }
+  .pit-mini-row { padding-inline: 14px; gap: 9px }
+  .pit-person { gap: 8px }
+  .pit-stories, .pit-grid { gap: 16px }
+  .pit-round { padding-inline: 16px }
+}
+@media (max-width: 1110px) {
+  :root { --bar: 64px }
+  #pitNav { display: none; position: absolute; top: 100%; right: 0; width: min(390px, 100%); background: #14151b; height: auto; max-height: calc(100dvh - var(--bar) - 72px); overflow-y: auto; padding: 14px 20px; box-shadow: 0 16px 30px #000b; font-size: 16px }
+  #pitNav.open, #pitNav details, #pitNav .pit-more { display: block }
+  #pitNav > a, #pitNav summary, #pitNav .pit-more a { display: flex; padding: 12px; height: auto; justify-content: space-between }
+  #pitNav > .active::after, #pitNav details:has(.active) summary::after { inset: 20% auto 20% 0; height: auto; width: 3px }
+  .pit-menu > div { position: static; width: auto; box-shadow: none }
+  #masthead .pit-tools .pit-more { display: flex; margin-left: 6px }
+  .pit-brand { font-size: 24px }
+  .pit-tools { gap: 16px }
+  .pit-actions .pit-btn { padding-inline: 15px; font-size: 14px; min-height: 44px }
+  .pit-kicker { font-size: 11px }
+  .pit-count { gap: 17px }
+  .pit-count div + div::before { left: -9px }
+  .pit-hero::before { background-size: 110% auto; background-position: 40% center }
+  .pit-hero { min-height: 428px }
+  .pit-hero::after { background: linear-gradient(90deg, #090a0efa, #07080cbf 28%, transparent 65%), linear-gradient(0deg,#090a0e 10%, transparent 29%, transparent 76%, #090a0e 93%) }
+  .pit-grid { grid-template-columns: repeat(2, minmax(0,1fr)) }
+  .pit-home .pit-grid { grid-template-columns: repeat(3,minmax(0,1fr)) }
+  .pit-tile { padding: 16px }
+  .pit-home .pit-tile, .pit-home .pit-tile .pit-art { aspect-ratio: auto }
+  .pit-home .pit-tile { min-height: 176px }
+  .pit-tile span { line-height: 1.25 }
+  .pit-title h2 { font-size: 22px }
+  .pit-link { font-size: 13px }
+  .pit-week { grid-template-columns: 1.65fr 1fr }
+  .pit-session { padding-inline: 14px; gap: 10px }
+  .pit-session span { flex-basis: 95px }
+  .pit-circuit { padding: 16px }
+}
+@media (max-width: 890px) {
+  .pit-columns { grid-template-columns: minmax(0,1fr); gap: 30px }
+  .pit-home .pit-grid, .pit-stories { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .pit-hero::before { background-size: 125% auto; background-position: 30% center }
+  .pit-hero h1 { font-size: 6.1vw }
+  .pit-hero { min-height: 390px }
+  .pit-hero .pit-wrap { padding: 28px 0 }
+  .pit-hero .pit-when { gap: 10px; font-size: 13px }
+  .pit-profile { grid-template-columns: 1fr }
+  .pit-circuit .pit-track { height: 140px }
+  .pit-profile .pit-car { max-width: 445px }
+  .pit-profile .pit-entry { max-width: 290px }
+  .pit-profile > :last-child { grid-row: 1 }
+}
+@media (max-width: 700px) {
+  :root { --gutter: 5vw; --bar: 59px }
+  body:not(.on-mgr):not(.has-slip) main#app { padding: 28px 0 16px }
+  .pit-brand { font-size: 20px; gap: 4px }
+  .pit-tools { gap: 10px }
+  .pit-tools svg { width: 20px }
+  #masthead #avatar { height: 34px; width: 34px; margin: 0 }
+  #masthead .pit-tools .pit-more { display: none }
+  #mobileNav { display: flex; position: fixed; bottom: 0; background: #101116f7; backdrop-filter: blur(14px); border-top: 1px solid var(--line); z-index: 76; width: 100%; padding: 0 4px env(safe-area-inset-bottom) }
+  #mobileNav > * { flex: 1; padding: 10px 0 8px; line-height: 1.3; display: grid; justify-items: center; gap: 5px; font-size: clamp(9px, 2.55vw, 12px); font-weight: 600; color: var(--muted) }
+  #mobileNav .active, #mobileNav button[aria-expanded=true] { color: #ff454d }
+  #pitNav { width: 100%; max-height: calc(100dvh - var(--bar) - 60px - env(safe-area-inset-bottom)) }
+  #pitNav > a, #pitNav summary, #pitNav .pit-more a { padding: 9px 12px }
+  .pit-hero { min-height: 0 }
+  .pit-hero::before { background-size: 157% auto; background-position: 99% 47% }
+  .pit-hero::after { background: linear-gradient(180deg,#0b0c11 0%, #0b0c11 24%, transparent 42%, transparent 55%, #090a0e 72%) }
+  .pit-hero .pit-wrap { padding: 26px 0 23px; text-align: center }
+  .pit-kicker, .pit-when, .pit-hero .pit-actions { justify-content: center }
+  .pit-kicker { font-size: clamp(9px,2.4vw,12px); gap: 10px; letter-spacing: .09em }
+  .pit-kicker span { gap: 8px }
+  .pit-kicker span::before { width: 17px; height: 10px; background-size: 6px; background: repeating-linear-gradient(90deg,var(--red) 0 4px,transparent 4px 6px) }
+  .pit-hero h1 { font-size: min(10.8vw,60px); margin: 14px auto 12px }
+  .pit-hero h1.long { font-size: 7vw; max-width: 100% }
+  .pit-hero .pit-when { margin: calc(50vw - 5px) auto 0; font-size: clamp(12px,3.3vw,16px) }
+  .pit-when svg { width: 15px }
+  .pit-when span { gap: 5px }
+  .pit-count { margin: 19px auto; gap: 5vw }
+  .pit-count div { min-width: 15vw }
+  .pit-count div + div::before { left: -2.5vw }
+  .pit-count b { font-size: clamp(27px, 7.7vw, 40px) }
+  .pit-count small { font-size: 9px; margin-top: 2px }
+  .pit-hero .pit-actions { flex-wrap: nowrap; gap: 9px }
+  .pit-hero .pit-btn { gap: 7px; padding: 0 3vw; font-size: clamp(12px,3.35vw,15px); white-space: nowrap }
+  .pit-btn svg { width: 16px }
+  .pit-flash b { font-size: 10px; gap: 4px; letter-spacing: 0 }
+  .pit-flash b svg { width: 13px }
+  #pitFlash { display: block; font-size: 12px; margin: 0 6px 0 10px; padding-left: 9px; line-height: 1.32 }
+  #pitFlash a { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; white-space: normal }
+  #pitFlash time { display: none }
+  .pit-flash button { width: 24px }
+  .pit-flash .pit-wrap { height: 57px }
+  .pit-title, .pit-toolbar { flex-wrap: wrap; gap: 10px; margin-bottom: 16px }
+  .pit-title h2 { font-size: clamp(17px,4.9vw,24px); gap: 9px }
+  .pit-title h2::before { width: 4px }
+  .pit-home { margin-top: 26px; gap: 32px }
+  .pit-link { font-size: 12px; gap: 5px }
+  .pit-link svg { width: 15px }
+  .pit-brief { padding: 12px 0; font-size: 14px; gap: 10px }
+  .pit-home .pit-stories, .pit-home .pit-grid, .pit-stories, .pit-grid { grid-template-columns: minmax(0,1fr); gap: 20px }
+  .pit-by { margin: 10px 0 5px; font-size: 12px }
+  .pit-tile { padding: 20px; min-height: 170px }
+  .pit-heading { margin-bottom: 22px }
+  .pit-over { font-size: 11px; line-height: 1.6 }
+  .pit-options > * { padding: 8px 10px; font-size: 13px }
+  .pit-options { gap: 0 }
+  .pit-session { padding: 15px 12px; gap: 7px }
+  .pit-session b { font-size: 14px }
+  .pit-session span { flex-basis: 82px; font-size: 12px }
+  .pit-session time, .pit-session strong { font-size: 13px }
+  .pit-table td, .pit-table th { padding: 10px; font-size: 13px }
+  .pit-table .pit-face { display: none }
+  .pit-table .pit-person { font-size: 14px }
+  .pit-table td b { font-size: 15px }
+  .pit-metrics > div { min-width: 42%; padding: 10px 5px }
+  .pit-metrics b { font-size: 17px }
+  .pit-opponents { grid-template-columns: minmax(0,1fr) 22px minmax(0,1fr); gap: 6px }
+  .pit-opponents em { font-size: 18px }
+  .pit-opponents .pit-face { width: 84px; height: 84px }
+  .pit-opponents select { font-size: 13px; padding: 8px 4px; white-space: normal }
+  .pit-duel { padding: 20px 10px }
+  .pit-pair { font-size: 13px }
+  .pit-chart .pit-panel { padding: 8px }
+  .pit-profile .pit-actions { flex-direction: column; align-items: flex-start }
+  #footer { padding-bottom: 112px }
+}
+@media (max-width: 370px) {
+  .pit-hero .pit-btn svg, .pit-when svg, #masthead #wallet { display: none !important }
+  .pit-hero .pit-btn { font-size: 13px }
+  .pit-tools { gap: 6px }
+  .pit-brand { font-size: 18px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pit-shot img, .pit-art, .pit-round, .pit-entrant { transition: none }
+}
+
+/* Défi du jour */
+.pit-challenge { margin: 22px 0; padding: 22px; background: linear-gradient(110deg, #33202a, var(--panel) 62%); border: 1px solid var(--line); border-radius: 12px }
+.pit-challenge, .pit-challenge > div, .pit-choices button { display: flex; align-items: center; gap: 18px }
+.pit-challenge { justify-content: space-between }
+.pit-challenge > div > svg { width: 40px; height: 40px; color: var(--red2) }
+.pit-challenge h3, .pit-quiz h2 { font-size: 24px; font-style: italic; font-weight: 850; margin: 0 0 4px }
+.pit-challenge div span { font-size: 14px; color: #c1c4cf }
+.pit-challenge:hover .pit-btn { background: var(--red2) }
+body[data-page="communaute"] .pit-grid + .pit-actions { margin-top: 26px }
+.pit-quiz { max-width: 860px; padding: clamp(20px,4vw,48px); margin: 0 auto }
+.pit-quiz h2 { outline: 0; margin-bottom: 20px; font-size: clamp(22px,2.4vw,34px); line-height: 1.12 }
+.pit-progress { display: flex; gap: 6px; margin-bottom: 36px }
+.pit-progress i { flex: 1; background: #373946; height: 5px }
+.pit-progress .correct { background: var(--win) }
+.pit-progress .miss { background: var(--red2) }
+.pit-choices { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px }
+.pit-choices button { text-align: left; padding: 16px; background: var(--raised); border: 1px solid var(--line2); border-radius: 10px; font-size: 16px; font-weight: 650 }
+.pit-choices button:enabled:hover { border-color: white }
+.pit-choices .correct { background: #073820; border-color: var(--win) }
+.pit-choices .miss { background: #4a1018; border-color: var(--red) }
+.pit-quiz p a { color: #ccc; margin-left: 14px; white-space: nowrap }
+.pit-quiz small { display: block; color: var(--muted) }
+.pit-quiz .pit-btn { margin-top: 15px }
+#backdrop { z-index: 90 }
+#slip { z-index: 95 }
+body.has-slip #slip { top: calc(var(--bar) + 1px) }
+@media (min-width: 1241px) and (max-width: 1799px) {
+  .pit-hero::before { background-size: cover; background-position: 70% center }
+}
+@media (max-width: 700px) {
+  .pit-hero::before { mask-image: linear-gradient(0deg,transparent 31%,black 39% 61%,transparent 73%) }
+  .pit-challenge { flex-wrap: wrap; padding: 18px }
+  .pit-choices { grid-template-columns: 1fr }
+  .pit-quiz .pit-choices button { padding: 10px }
+  .ach-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; gap: 4px }
+  .ach-kpis > div { padding: 10px 6px; overflow-wrap: anywhere }
+  .ach-kpis b { font-size: 17px }
+  .achv-grid { grid-template-columns: minmax(0, 1fr) }
+  .achv { grid-template-columns: 48px minmax(0, 1fr); gap: 10px }
+  .achv-act { grid-column: 2 }
+  .achv-act:empty { display: none }
+}
+
+
+.pit-press { position: absolute; inset: 0; display: flex; overflow: hidden }
+.pit-press .pit-face { flex: 1; height: 100%; width: auto; border-radius: 0 }
+.pit-press .pit-face + .pit-face { margin-left: -5%; clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%) }
+.pit-press .pit-face img { object-position: center 27% }
+.pit-press .pit-face:only-child img { object-position: center 23% }
+.pit-press::after { content: ''; position: absolute; inset: 0; background: linear-gradient(165deg, #0004, transparent 46%) }
+.pit-hero.pit-away::before { background-size: max(115%, 1180px) auto; background-position: 8% center }
+.pit-game-art { position: absolute; width: 58%; aspect-ratio: 16/9; top: 50%; right: 0; transform: translateY(-50%); mask-image: linear-gradient(90deg, transparent, #000 32%) }
+.crx-head .pit-game-art { width: 64%; mask-image: linear-gradient(90deg, transparent, #000 65%) }
+.hq .box-team, .crx-head .crx-id h1 { font-style: italic !important; text-transform: uppercase !important; letter-spacing: -.035em !important }
+.pit-notice { margin: 0 0 22px; color: var(--muted); font-size: 13px; font-weight: 500; border-left: 3px solid var(--red); padding-left: 10px }
+@media (max-width: 930px) {
+  .pit-game-art, .crx-head .pit-game-art { width: 72%; opacity: .46; mask-image: linear-gradient(90deg,transparent 15%,#000 85%) }
+}
+@media (max-width: 700px) {
+  .pit-game-art, .crx-head .pit-game-art { width: 115%; opacity: .3 }
+  .pit-hero.pit-away::before { background-size: 162% auto; background-position: 95% 47% }
+}

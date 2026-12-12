@@ -65,7 +65,7 @@
   F1.ref = { TEAM_COLORS, TEAM_SHORT, TEAM_PRIOR, COUNTRY_ISO, NAT_ISO, STREET };
   F1.teamColor = (id) => TEAM_COLORS[id] || '#9aa3b2';
   F1.teamShort = (id, name) => TEAM_SHORT[id] || name || id;
-  F1.flagUrl = (iso, w = 80) => (iso ? `https://flagcdn.com/w${w}/${iso}.png` : '');
+  F1.flagUrl = (iso) => (/^[a-z]{2}$/.test(iso) ? `assets/flags/${iso}.svg` : '');
   F1.raceFr = (n) => RACE_FR[n] || n;
   F1.countryFr = (c) => COUNTRY_FR[c] || c;
 
@@ -174,33 +174,51 @@
     return null;
   }
 
+  async function liveData(raw, path, snapshot) {
+    const out = withEmbedded(raw);
+    if (!out.results?.length || out.qualifying?.length) return { raw: out, source: 'live' };
+    const stored = await (snapshot || loadSnapshot(path));
+    if (stored?.year === out.year && stored.qualifying?.length) {
+      out.qualifying = stored.qualifying.filter((q) => out.schedule.some((r) =>
+        r.round === q.round && r.Circuit.circuitId === q.Circuit.circuitId));
+    }
+    return { raw: out, source: 'live' };
+  }
+
   async function loadRaw(path = 'current') {
     const key = RAW_KEY + ':' + path;
     const c = cacheGet(key);
     const ttl = path === 'current' ? TTL : 6 * 36e5;
-    if (c && Date.now() - c.t < ttl) return { raw: withEmbedded(c.d), source: 'live' };
+    if (c && Date.now() - c.t < ttl) return liveData(c.d, path);
     const live = liveFor(path);
-    const snapP = loadSnapshot(path);
+    // Le fichier annuel de la prochaine saison n'existe pas avant la publication du calendrier.
+    const snapP = F1.SEASONS[path] && +path > new Date().getFullYear()
+      ? loadMeta().then((m) => m && !m.seasons?.[path] ? null : loadSnapshot(path))
+      : loadSnapshot(path);
     // l'API a LIVE_BUDGET ms (moins si on la sait déjà en panne) pour répondre
     // instantané récent (< 36 h, régénéré 2 fois par jour) : affiché sans attendre, l'API live prend le relais en arrière-plan
     const fresh = await Promise.race([snapP.then((x) => (x && Date.now() - (Date.parse(x.updated || '') || 0) < 36 * 36e5 ? x : null)), live.then(() => null, () => null)]);
     let quick = null;
     if (!fresh) {
       quick = await Promise.race([live.then((r) => r, () => null), sleep(apiDown ? 300 : path === 'current' ? LIVE_BUDGET : 1200).then(() => null)]);
-      if (quick) return { raw: withEmbedded(quick), source: 'live' };
+      if (quick) return liveData(quick, path, snapP);
       apiDown = true; // API lente : les autres appels de ce démarrage n'attendent plus (remis à zéro dès qu'elle répond)
     }
     else apiDown = true; // l'API n'a pas encore répondu : les autres appels du démarrage ne l'attendent pas
     const snap = fresh || await snapP;
     // le plus récent entre l'instantané et le cache local
     const snapT = snap ? Date.parse(snap.updated || '') || 0 : 0;
-    if (c && c.t > snapT) return { raw: withEmbedded(c.d), source: Date.now() - c.t < 36 * 36e5 ? 'live' : 'cache' };
+    if (c && c.t > snapT) {
+      const result = await liveData(c.d, path, snapP);
+      if (Date.now() - c.t >= 36 * 36e5) result.source = 'cache';
+      return result;
+    }
     if (snap) return { raw: withEmbedded({ year: +snap.schedule[0].season, ...snap }), source: 'snapshot', updated: snapT };
     const year = path === 'current' ? embeddedYear() : +path;
     // saison future intégrée au site : affichée tout de suite, l'API la remplacera en arrière-plan
     if (path !== 'current' && F1.SEASONS[year]) return { raw: F1.SEASONS[year], source: 'fallback' };
     // ni instantané ni cache : on laisse à l'API le reste de son délai
-    try { return { raw: withEmbedded(await live), source: 'live' }; } catch (e) { /* */ }
+    try { return liveData(await live, path, snapP); } catch (e) { /* */ }
     if (F1.SEASONS[year]) return { raw: F1.SEASONS[year], source: 'fallback' };
     return null;
   }
@@ -416,5 +434,5 @@
     try { return await getJSON('data/meta.json?v=' + Math.floor(Date.now() / 36e5), 5000); } catch (e) { return null; }
   }
 
-  F1.data = { onLive, loadMeta, loadSeason, loadYear, loadQualifying, loadWeather, normalize, clearCache, embeddedYear };
+  F1.data = { onLive, loadSnapshot, loadMeta, loadSeason, loadYear, loadQualifying, loadWeather, normalize, clearCache, embeddedYear };
 })(globalThis.F1 = globalThis.F1 || {});

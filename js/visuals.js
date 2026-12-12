@@ -142,10 +142,17 @@
 
   // 1) fichier hebdo généré par la GitHub Action (avec auteurs/licences) ; 2) Wikipédia en direct pour les manquants
   async function loadPortraits(drivers) {
-    try {
-      const j = await getJSON('data/portraits.json?v=' + Math.floor(Date.now() / 36e5), 5000);
-      if (j && j.drivers) Object.assign(portraits, j.drivers);
-    } catch (e) { /* pas de fichier */ }
+    // Une copie locale des vignettes libres évite de solliciter Commons à chaque visite.
+    // Les mises à jour du dépôt restent prioritaires si la photo change.
+    const [feed, local] = await Promise.all([
+      getJSON('data/portraits.json?v=' + Math.floor(Date.now() / 36e5), 5000).catch(() => null),
+      getJSON('assets/portraits/credits.json', 5000).catch(() => null)
+    ]);
+    if (feed?.drivers) Object.assign(portraits, feed.drivers);
+    for (const [id, credit] of Object.entries(local || {})) {
+      if (!feed?.drivers?.[id] || feed.drivers[id].page === credit.page)
+        portraits[id] = { ...credit, img: 'assets/portraits/' + id + '.jpg' };
+    }
     const missing = drivers.filter((d) => d.wiki && !portraits[d.id]).slice(0, 30);
     await Promise.all(missing.map(async (d) => {
       try {

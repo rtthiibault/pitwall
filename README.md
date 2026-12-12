@@ -1,6 +1,13 @@
-# PITWALL — Pronostics Formule 1
+# PITWALL — Toute la Formule 1
 
-Site de paris **à jetons virtuels** sur la Formule 1. Il est 100 % statique (HTML/CSS/JS, rien à compiler) et s'héberge gratuitement.
+Pitwall est un site francophone pour suivre les Grands Prix et jouer entre amis. Il fonctionne en HTML, CSS et JavaScript sans compilation. Les services sociaux utilisent la configuration Supabase existante.
+
+## Découvrir le site
+
+- **Accueil** — prochain Grand Prix, compte à rebours, dernières actualités et classements pilotes et constructeurs. La touche `/` ouvre la recherche.
+- **Calendrier et archives** — choisissez une saison sur `#/calendrier`, filtrez les week-ends sprint et ouvrez un Grand Prix pour consulter les séances dans votre fuseau horaire, exporter un calendrier iCalendar ou retrouver les résultats. Les horaires estimés sont signalés dans la fiche et dans le fichier exporté.
+- **Pilotes et écuries** — explorez les fiches, comparez deux pilotes de la même saison avec `#/duel` et partagez le lien du comparatif. Consulter une archive ne change pas la saison des jeux.
+- **Communauté** — retrouvez les ligues, les pronostics, les amis, les messages et les modes de jeu sur `#/communaute`. Les cinq questions de `#/quiz` se renouvellent chaque jour. La progression du quiz et les articles de `#/favoris` sont conservés dans le navigateur de l’appareil.
 
 ## Fonctionnalités
 
@@ -128,21 +135,17 @@ Ne mettez **jamais** la clé *service_role* dans le site.
 - **Seuls le pseudo, l'écurie favorite et les statistiques de jeu sont publics.**
 
 ## Pilotes et monoplaces
-- **Portraits des pilotes** : il s'agit uniquement d'images **libres de droits** issues de Wikimedia Commons (licences CC BY, CC BY-SA, CC0…), c'est-à-dire les photos principales des pages Wikipédia des pilotes. L'automatisation hebdomadaire les liste dans `data/portraits.json`, avec l'auteur et la licence de chacune. Les crédits sont affichés par le lien « crédits photos » en pied de page, comme l'exigent ces licences. Si une photo manque, le site affiche les initiales du pilote aux couleurs de son écurie.
-- **Thème visuel** : `css/theme.css` (chargé après `style.css`) applique le thème « écran de chronométrage » : surfaces plates, filets fins, police Archivo à largeur variable (titres de Grand Prix élargis), chiffres tabulaires, rouge réservé aux actions et au direct, violet / vert / jaune utilisés comme sur les écrans de timing. Ni halo, ni verre dépoli, ni dégradé décoratif.
+- Les portraits proviennent de Wikimedia Commons. Les crédits et les licences figurent en pied de page, dans `data/portraits.json` et, pour les copies locales, dans [assets/portraits/credits.json](assets/portraits/credits.json).
+- Les deux visuels WebP de `assets/hub/` sont des illustrations générées par IA. Ils habillent les bandeaux et servent de visuels de remplacement lorsque les médias ne fournissent pas de photo accessible.
+- La police Archivo est hébergée localement sous [licence OFL](assets/hub/Archivo-OFL.txt). Les drapeaux proviennent de [flag-icons](https://github.com/lipis/flag-icons) sous [licence MIT](assets/flags/LICENSE).
 - **Monoplaces 3D** : il s'agit du modèle « F1 2026 concept polygon model » (`assets/f1-2026.glb`), affiché avec Three.js.
   Ferrari (SF-26), McLaren (MCL40), Aston Martin (AM26), Racing Bulls, Red Bull (RB22), Williams, Alpine, Audi (R26), Cadillac (MAC-26) et Mercedes (W17) ont leur propre modèle (`assets/f1/*.glb`, correspondance `F1_MODEL` dans `js/car3d.js`), chargé à la demande, avec sa livrée d'origine. Les décalcomanies (sponsors, numéros) et l'habitacle ont été retirés à la conversion ; même repère et mêmes essieux que le modèle générique, donc l'atelier R&D fonctionne à l'identique. Vérifiez la licence de chaque modèle avant diffusion.
   - **Conversion** : le fichier USDZ d'origine (1,16 million de triangles) a été converti en GLB, puis segmenté en zones de livrée (carrosserie, couleur secondaire, dessous de caisse, carbone, pneus, jantes).
   - **Allègement** : le modèle a été simplifié à environ 530 000 triangles et compressé avec meshopt (1,4 Mo).
   - **Peinture** : chaque écurie reçoit sa **livrée 2026** (couleurs, dégradés, découpes et filets d'après l'affiche officielle des monoplaces, sans les logos de sponsors). Ce sont les fonctions `LIVERY3D` de `js/visuals.js`, qui colorent chaque sommet selon sa position sur la voiture (avant/arrière, hauteur, côté).
-  - **Affichage** : le bandeau d'accueil et le garage montrent une voiture interactive, qu'on fait pivoter à la souris ou au doigt. Ailleurs, le site affiche des images 3D générées dans le navigateur.
+  - **Affichage** : le garage montre une voiture interactive, qu'on fait pivoter à la souris ou au doigt. Ailleurs, le site affiche des images 3D générées dans le navigateur.
   - **Repli** : si WebGL est indisponible, des illustrations vectorielles prennent le relais.
   - ⚠️ Vérifiez la licence du modèle sur sa page d'origine. Si c'est une licence Creative Commons BY, ajoutez le crédit de l'auteur dans le pied de page.
-- Elles apparaissent à plusieurs endroits :
-  - sur les cartes des favoris ;
-  - dans les duels, le podium, le tiercé et les classements ;
-  - dans le bandeau d'accueil, avec la voiture du favori.
-
 ## Saisons multiples (2026 → 2027)
 - `js/season2027.js` contient le **calendrier officiel 2027** : 24 GP et 10 Sprints. Le Portugal et la Turquie reviennent, la Turquie étant encore « à confirmer ». Il contient aussi la grille provisoire, où les baquets non officialisés sont marqués « à confirmer ». Les horaires sont estimés.
 - Tant que 2026 se dispute :
@@ -188,17 +191,29 @@ Les données sont actualisées sur deux niveaux :
 Le pied de page indique la source utilisée et la date de la dernière vérification automatique. Pour forcer une mise à jour, va dans **Actions**, puis « Mise à jour des données F1 », puis *Run workflow*.
 
 ## Tester en local
+
+Depuis la racine du dépôt, lancez le serveur puis ouvrez [Pitwall](http://localhost:3000/).
+
 ```bash
-cd pitwall
+python3 -m http.server 3000
 ```
+
+Pour exécuter les tests facultatifs, ouvrez un deuxième terminal à la racine du dépôt avec Node.js et npm.
+
 ```bash
-python3 -m http.server 8000
+npm install --no-save --package-lock=false playwright
+npx playwright install chromium
+node scripts/test-hub.cjs
 ```
-Ouvrez ensuite http://localhost:8000.
+
+Si Chromium est déjà installé, vous pouvez définir `CHROMIUM_PATH` au lieu de télécharger le navigateur. La variable `PITWALL_URL` permet de changer l’adresse du serveur. Le script fixe la date pendant l’intersaison 2026–2027, charge les archives locales, bloque les requêtes externes et vérifie les parcours sur trois largeurs d’écran. Aucun test ne crée de compte ni de message en production.
 
 ## Structure
 | Fichier | Rôle |
 |---|---|
+| `js/hub.js` | Navigation, recherche, pages F1, favoris et quiz |
+| `css/hub.css` | Identité visuelle, grilles et navigation mobile |
+| `scripts/test-hub.cjs` | Parcours de régression dans Chromium avec Playwright |
 | `js/season2027.js` | Calendrier et grille 2027 intégrés |
 | `js/car3d.js` | Rendu 3D des monoplaces (Three.js, modèle GLB) |
 | `assets/f1-2026.glb` | Modèle 3D de la monoplace |
@@ -217,7 +232,6 @@ Ouvrez ensuite http://localhost:8000.
 | `js/wec.js` | Championnat WEC : calendrier, plateau Hypercar, lecture des résultats (`data/wec/<année>.json`) |
 | `js/circuits.js` | Tracés réels des circuits (données f1-circuits, licence MIT) |
 | `js/racemap.js` | Course manager en vue 2D : tracé du circuit et un point par voiture (canvas) |
-| `js/fx.js` | Effets course auto : drapeau à damier entre les onglets, traces de pneus dans les marges au défilement, lignes de vitesse, apparitions en cascade, vibreur de navigation |
 
 Pour ajuster le modèle : `TEAM_PRIOR` (niveau supposé des écuries en début de saison) se trouve dans `data.js`, et les exposants et l'effet de la grille dans `model.js`. La marge du « bookmaker » se règle par marché dans `markets.js` (`margin`).
 
@@ -424,16 +438,6 @@ Les emojis du site sont remplacés à l'affichage par un jeu d'icônes vectoriel
 - **Pronostics** affichés en podium (P2 · P1 · P3).
 - **« Mes 5 derniers Grands Prix »** : pronostic de qualifications et de course face au résultat officiel (vert : bonne marche, jaune : sur le podium), points obtenus.
 - **Cartes de ligue** : mon rang, mes points, avance ou retard sur le leader, podium de la ligue avec avatars.
-
-## Accueil : refonte
-
-- **Hero** : le vrai tracé du prochain circuit (`F1.CIRCUITS`), dessiné au chargement, avec un point aux couleurs de l'écurie du favori qui fait le tour (fixe si l'utilisateur a demandé à réduire les animations). Compte à rebours en feux de départ, programme du week-end en ligne de temps, carte du favori (numéro, cote), météo, sélecteur Formule 1 / Endurance compact.
-- **« Ton week-end »** : jetons (et prime à récupérer), paris en cours, pronostic de ligue (0, 1 ou 2 podiums remplis), F1 Manager (courses gratuites, pièce prête). Ce bandeau remplace les alertes de prime et le bloc de statistiques du bas.
-- **Ordre de la page** : hero, Ton week-end, favoris, À la une, Paddock Wire, dernier podium et classement, saison suivante.
-- **Décor du hero** (`SCENES` dans `js/app.js`) : paysage dessiné autour du tracé selon le circuit. Désert (dunes, palmiers, dromadères), ville (immeubles aux fenêtres éclairées la nuit), mer et yachts, forêts, montagnes, parcs et lacs. Courses de nuit : ciel étoilé, lune et projecteurs.
-- **Favoris** : numéro du pilote en plein, dans la typographie de son écurie.
-- **Paddock Wire** : dépêche à la une illustrée (couleur de l'écurie, numéro du pilote) et fil des 5 dernières.
-- **« Ton week-end »** déplacé en fin de page.
 
 ## Économie : ligues hautes, coéquipier, R&D
 
