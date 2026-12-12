@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Carrière</title>
+  <g id="art">
+    <path fill="#FFCA55" fill-rule="evenodd" d="M7 1H25V4H32C32 13 29 18 22 18Q20 21 18 21V25H22L25 30H7L10 25H14V21Q12 21 10 18C3 18 0 13 0 4H7ZM4 8Q5 13 8 14L7 8ZM28 8H25L24 14Q27 13 28 8ZM16 5L12 14H16L20 5Z"/>
+  </g>
+</svg>

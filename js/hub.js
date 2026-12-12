@@ -30,7 +30,7 @@
     const community = [['communaute', 'Espace communauté'], ['quiz', 'Quiz du jour'], ['ligues', 'Pronostics et ligues'], ['amis', 'Mes amis'], ['messagerie', 'Messagerie'], ['favoris', 'Articles enregistrés']];
     const games = [['manager', 'F1 Manager'], ['carriere', 'Carrière'], ['paris', 'Paris virtuels'], ['mes-paris', 'Mes paris'], ['pass', 'Pass Pitwall'], ['succes', 'Mes succès']];
     const extra = [['circuits', 'Circuits'], ['duel', 'Comparateur de pilotes']];
-    const footer = () => `<div class="pit-foot">${logo}<nav><button data-pit="search">${icon('search')}Rechercher</button>${[...links.slice(1), ...extra, ...community.slice(0, 2), ...games.slice(0, 4)].map(([r, n]) => `<a href="#/${r}">${n}</a>`).join('')}</nav></div>`;
+    const footer = () => `<div class="pit-foot">${logo}<nav><button data-pit="search">${icon('search')}Rechercher</button>${[...links.slice(1), ...extra, ...community.slice(0, 2), ...games.slice(0, 4)].map(([r, n]) => `<a href="#/${r}">${n}</a>`).join('')}<a href="identite/">Identité visuelle</a></nav></div>`;
     document.fonts.ready.then(F1.fx.navIndicator);
     function navigation(r) {
       if ($('#finder').open) $('#finder').close();
@@ -43,7 +43,7 @@
       F1.fx.navIndicator();
     }
     document.addEventListener('keydown', (e) => {
-      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.closest('input, textarea, select, [contenteditable]') && !$('#modal').children.length) {
+      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.closest('input, textarea, select, [contenteditable]') && !$('#modal').children.length && !$('#lights[open]')) {
         e.preventDefault();
         search();
       }

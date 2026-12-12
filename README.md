@@ -134,6 +134,14 @@ Ne mettez **jamais** la clé *service_role* dans le site.
 - **Les statistiques du classement sont déclarées par chaque navigateur** : c'est un jeu entre amis, pas une compétition protégée contre la triche.
 - **Seuls le pseudo, l'écurie favorite et les statistiques de jeu sont publics.**
 
+## Identité visuelle et feux de départ
+
+La [page de l’identité visuelle](identite/index.html) est accessible depuis le pied de page. Le [kit de Pitwall](assets/brand/pitwall-kit.zip) regroupe les logos sur fond transparent, les quatre pictogrammes, les fichiers de police et leur licence, la palette, un guide et les formats pour les réseaux sociaux. Les SVG contiennent les tracés du lettrage.
+
+Les sources vectorielles se trouvent dans `scripts/brand.mjs`. Pour régénérer les SVG, les PNG et le ZIP, lancer `node scripts/export-brand.cjs` avec Playwright, Chromium et `zip` installés. Les fichiers générés sont prêts à servir sur GitHub Pages.
+
+À l’ouverture du site, cinq colonnes de feux s’allument puis s’éteignent ensemble. Un clic ou la touche Échap passe l’introduction. Elle est raccourcie au rechargement du même onglet et reste statique avec l’option de réduction des animations. La navigation interne garde la page ouverte. Le calcul des cotes au démarrage utilise un Web Worker pour laisser l’animation fluide. Si le navigateur le bloque, le moteur effectue les mêmes calculs localement sur le fil principal.
+
 ## Pilotes et monoplaces
 - Les portraits proviennent de Wikimedia Commons. Les crédits et les licences figurent en pied de page, dans `data/portraits.json` et, pour les copies locales, dans [assets/portraits/credits.json](assets/portraits/credits.json).
 - Les photos de course de `assets/photos/` proviennent de Wikimedia Commons et sont sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Les miniatures de Lukas Raich, Liauzh, Gzzz, Steffen Prößdorf et Jason Puddephatt sont recadrées à l’affichage. Les liens vers chaque original sont dans `js/hub.js` et dans « Crédits et licences » en pied de page.

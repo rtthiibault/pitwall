@@ -1,0 +1,110 @@
+@font-face { font-family: Archivo; src: url(../assets/hub/archivo-latin-standard-normal.woff2) format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap }
+@font-face { font-family: Archivo; src: url(../assets/hub/archivo-latin-standard-italic.woff2) format('woff2'); font-weight: 100 900; font-style: italic; font-stretch: 62% 125%; font-display: swap }
+* { box-sizing: border-box }
+body { margin: 0; color: var(--pit-white); background: var(--pit-ink); font: 500 16px Archivo, sans-serif; --line: #ffffff19 }
+button, a { cursor: pointer; color: inherit; background: none; border: 0; padding: 0; font: inherit; text-decoration: none }
+button:focus-visible, a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px }
+img { display: block }
+svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round }
+.wrap, nav { width: min(1200px, 88%); margin-inline: auto }
+header, .mast { border-bottom: 1px solid var(--line) }
+nav, footer, nav a, .download, .bar, .bar > a, .tabs, h2, .kicker { display: flex; align-items: center; gap: 10px }
+nav, footer, .bar { justify-content: space-between; font-size: 15px; font-weight: 630 }
+nav { height: 72px }
+nav a:hover, footer a:hover, .bar a:hover, p a:hover { color: var(--pit-red) }
+.mast {
+  position: relative; isolation: isolate; overflow: hidden;
+  padding: clamp(44px, 5vw, 78px) 0;
+  background: linear-gradient(120deg, #121319, #1d1e26);
+}
+.mast::before, .mast::after { content: ''; position: absolute; z-index: -1 }
+.mast::before {
+  inset: 0 0 0 47%;
+  mask-image: linear-gradient(110deg, transparent, black);
+  background: repeating-linear-gradient(115deg, transparent 0 9px, #ffffff1a 9px 10px);
+}
+.mast::after { width: min(65%, 920px); height: 100%; top: 0; left: 52%; background: center left / 100% auto no-repeat url(../assets/brand/symbole.svg) }
+.kicker { text-transform: uppercase; letter-spacing: .16em; font-weight: 770; font-size: 13px; color: var(--pit-red) }
+.kicker::before, h2::before { content: ''; transform: skewX(var(--pit-angle)); margin-left: 4px; background: var(--pit-red); width: 7px; height: .85em }
+.kicker::before { height: 13px; width: 22px; background: repeating-linear-gradient(90deg, var(--pit-red) 0 5px, transparent 5px 8px) }
+h1, h2, strong { text-transform: uppercase; font-style: italic; font-weight: 900; font-variation-settings: 'wdth' 108; letter-spacing: -.035em }
+h1 { margin: 20px 0 0; line-height: .96; font-size: clamp(54px, 6.5vw, 96px) }
+p { line-height: 1.5; color: var(--pit-silver); margin: 14px 0 0 }
+.mast p { max-width: min(390px, 43%); font-size: 18px; margin: 20px 0 26px; color: #d3d5de }
+.download { width: fit-content; padding: 14px 20px; font-weight: 720; border-radius: 7px; color: white; background: var(--pit-action) }
+.download:hover { background: #ba1122 }
+.download small { border-left: 1px solid #fff6; padding-left: 12px; margin-left: 5px }
+section { margin-block: clamp(42px, 5vw, 80px) }
+section > p { font-size: 14px }
+p a { text-decoration: underline }
+h2 { gap: 16px; margin: 0 0 20px; font-size: clamp(24px, 2.4vw, 36px) }
+.logos, .icons, .swatches, .type, .social { display: grid; gap: clamp(12px, 1.4vw, 22px) }
+.logos { grid-template-columns: 2fr 1fr }
+.icons { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+article, .swatches button { overflow: hidden; min-width: 0; border-radius: 12px; background: var(--pit-panel); border: 1px solid var(--line) }
+.stage { display: grid; place-items: center; height: clamp(172px, 18vw, 265px) }
+.stage.light { background: var(--pit-white) }
+#wordmark { width: 74% }
+.grid { background-image: linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg,#ffffff08 1px, transparent 1px); background-size: 26px 26px; background-position: center }
+.grid img { width: 40% }
+.bar { border-top: 1px solid var(--line); min-height: 62px; padding: 12px clamp(12px, 1.5vw, 24px) }
+.bar > a { color: #d5d7e1; font-size: 13px; padding: 8px 0; gap: 7px }
+.bar > a::after { content: ''; width: 13px; height: 14px; background: currentColor; clip-path: polygon(43% 0,57% 0,57% 51%,76% 34%,86% 44%,50% 77%,14% 44%,24% 34%,43% 51%,43% 0,0 0,0 86%,100% 86%,100% 100%,0 100%,0 0) }
+.tabs { gap: 3px }
+.tabs button { padding: 8px 12px; font-size: 14px; border-radius: 5px; color: var(--pit-silver) }
+.tabs button:hover, .tabs [aria-pressed=true] { background: #30323c; color: white }
+.icons .stage { height: clamp(120px, 12vw, 180px) }
+.icons img { height: 32%; max-width: 72%; object-fit: contain; width: auto }
+.swatches { grid-template-columns: repeat(6, minmax(0, 1fr)) }
+.swatches button { text-align: left; padding: 0 0 15px; font-size: 15px; font-weight: 680; text-indent: 16px }
+.swatches button:hover { border-color: var(--pit-silver) }
+.swatches button::before { content: ''; display: block; height: clamp(84px, 8vw, 128px); margin-bottom: 15px; background: var(--swatch); border-bottom: 1px solid var(--line) }
+section small { display: block; color: var(--pit-silver); margin-top: 6px; font-size: 13px; line-height: 1.4; font-weight: 480; letter-spacing: .03em }
+.type { grid-template-columns: 1.3fr 1fr; align-items: baseline; padding: 4% }
+.type strong { font-size: clamp(28px, 5vw, 65px); line-height: 1 }
+.type span { font-size: clamp(20px, 2.4vw, 32px); line-height: 1.2 }
+.type small { margin-top: 20px }
+.social { grid-template-columns: 1.58fr 1fr .85fr }
+.social .stage { height: auto; aspect-ratio: 3/1 }
+.social img { width: 100%; height: auto }
+.social article:last-child .stage { aspect-ratio: 1.61 }
+.social article:last-child img { height: 75%; width: auto; border-radius: 50%; min-height: 0 }
+footer { padding: 32px 0 48px; border-top: 1px solid var(--line) }
+@media (max-width: 1040px) {
+  .swatches { grid-template-columns: repeat(3, 1fr) }
+  .icons { grid-template-columns: repeat(2, 1fr) }
+  .social { grid-template-columns: 1.4fr 1fr }
+  .social article:first-child { grid-column: span 2 }
+  .social article:last-child .stage { aspect-ratio: 1.36 }
+}
+@media (max-width: 760px) {
+  .logos, .type { grid-template-columns: 1fr }
+  .type { gap: 28px; padding: 28px 20px }
+  .type small { margin-top: 12px }
+  .grid img { width: 120px }
+  .mast::after { left: 60% }
+  .mast p { max-width: 54%; font-size: 16px }
+}
+@media (max-width: 600px) {
+  .wrap, nav { width: calc(100% - 36px) }
+  nav img, footer img { width: 120px; height: auto }
+  footer, nav { font-size: 13px }
+  .mast::after { left: 70%; top: -21%; width: 60% }
+  .mast p { max-width: 90%; margin-top: 16px }
+  h1 { font-size: 11vw }
+  h2 { gap: 11px }
+  .bar, .swatches button { font-size: 14px }
+  .tabs button { font-size: 12px; padding: 8px 6px }
+  .bar { gap: 5px; padding: 10px }
+  .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .icons .bar { align-items: start; flex-direction: column; padding: 12px 12px 6px }
+  .icons img { height: 28% }
+  .social { grid-template-columns: 1fr }
+  .social article:first-child { grid-column: auto }
+  .social article:last-child .stage { aspect-ratio: 1.9 }
+  .download { font-size: 15px }
+}
+@media (max-width: 364px) {
+  .logos article:first-child .bar { flex-direction: column }
+  .logos article:first-child .bar a { align-self: end; padding-right: 8px }
+}

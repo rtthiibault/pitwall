@@ -3,10 +3,10 @@
 @font-face { font-family: Archivo; src: url(../assets/hub/archivo-latin-standard-italic.woff2) format('woff2'); font-weight: 100 900; font-style: italic; font-stretch: 62% 125%; font-display: swap }
 :is(#app, #footer, #finder) {
   color: var(--text);
-  --bg: #0c0d11; --bg2: #111217; --bg3: #1d1f25; --text: #f7f8fb; --dim: #90949f; --muted: #a7abb6;
+  --bg: var(--pit-ink); --bg2: #111217; --bg3: #1d1f25; --text: var(--pit-white); --dim: #90949f; --muted: #a7abb6;
   --line: #27292f; --line2: #393c46; --panel: #15161c; --card: var(--panel); --raised: #22242b;
   --l0: var(--bg); --l1: var(--panel); --l2: #1a1b22; --l3: #292b34;
-  --red: #f92432; --red2: #ff4651; --pw: #ff4651; --pw-dim: #fa27351f; --pw-line: #f9243255;
+  --red: var(--pit-red); --red2: #ff4651; --pw: #ff4651; --pw-dim: #fa27351f; --pw-line: #f9243255;
 }
 :root {
   --gutter: clamp(24px, 5.55vw, 100px); --wrap: min(1360px, 100% - var(--gutter) * 2);
@@ -17,7 +17,7 @@ body, body.on-home { --hm-bg: #0c0d11; background: #0c0d11 !important }
 /* Navigation Pitwall. Les pictogrammes conservent leurs dimensions d'origine. */
 .topbar, #bottomnav {
   --bg: #0c0d11;
-  --red: #f22532;
+  --red: var(--pit-red);
   --red2: #ff414b;
   --pw: #ff3845;
   --muted: #a6a8b3;
@@ -35,32 +35,34 @@ body, body.on-home { --hm-bg: #0c0d11; background: #0c0d11 !important }
   z-index: 80;
 }
 .topbar .logo, .pit-foot .logo { gap: 5px; color: white; text-decoration: none }
-.topbar .logo-word, .pit-foot .logo-word {
-  font-size: 23px;
-  font-weight: 900;
-  font-style: italic !important;
-  font-variation-settings: 'wdth' 121;
-  letter-spacing: -.055em;
-}
+.topbar .logo-word, .pit-foot .logo-word { width: 122px; height: auto; flex: none }
+.pit-foot .logo-word { display: inline }
 .topbar .nav { align-items: center; height: 100%; margin: 0 }
 .topbar .nav a { display: flex; align-items: center; height: 100%; color: #b7bac5; font-weight: 570 !important }
 .topbar .nav a.active { font-weight: 690 !important }
 .topbar .nav-ind { background: var(--red) !important; bottom: -1px !important; transform-origin: left center }
 .topbar .top-right { gap: 6px }
 .topbar .top-right :is(.pw-btn, .mgr-btn) {
-  color: #e6e7ed !important;
-  background: transparent;
+  --accent: var(--pit-red);
+  color: var(--pit-white) !important;
+  background: transparent !important;
   border-color: transparent !important;
-  border-radius: 8px !important;
-  transition: background .16s, color .16s;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  position: relative;
 }
-.topbar .top-right .pw-btn { --pw: #ff3c46 }
-.topbar .top-right .pw-btn i { color: #fff; background: #dc1827; border-radius: 4px }
-.topbar .top-right .pw-btn i::before { background: white }
-.topbar .top-right .nav-mgr i { display: none }
-.topbar .top-right .crr-ico { color: #ffcb55 }
-.topbar .top-right :is(.pw-btn, .mgr-btn):is(:hover, .active) { background: #ffffff10 !important; color: white !important }
-.topbar .top-right :is(.pw-btn, .mgr-btn).active { box-shadow: inset 0 -2px var(--red) }
+.topbar .top-right .crr-btn { --accent: var(--pit-gold) }
+.topbar .top-right :is(.pw-btn, .mgr-btn)::after {
+  content: ''; position: absolute; inset: auto 8px -4px; height: 2px;
+  background: var(--accent); transform: scaleX(0) skewX(var(--pit-angle)); transition: transform .18s ease;
+}
+.topbar .top-right :is(.pw-btn, .mgr-btn):is(:hover, :focus-visible, .active)::after { transform: scaleX(1) skewX(var(--pit-angle)) }
+.topbar .top-right .pdw-word { color: var(--pit-white); background: none; padding: 0; letter-spacing: -.025em }
+.topbar .top-right .pdw-word::before { display: none }
+.topbar .top-right .pw-btn i { color: var(--pit-red); background: none; padding: 0 }
+.topbar .top-right .pw-btn i::before { background: currentColor }
+.pit-over .pdw-ico { width: 26px; height: 16px; vertical-align: middle; margin-right: 4px }
+.box-crumb .crr-ico, .pp-l .pass-ico { width: 20px; height: 20px; flex: none }
 .topbar .top-sep { height: 24px; margin-inline: 8px }
 .topbar .wallet { border-radius: 24px !important; background: #1a1b22 !important; gap: 7px; color: white; padding: 6px 12px 6px 8px }
 .topbar .wallet .num { font-weight: 720; font-size: 14px; white-space: nowrap }
@@ -84,7 +86,7 @@ body, body.on-home { --hm-bg: #0c0d11; background: #0c0d11 !important }
   .topbar .logo-word { display: inline }
 }
 @media (min-width: 901px) and (max-width: 1240px) {
-  .topbar .top-right :is(.pw-btn,.mgr-btn) { height: 36px; background: #1a1b22 }
+  .topbar .top-right :is(.pw-btn,.mgr-btn) { height: 36px }
 }
 @media (min-width: 761px) and (max-width: 854px) {
   .topbar .logo-word { display: none }
@@ -101,11 +103,11 @@ body, body.on-home { --hm-bg: #0c0d11; background: #0c0d11 !important }
   #bottomnav a.active { background: linear-gradient(180deg, #f321301a, transparent); color: white }
   #bottomnav a.active::before { content: ''; position: absolute; inset: 0 12% auto; height: 2px; background: var(--red) }
   #bottomnav .nav-badge { top: 3px; right: 7% }
-  #bottomnav a.nav-mgr .f1-ico { margin-top: 0; background: var(--red); color: white }
+  #bottomnav a.nav-mgr .f1-ico { margin-top: 0; background: transparent; box-shadow: none }
 }
 @media (max-width: 560px) {
   :root { --bar: 58px }
-  .topbar .logo-word { display: inline; font-size: 18px }
+  .topbar .logo-word { display: inline; width: 96px }
   .topbar .logo { gap: 2px }
   .topbar .wallet { gap: 4px; padding: 4px 8px 4px 5px }
   .topbar .wallet .num { font-size: 13px }
@@ -115,7 +117,7 @@ body, body.on-home { --hm-bg: #0c0d11; background: #0c0d11 !important }
 @media (min-width: 375px) and (max-width: 409px) {
   .topbar { padding-inline: 10px 14px !important; gap: 4px }
   .topbar .top-right { gap: 3px }
-  .topbar .logo-word { font-size: 16px; font-variation-settings: 'wdth' 108 }
+  .topbar .logo-word { width: 78px }
 }
 @media (max-width: 374px) {
   .topbar .logo-word { display: none }
@@ -177,7 +179,7 @@ html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
 .pit-kicker, .pit-kicker span, .pit-when, .pit-when span, .pit-count, .pit-actions, .pit-btn, .pit-link, .pit-flash .pit-wrap, .pit-flash b, #pitFlash, .pit-by { display: flex; align-items: center }
 .pit-kicker { gap: 15px; color: #c6c7d0 }
 .pit-kicker span { gap: 12px; color: #ff414b }
-.pit-kicker span::before { content: ''; width: 23px; height: 13px; transform: skew(-25deg); background: repeating-linear-gradient(90deg,var(--red) 0 5px,transparent 5px 8px) }
+.pit-kicker span::before { content: ''; width: 23px; height: 13px; transform: skewX(var(--pit-angle)); background: repeating-linear-gradient(90deg,var(--red) 0 5px,transparent 5px 8px) }
 .pit-kicker i, .pit-when i { height: 13px; width: 1px; background: #ffffff52 }
 .pit-hero h1 { margin: 22px 0 17px -2px; font-size: clamp(63px, 5.4vw, 99px); line-height: .98; font-weight: 900; text-transform: uppercase; font-style: italic; color: white; letter-spacing: -.043em; font-variation-settings: 'wdth' 102 }
 .pit-hero h1.long { font-size: clamp(42px, 4vw, 72px); max-width: 54% }
@@ -192,8 +194,8 @@ html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
 .pit-count small { display: block; margin-top: 5px; font-size: 10px; color: #b6b8c2; text-transform: uppercase; font-weight: 650; letter-spacing: .12em }
 .pit-count div + div::before { content: ':'; position: absolute; left: calc(clamp(23px, 2.1vw, 42px) * -.5); transform: translateX(-50%); top: 0; line-height: 1.08; font-size: clamp(26px, 2vw, 38px); color: var(--red); font-weight: 800 }
 .pit-actions { gap: 12px; flex-wrap: wrap }
-.pit-btn { display: inline-flex; gap: 11px; justify-content: center; border-radius: 8px; font-size: 15px; font-weight: 680; padding: 0 21px; min-height: 46px; background: #ed1927; color: #fff; border: 1px solid transparent; transition: background .2s, border-color .2s }
-.pit-btn:hover { background: #ff3440 }
+.pit-btn { display: inline-flex; gap: 11px; justify-content: center; border-radius: 8px; font-size: 15px; font-weight: 680; padding: 0 21px; min-height: 46px; background: var(--pit-action); color: #fff; border: 1px solid transparent; transition: background .2s, border-color .2s }
+.pit-btn:hover { background: #bf1020 }
 .pit-btn.alt { background: #16171d9c; border-color: #ffffff45; backdrop-filter: blur(10px) }
 .pit-btn.alt:hover { background: #32343e }
 .pit-btn svg { width: 18px }
@@ -220,7 +222,7 @@ html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
 .pit-title { margin-bottom: 21px }
 .pit-title h2, .pit-heading h1, .pit-tile h3 { margin: 0; text-transform: uppercase; font-style: italic; font-weight: 900; letter-spacing: -.025em; font-variation-settings: 'wdth' 108; line-height: 1.07 }
 .pit-title h2 { display: flex; gap: 13px; align-items: center; font-size: clamp(23px, 1.86vw, 32px) }
-.pit-title h2::before { content: ''; width: 6px; height: .88em; background: var(--red); transform: skew(-16deg); margin-left: 3px }
+.pit-title h2::before { content: ''; width: 6px; height: .88em; background: var(--red); transform: skewX(var(--pit-angle)); margin-left: 5px }
 .pit-link { display: inline-flex; color: #e5e6ed; font-size: 14px; gap: 8px; font-weight: 600; white-space: nowrap }
 .pit-link svg { color: var(--red2); width: 18px; transition: transform .18s }
 .pit-link:hover svg { transform: translateX(4px) }

@@ -28,6 +28,28 @@
   F1.state = S;
 
   /* =================== Démarrage =================== */
+  // Même version que le script principal pour le calcul en arrière-plan.
+  const workerURL = new URL('simulation-worker.js' + new URL(document.currentScript.src).search, document.currentScript.src);
+  async function initialSimulations(season, weather) {
+    let worker, timeout;
+    try {
+      return await new Promise((resolve, reject) => {
+        worker = new Worker(workerURL);
+        worker.onmessage = ({ data }) => resolve(data);
+        worker.onmessageerror = reject;
+        worker.onerror = (error) => { error.preventDefault(); reject(error); };
+        timeout = setTimeout(reject, 8000);
+        worker.postMessage({ season, weather, priors: F1.ref.TEAM_PRIOR });
+      });
+    } catch {
+      // Certains navigateurs ou hébergeurs interdisent les Workers.
+      return null;
+    } finally {
+      clearTimeout(timeout);
+      worker?.terminate();
+    }
+  }
+
   async function boot() {
     F1.store.load();
     try { S.slip = JSON.parse(sessionStorage.getItem('pitwall:slip')) || []; } catch (e) { S.slip = []; }
@@ -35,12 +57,12 @@
     try { S.series = localStorage.getItem('pitwall:series') === 'wec' ? 'wec' : 'f1'; } catch (e) { S.series = 'f1'; }
     try {
       await loadAll();
-      await prepare();
+      await prepare(true);
     } catch (e) {
       console.error(e);
       S.f1 = F1.data.normalize(F1.FALLBACK, 'fallback');
       pickSeries();
-      await prepare();
+      await prepare(true);
     }
     // portraits : on attend au plus 1,2 s, puis on redessine quand tout est arrivé
     const pp = F1.visuals.loadPortraits([...S.f1.drivers.values(), ...(S.f1.upcoming ? S.f1.upcoming.drivers.values() : [])]);
@@ -57,6 +79,7 @@
     route();
     renderSlip();
     renderFooter();
+    document.dispatchEvent(new Event('pitwall:ready'));
     F1.data.loadMeta().then((m) => { S.meta = m; hub.updateYears(); renderFooter(); });
     runSettlement();
     setInterval(tick, 1000);
@@ -110,7 +133,7 @@
     for (const n of nodes) { let t = n.nodeValue; if (!t || t.length < 3) continue; const o = t; for (const [a, b] of WEC_TXT) t = t.replace(a, b); if (t !== o) n.nodeValue = t; }
   }
 
-  async function prepare() {
+  async function prepare(startup = false) {
     const s = S.season;
     const nx = s.next;
     if (nx) {
@@ -127,22 +150,19 @@
       else if (f.upcoming && f.upcoming.year === y) S.archives[y] = f.upcoming;
       else if (!S.archives[y] && y < f.year) { try { S.archives[y] = await F1.data.loadYear(y); } catch (e) { /* */ } }
     }
-    computeMarkets();
+    const results = startup ? await initialSimulations(s, S.weather) : null;
+    if (s === S.season) computeMarkets(results);
   }
 
-  function computeMarkets() {
+  function computeMarkets(results) {
     const s = S.season;
-    S.sim = null; S.markets = [];
-    if (s.next && s.entrants.length >= 4) {
-      S.sim = F1.model.simulateRace(s, s.next, S.weather);
-      S.markets = F1.markets.buildRace(s, s.next, S.sim);
-    }
+    const runs = results || F1.model.simulateAll(s, S.weather);
+    S.sim = runs.race ? F1.model.raceReport(s.next, runs.race) : null;
+    S.markets = S.sim ? F1.markets.buildRace(s, s.next, S.sim) : [];
     S.mk = null;
-    S.seasonSim = s.entrants.length >= 4 ? F1.model.simulateSeason(s) : null;
+    S.seasonSim = runs.season;
     S.seasonMarkets = S.seasonSim && !s.finished ? F1.markets.buildSeason(s, S.seasonSim) : [];
-    // saison suivante (ex. 2027) : paris long terme ouverts dès maintenant
-    S.upMarkets = [];
-    if (s.upcoming && s.upcoming.entrants.length >= 4) S.upMarkets = F1.markets.buildSeason(s.upcoming, F1.model.simulateSeason(s.upcoming));
+    S.upMarkets = runs.upcoming ? F1.markets.buildSeason(s.upcoming, runs.upcoming) : [];
     // rafraîchir les cotes des sélections du ticket
     const all = new Map();
     [...S.markets, ...S.seasonMarkets, ...S.upMarkets].forEach((m) => m.selections.forEach((x) => all.set(x.sid, { ...x, closes: m.closes, season: x.season || skey(s) })));
@@ -166,7 +186,7 @@
   }
 
   /* =================== Routeur =================== */
-  /* ---------- Pass PitWall : un Pass par Grand Prix réel ---------- */
+  /* ---------- Pass Pitwall : un Pass par Grand Prix réel ---------- */
   const PASS_END = 2 * 36e5;   // le Pass se termine à l'arrivée de la course (≈ 2 h après le départ)
   function passCurrent() {
     const s = S.f1; if (!s || !s.races || !s.races.length) return null;
@@ -358,7 +378,10 @@
 
 
   /* =================== Paddock Wire : actualité F1 et moteur d'impact =================== */
-  const PW_ICON = '<svg class="pdw-ico" viewBox="0 0 32 20" aria-hidden="true"><path d="M1 6.5h5M0 10h6M2 13.5h4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M9 2.5h16.5a1 1 0 0 1 1 1v12.2a1.8 1.8 0 0 0 1.8 1.8H10.6A1.6 1.6 0 0 1 9 15.9Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M26.5 6.5h3a.9.9 0 0 1 .9.9v8.3a1.8 1.8 0 0 1-3.6 0" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="12" y="5.4" width="5.6" height="4.4" fill="currentColor"/><path d="M19.6 5.9h4.2M19.6 9.3h4.2M12 12.6h11.8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>';
+  const PW_ICON = $('.topbar .pdw-ico').outerHTML;
+  const MANAGER_ICON = $('.topbar .f1-ico').outerHTML;
+  const CAREER_ICON = $('.topbar .crr-ico').outerHTML;
+  const PASS_ICON = $('.topbar .pass-ico').outerHTML;
   const PW_CAT = { TECHNIQUE: ['tech', 'Technique'], PADDOCK: ['pad', 'Paddock'], 'RÈGLEMENT': ['reg', 'Règlement'], 'MÉTÉO': ['wx', 'Météo'] };
   const pwAgo = (t) => { const m = Math.max(0, Math.round((Date.now() - t) / 60e3)); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : m < 1440 ? `il y a ${Math.floor(m / 60)} h` : `il y a ${Math.floor(m / 1440)} j`; };
   const pwTime = (t) => new Date(t).toLocaleString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
@@ -458,7 +481,7 @@
         <li><b>Paris</b> : les cotes des pilotes et écuries visés sont multipliées (▲ cote plus haute, ▼ plus basse). Les paris déjà placés gardent leur cote.</li>
         <li><b>Durée</b> : plein effet 48 h, puis effet dégressif jusqu'à 7 jours.</li>
         <li><b>GP Hebdomadaire</b> : non concerné, pour que tout le monde court à armes égales.</li></ul></details></aside>`;
-    return `<section class="pdw-page">${hub.heading('Actualités', 'Paddock Wire', hub.savedLink())}
+    return `<section class="pdw-page">${hub.heading('Actualités', PW_ICON + ' Paddock Wire', hub.savedLink())}
       ${status}
       ${hub.features(items.slice(0, 3))}
       <div class="pdw-grid"><div class="pdw-feed"><div class="pw-tools"><div class="pw-search"><input class="field" id="pwQ" type="search" placeholder="Rechercher un pilote, une écurie, un sujet…" autocomplete="off" value="${esc(S.pwQ || '')}"><span class="muted"><b id="pwCount">${items.length}</b> dépêches</span></div><div class="pdw-chips">${chips}</div>${teamSel}</div>${feed}</div>${side}</div></section>`;
@@ -1255,7 +1278,7 @@
       return `<section class="lgp"><a class="lgp-back" href="#/ligues">← Toutes mes ligues</a><div id="lgPage" data-id="${esc(parts[2])}"><div class="skeleton" style="height:320px"></div></div></section>`;
     }
     const so = SO(), gp = leagueGp(), y = (S.f1 || S.season).year;
-    const head = `<div class="market-head"><div><h1>Mes ligues</h1><div class="muted" style="margin-top:6px">Remplis ta grille de 7 pronos à chaque Grand Prix. Les points marqués depuis le début de la saison font ton classement dans la ligue officielle PitWall et dans tes ligues entre amis.</div></div></div>`;
+    const head = `<div class="market-head"><div><h1>Mes ligues</h1><div class="muted" style="margin-top:6px">Remplis ta grille de 7 pronos à chaque Grand Prix. Les points marqués depuis le début de la saison font ton classement dans la ligue officielle Pitwall et dans tes ligues entre amis.</div></div></div>`;
     const dashHtml = '<div id="lgDash" class="lgd"><div class="skeleton" style="height:150px"></div></div>';
     // accès rapide : pronostic du GP (avec l'échéance), historique, création
     const nextLock = gp && ['quali', 'race'].map((k) => sessionStart(gp, k)).find((t) => t && t.getTime() > Date.now());
@@ -1296,7 +1319,7 @@
     if (!$('#lgList')) return;
     lgCache = leagues;
     const me = so.me.id;
-    const off = `<div class="lg-card official" data-href="#/ligues/l/officielle"><div class="lg-card-h"><span class="lg-ic">${CUP_ICO}</span><div style="min-width:0"><b>Ligue officielle PitWall</b><small>Tous les joueurs · saison ${(S.f1 || S.season).year}</small></div></div>
+    const off = `<div class="lg-card official" data-href="#/ligues/l/officielle"><div class="lg-card-h"><span class="lg-ic">${CUP_ICO}</span><div style="min-width:0"><b>Ligue officielle Pitwall</b><small>Tous les joueurs · saison ${(S.f1 || S.season).year}</small></div></div>
           <div class="lg-card-x" data-lg="officielle"><div class="skeleton" style="height:58px"></div></div><a class="lg-go" href="#/ligues/l/officielle">Classement complet ›</a></div>`;
     list.innerHTML = off + (missing ? '<div class="notice" style="font-size:13px">Les ligues privées ne sont pas encore activées : le propriétaire du site doit exécuter <code>supabase/migration-bet-leagues.sql</code> puis <code>supabase/migration-podium.sql</code> dans Supabase.</div>'
       : leagues.length ? leagues.map((l) => `<div class="lg-card" data-href="#/ligues/l/${l.id}"><div class="lg-card-h"><span class="lg-ic">🏆</span><div style="min-width:0"><b>${esc(l.name)}</b><small>${l.members} membre${l.members > 1 ? 's' : ''}${l.owner === me ? ' · créée par vous' : ''}</small></div></div>
@@ -1304,7 +1327,7 @@
           <div class="lg-card-x" data-lg="${l.id}"><div class="skeleton" style="height:58px"></div></div>
           <a class="lg-go" href="#/ligues/l/${l.id}" aria-label="Voir le classement de la ligue">Classement complet ›</a></div>`).join('')
         : '<div class="card lg-empty"><b>Aucune ligue entre amis</b><span class="muted">Créez-en une et partagez son code (PIT-XXXX), ou rejoignez celle d\'un ami.</span></div>');
-    window.__lgBest = null; fillLeagueCard({ id: 'officielle', name: 'Ligue officielle PitWall', official: true }); leagues.forEach(fillLeagueCard);
+    window.__lgBest = null; fillLeagueCard({ id: 'officielle', name: 'Ligue officielle Pitwall', official: true }); leagues.forEach(fillLeagueCard);
   }
   /* ---------- Mes ligues : statistiques du joueur et des ligues ---------- */
   // points d'un joueur sur une liste de GP disputés, à partir de ses pronostics (serveur, sinon cet appareil pour soi)
@@ -1367,7 +1390,7 @@
     const kpi = (l, v, sub = '', cls = '', id = '') => `<div class="lgd-k ${cls}"${id ? ` id="${id}"` : ''}><small>${l}</small><b>${v}</b>${sub ? `<span>${sub}</span>` : ''}</div>`;
     const gpn = (x) => esc(x.race.nameFr.replace('Grand Prix', 'GP'));
     dash.innerHTML = `<div class="lgd-main"><div class="lgd-score"><small>Mes points · saison ${y}</small><b class="num">${fmt(st.total)}</b><span class="muted">${st.gps ? `${st.gps} Grand${st.gps > 1 ? 's' : ''} Prix joué${st.gps > 1 ? 's' : ''}` : 'Aucune grille notée pour l\'instant'}</span><div class="lgd-rank" id="lgdRank"></div></div>
-        <div class="lgd-kpis">${kpi('Classement officiel', '…', 'ligue PitWall', '', 'lgdOff')}${kpi('Dernier GP', st.last ? `+${st.last.pts}` : '—', st.last ? gpn(st.last) : '')}${kpi('Meilleur GP', st.best ? `+${st.best.pts}` : '—', st.best ? gpn(st.best) : '', st.best && st.best.pts >= 100 ? 'gold' : '')}
+        <div class="lgd-kpis">${kpi('Classement officiel', '…', 'ligue Pitwall', '', 'lgdOff')}${kpi('Dernier GP', st.last ? `+${st.last.pts}` : '—', st.last ? gpn(st.last) : '')}${kpi('Meilleur GP', st.best ? `+${st.best.pts}` : '—', st.best ? gpn(st.best) : '', st.best && st.best.pts >= 100 ? 'gold' : '')}
           ${kpi('Réussite', `${pc(st.hits, st.n)} %`, `${st.hits} bonne${st.hits > 1 ? 's' : ''} réponse${st.hits > 1 ? 's' : ''} sur ${st.n}`)}${kpi('Moyenne', st.gps ? Math.round(st.total / st.gps) : '—', 'points par Grand Prix')}</div></div>
       ${bars.length ? `<div class="lgd-chart"><small class="muted">Points par Grand Prix</small><div class="lgd-bars">${bars.map((x) => `<div class="lgd-bar" title="${esc(x.race.nameFr)} : ${x.pts} pts"><i style="height:${Math.max(4, (x.pts / mx) * 100)}%"></i><span>${esc((x.race.iso || '').toUpperCase() || x.race.round)}</span><b>${x.pts}</b></div>`).join('')}</div></div>` : ''}`;
     const hist = $('#lgHist');
@@ -1434,7 +1457,7 @@
     try {
       const off = el.dataset.id === 'officielle';
       if (!off && !lgCache.length) lgCache = await F1.social.myLeagues();
-      const sel = off ? { id: 'officielle', name: 'Ligue officielle PitWall', official: true } : lgCache.find((l) => String(l.id) === String(el.dataset.id));
+      const sel = off ? { id: 'officielle', name: 'Ligue officielle Pitwall', official: true } : lgCache.find((l) => String(l.id) === String(el.dataset.id));
       if (!sel) { el.innerHTML = '<div class="notice">Ligue introuvable : vous n\'en faites peut-être plus partie.</div>'; return; }
       const html = await leagueBoardHtml(sel);
       if ($('#lgPage')) $('#lgPage').innerHTML = html;
@@ -1586,7 +1609,7 @@
     h += `
       <header class="box">
         ${ghost || `<div class="pit-game-art" aria-hidden="true">${hub.art('monza')}</div>`}
-        <div class="box-l"><div class="box-crumb"><span class="hq-live"></span>${isCareer() ? 'Quartier général de la Carrière' : 'Quartier général du F1 Manager'}</div>
+        <div class="box-l"><div class="box-crumb">${isCareer() ? CAREER_ICON : MANAGER_ICON}${isCareer() ? 'Quartier général de la Carrière' : 'Quartier général du F1 Manager'}</div>
           <h1 class="box-team">${ch ? esc(ch.name) : 'Votre écurie'}</h1>
           <div class="box-crew">${crew}${leagueBadge(league)}</div>${pcWallet(m.pc, isCareer() ? 'Carrière' : 'F1 Manager')}</div>
         <i class="box-line" aria-hidden="true"></i>
@@ -1710,7 +1733,7 @@
     const pop = c.pop || 40;
     const ring = (v, lbl, sub) => `<div class="crx-ring" style="--v:${v}"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" class="t"/><circle cx="22" cy="22" r="19" class="v" pathLength="100" stroke-dasharray="${v} 100"/></svg><b>${v}</b><span><small>${lbl}</small>${sub}</span></div>`;
     const head = `<header class="crx-head" style="--tc:${col}">${ch ? `<div class="crx-head-car" aria-hidden="true">${F1.visuals.car(ch.id, { view: 'side', shadow: false, number: m.number || (drvM && drvM.number), numTeam: ch.id, sponsor: livery(m) })}</div>` : `<div class="pit-game-art" aria-hidden="true">${hub.art('singapour')}</div>`}
-        <div class="crx-id"><span class="crx-kicker">${crIco('<path d="M8 4h8v5a4 4 0 0 1-8 0Z"/><path d="M12 13v4M8.5 20h7"/>')}Carrière · saison ${c.over ? c.over.season : c.season}</span>
+        <div class="crx-id"><span class="crx-kicker">${CAREER_ICON}Carrière · saison ${c.over ? c.over.season : c.season}</span>
           <h1>${ch ? esc(ch.name) : 'Nouvelle écurie'}</h1>
           ${drvM ? `<div class="crx-drivers">${crDrvChip(drvM, m.number || drvM.number, ch, 'Pilote')}${mate ? crDrvChip(mate, mate.number, ch, 'Coéquipier') : ''}</div>` : '<p>Signez une écurie et deux pilotes pour lancer la saison.</p>'}${pcWallet(m.pc, 'Carrière')}</div>
         <div class="crx-stats">${ring(pop, 'Popularité', pop >= 70 ? 'Star du paddock' : pop >= 50 ? 'Apprécié' : pop >= 30 ? 'Discret' : 'Contesté')}
@@ -2539,7 +2562,7 @@
   }
   function pagePass() {
     const P = F1.store.pass(), M = MG(), T = M.PASS_TIERS;
-    if (!P.gp) return '<div class="notice">Le Pass PitWall se prépare : le calendrier des Grands Prix est en cours de chargement.</div>';
+    if (!P.gp) return '<div class="notice">Le Pass Pitwall se prépare : le calendrier des Grands Prix est en cours de chargement.</div>';
     const pg = M.passProgress(P.xp), tier = pg.tier, cur = passCurrent(), race = cur && cur.id === P.gp ? cur.race : null;
     const main = (P.skins || [])[0], L = main ? M.liveryInfo(main) : null, col = (L && (L.colors || L.c)) || ['#e10600', '#f1f2f4', '#111', '#fff'];
     const ready = F1.store.passReady();
@@ -2556,7 +2579,7 @@
     const earn = [['Course F1 Manager ou Carrière', M.PASS_XP_RACE], ['Tentative au GP Hebdo', M.PASS_XP_WEEKLY], ['Grille de pronos complète', M.PASS_XP_GRILLE], ['Bonne réponse de grille', M.PASS_XP_GOOD], ['Objectif du jour', M.PASS_XP_OBJ], ['Point presse ou qualifs (Carrière)', M.PASS_XP_CAREER_ACT]];
     const hist = (P.done || []).filter((d) => d.gp).slice(-6).reverse().map((d) => `<span class="pp-h">${esc(d.name)} <b>${d.tier}/${T}</b></span>`).join('');
     return `<section class="pp-hero" style="--k1:${col[0]};--k2:${col[1]};--k3:${col[2] || col[1]}">
-        <div class="pp-l"><small>${race ? flag(race.iso, 'sm') : ''} Pass PitWall · tous les modes de jeu</small><h1>${esc(P.name)}</h1>
+        <div class="pp-l"><small>${PASS_ICON}${race ? flag(race.iso, 'sm') : ''} Pass Pitwall · tous les modes de jeu</small><h1>${esc(P.name)}</h1>
           <div class="pp-end"><span>Se termine à l'arrivée de la course, dans</span><div class="pp-cd" data-cd="${P.end}">${['j', 'h', 'min', 's'].map((u, i) => `<span><b data-u="${i}">--</b><small>${u}</small></span>`).join('')}</div></div>
           <div class="pp-lvl"><div class="pp-ring"><b>${tier}</b><small>/ ${T}</small></div><div class="pp-prog"><div class="pp-bar"><i style="width:${(P.xp / M.PASS_XP_MAX) * 100}%"></i></div>
             <span>${tier >= T ? 'Pass terminé : toutes les récompenses sont atteintes' : `${fmt(pg.cur)} / ${fmt(pg.need)} XP vers le palier ${tier + 1} · ${fmt(P.xp)} / ${fmt(M.PASS_XP_MAX)} XP`}</span></div>
@@ -2603,7 +2626,7 @@
     const sp = livery(m) || {};
     const pcur = passCurrent(), ids = [...new Set([...P.liveries, ...((P.skins && P.skins.length ? P.skins : pcur ? pcur.skins : []))])];
     const opts = [{ id: null, name: 'Livrée d\'équipe', desc: ch.name, tier: 0 }, ...ids.map((id) => ({ ...MG().liveryInfo(id), id, tier: (P.skins || []).indexOf(id) === 1 ? 6 : 12 }))];
-    return `<section class="lv-pick"><div class="lv-h"><div><h3>Livrée de la monoplace</h3><small class="muted">Chaque Pass PitWall offre la livrée du pays de son Grand Prix (palier 12, et une variante carbone au palier 6 pour les Pass de 2 semaines). Les logos de vos sponsors restent appliqués par-dessus.</small></div><a class="link" href="#/pass">Pass PitWall →</a></div>
+    return `<section class="lv-pick"><div class="lv-h"><div><h3>Livrée de la monoplace</h3><small class="muted">Chaque Pass Pitwall offre la livrée du pays de son Grand Prix (palier 12, et une variante carbone au palier 6 pour les Pass de 2 semaines). Les logos de vos sponsors restent appliqués par-dessus.</small></div><a class="link" href="#/pass">Pass Pitwall →</a></div>
       <div class="lv-grid">${opts.map((o) => {
         const own = !o.id || P.liveries.includes(o.id), on = cur === o.id;
         return `<button class="lv-opt ${on ? 'on' : ''} ${own ? '' : 'locked'}" ${own && !on ? `data-action="lv-set" data-id="${o.id || ''}"` : 'disabled'}>
@@ -2839,7 +2862,6 @@
     const cost = F1.store.extraCost(), ok = F1.store.canPayExtra();
     return `<button class="${cls}" data-action="${act}" ${ok ? '' : 'disabled'} title="Les 3 courses gratuites reviennent dans ${refill}">Course supplémentaire · ${jt(cost)}</button><div class="muted" style="font-size:12px;margin-top:6px;text-align:center">0/${F1.store.racesPerDay()} gratuite · recharge dans ${refill}${ok ? '' : ' · solde de jetons insuffisant'}</div>`;
   }
-  const F1_ICON = '<svg class="f1-ico" viewBox="-1.5 -0.5 68 23" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4.3 15.8 2.7 13.7 1.7 12V5.7Q1.7 4.7 2.7 4.7H9.7Q10.7 4.7 10.7 5.7V10"/><circle cx="11" cy="16.7" r="5"/><circle cx="50" cy="16.7" r="5"/><path d="M16 20.3H32C34 20.3 35.5 18 37.3 18H44"/><path d="M14.7 8.3C18 6.5 20.5 1.9 24.7 1.9H28.3Q29.7 2 30 4L30.7 6.7"/><path d="M27 8.1 36 6.3Q37.7 6 38.7 7L41.3 9.1"/><path d="M30.7 6.7 31.3 9.3Q32.3 10.3 35 10L42 9.8"/><path d="M41.3 9.1 49.7 9.7Q52.7 9.9 55.3 10.7L62 14.7Q64 15.4 64 16.7V18Q64 20.3 62.3 20.3H58"/></svg>';
   // Texte lisible sur une couleur d'écurie : noir sur les couleurs claires, blanc sur les foncées
   const inkOn = (hex) => { const n = parseInt(String(hex).replace('#', '').slice(0, 6), 16); if (isNaN(n)) return '#fff'; const l = (0.2126 * ((n >> 16) & 255) + 0.7152 * ((n >> 8) & 255) + 0.0722 * (n & 255)) / 255; return l > 0.6 ? '#0b0d10' : '#fff'; };
   // Préférences d'affichage (gardées sur cet appareil)
@@ -3849,7 +3871,7 @@
     if (m.driver && m.chassis) {
       const add = (k, ic, t, href) => { const n = railCount(k); if (n) out.push({ ic, t: t(n), sub: 'F1 Manager', href }); };
       add('rd', '🔧', (n) => `${n} pièce${n > 1 ? 's' : ''} prête${n > 1 ? 's' : ''} à installer`, '#/manager/rd');
-      add('passe', '🎟️', (n) => `${n} palier${n > 1 ? 's' : ''} du Pass PitWall à récupérer`, '#/pass');
+      add('passe', '🎟️', (n) => `${n} palier${n > 1 ? 's' : ''} du Pass Pitwall à récupérer`, '#/pass');
       add('ecurie', '🎯', (n) => `${n} objectif${n > 1 ? 's' : ''} du jour à récupérer`, '#/manager');
       add('sponsors', '💼', (n) => `${n} contrat${n > 1 ? 's' : ''} de sponsor terminé${n > 1 ? 's' : ''}`, '#/manager/sponsors');
       add('hebdo', '🌐', () => 'Prime du GP Hebdo à récupérer', '#/manager/hebdo');

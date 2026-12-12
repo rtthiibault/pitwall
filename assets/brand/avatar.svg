@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Pitwall</title>
+  <g id="art">
+    <rect width="512" height="512" fill="#FF3344"/>
+    <g transform="translate(78 144) scale(3.5)">
+    <path fill="#F7F8FB" d="M22 0H82C98 0 106 9 101 23C97 36 85 45 68 45H46L54 28H70C75 28 78 26 79 23C81 19 79 17 74 17H14Z
+      M8 23H49L30 64H6L17 40H0Z"/>
+    </g>
+  </g>
+</svg>

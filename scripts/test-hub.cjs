@@ -27,7 +27,24 @@ async function check(browser, width) {
   };
   const click = (selector) => page.locator(selector).first().click();
   const content = (selector) => page.locator(selector).first().innerText();
+  await page.addInitScript(() => {
+    window.lightsOrder = [];
+    document.addEventListener('animationstart', (event) => {
+      if (event.animationName !== 'pit-ignition') return;
+      const pod = event.target.closest('.pod');
+      window.lightsOrder.push([...pod.parentNode.children].indexOf(pod));
+    });
+  });
   await go('', '.pit-hero');
+  await page.waitForSelector('#lights', { state: 'detached' });
+  assert.deepEqual(await page.evaluate(() => window.lightsOrder), [0, 0, 1, 1, 2, 2, 3, 3, 4, 4]);
+  assert.equal(await page.locator('#footer a[href="identite/"]').count(), 1);
+  assert.ok(await page.locator('.topbar use, #bottomnav use').evaluateAll((icons) =>
+    icons.length === 6 && icons.every((icon) => {
+      const svg = icon.closest('svg');
+      if (!svg.getBoundingClientRect().width) return true;
+      return icon.getBBox().width > 0 && getComputedStyle(svg).backgroundColor === 'rgba(0, 0, 0, 0)';
+    })));
   assert.match(await content('h1'), /BAHREÏN/i);
   assert.match(await content('#pitMini'), /2026/);
   const menu = (selector) => page.locator(selector).evaluateAll((items) => items.map((item) => item.dataset.r));

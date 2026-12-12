@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 38" width="60" height="38">
+  <title>Paddock Wire</title>
+  <g id="art">
+    <path fill="#FF3344" d="M7 9H19L17 14H5ZM2 17H15L13 22H0ZM6 25H11L9 30H4Z"/>
+    <path fill="#FF3344" fill-rule="evenodd" d="M26 3H59L49 31Q48 35 44 35H13ZM29 9L25 19H35L39 9ZM42.5 9L41 12.5H50L51.5 9ZM40 15.5L38.5 19H47.5L49 15.5ZM23 23L21 28H44L46 23Z"/>
+  </g>
+</svg>
