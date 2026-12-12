@@ -58,22 +58,70 @@ img.flag { width: 26px; height: 18px; object-fit: cover; border-radius: 3px; box
 img.flag.sm { width: 18px; height: 12px; border-radius: 2px; }
 img.flag.lg { width: 54px; height: 36px; border-radius: 5px; }
 
-/* ---------- Feux de départ (chargement) ---------- */
-.lights {
-  position: fixed; inset: 0; z-index: 1000; background: #000;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px;
-  transition: opacity 0.6s var(--ease), visibility 0.6s;
+/* ---------- Grille de départ ---------- */
+.lights[open] {
+  --lamp: clamp(24px, min(8.7vw, 8vh), 43px);
+  position: fixed; inset: 0; width: 100%; max-width: none; height: 100%; max-height: none;
+  margin: 0; border: 0; padding: 18px 0 42px; overflow: hidden;
+  color: var(--pit-white); background: radial-gradient(ellipse at center, #1a1b22, #0c0d11 55%, #07080a);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: clamp(16px, 5vh, 44px); transition: opacity .23s ease-in;
 }
-.lights.out { opacity: 0; visibility: hidden; }
-.lights-gantry { display: flex; gap: 14px; padding: 18px 22px; background: #111; border-radius: 14px; box-shadow: 0 0 0 2px #1d1d1d, 0 30px 80px rgba(0,0,0,.8); position: relative; }
-.lights-gantry::before { content: ''; position: absolute; left: -30px; right: -30px; top: 50%; height: 10px; background: #161616; z-index: -1; transform: translateY(-50%); }
-.pod { width: 58px; background: #050505; border-radius: 10px; padding: 8px; display: grid; gap: 8px; box-shadow: inset 0 0 0 2px #1c1c1c; }
-.pod i { display: block; width: 42px; height: 42px; border-radius: 50%; background: #1a0303; box-shadow: inset 0 -4px 8px rgba(0,0,0,.8); transition: background 0.05s, box-shadow 0.05s; }
-.pod i:nth-child(n+3) { background: #141414; }
-.pod.on i:nth-child(-n+2) { background: radial-gradient(circle at 40% 35%, #ff8a80, #ff1200 45%, #a00000); box-shadow: 0 0 22px 4px rgba(255, 20, 0, 0.75), inset 0 -3px 6px rgba(0,0,0,.4); }
-.lights-caption { font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: #666; font-size: 13px; text-align: center; padding: 0 16px; }
-.lights-caption b { color: #fff; }
-@media (max-width: 480px) { .pod { width: 46px; } .pod i { width: 30px; height: 30px; } .lights-gantry { gap: 8px; padding: 12px; } }
+.lights-caption:focus { outline: none }
+.lights::backdrop { background: transparent }
+.lights.fade { opacity: 0 }
+html:has(.lights[open]) { overflow: hidden }
+.lights-logo { display: block; width: min(60vw, 43vh, 320px); height: auto }
+.lights-gantry {
+  position: relative; display: flex; gap: calc(.26 * var(--lamp)); padding: calc(.34 * var(--lamp));
+  border-radius: 14px; background: linear-gradient(165deg, #31323a, #17181d 56%); border: 1px solid #44454a;
+  box-shadow: inset 0 1px #ffffff18, 0 2px 0 #020305, 0 25px 65px #000a;
+}
+.lights-gantry::before {
+  content: ''; position: absolute; z-index: -1; top: 50%; left: -50vw; right: -50vw;
+  height: calc(var(--lamp) * .55); transform: translateY(-50%);
+  background: linear-gradient(#33343d, #101116 32%, #06070b 90%, #1c1e24);
+  mask-image: linear-gradient(90deg, transparent 20%, black 47% 53%, transparent 80%);
+}
+.lights .pod {
+  background: #07080a; border-radius: 9px; padding: calc(var(--lamp) * .18);
+  display: grid; gap: calc(.15 * var(--lamp)); box-shadow: 0 1px 0 #ffffff17, 0 -1px 1px #060609;
+}
+.lights .pod i {
+  display: block; width: var(--lamp); height: var(--lamp); border-radius: 50%; background-color: #211519;
+  background-image: radial-gradient(#03050855 1px, transparent 1.4px), linear-gradient(150deg,#ffffff15,transparent 65%);
+  background-size: 4px 4px, 100% 100%; box-shadow: inset 0 2px 5px #000a, 0 1px #ffffff10;
+}
+.lights .pod i:nth-child(n+3) { background-color: #191b21 }
+/* Les dix lentilles passent au rouge sans dépendre des calculs JavaScript. */
+.lights .pod i:nth-child(-n+2) { position: relative }
+.lights .pod i:nth-child(-n+2)::after {
+  content: ''; position: absolute; inset: 0; border-radius: 50%;
+  will-change: opacity;
+  animation: pit-ignition 24ms linear var(--delay) both;
+  background-color: #ff1025;
+  background-size: 4px 4px, 100% 100%;
+  background-image: radial-gradient(#ffc8b475 .85px, transparent 1.35px), radial-gradient(circle at 42% 42%, #ff553f, #ff1018 55%, #b2000b);
+  box-shadow: 0 0 9px #ff0015e6, 0 0 26px 4px #ff142075, inset 0 -2px 6px #9f000880;
+}
+@keyframes pit-ignition { from { opacity: 0 } to { opacity: 1 } }
+.lights.go .pod i:nth-child(-n+2)::after { display: none }
+.lights-caption { padding: 0 10px; text-align: center; color: var(--pit-silver); font-size: clamp(9px, 2.45vw, 12px); letter-spacing: .15em; font-weight: 600; text-transform: uppercase }
+.lights-caption b { color: var(--pit-white) }
+.lights-skip {
+  position: absolute; bottom: max(8px, env(safe-area-inset-bottom)); right: 3vw;
+  display: flex; gap: 8px; align-items: center; padding: 12px; color: var(--pit-silver); font-size: 13px;
+}
+.lights-skip svg { color: var(--pit-red) }
+.lights-skip:hover { color: white }
+@media (max-height: 430px) {
+  .lights[open] { --lamp: min(7vh, 8vw); padding: 0; gap: 12px }
+  .lights-skip { right: 0; bottom: 0 }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lights[open] { transition: none }
+  .lights .pod i:nth-child(-n+2)::after { animation: none }
+}
 
 /* ---------- Barre du haut ---------- */
 .topbar {

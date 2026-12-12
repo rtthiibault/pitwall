@@ -60,7 +60,7 @@
   }
 
   /* ---- Simulation d'un Grand Prix ---- */
-  function simulateRace(season, race, weather) {
+  function runRace(season, race, weather) {
     const st = strengths(season, race, weather);
     const N = st.length;
     const seed = hash(`${season.key || season.year}-${race.round}-${st.map((x) => x.id + x.s.toFixed(3)).join()}-${race.qualifying ? 'q' : ''}`);
@@ -145,6 +145,11 @@
         c.sprintWin[best]++;
       }
     }
+    return { c, st, teams, idx, N };
+  }
+
+  // Les fonctions du rapport restent sur le fil principal. Les tirages sont transférables.
+  function raceReport(race, { c, st, teams, idx, N }) {
     const P = (v) => v / N_RACE;
     const drivers = st.map((x, i) => ({
       id: x.id, teamId: x.teamId, s: x.s,
@@ -161,6 +166,19 @@
       finishersOver: finCdf, margin: Object.fromEntries(Object.keys(c.margin).map((l) => [l, P(c.margin[l])])),
       poleWins: P(c.poleWins), wGrid: { p1: P(c.wGrid.p1), p2: P(c.wGrid.p2), p3: P(c.wGrid.p3), p4: P(c.wGrid.p4) },
       expFinishers: c.finishers.reduce((s, v, k) => s + v * k, 0) / N_RACE,
+    };
+  }
+
+  function simulateRace(season, race, weather) {
+    return raceReport(race, runRace(season, race, weather));
+  }
+
+  function simulateAll(season, weather) {
+    const enough = season.entrants.length >= 4;
+    return {
+      race: enough && season.next ? runRace(season, season.next, weather) : null,
+      season: enough ? simulateSeason(season) : null,
+      upcoming: season.upcoming?.entrants.length >= 4 ? simulateSeason(season.upcoming) : null,
     };
   }
 
@@ -229,5 +247,5 @@
     return pa * (pb / (1 - pa)) * (pc / (1 - pa - pb));
   }
 
-  F1.model = { simulateRace, simulateSeason, toOdds, harville, PTS, SPTS, hash };
+  F1.model = { simulateRace, simulateSeason, simulateAll, raceReport, toOdds, harville, PTS, SPTS, hash };
 })(globalThis.F1 = globalThis.F1 || {});

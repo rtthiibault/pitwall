@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36">
+  <title>Pass Pitwall</title>
+  <g id="art">
+    <g transform="rotate(-12 18 18)">
+      <path fill="#F7F8FB" fill-rule="evenodd" d="M2 7H24V29H2V22A4 4 0 0 0 2 14ZM14 12L9 24H14L19 12Z"/>
+      <path fill="#FF3344" d="M27 7H34V14A4 4 0 0 0 34 22V29H27Z"/>
+    </g>
+  </g>
+</svg>

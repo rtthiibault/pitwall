@@ -49,7 +49,7 @@
     { id: 'mgr_rd', cat: 'manager', icon: '🔬', title: 'Bureau d\'études', desc: 'Développer 5 pièces en R&D', reward: 100, goal: (s) => ({ v: Object.keys((s.manager || {}).parts || {}).length, max: 5 }) },
     { id: 'mgr_mk5', cat: 'manager', icon: '🧬', title: 'Spécification ultime', desc: 'Amener une pièce au niveau Mk V', reward: 200 },
     { id: 'mgr_pkg', cat: 'manager', icon: '📦', title: 'Package complet', desc: 'Développer toutes les pièces d\'une branche de R&D', reward: 200 },
-    { id: 'pass_season', cat: 'manager', icon: '🎟️', title: 'Pass bouclé', desc: 'Atteindre le palier 12 d\'un Pass PitWall', reward: 300, goal: (s) => { const P = (s.manager && s.manager.pass) || {}, MG = F1.manager; return { v: ((P.done || []).filter((d) => d.gp && d.tier >= 12).length + (P.gp && MG && MG.passTier(P.xp) >= 12 ? 1 : 0)) ? 1 : 0, max: 1 }; } },
+    { id: 'pass_season', cat: 'manager', icon: '🎟️', title: 'Pass bouclé', desc: 'Atteindre le palier 12 d\'un Pass Pitwall', reward: 300, goal: (s) => { const P = (s.manager && s.manager.pass) || {}, MG = F1.manager; return { v: ((P.done || []).filter((d) => d.gp && d.tier >= 12).length + (P.gp && MG && MG.passTier(P.xp) >= 12 ? 1 : 0)) ? 1 : 0, max: 1 }; } },
     { id: 'mgr_tunnel', cat: 'manager', icon: '🎲', title: 'Coup de poker', desc: 'Réussir un pari en soufflerie', reward: 100 },
     { id: 'mgr_staff', cat: 'manager', icon: '🎧', title: 'Muret au complet', desc: 'Pourvoir les 5 postes du muret', reward: 200, goal: (s) => ({ v: Object.values((s.manager || {}).staff || {}).filter(Boolean).length, max: 5 }) },
     { id: 'mgr_garage', cat: 'manager', icon: '🧰', title: 'Garage dernier cri', desc: 'Cumuler 25 niveaux d\'équipements de garage', reward: 250, goal: (s) => ({ v: Object.values((s.manager || {}).garage || {}).reduce((a, x) => a + (+x || 0), 0), max: 25 }) },
@@ -556,7 +556,7 @@
       r.amount = r.min + Math.round(Math.random() * (r.max - r.min));
       if (!p.got) p.got = {};
       p.got[tier] = { cur: r.cur, n: r.amount };
-      creditChest(r.cur, r.amount, `Pass ${p.name || 'PitWall'} : ${r.name} (palier ${tier})`);
+      creditChest(r.cur, r.amount, `Pass ${p.name || 'Pitwall'} : ${r.name} (palier ${tier})`);
     } else if (r.kind === 'token') p.tokens = (p.tokens || 0) + 1;
     else if (r.kind === 'livery' && !p.liveries.includes(r.id)) p.liveries.push(r.id);
     p.claimed[tier] = Date.now();

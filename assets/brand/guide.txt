@@ -1,0 +1,36 @@
+PITWALL
+Repères graphiques
+
+LOGO
+Sur fond sombre, utiliser « pitwall ». Sur fond clair, utiliser « pitwall-clair ».
+Les deux versions en une couleur servent aux impressions monochromes.
+Le symbole peut être utilisé seul pour les petits formats.
+Conserver les proportions et laisser autour du logo au moins la largeur du I.
+À moins de 115 px de large, préférer le symbole seul.
+Les fichiers SVG contiennent les tracés du lettrage et ne nécessitent aucune police.
+
+COULEURS
+Rouge départ    #FF3344   Symbole, repères et états actifs
+Asphalte        #0C0D11   Fond principal
+Blanc           #F7F8FB   Texte et lettrage
+Argent          #AAB0BF   Informations secondaires sur fond sombre
+Or              #FFCA55   Carrière et récompenses
+Rouge action    #DA1429   Boutons avec texte blanc
+
+TYPOGRAPHIE
+Archivo Black Italic (graisse 900, largeur 108 %) pour les grands titres.
+Archivo (graisses 400 à 700) pour les textes. Chiffres tabulaires pour les temps.
+Les tracés des numéros des pilotes restent propres à chaque écurie.
+Les deux fontes web variables sont fournies avec la licence SIL Open Font License.
+
+PICTOGRAMMES
+Paddock Wire, F1 Manager, Carrière et Pass sont conçus pour les fonds sombres.
+Conserver les parties transparentes du dessin sans ajouter de cartouche.
+
+RÉSEAUX SOCIAUX
+avatar        512 × 512 px    Photo de profil, recadrage circulaire possible
+banniere     1500 × 500 px    Couverture horizontale
+partage      1200 × 630 px    Carte de partage
+apple-touch-icon 180 × 180 px Raccourci sur l’écran d’accueil
+
+Pitwall est un site indépendant créé pour les fans de Formule 1.

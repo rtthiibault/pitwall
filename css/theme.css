@@ -44,7 +44,7 @@ body.mgr-bg::before { background: linear-gradient(180deg, color-mix(in srgb, var
 .logo, .logo span em, .logo-word, .section-h h2, .hero h1, .fav .bignum, .fav .lname, .pod-step .blk, .tbl .pos, .h2h .side .n, .h2h .vs,
 .market-head h1, .tslot .nn, .race-card .rn, .slip-h h3, .modal-box h2, .gteam-h h3, .gdrv .gnum, .ginfo .lname, .rating-big, .race-lap,
 .trow .tp, .big-pos, .mk b, .tunnel-h, .race-flag, .hq-id h1, .hq-name, .radio-cd, .radio-pick, .pw-box, .nav a.nav-mgr, .btn, .slip-fab, .tab, .seg button { font-style: normal !important; }
-.lights-caption, .cd-box small, .sess small, .fav .rank, .boost .bt, .tbl th, .stat small, .gteam .rank, .pc-big small, .stage-cap small,
+.cd-box small, .sess small, .fav .rank, .boost .bt, .tbl th, .stat small, .gteam .rank, .pc-big small, .stage-cap small,
 .rd-kpis small, .rd-branch b, .rd-cat, .rd-badge.reco, .ctraits small, .hq-id small, .hq-hud small, .hq-kpi small, .hq-rail a, .pnl-h b,
 .stf small, .bulletin small, .radio-h, .plan-h > b, .pw-cell > small, .pw-mode button, .btn, .slip-fab, .pu-tag, .upper {
   text-transform: none !important; letter-spacing: 0 !important;
