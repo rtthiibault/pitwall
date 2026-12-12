@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T08:06:27.671Z",
+ "updated": "2026-12-12T08:36:31.134Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T08:36:27.671Z",
+ "next": "2026-12-12T09:06:31.134Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_n2a14k",
+   "timestamp": "2026-12-12T08:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Russell s'offre un somptueux cadeau et plaisante sur la réduction du budget de son mariage",
+   "summary": "George Russell s'est offert un cadeau de Noël avant l'heure en faisant l'acquisition de l'un des trois exemplaires de la Mercedes-AMG PureSpeed World Champions Edition, une série extrêmement limitée reprenant la livrée de la monoplace de Formule 1 championne…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-s-offre-un-somptueux-cadeau-et-plaisante-sur-la-reduction-du-budget-de,214315.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hynysjkwkaavkwg.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T08:36:31.134Z"
+  },
   {
    "id": "news_enfnt8",
    "timestamp": "2026-12-12T07:27:00.000Z",
@@ -895,19 +908,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_7_-27.jpg",
    "impact": null,
    "firstSeen": "2026-12-10T07:56:21.722Z"
-  },
-  {
-   "id": "news_ecayt8",
-   "timestamp": "2026-12-10T06:48:00.000Z",
-   "category": "PADDOCK",
-   "title": "Toyota et Haas F1 envoient un champion japonais de 31 ans en F2",
-   "summary": "Champion de Super Formula en 2024 et quadruple champion de Super GT, Sho Tsuboi a décidé de donner une nouvelle orientation à sa carrière en rejoignant le championnat de Formule 2 en 2027, à l'âge de 31 ans. Le pilote japonais évoluera au sein de l'écurie…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/toyota-et-haas-f1-envoient-un-champion-japonais-de-31-ans-en-f2,214228.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/dsc00734-460.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T07:26:18.554Z"
   }
  ]
 }
