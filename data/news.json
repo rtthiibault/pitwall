@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T10:06:42.031Z",
+ "updated": "2026-12-12T10:36:45.819Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T10:36:42.031Z",
+ "next": "2026-12-12T11:06:45.819Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 71
+   "n": 69
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1jwvuz3",
+   "timestamp": "2026-12-12T10:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "Colton Herta a refusé le poste de réserviste chez Cadillac F1 : « Je veux courir »",
+   "summary": "La tentative du pilote californien de rejoindre le championnat du monde de Formule 1 aura été un sacré feuilleton qui semble arriver à son terme. Cadillac lui ayant préféré Valtteri Bottas pour 2027, malgré les points de Super Licence requis, Colton Herta a…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/colton-herta-a-refuse-le-poste-de-reserviste-chez-cadillac-f1-je-veux-courir.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_03326004_121-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T10:36:45.819Z"
+  },
   {
    "id": "news_1sm3z8h",
    "timestamp": "2026-12-12T09:29:47.000Z",
@@ -896,19 +909,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_6_-25.jpg",
    "impact": null,
    "firstSeen": "2026-12-10T10:57:03.890Z"
-  },
-  {
-   "id": "news_1d8d4av",
-   "timestamp": "2026-12-10T09:52:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lawson : J'ai eu un peu l'impression que Red Bull attendait que j'échoue",
-   "summary": "Liam Lawson a révélé qu'il s'est interrogé sur les raisons qui poussaient Racing Bulls à retarder la prolongation de son contrat pour 2027, et qu'il s'est même demandé si l'équipe attendait qu'il échoue pour le remplacer. L'équipe a signé le meilleur résultat…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lawson-j-ai-eu-un-peu-l-impression-que-red-bull-attendait-que-j-echoue,214257.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_12_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T10:26:43.167Z"
   }
  ]
 }
