@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T07:36:23.868Z",
+ "updated": "2026-12-12T08:06:27.671Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T08:06:23.868Z",
+ "next": "2026-12-12T08:36:27.671Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 72
+   "n": 71
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_enfnt8",
+   "timestamp": "2026-12-12T07:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton affirme avoir rajeuni son organisme de deux ans et demi",
+   "summary": "Lewis Hamilton aborde la trêve hivernale avec un état d'esprit radicalement différent de celui qui était le sien douze mois plus tôt, après une première saison particulièrement éprouvante chez Ferrari. Encouragé par les progrès réalisés en 2026, malgré une…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-affirme-avoir-rajeuni-son-organisme-de-deux-ans-et-demi,214294.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_32_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T08:06:27.671Z"
+  },
   {
    "id": "news_16ja32s",
    "timestamp": "2026-12-12T07:25:24.000Z",
@@ -895,19 +908,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/dsc00734-460.jpg",
    "impact": null,
    "firstSeen": "2026-12-10T07:26:18.554Z"
-  },
-  {
-   "id": "news_vmqvk0",
-   "timestamp": "2026-12-10T06:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 répond à Alonso sur la dangerosité de sa monoplace",
-   "summary": "Mike Krack a réagi aux déclarations de Fernando Alonso, qui avait estimé que piloter son Aston Martin avait parfois été à la limite du dangereux au cours de la saison 2026 de Formule 1, en raison de l'important différentiel de vitesse avec ses adversaires dans…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-repond-a-alonso-sur-la-dangerosite-de-sa-monoplace,214262.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_179_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T06:26:11.533Z"
   }
  ]
 }
