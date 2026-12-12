@@ -136,7 +136,7 @@ Ne mettez **jamais** la clé *service_role* dans le site.
 
 ## Pilotes et monoplaces
 - Les portraits proviennent de Wikimedia Commons. Les crédits et les licences figurent en pied de page, dans `data/portraits.json` et, pour les copies locales, dans [assets/portraits/credits.json](assets/portraits/credits.json).
-- Les deux visuels WebP de `assets/hub/` sont des illustrations générées par IA. Ils habillent les bandeaux et servent de visuels de remplacement lorsque les médias ne fournissent pas de photo accessible.
+- Les photos de course de `assets/photos/` proviennent de Wikimedia Commons et sont sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Les miniatures de Lukas Raich, Liauzh, Gzzz, Steffen Prößdorf et Jason Puddephatt sont recadrées à l’affichage. Les liens vers chaque original sont dans `js/hub.js` et dans « Crédits et licences » en pied de page.
 - La police Archivo est hébergée localement sous [licence OFL](assets/hub/Archivo-OFL.txt). Les drapeaux proviennent de [flag-icons](https://github.com/lipis/flag-icons) sous [licence MIT](assets/flags/LICENSE).
 - **Monoplaces 3D** : il s'agit du modèle « F1 2026 concept polygon model » (`assets/f1-2026.glb`), affiché avec Three.js.
   Ferrari (SF-26), McLaren (MCL40), Aston Martin (AM26), Racing Bulls, Red Bull (RB22), Williams, Alpine, Audi (R26), Cadillac (MAC-26) et Mercedes (W17) ont leur propre modèle (`assets/f1/*.glb`, correspondance `F1_MODEL` dans `js/car3d.js`), chargé à la demande, avec sa livrée d'origine. Les décalcomanies (sponsors, numéros) et l'habitacle ont été retirés à la conversion ; même repère et mêmes essieux que le modèle générique, donc l'atelier R&D fonctionne à l'identique. Vérifiez la licence de chaque modèle avant diffusion.

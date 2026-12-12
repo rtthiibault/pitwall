@@ -11,6 +11,7 @@
     const fullName = (d) => [d.given, d.family].join(' ');
     const url = (s) => /^https:\/\/\S+$/i.test(s) ? esc(s) : '#';
     const paths = {
+      camera: 'M3 6.5h4L9 4h6l2 2.5h4a1 1 0 0 1 1 1V19a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.5a1 1 0 0 1 1-1ZM16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
       search: 'M20.5 20.5 16 16M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0',
       next: 'm9 5 7 7-7 7', prev: 'm15 5-7 7 7 7',
       go: 'M4 12h16m-7-7 7 7-7 7', back: 'M20 12H4m7-7-7 7 7 7', out: 'M5 19 19 5M6 5h13v13',
@@ -147,21 +148,36 @@
       toast(icon('save'), exists ? 'Article retiré' : 'Article enregistré dans <a href="#/favoris">mes favoris</a>');
     }
     const savedLink = () => `<a class="pit-btn alt" href="#/favoris">${icon('save')}Mes favoris</a>`;
-    function storyArt(x, team, tags, i) {
-      // Si l’éditeur ne sert pas sa vignette, privilégier les personnes réellement citées.
-      const photo = /verstappen/i.test(x.title) ? 1 : team === 'mclaren' ? 0 : team === 'ferrari' ? 3 : team === 'mercedes' ? 2 : null;
-      if (photo === null) {
-        const people = tags.drivers.map(driver).filter((d) => d && F1.visuals.portrait(d.id)).slice(0, 2);
-        if (people.length) return `<div class="pit-press">${people.map(face).join('')}</div>`;
-      }
-      return `<div class="pit-art a${photo ?? (i % 2 ? 2 : 3)}" title="Illustration générée par IA"></div>`;
+    // Miniatures Wikimedia Commons sous CC BY-SA 4.0, créditées en pied de page.
+    const photos = {
+      spielberg: { title: 'Charles Leclerc en Autriche en 2023', by: 'Lukas Raich', source: 'https://commons.wikimedia.org/wiki/File:FIA_F1_Austria_2023_Nr._16_(4).jpg' },
+      sakhir: { title: 'Lewis Hamilton à Bahreïn en 2026', by: 'Liauzh', source: 'https://commons.wikimedia.org/wiki/File:2026_Bahrain_GP_-_Ferrari_-_Lewis_Hamilton_-_Qualifying.jpg' },
+      monza: { title: 'Lewis Hamilton sur la grille à Monza en 2026', by: 'Gzzz', source: 'https://commons.wikimedia.org/wiki/File:Hamilton_Italian_Grand_Prix_2026_(2).jpg' },
+      piastri: { title: 'Oscar Piastri à Zandvoort en 2026', by: 'Steffen Prößdorf', source: 'https://commons.wikimedia.org/wiki/File:2026-08-21_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2340.jpg' },
+      zandvoort: { title: 'Charles Leclerc et Oscar Piastri aux Pays-Bas en 2026', by: 'Steffen Prößdorf', source: 'https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_2908.jpg' },
+      verstappen: { title: 'Max Verstappen à Bahreïn en 2026', by: 'Liauzh', source: 'https://commons.wikimedia.org/wiki/File:2026_Bahrain_GP_-_Red_Bull_-_Max_Verstappen_-_FP2.jpg' },
+      silverstone: { title: 'Lando Norris et George Russell à Silverstone en 2026', by: 'Jason Puddephatt', source: 'https://commons.wikimedia.org/wiki/File:Lando_Norris_McLaren_and_George_Russell_Mercedes_(55383745796).jpg' },
+      antonelli: { title: 'Kimi Antonelli à Bahreïn en 2026', by: 'Liauzh', source: 'https://commons.wikimedia.org/wiki/File:2026_Bahrain_GP_-_Mercedes_-_Kimi_Antonelli_-_Race.jpg' },
+      singapour: { title: 'Lewis Hamilton à Singapour en 2026', by: 'Liauzh', source: 'https://commons.wikimedia.org/wiki/File:2026_Singapore_GP_-_Ferrari_-_Lewis_Hamilton_-_Sprint_Race.jpg' }
+    };
+    const art = (key) => `<img class="pit-art" loading="lazy" src="assets/photos/${key}.jpg" title="${photos[key].title} · © ${photos[key].by}" alt="">`;
+    const driverPhoto = { max_verstappen: 'verstappen', piastri: 'piastri', hamilton: 'singapour',
+      leclerc: 'spielberg', antonelli: 'antonelli', norris: 'silverstone', russell: 'silverstone' };
+    const teamPhoto = { mclaren: 'piastri', ferrari: 'sakhir', mercedes: 'antonelli', red_bull: 'verstappen' };
+    function storyArt(team, tags, i) {
+      // Si la photo de l’éditeur est indisponible, privilégier les pilotes cités.
+      const photo = tags.drivers.length === 1 && driverPhoto[tags.drivers[0]];
+      if (photo) return art(photo);
+      const people = tags.drivers.map(driver).filter((d) => d && F1.visuals.portrait(d.id)).slice(0, 2);
+      if (people.length) return `<div class="pit-press">${people.map(face).join('')}</div>`;
+      return art(teamPhoto[team] || (i % 2 ? 'silverstone' : 'zandvoort'));
     }
     function story(x, i) {
       const tags = pwTags(x);
       const team = tags.teams[0];
       const topic = team ? F1.teamShort(team) : x.category || 'Paddock';
       return `<article class="pit-story"><a href="${url(x.url)}" target="_blank" rel="noopener noreferrer">
-        <div class="pit-shot">${storyArt(x, team, tags, i)}
+        <div class="pit-shot">${storyArt(team, tags, i)}
           ${url(x.image) !== '#' ? `<img loading="lazy" src="${url(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
           <span style="--team:${team ? F1.teamColor(team) : 'var(--red)'}">${esc(topic)}</span>
         </div><div class="pit-by">${esc(x.source)} <span>·</span> ${icon('clock')}${pwAgo(Date.parse(x.timestamp))}</div>
@@ -193,9 +209,15 @@
       const next = r === s.next;
       const place = r.nameFr.replace(/^Grand Prix /, '');
       const phase = next ? 'Prochain Grand Prix' : r.results ? 'Dernier Grand Prix' : 'Résultats en attente';
-      return `<section class="pit-hero${r.circuitId === 'bahrain' ? '' : ' pit-away'}"><div class="pit-wrap">
+      return `<section class="pit-hero"><div class="pit-wrap">
         <div class="pit-kicker"><span>${phase}</span><i></i>Manche ${pad(r.round)} / ${s.races.length}</div>
         <h1 class="${place.length > 13 ? 'long' : ''}">Grand Prix<br>${esc(place)} ${flag(r)}</h1>
+        <div class="pit-photo">
+          <img class="pit-scene" fetchpriority="high" src="assets/photos/spielberg.jpg" alt="${photos.spielberg.title}">
+          <button type="button" class="pit-credit" data-action="credits" aria-label="Voir les crédits photos">
+            ${icon('camera')}Spielberg 2023<span> · © ${photos.spielberg.by}</span>
+          </button>
+        </div>
         <div class="pit-when"><span>${icon('calendar')}${dateRange(r)}</span><i></i><span>${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)}</span></div>
         ${next ? `<div class="pit-count" data-cd="${r.date.getTime()}" aria-label="Compte à rebours avant le départ${estimate(s) ? ' estimé' : ''}" title="Départ${estimate(s) ? ' estimé' : ''} à ${time(r.date)}">
           ${['Jours', 'Heures', 'Minutes', 'Secondes'].map((u, i) => `<div><b data-u="${i}">00</b><small>${u}</small></div>`).join('')}</div>` : ''}
@@ -300,15 +322,15 @@
         <div>${dateRange(r)}${winner ? `<b>${icon('cup')}${esc(winner.family)}</b>` : icon('go')}</div></a>`;
     }
     const modes = [
-      ['ligues', 'Pronostics et ligues', 'Sept pronostics par Grand Prix à jouer entre amis.', 0],
-      ['manager', 'F1 Manager', 'Recrute un pilote et développe ta monoplace.', 2],
-      ['carriere', 'Carrière', 'Dispute une saison complète, course après course.', 3],
-      ['paris', 'Paris virtuels', 'Mise tes jetons sur les résultats du week-end.', 0],
-      ['pass', 'Pass Pitwall', 'Débloque des récompenses en jouant.', 3],
-      ['manager/hebdo', 'GP hebdomadaire', 'Affronte les autres managers à armes égales.', 2]
+      ['ligues', 'Pronostics et ligues', 'Sept pronostics par Grand Prix à jouer entre amis.', 'zandvoort'],
+      ['manager', 'F1 Manager', 'Recrute un pilote et développe ta monoplace.', 'monza'],
+      ['carriere', 'Carrière', 'Dispute une saison complète, course après course.', 'piastri'],
+      ['paris', 'Paris virtuels', 'Mise tes jetons sur les résultats du week-end.'],
+      ['pass', 'Pass Pitwall', 'Débloque des récompenses en jouant.'],
+      ['manager/hebdo', 'GP hebdomadaire', 'Affronte les autres managers à armes égales.']
     ];
-    const tiles = (rows) => `<div class="pit-grid">${rows.map(([key, name, sub, art]) => `<a class="pit-tile" href="#/${key}">
-      <div class="pit-art a${art}"></div><h3>${name}${icon('go')}</h3><span>${sub}</span></a>`).join('')}</div>`;
+    const tiles = (rows) => `<div class="pit-grid">${rows.map(([key, name, sub, photo]) => `<a class="pit-tile" href="#/${key}">
+      ${art(photo)}<h3>${name}${icon('go')}</h3><span>${sub}</span></a>`).join('')}</div>`;
 
 
     /* Calendrier, séances et résultats */
@@ -674,6 +696,6 @@
       }
     });
 
-    return { page, navigation, updateYears, season, driver, articles, features, bookmark, savedLink, heading, footer };
+    return { page, navigation, updateYears, season, driver, articles, features, bookmark, savedLink, heading, footer, photos, art };
   };
 })(window.F1);

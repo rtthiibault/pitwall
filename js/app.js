@@ -1066,7 +1066,16 @@
   function credits() {
     const all = F1.visuals.allPortraits();
     const ids = Object.keys(all);
-    modal(`<h2>Crédits photos</h2><p class="muted" style="font-size:13px;margin-top:0">Portraits issus de Wikimedia Commons, sous licences libres (Creative Commons, etc.). Merci aux photographes.</p>
+    modal(`<h2>Crédits photos</h2>
+      <p class="pit-license muted">Les photos de piste et des stands proviennent de Wikimedia Commons et sont sous licence
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+        Pitwall utilise les miniatures de Commons et adapte le cadrage à la taille de l’écran.</p>
+      <div class="pit-attributions">${Object.entries(hub.photos).map(([key, p]) => `
+        <a href="${p.source}" target="_blank" rel="noopener">
+          <img src="assets/photos/${key}.jpg" loading="lazy" alt="">
+          <span><b>${p.title}</b><br><span class="muted">© ${p.by} · Voir sur Commons ↗</span></span>
+        </a>`).join('')}</div>
+      <h3>Portraits des pilotes</h3>
       <div style="display:grid;gap:8px;font-size:13px">${ids.map((id) => { const p = all[id]; const d = hub.driver(id) || { given: '', family: id }; return `<div class="row" style="flex-wrap:nowrap">${ava(id)}<div><b>${esc(d.given + ' ' + d.family)}</b><br><span class="muted">© ${esc(p.artist || 'voir la page du fichier')} · ${esc(p.license || 'licence libre')} · <a href="${esc(p.page || p.file || p.wiki || '#')}" target="_blank" rel="noopener" style="text-decoration:underline">source</a></span></div></div>`; }).join('') || '<span class="muted">Aucun portrait chargé.</span>'}</div>
       <div class="row" style="margin-top:18px"><span class="sp"></span><button class="btn sm" data-action="close-modal">Fermer</button></div>`);
   }
@@ -1576,7 +1585,7 @@
     if (cc) h += `<div class="crr-band"><span class="crr-tag">${CUP_ICO}Mode Carrière</span><b>Saison ${cc.over ? cc.over.season : cc.season}</b><span>${cc.over ? 'Saison terminée' : `Grand Prix ${cc.gp + 1} sur ${(S.f1 || S.season).races.length} · course ${cc.run + 1} sur ${F1.store.RUNS_PER_GP}`}</span><a href="#/carriere/championnat">Voir le championnat</a></div>`;
     h += `
       <header class="box">
-        ${ghost || '<div class="pit-game-art" aria-hidden="true"><div class="pit-art a2"></div></div>'}
+        ${ghost || `<div class="pit-game-art" aria-hidden="true">${hub.art('monza')}</div>`}
         <div class="box-l"><div class="box-crumb"><span class="hq-live"></span>${isCareer() ? 'Quartier général de la Carrière' : 'Quartier général du F1 Manager'}</div>
           <h1 class="box-team">${ch ? esc(ch.name) : 'Votre écurie'}</h1>
           <div class="box-crew">${crew}${leagueBadge(league)}</div>${pcWallet(m.pc, isCareer() ? 'Carrière' : 'F1 Manager')}</div>
@@ -1700,7 +1709,7 @@
     const formTxt = (f) => (f >= 2 ? 'En feu' : f >= 1 ? 'Confiant' : f <= -2 ? 'Sous pression' : f <= -1 ? 'Tendu' : 'Neutre');
     const pop = c.pop || 40;
     const ring = (v, lbl, sub) => `<div class="crx-ring" style="--v:${v}"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" class="t"/><circle cx="22" cy="22" r="19" class="v" pathLength="100" stroke-dasharray="${v} 100"/></svg><b>${v}</b><span><small>${lbl}</small>${sub}</span></div>`;
-    const head = `<header class="crx-head" style="--tc:${col}">${ch ? `<div class="crx-head-car" aria-hidden="true">${F1.visuals.car(ch.id, { view: 'side', shadow: false, number: m.number || (drvM && drvM.number), numTeam: ch.id, sponsor: livery(m) })}</div>` : '<div class="pit-game-art" aria-hidden="true"><div class="pit-art a3"></div></div>'}
+    const head = `<header class="crx-head" style="--tc:${col}">${ch ? `<div class="crx-head-car" aria-hidden="true">${F1.visuals.car(ch.id, { view: 'side', shadow: false, number: m.number || (drvM && drvM.number), numTeam: ch.id, sponsor: livery(m) })}</div>` : `<div class="pit-game-art" aria-hidden="true">${hub.art('singapour')}</div>`}
         <div class="crx-id"><span class="crx-kicker">${crIco('<path d="M8 4h8v5a4 4 0 0 1-8 0Z"/><path d="M12 13v4M8.5 20h7"/>')}Carrière · saison ${c.over ? c.over.season : c.season}</span>
           <h1>${ch ? esc(ch.name) : 'Nouvelle écurie'}</h1>
           ${drvM ? `<div class="crx-drivers">${crDrvChip(drvM, m.number || drvM.number, ch, 'Pilote')}${mate ? crDrvChip(mate, mate.number, ch, 'Coéquipier') : ''}</div>` : '<p>Signez une écurie et deux pilotes pour lancer la saison.</p>'}${pcWallet(m.pc, 'Carrière')}</div>
@@ -4048,7 +4057,8 @@
     const av = $('#avatar');
     { const L = MG().leagueFor(F1.store.mgr()); av.classList.add('ring'); av.dataset.lg = L.id; av.style.setProperty('--lr', L.color); av.title = `Mon compte · ligue ${L.name}`; }
     if (p.avatar) { if (!av.querySelector('img') || av.querySelector('img').getAttribute('src') !== p.avatar) av.innerHTML = `<img src="${esc(p.avatar)}" alt="">`; }
-    else av.textContent = (p.name || '?').slice(0, 1).toUpperCase();
+    else if (p.name) av.textContent = p.name.slice(0, 1).toUpperCase();
+    else av.innerHTML = '<span class="avatar-empty" aria-hidden="true"></span>';
     achBadge(); avatarBadge();
     // solde de PitCoins du mode affiché (F1 Manager ou Carrière), mis à jour à chaque achat ou gain, sans recharger la page
     { const v = Math.round(F1.store.mgr().pc || 0);
@@ -4090,7 +4100,7 @@
       <div style="margin:4px 0 14px"><button class="btn sm ghost low-btn ${lowMode() ? 'on' : ''}" data-action="low-mode" title="Désactive les effets visuels lourds et limite la carte de course à 24 images par seconde">Config basse${lowMode() ? ' ✓' : ''}</button></div>
       Données : <a href="https://github.com/jolpica/jolpica-f1" target="_blank" rel="noopener">Jolpica F1 API</a> (successeur d'Ergast) · Météo : <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · Source : ${src}${s.updated ? ' · maj ' + DTF.format(s.updated) : ''}${meta}
       · <button class="link" data-action="reload" style="text-decoration:underline">Actualiser</button><br><br>
-      Portraits sous licences libres de Wikimedia Commons · <button class="link" data-action="credits" style="text-decoration:underline">crédits photos</button> · <a href="assets/flags/LICENSE">Drapeaux</a> · <a href="assets/hub/Archivo-OFL.txt">Police Archivo</a> · Bannière et illustrations de remplacement générées par IA.<br><br>
+      Photos et portraits de Wikimedia Commons · <button class="link" data-action="credits" style="text-decoration:underline">Crédits et licences</button> · <a href="assets/flags/LICENSE">Drapeaux</a> · <a href="assets/hub/Archivo-OFL.txt">Police Archivo</a><br><br>
       Jeu gratuit à jetons virtuels, sans argent réel ni gain matériel. Site de fans non officiel, sans lien avec la Formula One Group, la FIA, l'ACO, le WEC ou les écuries. Les cotes sont des estimations statistiques et n'ont qu'une valeur ludique.</div>`;
   }
 

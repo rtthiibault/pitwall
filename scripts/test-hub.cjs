@@ -35,14 +35,35 @@ async function check(browser, width) {
   assert.deepEqual(await menu('.top-right [data-r]'), ['paddock', 'manager', 'carriere', 'pass', 'amis', 'profil']);
   assert.deepEqual(await menu('#bottomnav a'), ['', 'ligues', 'paris', 'mes-paris', 'calendrier', 'classements', 'succes', 'manager']);
   assert.equal(await page.locator('#bottomnav').isVisible(), width <= 900);
-  const height = (selector) => page.locator(selector).evaluate((el) => Math.round(el.getBoundingClientRect().height));
-  assert.equal(await height('#avatar'), width <= 560 ? 32 : 36);
-  assert.equal(await height('.topbar'), width <= 560 ? 53 : 59);
-  if (width <= 900) assert.equal(await height('#bottomnav'), 64);
-  else {
-    assert.equal(await height('#nav [data-r="ligues"]'), 36);
-    assert.equal(await height('.top-right .nav-mgr'), 34);
+  // Les dimensions des icônes sont indépendantes de la hauteur des barres de navigation.
+  const sizes = (selector) => page.locator(selector).evaluateAll((icons) => icons.map((icon) => {
+    const { width, height } = icon.getBoundingClientRect();
+    return [width, height];
+  }));
+  const avatar = width <= 560 ? 32 : 36;
+  assert.deepEqual(await sizes('#avatar'), [[avatar, avatar]]);
+  assert.deepEqual(await sizes('.topbar .logo-mark, .topbar .pdw-ico, #wallet svg, #friendsBtn svg'),
+    [[38, 22], [30, 19], [22, 22], [20, 20]]);
+  if (width <= 900) {
+    assert.deepEqual(await sizes('#bottomnav svg'), [...Array(7).fill([22, 22]), [36, 22]]);
+  } else {
+    assert.deepEqual(await sizes('.top-right .mgr-btn svg'), [[40, 14], [16, 16], [18, 18]]);
   }
+  await page.locator('.pit-scene').evaluate((img) => img.decode());
+  await click('.pit-credit');
+  await page.waitForSelector('#modal .pit-attributions');
+  const sources = await page.locator('.pit-attributions a').evaluateAll((items) => items.map((item) => item.href));
+  const photos = (await fs.readdir('assets/photos')).filter((name) => name.endsWith('.jpg'));
+  assert.equal(new Set(sources).size, photos.length);
+  assert.ok(sources.every((src) => src.startsWith('https://commons.wikimedia.org/wiki/File:')));
+  assert.equal(await page.locator('.pit-license a[href*="creativecommons.org/licenses/by-sa/4.0/"]').count(), 1);
+  const thumbs = await page.locator('.pit-attributions img').evaluateAll((images) => Promise.all(images.map(async (img) => {
+    img.loading = 'eager';
+    await img.decode();
+    return img.getAttribute('src').split('/').pop();
+  })));
+  assert.deepEqual(thumbs.sort(), photos.sort());
+  await click('#modal [data-action=close-modal]');
   await click('#avatar');
   await page.waitForSelector('#umenu [href="#/notifications"]');
   await page.keyboard.press('Escape');

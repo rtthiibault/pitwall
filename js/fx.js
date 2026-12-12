@@ -220,7 +220,7 @@
     // <html> à chaque image forçait le recalcul des styles de toute la page, très coûteux sur les pages chargées.)
     let layer = document.querySelector('.bg-stripes');
     if (!layer) { layer = document.createElement('div'); layer.className = 'bg-stripes'; layer.setAttribute('aria-hidden', 'true'); document.body.prepend(layer); }
-    if (reduce || low || stripes.on) return; stripes.on = true;
+    if (reduce || low || stripes.on || getComputedStyle(layer).display === 'none') return; stripes.on = true;
     const bar = () => document.querySelector('.topbar'), SLOPE = 0.62;
     let t = 0, last = performance.now(), lastY = scrollY, v = 0;
     const tile = () => (innerWidth <= 760 ? [1100, 690] : [1600, 1000]);

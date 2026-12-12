@@ -10,15 +10,120 @@
 }
 :root {
   --gutter: clamp(24px, 5.55vw, 100px); --wrap: min(1360px, 100% - var(--gutter) * 2);
-  --bar: 59px; --gap: clamp(20px, 2.4vw, 42px);
+  --bar: 70px; --gap: clamp(20px, 2.4vw, 42px);
 }
 body, body.on-home { --hm-bg: #0c0d11; background: #0c0d11 !important }
 .bg-stripes { display: none }
-/* Sur tablette, garder les dimensions des boutons et libérer la place du mot-symbole. */
+/* Navigation Pitwall. Les pictogrammes conservent leurs dimensions d'origine. */
+.topbar, #bottomnav {
+  --bg: #0c0d11;
+  --red: #f22532;
+  --red2: #ff414b;
+  --pw: #ff3845;
+  --muted: #a6a8b3;
+  --line: #ffffff19;
+  --line2: #ffffff25;
+  --text: #fff;
+  background: #0c0d11 !important;
+  color: var(--text);
+}
+.topbar {
+  height: var(--bar);
+  padding: 0 clamp(20px, 3.2vw, 66px) !important;
+  gap: clamp(18px, 2.2vw, 38px);
+  border-bottom: 1px solid var(--line) !important;
+  z-index: 80;
+}
+.topbar .logo, .pit-foot .logo { gap: 5px; color: white; text-decoration: none }
+.topbar .logo-word, .pit-foot .logo-word {
+  font-size: 23px;
+  font-weight: 900;
+  font-style: italic !important;
+  font-variation-settings: 'wdth' 121;
+  letter-spacing: -.055em;
+}
+.topbar .nav { align-items: center; height: 100%; margin: 0 }
+.topbar .nav a { display: flex; align-items: center; height: 100%; color: #b7bac5; font-weight: 570 !important }
+.topbar .nav a.active { font-weight: 690 !important }
+.topbar .nav-ind { background: var(--red) !important; bottom: -1px !important; transform-origin: left center }
+.topbar .top-right { gap: 6px }
+.topbar .top-right :is(.pw-btn, .mgr-btn) {
+  color: #e6e7ed !important;
+  background: transparent;
+  border-color: transparent !important;
+  border-radius: 8px !important;
+  transition: background .16s, color .16s;
+}
+.topbar .top-right .pw-btn { --pw: #ff3c46 }
+.topbar .top-right .pw-btn i { color: #fff; background: #dc1827; border-radius: 4px }
+.topbar .top-right .pw-btn i::before { background: white }
+.topbar .top-right .nav-mgr i { display: none }
+.topbar .top-right .crr-ico { color: #ffcb55 }
+.topbar .top-right :is(.pw-btn, .mgr-btn):is(:hover, .active) { background: #ffffff10 !important; color: white !important }
+.topbar .top-right :is(.pw-btn, .mgr-btn).active { box-shadow: inset 0 -2px var(--red) }
+.topbar .top-sep { height: 24px; margin-inline: 8px }
+.topbar .wallet { border-radius: 24px !important; background: #1a1b22 !important; gap: 7px; color: white; padding: 6px 12px 6px 8px }
+.topbar .wallet .num { font-weight: 720; font-size: 14px; white-space: nowrap }
+.topbar .friends-btn { color: #d9dae0; border: 0; background: transparent; margin-inline: 4px }
+.topbar .friends-btn:is(:hover, .active), .topbar .wallet:hover { background: #272831 !important; color: white }
+.topbar #avatar.ring { box-shadow: 0 0 0 2px var(--bg), 0 0 0 3px var(--lr) !important; background: #21232b !important }
+.topbar #avatar .av-badge { top: -5px !important; right: -6px !important; font-size: 11px; background: var(--red) }
+.topbar .avatar-empty { display: grid; justify-items: center; gap: 2px }
+.topbar .avatar-empty::before, .topbar .avatar-empty::after { content: ''; border: 1.6px solid currentColor }
+.topbar .avatar-empty::before { width: 6px; height: 6px; border-radius: 50% }
+.topbar .avatar-empty::after { width: 13px; height: 6px; border-radius: 9px 9px 0 0; border-bottom: 0 }
+@media (min-width: 1361px) {
+  .topbar .top-right .pw-btn .pdw-word { display: block }
+}
+@media (max-width: 1420px) {
+  .topbar { padding-inline: 22px !important; gap: 16px }
+  .topbar .top-right { gap: 4px }
+  .topbar .top-sep { margin-inline: 4px }
+}
+@media (min-width: 990px) and (max-width: 1120px) {
+  .topbar .logo-word { display: inline }
+}
+@media (min-width: 901px) and (max-width: 1240px) {
+  .topbar .top-right :is(.pw-btn,.mgr-btn) { height: 36px; background: #1a1b22 }
+}
 @media (min-width: 761px) and (max-width: 854px) {
   .topbar .logo-word { display: none }
 }
-@media (max-width: 560px) { :root { --bar: 53px } }
+@media (max-width: 900px) {
+  :root { --bar: 62px }
+  .topbar { padding-inline: 16px !important; gap: 8px }
+  #bottomnav {
+    z-index: 78; inset: auto 0 0; border: 0; border-radius: 0;
+    padding: 0 6px env(safe-area-inset-bottom);
+    grid-template-columns: repeat(4, minmax(0, 1fr)) repeat(2, minmax(0, 1.18fr)) minmax(0, 1fr) minmax(0, 1.12fr) !important;
+  }
+  #bottomnav a { gap: 5px; place-content: center; height: 62px; font-weight: 600; border-radius: 0 }
+  #bottomnav a.active { background: linear-gradient(180deg, #f321301a, transparent); color: white }
+  #bottomnav a.active::before { content: ''; position: absolute; inset: 0 12% auto; height: 2px; background: var(--red) }
+  #bottomnav .nav-badge { top: 3px; right: 7% }
+  #bottomnav a.nav-mgr .f1-ico { margin-top: 0; background: var(--red); color: white }
+}
+@media (max-width: 560px) {
+  :root { --bar: 58px }
+  .topbar .logo-word { display: inline; font-size: 18px }
+  .topbar .logo { gap: 2px }
+  .topbar .wallet { gap: 4px; padding: 4px 8px 4px 5px }
+  .topbar .wallet .num { font-size: 13px }
+  .topbar .friends-btn { margin-inline: 2px }
+  .topbar .top-right { gap: 5px }
+}
+@media (min-width: 375px) and (max-width: 409px) {
+  .topbar { padding-inline: 10px 14px !important; gap: 4px }
+  .topbar .top-right { gap: 3px }
+  .topbar .logo-word { font-size: 16px; font-variation-settings: 'wdth' 108 }
+}
+@media (max-width: 374px) {
+  .topbar .logo-word { display: none }
+}
+@media (max-width: 384px) {
+  #bottomnav a { font-size: 8.5px !important }
+}
+
 body:not(.on-mgr):not(.has-slip) main#app { width: var(--wrap); max-width: none; padding: 46px 0 32px }
 body.on-home main#app { padding: 0 0 40px !important; width: auto !important; max-width: none }
 .pit-wrap { width: var(--wrap); margin: 0 auto }
@@ -37,9 +142,36 @@ html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
 
 /* Prochain départ */
 .pit-hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: clamp(465px, 35.2vw, 630px); background: #090a0d; overflow: hidden }
-.pit-hero::before, .pit-hero::after { position: absolute; inset: 0; content: ''; z-index: -1 }
-.pit-hero::before { background: url(../assets/hub/sakhir.webp) center right / cover no-repeat }
-.pit-hero::after { background: linear-gradient(90deg, #090a0eee, #07080cb5 25%, #06080c1a 53%, transparent 75%), linear-gradient(0deg,#07080eb0,transparent 23%) }
+.pit-photo { position: absolute; inset: 0; pointer-events: none }
+.pit-scene {
+  position: absolute; z-index: -2; right: -20%; width: 92%; height: 100%; object-fit: cover;
+  mask-image: linear-gradient(90deg, transparent, black 27%);
+}
+.pit-photo::after {
+  position: absolute; inset: 0; content: ''; z-index: -1;
+  background: linear-gradient(90deg, #090a0d 25%, #090a0dd9 34%, transparent 58%),
+              linear-gradient(0deg, #090a0dee, transparent 26%, transparent 75%, #090a0d7a);
+}
+.pit-credit {
+  pointer-events: auto; position: absolute; bottom: 12px; right: 3.2%;
+  display: flex; align-items: center; padding: 8px; font-size: 12px; color: #c2c3ca;
+  font-weight: 500; text-shadow: 0 1px 3px #000;
+}
+.pit-credit .pit-i { width: 15px; margin-right: 7px }
+.pit-credit span { white-space: pre }
+.pit-credit:hover { color: white; text-decoration: underline }
+.pit-attributions { display: grid; gap: 12px; margin: 20px 0 24px; font-size: 13px }
+.pit-attributions a { display: flex; gap: 12px; align-items: center; line-height: 1.45 }
+.pit-attributions a:hover b, .pit-license a { text-decoration: underline }
+.pit-attributions img { border-radius: 6px; width: 80px; height: 48px; object-fit: cover }
+.pit-license { line-height: 1.5; font-size: 14px }
+@media (max-width: 700px) {
+  .pit-photo { position: relative; height: 49vw; margin: -4px calc(50% - 50vw) 8px }
+  .pit-scene { width: 128%; right: -21%; mask-image: linear-gradient(180deg, transparent, black 22% 76%, transparent) }
+  .pit-photo::after, .pit-credit span { display: none }
+  .pit-credit { bottom: 0; right: 3%; font-size: 10px; padding: 3px 8px }
+  .pit-credit .pit-i { width: 13px; margin-right: 5px }
+}
 .pit-hero .pit-wrap { padding: clamp(38px, 3.2vw, 60px) 0 }
 .pit-kicker, .pit-over, .pit-flash b, .pit-shot > span, .pit-year { font-size: 12px; text-transform: uppercase; letter-spacing: .12em; font-weight: 750 }
 .pit-kicker, .pit-kicker span, .pit-when, .pit-when span, .pit-count, .pit-actions, .pit-btn, .pit-link, .pit-flash .pit-wrap, .pit-flash b, #pitFlash, .pit-by { display: flex; align-items: center }
@@ -47,7 +179,7 @@ html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
 .pit-kicker span { gap: 12px; color: #ff414b }
 .pit-kicker span::before { content: ''; width: 23px; height: 13px; transform: skew(-25deg); background: repeating-linear-gradient(90deg,var(--red) 0 5px,transparent 5px 8px) }
 .pit-kicker i, .pit-when i { height: 13px; width: 1px; background: #ffffff52 }
-.pit-hero h1 { margin: 22px 0 17px -2px; font-size: clamp(63px, 5.4vw, 99px); line-height: .91; font-weight: 900; text-transform: uppercase; font-style: italic; color: white; letter-spacing: -.043em; font-variation-settings: 'wdth' 102 }
+.pit-hero h1 { margin: 22px 0 17px -2px; font-size: clamp(63px, 5.4vw, 99px); line-height: .98; font-weight: 900; text-transform: uppercase; font-style: italic; color: white; letter-spacing: -.043em; font-variation-settings: 'wdth' 102 }
 .pit-hero h1.long { font-size: clamp(42px, 4vw, 72px); max-width: 54% }
 .pit-flag { width: 1.6em; border-radius: 3px; vertical-align: middle; object-fit: cover; aspect-ratio: 5/3; box-shadow: 0 0 0 1px #ffffff18 }
 .pit-hero h1 .pit-flag { width: .63em; vertical-align: .13em; transform: skewX(-10deg) }
@@ -97,11 +229,7 @@ html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
 .pit-story, .pit-shot, .pit-tile { position: relative; min-width: 0 }
 .pit-shot, .pit-tile { overflow: hidden; border-radius: 12px; aspect-ratio: 16/9; background: var(--panel) }
 .pit-shot img, .pit-art { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; transition: transform .4s ease }
-.pit-art { background: url(../assets/hub/paddock.webp) top left / 201% 201% no-repeat }
-.pit-art.a1 { background-position: top right }
-.pit-art.a2 { background-position: bottom left }
-.pit-art.a3 { background-position: bottom right }
-.pit-story a:hover :is(img, .pit-art), .pit-tile:hover .pit-art { transform: scale(1.05) }
+.pit-story a:hover img, .pit-tile:hover .pit-art { transform: scale(1.05) }
 .pit-shot > span, .pit-mark { border: 1px solid #ffffff26; background: #090b11c9; position: absolute; top: 14px; backdrop-filter: blur(6px); color: white }
 .pit-shot > span { left: 14px; padding: 5px 9px; font-size: 11px; letter-spacing: .06em; border-radius: 5px; display: flex; align-items: center; gap: 7px }
 .pit-shot > span::before { content: ''; width: 4px; background: var(--team); height: 11px; transform: skew(-12deg) }
@@ -135,9 +263,6 @@ html { scroll-padding-top: calc(var(--bar) + 10px); scroll-behavior: auto }
 
 /* Dossiers, tableaux et itinéraires d'une saison */
 .pit-count small, .pit-round small, .pit-metrics small, .pit-ident small { text-transform: uppercase !important; letter-spacing: .09em !important }
-.pit-hero h1 { line-height: .98 }
-.pit-hero::before { background-size: max(100%, 1120px) auto; background-position: 76% center }
-.pit-hero::after { background: linear-gradient(90deg, #090a0efa, #07080cbe 25%, #06080c20 52%, transparent 70%), linear-gradient(0deg,#090a0e 0%, transparent 16%, transparent 90%, #07080b44) }
 .pit-hero .pit-count { align-items: flex-start }
 .pit-count div { min-width: 62px }
 .pit-count div:first-child { margin-left: -5px }
@@ -292,14 +417,9 @@ body main .section-h h2::before { border-radius: 0; transform: skew(-16deg) }
 .pit-foot a:hover { color: white }
 
 
-@media (min-width: 1800px) {
-  .pit-hero::before { background-size: 1890px auto; background-position: center; mask-image: linear-gradient(90deg, transparent, black 16% 95%, transparent) }
-}
 @media (max-width: 1240px) {
   :root { --gutter: 3.8vw }
   .pit-hero h1 { font-size: 5.55vw }
-  .pit-hero::before { background-position: 70% center }
-  .pit-hero::after { background: linear-gradient(90deg, #090a0efa, #07080cbe 25%, #06080c20 55%, transparent 70%), linear-gradient(0deg,#090a0e 4%, transparent 22%, transparent 80%, #090a0e 96%) }
   .pit-mini-row { padding-inline: 14px; gap: 9px }
   .pit-person { gap: 8px }
   .pit-stories, .pit-grid { gap: 16px }
@@ -310,9 +430,7 @@ body main .section-h h2::before { border-radius: 0; transform: skew(-16deg) }
   .pit-kicker { font-size: 11px }
   .pit-count { gap: 17px }
   .pit-count div + div::before { left: -9px }
-  .pit-hero::before { background-size: 110% auto; background-position: 40% center }
   .pit-hero { min-height: 428px }
-  .pit-hero::after { background: linear-gradient(90deg, #090a0efa, #07080cbf 28%, transparent 65%), linear-gradient(0deg,#090a0e 10%, transparent 29%, transparent 76%, #090a0e 93%) }
   .pit-grid { grid-template-columns: repeat(2, minmax(0,1fr)) }
   .pit-home .pit-grid { grid-template-columns: repeat(3,minmax(0,1fr)) }
   .pit-tile { padding: 16px }
@@ -329,7 +447,6 @@ body main .section-h h2::before { border-radius: 0; transform: skew(-16deg) }
 @media (max-width: 890px) {
   .pit-columns { grid-template-columns: minmax(0,1fr); gap: 30px }
   .pit-home .pit-grid, .pit-stories { grid-template-columns: repeat(2,minmax(0,1fr)) }
-  .pit-hero::before { background-size: 125% auto; background-position: 30% center }
   .pit-hero h1 { font-size: 6.1vw }
   .pit-hero { min-height: 390px }
   .pit-hero .pit-wrap { padding: 28px 0 }
@@ -344,8 +461,6 @@ body main .section-h h2::before { border-radius: 0; transform: skew(-16deg) }
   :root { --gutter: 5vw }
   body:not(.on-mgr):not(.has-slip) main#app { padding: 28px 0 16px }
   .pit-hero { min-height: 0 }
-  .pit-hero::before { background-size: 157% auto; background-position: 99% 47% }
-  .pit-hero::after { background: linear-gradient(180deg,#0b0c11 0%, #0b0c11 24%, transparent 42%, transparent 55%, #090a0e 72%) }
   .pit-hero .pit-wrap { padding: 26px 0 23px; text-align: center }
   .pit-kicker, .pit-when, .pit-hero .pit-actions { justify-content: center }
   .pit-kicker { font-size: clamp(9px,2.4vw,12px); gap: 10px; letter-spacing: .09em }
@@ -353,7 +468,7 @@ body main .section-h h2::before { border-radius: 0; transform: skew(-16deg) }
   .pit-kicker span::before { width: 17px; height: 10px; background-size: 6px; background: repeating-linear-gradient(90deg,var(--red) 0 4px,transparent 4px 6px) }
   .pit-hero h1 { font-size: min(10.8vw,60px); margin: 14px auto 12px }
   .pit-hero h1.long { font-size: 7vw; max-width: 100% }
-  .pit-hero .pit-when { margin: calc(50vw - 5px) auto 0; font-size: clamp(12px,3.3vw,16px) }
+  .pit-hero .pit-when { font-size: clamp(12px,3.3vw,16px) }
   .pit-when svg { width: 15px }
   .pit-when span { gap: 5px }
   .pit-count { margin: 19px auto; gap: 5vw }
@@ -441,11 +556,7 @@ body[data-page="communaute"] .pit-grid + .pit-actions { margin-top: 26px }
 #backdrop { z-index: 90 }
 #slip { z-index: 95 }
 body.has-slip #slip { top: calc(var(--bar) + 1px) }
-@media (min-width: 1241px) and (max-width: 1799px) {
-  .pit-hero::before { background-size: cover; background-position: 70% center }
-}
 @media (max-width: 700px) {
-  .pit-hero::before { mask-image: linear-gradient(0deg,transparent 31%,black 39% 61%,transparent 73%) }
   .pit-challenge { flex-wrap: wrap; padding: 18px }
   .pit-choices { grid-template-columns: 1fr }
   .pit-quiz .pit-choices button { padding: 10px }
@@ -465,7 +576,6 @@ body.has-slip #slip { top: calc(var(--bar) + 1px) }
 .pit-press .pit-face img { object-position: center 27% }
 .pit-press .pit-face:only-child img { object-position: center 23% }
 .pit-press::after { content: ''; position: absolute; inset: 0; background: linear-gradient(165deg, #0004, transparent 46%) }
-.pit-hero.pit-away::before { background-size: max(115%, 1180px) auto; background-position: 8% center }
 .pit-game-art { position: absolute; width: 58%; aspect-ratio: 16/9; top: 50%; right: 0; transform: translateY(-50%); mask-image: linear-gradient(90deg, transparent, #000 32%) }
 .crx-head .pit-game-art { width: 64%; mask-image: linear-gradient(90deg, transparent, #000 65%) }
 .hq .box-team, .crx-head .crx-id h1 { font-style: italic !important; text-transform: uppercase !important; letter-spacing: -.035em !important }
@@ -475,5 +585,4 @@ body.has-slip #slip { top: calc(var(--bar) + 1px) }
 }
 @media (max-width: 700px) {
   .pit-game-art, .crx-head .pit-game-art { width: 115%; opacity: .3 }
-  .pit-hero.pit-away::before { background-size: 162% auto; background-position: 95% 47% }
 }
