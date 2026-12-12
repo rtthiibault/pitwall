@@ -209,6 +209,16 @@
     }
     const n = F1.store.passReady(), b = $('#passNb'); if (b) { b.hidden = !n; b.textContent = n > 9 ? '9+' : n; }
   }
+  // Un onglet actif reste visible aussi après une rotation du téléphone.
+  function centerTabs() {
+    for (const active of document.querySelectorAll('.pw-sections [aria-current],.crx-nav .on,.hq-rail .on,.tabs .tab.on,.rd-tabs .on')) {
+      const rail = active.parentElement;
+      if (rail.scrollWidth > rail.clientWidth) rail.scrollLeft += active.getBoundingClientRect().left - rail.getBoundingClientRect().left - (rail.clientWidth - active.clientWidth) / 2;
+    }
+  }
+  window.addEventListener('resize',centerTabs);
+  document.fonts.ready.then(centerTabs);
+
   function route() {
     passTick();
     const parts = (location.hash.replace(/^#\/?/, '') || '').split('/');
@@ -223,6 +233,7 @@
     hub.navigation(r);
     if (S.slipOpen) { S.slipOpen = false; renderSlip(); }
     updateSlipLayout();
+    F1.lab.dispose();
     if (F1.car3d) F1.car3d.disposeAll();
     const app = $('#app');
     let html;
@@ -244,10 +255,6 @@
       default: html = hub.page(parts);
     }
     app.innerHTML = hub.sectionNav(r, parts) + (['paris', 'ligues'].includes(r) ? sourceNotice() : '') + html;
-    for (const active of app.querySelectorAll('.pw-sections [aria-current],.crx-nav .on,.hq-rail .on,.tabs .tab.on')) {
-      const rail = active.parentElement;
-      if (rail.scrollWidth > rail.clientWidth) rail.scrollLeft = active.getBoundingClientRect().left - rail.getBoundingClientRect().left - (rail.clientWidth - active.clientWidth) / 2;
-    }
     if (r === 'duel') hub.updateYears();
     document.title = (r && $('h1', app) ? $('h1', app).textContent.trim() : 'Toute la Formule 1') + ' · Pitwall';
     // Fond du mode manager teinté aux couleurs du châssis équipé
@@ -256,6 +263,8 @@
     document.body.classList.toggle('on-mgr', isMgr);
     document.body.classList.toggle('on-career', r === 'carriere');
     if (mch) document.body.style.setProperty('--mgr', F1.teamColor(mch.id));
+    F1.arcade.decorate(r,parts[1]);
+    centerTabs();
     afterRender(r, parts);
     if (S.series === 'wec' && r !== 'manager') wecText(app);
     F1.visuals.hydrate(app);
@@ -420,7 +429,7 @@
   // visuel d'une dépêche : photo de l'article, sinon portrait du pilote cité, sinon monoplace de l'écurie
   function pwVisual(x, cls = '') {
     const t = pwTags(x);
-    if (x.image && /^https:\/\//.test(x.image)) return `<img class="pw-img ${cls}" src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.classList.add('ko')">`;
+    if (x.image && /^https:\/\//.test(x.image)) return `<img class="pw-img ${cls}" ${F1.arcade.enabled()?'data-editor':'src'}="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.classList.add('ko')">`;
     const d = t.drivers[0], pt = d && F1.visuals.portrait(d);
     if (pt) return `<img class="pw-img portrait ${cls}" src="${esc(pt.img)}" alt="" loading="lazy" onerror="this.classList.add('ko')">`;
     if (t.teams[0]) return `<div class="pw-car ${cls}">${F1.visuals.car(t.teams[0], { view: 'side', shadow: false })}</div>`;
@@ -437,7 +446,7 @@
       <div class="pwr-card"><div class="pwr-main"><header class="pdw-meta"><span class="pdw-cat ${cc}">${cl}</span><span>${esc(x.source)}</span>${pwIsNew(x) ? '<span class="pw-new">Nouveau</span>' : ''}</header>
         <h3>${esc(x.title)}</h3>${x.summary ? `<p>${esc(x.summary)}</p>` : ''}<div class="pw-tags">${pwTagChips(x)}</div>${pwImpact(x)}
         <a class="pdw-src" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Lire sur ${esc(x.source)} ↗</a>${hub.bookmark(x)}</div>
-        ${x.image ? `<div class="pwr-vis">${pwVisual(x)}</div>` : ''}</div></article>`;
+        <div class="pwr-vis ${x.image?'':'arc-only'}">${x.image ? pwVisual(x):''}${F1.arcade.thumb(F1.arcade.story(x,t))}</div></div></article>`;
   }
   // filtres du fil (catégorie, écurie, recherche) appliqués sans recharger la page
   function pwApply() {
@@ -1103,6 +1112,9 @@
           <img src="assets/photos/${key}.jpg" loading="lazy" alt="">
           <span><b>${p.title}</b><br><span class="muted">© ${p.by} · Voir sur Commons ↗</span></span>
         </a>`).join('')}</div>
+      <h3>Illustrations et portraits</h3>
+      <p class="pit-license muted">Les scènes en pixel art sont des illustrations de jeu. Les trois affiches des modes proviennent de Pitwall. Les portraits de Wikimedia Commons reçoivent un filtre de couleur et de résolution en mode pixel art. Chaque crédit renvoie au fichier source et à sa licence.</p>
+      <a class="pit-link" href="assets/hub/Silkscreen-OFL.txt">Silkscreen · licence OFL</a>
       <h3>Portraits des pilotes</h3>
       <div style="display:grid;gap:8px;font-size:13px">${ids.map((id) => { const p = all[id]; const d = hub.driver(id) || { given: '', family: id }; return `<div class="row" style="flex-wrap:nowrap">${ava(id)}<div><b>${esc(d.given + ' ' + d.family)}</b><br><span class="muted">© ${esc(p.artist || 'voir la page du fichier')} · ${esc(p.license || 'licence libre')} · <a href="${esc(p.page || p.file || p.wiki || '#')}" target="_blank" rel="noopener" style="text-decoration:underline">source</a></span></div></div>`; }).join('') || '<span class="muted">Aucun portrait chargé.</span>'}</div>
       <div class="row" style="margin-top:18px"><span class="sp"></span><button class="btn sm" data-action="close-modal">Fermer</button></div>`);
@@ -2345,17 +2357,26 @@
   const mechChips = (car) => { const e = Object.entries(car.mech || {}).filter(([, v]) => v > 0.01); return e.length ? `<div class="row" style="gap:6px;margin-top:12px">${e.map(([k, v]) => `<span class="chip" data-tip="${esc(fxTip(k, v))}">${FX_LBL[k]} ${fxVal(k, v)}</span>`).join('')}</div>` : ''; };
   function mgrRD(ctx) {
     const { m, ch, car, w, race, league, bots } = ctx;
-    if (!ch) return `<div class="empty"><div class="ic">🔬</div>Choisissez d'abord une équipe pour lancer la R&D.<div style="margin-top:14px"><a class="btn" href="#/manager/chassis">Voir les châssis</a></div></div>`;
     const cats = MG().RD_CATS;
     const cat = cats.find((c) => c.id === S.rdCat) || cats[0];
     S.rdCat = cat.id;
     const owned = m.parts || {};
     const all = MG().RD_PARTS;
     let sel = S.rdSel && MG().RD_BY_ID.get(S.rdSel);
-    if (sel && sel.cat !== cat.id) sel = null;
+    if (!sel || sel.cat !== cat.id || (!ch && MG().partState(sel,owned) === 'unknown')) sel = all.find(p => p.cat === cat.id);
+    S.rdSel = sel.id;
+    const labMode = !ch || !S.rdView || S.rdView === 'parts';
+    const lab = () => MG().partState(sel, owned) === 'unknown'
+      ? `<div class="lab-mystery">Développez les pièces précédentes pour révéler cette maquette. <button data-action="rd-sel" data-p="">Retour à la première pièce</button></div>`
+      : F1.lab.markup(sel,ctx,{esc,fxVal,labels:FX_LBL,durTxt});
+    if (!ch) return `<div class="rd-head"><div><h2 class="rd-title">Atelier R&D</h2>
+      <div class="rd-tabs" id="rdTabs">${cats.map(c => `<button class="rd-tab ${c===cat?'on':''}" data-action="rd-cat" data-c="${c.id}">${esc(c.name)}</button>`).join('')}</div></div></div>
+      <div id="rdLab">${lab()}</div>
+      <div class="lab-invite">Explore les premières pièces. Choisis une équipe pour commencer le développement.
+        <a class="btn" href="#/manager/chassis">Voir les châssis</a></div>`;
     // pièce conseillée pour le prochain GP : meilleur gain d'indice par PitCoin parmi les pièces disponibles
     const LV = (p) => MG().partLevel(owned, p.id);
-    const nextCost = (p) => Math.round(MG().levelCost(p, LV(p) + 1) * (1 - ctx.tb.rd));
+    const nextCost = (p) => LV(p) >= MG().MAX_LV ? 0 : Math.round(MG().levelCost(p, LV(p) + 1) * (1 - ctx.tb.rd));
     const gainOf = (p) => { if (LV(p) >= MG().MAX_LV) return 0; const nc = MG().carStats(ch, m.ups, { ...owned, [p.id]: LV(p) + 1 }, ctx.tb); return Math.round((MG().compat(nc, w, m.setup) - MG().compat(car, w, m.setup)) * 10) / 10; };
     const avail = all.filter((p) => { const st = MG().partState(p, owned); return (st === 'available' || st === 'done') && LV(p) < MG().MAX_LV && p.cat !== 'strat'; });
     const reco = avail.sort((a, b) => gainOf(b) / nextCost(b) - gainOf(a) / nextCost(a))[0];
@@ -2379,7 +2400,7 @@
         return `<button class="rd-card ${st} ${max ? 'max' : ''} ${inJob ? 'job' : ''} ${sel && sel.id === p.id ? 'sel' : ''} ${reco && reco.id === p.id ? 'reco' : ''}" data-action="rd-sel" data-p="${p.id}" style="--cc:${cat.color}"><span class="rd-idx">${String(idx + 1).padStart(2, '0')}</span>
           ${inJob ? `<span class="rd-badge job">⏳ ${MG().LV_NAME[inJob.lv]}</span>` : max ? '<span class="rd-badge ok">MAX</span>' : lv ? `<span class="rd-badge ok">${MG().LV_NAME[lv]}</span>` : st === 'locked' ? '<span class="rd-badge">🔒</span>' : reco && reco.id === p.id ? '<span class="rd-badge reco">Conseillé</span>' : ''}
           ${!max && lv && reco && reco.id === p.id ? '<span class="rd-badge reco" style="top:38px">Conseillé</span>' : ''}
-          <div class="rd-art">${unknown ? '<div class="rd-q">?</div>' : rdIcon(p.id, lv ? '#cfe9ff' : st === 'available' ? '#ffffff' : 'rgba(255,255,255,.45)')}</div>
+          <div class="rd-art">${unknown ? '<div class="rd-q">?</div>' : F1.lab.sprite(p.id, Math.min(MG().MAX_LV,lv+1))}</div>
           <div class="rd-name">${unknown ? 'Amélioration inconnue' : esc(p.name)}</div>
           <div class="rd-cat">${unknown ? `${cat.icon} ${esc(cat.name)}` : pips(lv)}</div>
           <div class="rd-foot">${max ? '<span class="muted">Spécification max</span>' : unknown || st === 'locked' ? '<span class="muted">—</span>' : `<b class="${can ? '' : 'muted'}">${pcoin}${cost}</b><small class="muted"> → ${MG().LV_NAME[lv + 1]}</small>`}</div></button>`;
@@ -2390,13 +2411,13 @@
     }).join('');
 
     let detail;
-    if (sel) {
+    {
       const st = MG().partState(sel, owned);
       const g = gainOf(sel);
-      detail = `<div class="rd-detail" style="--cc:${cat.color}"><div class="row" style="flex-wrap:nowrap;align-items:start"><div class="rd-art sm">${rdIcon(sel.id, '#fff')}</div>
+      detail = `<div class="rd-detail" style="--cc:${cat.color}"><div class="row" style="flex-wrap:nowrap;align-items:start"><div class="rd-art sm">${st==='unknown'?'?':F1.lab.sprite(sel.id,LV(sel))}</div>
           <div style="flex:1;min-width:0"><div class="muted upper" style="font-size:11px;font-weight:700">${cat.icon} ${esc(cat.name)} · ${esc(sel.br)}</div><h3 style="font-size:20px;margin:2px 0 6px">${st === 'unknown' ? 'Amélioration inconnue' : esc(sel.name)}</h3>
           <div class="muted" style="font-size:14px">${st === 'unknown' ? 'Développez les pièces précédentes de cette branche pour la découvrir.' : esc(sel.desc)}</div></div>
-          <button class="rd-close" data-action="rd-sel" data-p="" aria-label="Vue d'ensemble">✕</button></div>
+          </div>
         ${st === 'unknown' ? '' : (() => {
           const lv = LV(sel), max = lv >= MG().MAX_LV, nl = lv + 1;
           const cost = nextCost(sel), half = Math.round(cost / 2), fails = (m.fails || {})[sel.id] || 0, ch2 = Math.min(0.95, MG().tunnelChance(fails) + ctx.tb.tunnel);
@@ -2412,21 +2433,20 @@
           ${busy && !job && !max && can ? '<div class="muted" style="font-size:12px;margin-top:8px">🌬️ Soufflerie occupée : installez ou terminez la pièce en cours, ou débloquez un deuxième emplacement.</div>' : ''}
           ${fails ? `<div class="muted" style="font-size:12px;margin-top:8px">📈 ${fails} essai${fails > 1 ? 's' : ''} raté${fails > 1 ? 's' : ''} en soufflerie : les données récoltées augmentent vos chances.</div>` : ''}`;
         })()}</div>`;
-    } else {
-      detail = `<div class="rd-detail"><h3 style="margin:0 0 6px">Sélectionnez une pièce à rechercher</h3><div class="muted" style="font-size:14px">La caméra zoome sur la pièce choisie. Prochain GP : <b style="color:var(--text)">${esc(race.nameFr)}</b> (${esc(w.kind.toLowerCase())}).${reco ? ` Pièce conseillée : <b style="color:var(--text)">${esc(reco.name)}</b>.` : ''}</div></div>`;
     }
     const cmp = MG().STATS.map((st) => `<div class="cmp-row"><span>${st.icon} ${st.short}</span><div class="cmp-bars"><i class="me" style="width:${Math.min(100, car[st.k])}%"></i><i class="bot" style="width:${Math.min(100, botAvg(st.k))}%"></i></div><b class="num">${Math.round(car[st.k])}<small class="muted"> / ${Math.round(botAvg(st.k))}</small></b></div>`).join('');
     const showId = sel && MG().partState(sel, owned) !== 'unknown' ? sel.id : '';
-    const puMode = S.rdView === 'pu' || (S.rdView == null && cat.id === 'pu');
-    const carHtml = puMode ? `<div class="pu3d" id="pu3d" data-part="${showId}"></div>` : F1.visuals.car(ch.id, { live: true, view: '34', sponsor: livery(m) }).replace('class="car3d', `data-workshop="1" ${showId ? `data-part="${showId}" ` : ''}class="car3d`);
-    const viewSw = `<div class="rd-view seg"><button class="${puMode ? '' : 'on'}" data-action="rd-view" data-v="car">🏎️ Monoplace</button><button class="${puMode ? 'on' : ''}" data-action="rd-view" data-v="pu">⚙️ Groupe propulseur éclaté</button></div>`;
+    const puMode = S.rdView === 'pu';
+    const carHtml = labMode ? '' : puMode ? `<div class="pu3d" id="pu3d" data-part="${showId}"></div>` : F1.visuals.car(ch.id, { live: true, view: '34', sponsor: livery(m) }).replace('class="car3d', `data-workshop="1" ${showId ? `data-part="${showId}" ` : ''}class="car3d`);
+    const viewSw = `<div class="lab-views">${[['parts','Pièces 3D'],['car','Monoplace'],['pu','Moteur éclaté']].map(([v,label])=>`<button data-action="rd-view" data-v="${v}" aria-pressed="${(S.rdView || 'parts')===v}">${label}</button>`).join('')}</div>`;
 
-    return `<div class="rd-head"><div><h2 class="rd-title">Recherche</h2><div class="rd-tabs" id="rdTabs">${tabs}</div></div>
+    return `<div class="rd-head"><div><h2 class="rd-title">Atelier R&D</h2><div class="rd-tabs" id="rdTabs">${tabs}</div></div>
         <div class="rd-kpis" id="rdKpis"><div><small>Note voiture</small><b>${MG().carRating(car)}</b></div><div><small>Niveaux R&D</small><b>${all.reduce((a, p) => a + LV(p), 0)}/${all.length * MG().MAX_LV}</b></div><div><small>R&D investie</small><b>${fmtPC(m.rdSpent)}</b></div><div><small>PitCoins</small><b>${fmtPC(m.pc)}</b></div></div></div>
-      <div class="rd-stage" style="--cc:${cat.color}"><div class="stage-glow" style="--tc:${cat.color}"></div>${carHtml}${viewSw}
+      ${viewSw}${labMode ? `<div id="rdLab">${lab()}</div>` : `<div class="rd-stage" style="--cc:${cat.color}"><div class="stage-glow" style="--tc:${cat.color}"></div>${carHtml}
         <div class="rd-stage-cap" id="rdCap">${sel && MG().partState(sel, owned) !== 'unknown' ? `<span class="pulse-dot"></span><b>${esc(sel.name)}</b>` : `<span class="muted">${puMode ? '⟲ Groupe propulseur 2026 en vue éclatée · cliquez une étiquette ou une pièce' : `⟲ Faites pivoter votre ${esc(ch.name)} · sélectionnez une pièce pour zoomer`}</span>`}</div></div>
-      <div id="rdJobs">${rdJobsHtml(m)}</div>
+      `}
       <div id="rdDetail">${detail}</div>
+      <div id="rdJobs">${rdJobsHtml(m)}</div>
       <div class="rd-tree" id="rdTree">${rows}</div>
       <div class="grid g2" style="margin-top:16px" id="rdBottom"><div class="card"><h3>Comparaison des performances</h3><div class="sub">Votre voiture (couleur) face à la moyenne des managers de la ligue ${esc(league.name)} (gris)</div><div style="margin-top:12px;display:grid;gap:10px">${cmp}</div></div>
         <div class="card"><h3>Votre monoplace</h3><div class="sub">Châssis ${esc(ch.name)} + pièces développées${legacy ? ` + ${legacy} niveaux de l'ancienne R&D` : ''}</div><div style="margin-top:12px;display:grid;gap:8px">${MG().STATS.map((st) => statBar(st.short, car[st.k], ch[st.k], F1.teamColor(ch.id), st.icon)).join('')}</div>${mechChips(car)}</div></div>`;
@@ -2440,7 +2460,7 @@
     let streams = '';
     for (let i = 0; i < 16; i++) streams += `<i style="top:${6 + i * 5.8}%;animation-delay:${(i * 0.137) % 0.9}s;animation-duration:${0.55 + (i % 4) * 0.12}s"></i>`;
     ov.innerHTML = `<div class="tunnel-box" style="--cc:${cat.color}"><div class="tunnel-h">🌬️ Soufflerie · ${Math.round(res.chance * 100)} % de réussite</div>
-      <div class="tunnel"><div class="air">${streams}</div><div class="tunnel-part">${rdIcon(p.id, '#fff')}</div></div>
+      <div class="tunnel"><div class="air">${streams}</div><div class="tunnel-part">${F1.arcade.enabled() ? F1.lab.sprite(p.id,Math.min(MG().MAX_LV,res.level+(res.ok?0:1))) : rdIcon(p.id, '#fff')}</div></div>
       <div class="gauge"><div class="gauge-zone" style="width:${res.chance * 100}%"></div><div class="needle"></div></div>
       <div class="tunnel-res">Mesures en cours…</div></div>`;
     document.body.appendChild(ov);
@@ -2486,7 +2506,7 @@
         const p = MG().RD_BY_ID.get(j.pid), cat = p && MG().RD_CATS.find((c) => c.id === p.cat), left = j.end - now, ready = left <= 0;
         const pct = ready ? 100 : Math.max(0, Math.min(100, (1 - left / (j.end - j.start)) * 100));
         cells.push(`<div class="tj ${ready ? 'ready' : 'run'}" data-start="${j.start}" data-end="${j.end}" style="--cc:${cat ? cat.color : '#2ad1c9'}">
-          <div class="tj-art">${p ? rdIcon(p.id, '#fff') : ''}<span class="tj-air"><i></i><i></i><i></i></span></div>
+          <div class="tj-art">${p ? F1.lab.sprite(p.id,j.lv) : ''}<span class="tj-air"><i></i><i></i><i></i></span></div>
           <div class="tj-body"><div class="tj-h"><small>${ready ? 'Fabrication terminée' : 'Soufflerie en cours'}</small><b>${p ? esc(p.name) : '?'} <em>${MG().LV_NAME[j.lv]}</em></b>${j.mode === 'tunnel' ? `<span class="tj-bet">🎲 Pari · ${Math.round(j.chance * 100)} %</span>` : ''}</div>
             <div class="tj-bar"><i style="width:${pct}%"></i></div>
             <div class="tj-foot"><span class="tj-cd num">${ready ? 'Prête' : hms(left)}</span>
@@ -2659,10 +2679,28 @@
   const passChip = (xp) => { const P = F1.store.pass(), pg = MG().passProgress(P.xp), t = pg.tier, XT = pg.need, inT = pg.cur; return `<a class="db-pass" href="#/pass"><span>🎟️ Pass de saison <b>+${xp} XP</b></span><div class="bar"><i style="width:${(inT / XT) * 100}%"></i></div><small class="muted">Palier ${t} / ${MG().PASS_TIERS}${t < MG().PASS_TIERS ? ` · ${inT}/${XT} XP vers le palier ${t + 1}` : ''}</small></a>`; };
 
   // Mise à jour partielle de la page R&D (sans recharger la voiture 3D) puis zoom sur la pièce
+  function rdBind() {
+    F1.lab.bind({economy:lowMode(), onPart:rdSelect});
+  }
+  function rdSelect(id) {
+    S.rdSel = id || null;
+    rdRefresh();
+    const area = $('#rdLab') || $('.rd-stage');
+    if (area && !area.querySelector('dialog[open]') && area.getBoundingClientRect().top < 70) area.scrollIntoView({block:'start'});
+  }
   function rdRefresh() {
     const tmp = document.createElement('div');
     tmp.innerHTML = mgrRD(mgrCtx());
+    const current = $('#rdLab'), next = tmp.querySelector('#rdLab');
+    const signature = area => area.querySelector('.lab')?.dataset.render;
+    if (current && next && signature(current) !== signature(next)) {
+      const large = current.querySelector('.lab-zoom[open]');
+      current.replaceWith(next);
+      rdBind();
+      if (large) next.querySelector('[data-lab=expand]')?.click();
+    }
     for (const id of ['rdTabs', 'rdKpis', 'rdCap', 'rdJobs', 'rdDetail', 'rdTree', 'rdBottom']) { const a = $('#' + id), b = tmp.querySelector('#' + id); if (a && b) a.innerHTML = b.innerHTML; }
+    centerTabs();
     const st = $('.rd-stage'); const nst = tmp.querySelector('.rd-stage'); if (st && nst) st.style.cssText = nst.style.cssText;
     const el = $('.rd-stage .car3d');
     const p = S.rdSel && MG().RD_BY_ID.get(S.rdSel);
@@ -2670,6 +2708,8 @@
     if (el) { el.dataset.part = id; if (el.__car3d) el.__car3d.part(id || null); }
     const pu = $('#pu3d'); if (pu) { pu.dataset.part = id; if (pu.__pu) pu.__pu.part(id || null); }
     const pc = $(".hq-hud b"); if (pc) pc.innerHTML = fmtPC(F1.store.mgr().pc);
+    const wallet = $('.pc-wallet b');
+    if (wallet) wallet.textContent = fmt(Math.round(F1.store.mgr().pc));
   }
 
   /* ---------- Muret des stands : personnel ---------- */
@@ -2757,6 +2797,11 @@
     const scene = `<div class="garage-scene" style="--tc:${col}"><div class="scene-in"><svg viewBox="0 0 1200 460" role="img" aria-label="Garage de l'écurie : ${nMech} mécaniciens, équipement ${tot} niveaux sur ${max}">
       ${F1.scenes.garage({ L, col, nMech, team: esc(ch ? (F1.ref.TEAM_SHORT[ch.id] || ch.name) : 'Votre écurie').toUpperCase() })}
       </svg><div class="garage-car2">${ch ? F1.visuals.car(ch.id, { view: 'side', shadow: false, sponsor: livery(m) }) : ''}</div>
+      <div class="arc-zones">${zones.map((z,i)=>{
+        const equipment=MG().GARAGE.filter(g=>g.zone===z.id);
+        const installed=equipment.reduce((a,g)=>a+L(g.id),0);
+        return `<button data-action="garage-zone" data-z="${z.id}" aria-pressed="${z===zone}"><i>0${i+1}</i><span>${esc(z.name)}<small>${installed} / ${equipment.length*MG().MAX_LV} niveaux</small></span></button>`;
+      }).join('')}</div>
       <div class="garage-cap"><b>${nMech} mécaniciens</b> · équipement ${tot}/${max} niveaux</div></div></div>`;
     const tabs = zones.map((z) => { const it = MG().GARAGE.filter((g) => g.zone === z.id); return `<button class="rd-tab ${z.id === zone.id ? 'on' : ''}" data-action="garage-zone" data-z="${z.id}" style="--cc:${col}"><span>${z.icon}</span>${esc(z.name)}<small>${it.reduce((a, g) => a + L(g.id), 0)}/${it.length * MG().MAX_LV}</small></button>`; }).join('');
     const cards = MG().GARAGE.filter((g) => g.zone === zone.id).map((g) => {
@@ -2830,6 +2875,7 @@
     // nouveau mois : fin de saison (prime, LP ramenés à 60 %), la page est redessinée puis le bilan s'affiche
     if (F1.store.seasonRoll()) { route(); return; }
     if (F1.store.mgr().seasonNews) setTimeout(seasonSummary, 400);
+    rdBind();
     const pu = $('#pu3d');
     if (pu) {
       const go = () => { if (!pu.isConnected || pu.__pu || !F1.car3d || !F1.car3d.supported) return; try { pu.__pu = F1.car3d.mountPU(pu, { part: pu.dataset.part || null }); pu.classList.add('ok'); } catch (e) { console.warn(e); } };
@@ -4043,6 +4089,10 @@
           <label class="muted" style="font-size:13px;font-weight:700">Pseudo</label><div class="row" style="flex-wrap:nowrap;gap:6px"><input class="field" id="nameIn" maxlength="24" value="${esc(name)}"><button class="btn sm" data-action="rename">Enregistrer</button></div>
           <small class="muted">${so.me ? 'Affiché dans tes ligues et les classements.' : 'Il servira de pseudo en ligne quand tu créeras ton profil joueur.'}</small>
           <a class="btn sm ghost" href="#/profil" style="justify-self:start">Changer de photo de profil</a></div>
+        <div class="card set-c"><h3>Affichage</h3>
+          ${F1.arcade.toggle()}
+          <small>Décors illustrés et portraits façon jeu vidéo. Désactive ce mode pour retrouver les photos.</small>
+          ${F1.arcade.control()}</div>
         <div class="card set-c"><h3>Sons</h3>
           ${tg('sound', !F1.sfx || F1.sfx.enabled(), 'Sons du jeu', 'Boutons, gains, feux de départ, radio, arrêts au stand, arrivée')}
           ${tg('engine', !F1.sfx || F1.sfx.engineOn() || getPref('engine') !== 'off', 'Bruit du moteur en course', 'Le régime suit la télémétrie de votre voiture')}</div>
@@ -4252,12 +4302,29 @@
       case 'mate-release': { const ctx = mgrCtx(); if (!confirm(`Libérer ${ctx.m.mate.name} ? Vous récupérez ${resaleM(ctx)} PitCoins (un seul changement de coéquipier par jour).`)) break; let g; try { g = F1.store.releaseMate(resaleM(ctx)); } catch (err) { toast('⚠️', esc(err.message), 'err'); break; } toast('🤝', `Coéquipier libéré : +${fmtPC(g)}`, 'win'); F1.social.sync(); route(); break; }
       case 'sp-sign': { try { const t = F1.store.signSponsor(a.dataset.id, a.dataset.slot); const sp = MG().SPONSOR_BY_ID.get(a.dataset.id); toast('💼', `Contrat signé avec <b>${esc(sp.name)}</b> : +${t.sign} PitCoins de prime de signature`, 'win'); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'm-buy-c': { const ctx = mgrCtx(); const c = ctx.mk.byChassis.get(a.dataset.id); if (ctx.m.chassis && ctx.m.rdSpent > 0 && !confirm('Changer d\'équipe : chaque pièce de R&D garde la moitié de ses niveaux. Continuer ?')) break; try { F1.store.buyChassis(c, resaleC(ctx)); toast('🏎️', `Vous prenez la direction de <b>${esc(c.name)}</b> !`, 'win'); confetti(80); showAchievements(); F1.social.sync(); route(); setTimeout(() => openNumberPicker(true), 350); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
-      case 'rd-cat': { const was = $('#pu3d') ? 'pu' : 'car'; S.rdCat = a.dataset.c; S.rdSel = null; S.rdView = null; if ((a.dataset.c === 'pu' ? 'pu' : 'car') !== was) route(); else rdRefresh(); break; }
+      case 'rd-cat': S.rdCat = a.dataset.c; S.rdSel = null; rdRefresh(); break;
       case 'series': setSeries(a.dataset.s); break;
-      case 'rd-view': S.rdView = a.dataset.v; route(); break;
+      case 'rd-view': {
+        const top = a.getBoundingClientRect().top;
+        S.rdView = a.dataset.v;
+        route();
+        const active=$('.lab-views [aria-pressed=true]');
+        if(active) {
+          window.scrollBy({top:active.getBoundingClientRect().top-top,behavior:'instant'});
+          active.focus({preventScroll:true});
+        }
+        break;
+      }
       case 'staff-sel': S.staffRole = a.dataset.r; route(); break;
       case 'staff-hire': { try { const x = F1.store.hireStaff(a.dataset.r, a.dataset.id); toast('🎧', `<b>${esc(x.name)}</b> rejoint votre muret des stands !`, 'win'); confetti(80); showAchievements(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
-      case 'garage-zone': S.garageZone = a.dataset.z; route(); break;
+      case 'garage-zone': {
+        const jump=!!a.closest('.arc-zones');
+        S.garageZone = a.dataset.z;
+        route();
+        const tab=$('.rd-tabs [data-action="garage-zone"].on');
+        if (jump && tab) { tab.focus({preventScroll:true});tab.scrollIntoView({block:'start',inline:'center'}); }
+        break;
+      }
       case 'garage-up': { try { const g = MG().GARAGE_BY_ID.get(a.dataset.id); const l = F1.store.upgradeGarage(a.dataset.id); toast(g.icon, `<b>${esc(g.name)}</b> : niveau ${l} installé au garage`, 'win'); if (l >= MG().MAX_LV) confetti(120); showAchievements(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'tyre-pick': F1.store.setTyre(a.dataset.t); refreshWeekend(); break;
       case 'plan-tyre': { const { NL, st } = planNow(); st[+a.dataset.i].tyre = a.dataset.t; F1.store.setPlan(st, NL); refreshWeekend(); break; }
@@ -4267,7 +4334,7 @@
       case 'race-speed': S.raceSpeed = +a.dataset.v || 1; $$('[data-action="race-speed"]').forEach((b) => b.classList.toggle('on', b === a)); break;
       case 'map-style': setPref('mapStyle', a.dataset.v); markMapStyle(a.dataset.v); S.raceMap?.setStyle(a.dataset.v); break;
       case 'low-mode': { const v = !lowMode(); setPref('low', v ? '1' : ''); applyLow(); if (S.raceMap) S.raceMap.setLow(v); $$('[data-action="low-mode"]').forEach((b) => { b.classList.toggle('on', v); b.textContent = 'Config basse' + (v ? ' ✓' : ''); }); toast(v ? '🐢' : '✨', v ? 'Config basse activée : effets allégés, carte à 24 images/s' : 'Config basse désactivée', 'win'); break; }
-      case 'rd-sel': S.rdSel = a.dataset.p || null; rdRefresh(); break;
+      case 'rd-sel': rdSelect(a.dataset.p); break;
       case 'rd-buy': {
         const p = MG().RD_BY_ID.get(a.dataset.p), mode = a.dataset.mode || 'safe';
         try {

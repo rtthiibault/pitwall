@@ -142,6 +142,19 @@ Les sources vectorielles se trouvent dans `scripts/brand.mjs`. Pour régénérer
 
 À l’ouverture du site, cinq colonnes de feux s’allument puis s’éteignent ensemble. Un clic ou la touche Échap passe l’introduction. Elle est raccourcie au rechargement du même onglet et reste statique avec l’option de réduction des animations. La navigation interne garde la page ouverte. Le calcul des cotes au démarrage utilise un Web Worker pour laisser l’animation fluide. Si le navigateur le bloque, le moteur effectue les mêmes calculs localement sur le fil principal.
 
+## Affichage pixel art et raccourcis
+
+Les 17 décors de jeu de `assets/arcade/` ont été créés avec un générateur d’images en prenant les trois affiches fournies comme références. Ces illustrations accompagnent les rubriques et les dépêches. Elles ne documentent pas l’événement. Les flèches sur le visuel d’accueil permettent de choisir entre quatre ambiances. La police [Silkscreen](assets/hub/Silkscreen-OFL.txt) accompagne les libellés de jeu.
+
+Le bouton **Raccourcis** ou **Alt + K** ouvre les cinq rubriques du site. Une étoile ajoute un accès direct sur l’accueil, dans la limite de cinq. Le choix du décor, les raccourcis, le bilan repliable de l’équipe et l’affichage pixel art restent dans ce navigateur. Les paramètres et le menu Raccourcis permettent de retrouver les photos. Le filtre sur les portraits locaux est appliqué à l’écran et les originaux de Wikimedia Commons restent disponibles dans les crédits.
+
+## Comparer les pièces de R&D
+
+- Ouvrez `#/manager/rd`, ou le bureau d’études après signature en Carrière. Sans écurie, le Manager donne accès à un aperçu sans achat. Les pièces à découvrir suivent la progression de la branche.
+- Dans **Pièces 3D**, choisissez un composant et un niveau de série à Mk V. Le banc affiche les bonus cumulés de la pièce, le tarif de développement sûr avec la remise de l’équipe et le temps de fabrication cumulé. La prévisualisation ne dépense aucun PitCoin. Le développement se fait niveau par niveau sous la maquette.
+- Faites glisser la pièce ou utilisez les flèches du clavier pour tourner les deux vues ensemble. **Comparer** masque ou rétablit la référence. **Vue éclatée** sépare les éléments, **Agrandir** ouvre une vue verticale sur téléphone. Les vues Monoplace et Moteur éclaté restent disponibles avec une équipe.
+- `js/components.js` construit 65 maquettes stylisées pour le jeu. Les changements de forme matérialisent les paliers, sans prétention de reproduire des spécifications industrielles. `js/workshop.js` utilise un seul contexte WebGL pour les deux versions. Le mode économie et les appareils sans WebGL utilisent les mêmes géométries en vues fixes.
+
 ## Circuits et illustrations
 
 La galerie `#/circuits` réunit les 24 manches du calendrier Pitwall 2027. Barcelone, Zandvoort, Imola et Sepang restent accessibles dans les archives ou en jeu. Le tracé en plan vient de `js/circuits.js`, adapté de [f1-circuits de Tomislav Bacinger](https://github.com/bacinger/f1-circuits) sous licence MIT. Les dénivelés, les bâtiments et les paysages sont des interprétations stylisées à l’échelle de la miniature. Certains monuments de la région ont été rapprochés du circuit.
@@ -224,9 +237,12 @@ npm install --no-save --package-lock=false playwright
 npx playwright install chromium
 node scripts/test-hub.cjs
 node scripts/test-tracks.cjs
+node scripts/test-arcade.cjs
 ```
 
-Le second script vérifie les 24 cartes, les commandes de la maquette et une course dans un profil local, avec et sans WebGL. Pour mettre à jour les aperçus après une modification de la géométrie ou de l’éclairage, exécutez `node scripts/render-tracks.cjs` avec le serveur en marche. Ajoutez un ou plusieurs identifiants pour limiter le travail, par exemple `node scripts/render-tracks.cjs spa monaco`.
+Le test Arcade vérifie les raccourcis, le garage, le mode photo et le changement de niveau sur des profils locaux avec et sans WebGL. Pour régénérer les six vues de chaque pièce avec Playwright, lancez `node scripts/render-parts.cjs`. La commande accepte aussi des identifiants tels que `node scripts/render-parts.cjs fw_main turbo`.
+
+Le test des circuits vérifie les 24 cartes, les commandes de la maquette et une course dans un profil local, avec et sans WebGL. Pour mettre à jour les aperçus après une modification de la géométrie ou de l’éclairage, exécutez `node scripts/render-tracks.cjs` avec le serveur en marche. Ajoutez un ou plusieurs identifiants pour limiter le travail, par exemple `node scripts/render-tracks.cjs spa monaco`.
 
 Si Chromium est déjà installé, vous pouvez définir `CHROMIUM_PATH` au lieu de télécharger le navigateur. La variable `PITWALL_URL` permet de changer l’adresse du serveur. Le test du site fixe la date pendant l’intersaison 2026–2027, charge les archives locales, bloque les requêtes externes et vérifie les parcours sur trois largeurs d’écran. Aucun test ne crée de compte ni de message en production.
 
@@ -240,6 +256,8 @@ Si Chromium est déjà installé, vous pouvez définir `CHROMIUM_PATH` au lieu d
 | `css/hub.css` | Identité visuelle, grilles et navigation mobile |
 | `scripts/test-hub.cjs` | Parcours de régression dans Chromium avec Playwright |
 | `js/season2027.js` | Calendrier et grille 2027 intégrés |
+| `js/arcade.js`, `css/arcade.css` | Décors, raccourcis et affichage pixel art |
+| `js/components.js`, `js/lab.js`, `js/workshop.js` | Géométrie, comparateur et rendu 3D de la R&D |
 | `js/car3d.js` | Rendu 3D des monoplaces (Three.js, modèle GLB) |
 | `assets/f1-2026.glb` | Modèle 3D de la monoplace |
 | `assets/f1/*.glb` | Monoplaces dédiées (toutes les écuries sauf Haas) avec leur livrée d'origine |

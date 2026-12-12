@@ -2,6 +2,7 @@
 (function (F1) {
   'use strict';
   F1.createHub = function ({ S, esc, fmtJ, pwAgo, pwTags, route, toast, rewards }) {
+    const arcade = F1.arcade;
     const $ = (s) => document.querySelector(s);
     const $$ = (s) => [...document.querySelectorAll(s)];
     const pad = (n) => String(n).padStart(2, '0');
@@ -49,7 +50,7 @@
       const suffix = name === 'Championnat' && years().includes(year) ? '/'+year : '';
       const tabs = items.map(([k,label])=>`<a href="#/${k}${k==='circuits'?'':suffix}" ${key===k?'aria-current="page"':''}>${label}</a>`).join('');
       return `<nav class="pw-sections" aria-label="${name}"><b>${name}</b><div>${tabs}</div>
-        <button data-pit="search" aria-label="Recherche Pitwall">${icon('search')}<kbd>/</kbd></button></nav>`;
+        ${arcade.control()}<button data-pit="search" aria-label="Recherche Pitwall">${icon('search')}<kbd>/</kbd></button></nav>`;
     }
     function navigation(r) {
       if ($('#finder').open) $('#finder').close();
@@ -62,7 +63,7 @@
       F1.fx.navIndicator();
     }
     document.addEventListener('keydown', (e) => {
-      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.closest('input, textarea, select, [contenteditable]') && !$('#modal').children.length && !$('#lights[open],.pw-atlas[open]')) {
+      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.closest('input, textarea, select, [contenteditable]') && !$('#modal').children.length && !$('dialog[open],#lights[open],.pw-atlas[open]')) {
         e.preventDefault();
         search();
       }
@@ -197,7 +198,8 @@
       const topic = team ? F1.teamShort(team) : x.category || 'Paddock';
       return `<article class="pit-story"><a href="${url(x.url)}" target="_blank" rel="noopener noreferrer">
         <div class="pit-shot">${storyArt(team, tags, i)}
-          ${url(x.image) !== '#' ? `<img loading="lazy" src="${url(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
+          ${url(x.image) !== '#' ? `<img loading="lazy" ${arcade.enabled()?'data-editor':'src'}="${url(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
+          ${arcade.thumb(arcade.story(x,tags,i))}
           <span style="--team:${team ? F1.teamColor(team) : 'var(--red)'}">${esc(topic)}</span>
         </div><div class="pit-by">${esc(x.source)} <span>·</span> ${icon('clock')}${pwAgo(Date.parse(x.timestamp))}</div>
         <h3>${esc(x.title)}</h3></a>${bookmark(x)}</article>`;
@@ -232,9 +234,9 @@
         <div class="pit-kicker"><span>${phase}</span><i></i>Manche ${pad(r.round)} / ${s.races.length}</div>
         <h1 class="${place.length > 13 ? 'long' : ''}">Grand Prix<br>${esc(place)} ${flag(r)}</h1>
         <div class="pit-photo">
-          <img class="pit-scene" fetchpriority="high" src="assets/photos/spielberg.jpg" alt="${photos.spielberg.title}">
+          ${arcade.hero(photos.spielberg.title)}
           <button type="button" class="pit-credit" data-action="credits" aria-label="Voir les crédits photos">
-            ${icon('camera')}Spielberg 2023<span> · © ${photos.spielberg.by}</span>
+            ${icon('camera')}Crédits
           </button>
         </div>
         <div class="pit-when"><span>${icon('calendar')}${dateRange(r)}</span><i></i>${F1.atlas.has(r.circuitId)?`<button class="pw-hero-pin" data-atlas="${r.circuitId}">${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)} <b>3D</b></button>`:`<span>${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)}</span>`}</div>
@@ -308,8 +310,8 @@
       return hero(s) + `<section class="pit-flash"><div class="pit-wrap">${list.length ? `<b>${icon('flash')}Flash info</b>
         <div id="pitFlash" aria-live="polite">${flash()}</div>
         <button data-pit="prev" aria-label="Info précédente">${icon('prev')}</button><button data-pit="next" aria-label="Info suivante">${icon('next')}</button>` : ''}
-        <button data-pit="search" aria-label="Rechercher sur Pitwall" title="Rechercher (/)">${icon('search')}<span>Rechercher</span></button>
-        </div></section>` +
+        <button data-pit="search" aria-label="Rechercher sur Pitwall" title="Rechercher (/)">${icon('search')}<span>Rechercher</span></button>${arcade.control()}
+        </div></section>` + arcade.strip() +
         `<div class="pit-wrap pit-home"><div class="pit-columns">
           <section>${title('Dernières actus', more('paddock', 'Toutes les actus'))}
           ${features(list.slice(0, 2)) || empty('Fil indisponible. <button data-action="pw-sync">Réessayer</button>')}
