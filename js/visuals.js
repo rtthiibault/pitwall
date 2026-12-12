@@ -190,22 +190,41 @@
     // WEC : prototype 3D du constructeur ; le dessin 2D reste affiché le temps du chargement (ou sans WebGL)
     const fb = String(teamId).startsWith('w_') ? proto(teamId, opts) : svgCar(teamId, opts);
     const sp = opts.sponsor && (opts.sponsor.main || opts.sponsor.sub || opts.sponsor.skin) ? ` data-sp="${encodeURIComponent(JSON.stringify(opts.sponsor))}"` : '';
-    return `<div class="car3d ${opts.live ? 'live' : ''} v-${view}" data-team="${teamId}" data-view="${view}"${sp}><div class="car3d-fb">${fb}</div></div>`;
+    return `<div class="car3d ${opts.live ? 'live' : ''} v-${view}" data-team="${teamId}" data-view="${view}"${opts.lazy && lazyCars ? ' data-lazy' : ''}${sp}><div class="car3d-fb">${fb}</div></div>`;
   }
   const spOf = (el) => { try { return el.dataset.sp ? JSON.parse(decodeURIComponent(el.dataset.sp)) : null; } catch (e) { return null; } };
+  // La grille peut contenir onze modèles lourds. Charger chacun à l'approche de l'écran.
+  const lazyCars = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting || !target.isConnected) continue;
+      lazyCars.unobserve(target);
+      target.removeAttribute('data-lazy');
+      paintCars(target.parentElement);
+    }
+  }, { rootMargin: '220px' }) : null;
   let hydrating = false;
   function hydrate(root = document) {
-    if (!F1.car3d || !F1.car3d.supported || !F1.car3d.ready) return;
-    let slots = [...root.querySelectorAll('.car3d:not(.ok)')];
-    // prototypes WEC pas encore chargés : on les charge, puis on repasse
+    if (root === document || root.id === 'app') lazyCars?.disconnect();
+    if (!F1.car3d?.supported || !F1.car3d.ready) return;
+    root.querySelectorAll('.car3d[data-lazy]').forEach((el) => lazyCars.observe(el));
+    paintCars(root);
+  }
+  function paintCars(root) {
+    if (!root.isConnected) return;
+    let slots = [...root.querySelectorAll('.car3d:not(.ok, .failed, [data-lazy])')];
+    // Modèles F1 et WEC encore absents du cache
     const wait = [...new Set(slots.map((el) => el.dataset.team).filter((t) => !F1.car3d.has(t)))];
     if (wait.length) {
       slots = slots.filter((el) => F1.car3d.has(el.dataset.team));
-      wait.forEach((t) => F1.car3d.ensure(t).then(() => hydrate(root)).catch(() => { /* on garde le dessin 2D */ }));
+      wait.forEach((t) => F1.car3d.ensure(t).then(() => paintCars(root)).catch(() => { /* on garde le dessin 2D */ }));
     }
     slots.filter((el) => el.classList.contains('live')).forEach((el) => {
+      const fallback = el.firstElementChild;
       el.classList.add('ok');
-      try { el.__car3d = F1.car3d.mount(el, el.dataset.team, { view: el.dataset.view, autoRotate: !el.dataset.focus && !el.dataset.part, speed: 1.1, focus: el.dataset.focus ? JSON.parse(el.dataset.focus) : null, part: el.dataset.part || null, workshop: el.dataset.workshop === '1', sponsor: spOf(el) }); } catch (e) { el.classList.remove('ok'); }
+      try { el.__car3d = F1.car3d.mount(el, el.dataset.team, { view: el.dataset.view, autoRotate: !el.dataset.focus && !el.dataset.part, speed: 1.1, focus: el.dataset.focus ? JSON.parse(el.dataset.focus) : null, part: el.dataset.part || null, workshop: el.dataset.workshop === '1', sponsor: spOf(el) }); } catch {
+        el.classList.replace('ok', 'failed');
+        if (fallback) el.replaceChildren(fallback);
+      }
     });
     const imgs = slots.filter((el) => !el.classList.contains('live'));
     if (!imgs.length || hydrating) return;
@@ -221,9 +240,15 @@
           const url = F1.car3d.snapshot(el.dataset.team, { view: el.dataset.view, w: side ? 900 : 960, h: side ? 300 : 440, sponsor: spOf(el) });
           el.innerHTML = `<img src="${url}" alt="Monoplace ${F1.teamShort(el.dataset.team)}" draggable="false">`;
           el.classList.add('ok');
-        } catch (e) { /* on garde le dessin vectoriel */ }
+        } catch { el.classList.add('failed'); }
       }
-      if (i < imgs.length) setTimeout(step, 16); else { hydrating = false; const more = [...root.querySelectorAll('.car3d:not(.ok):not(.live)')].some((el) => F1.car3d.has(el.dataset.team)); if (more) hydrate(root); }
+      if (i < imgs.length) setTimeout(step, 16);
+      else {
+        hydrating = false;
+        // Pendant le rendu, un autre modèle peut avoir fini de charger.
+        const more = [...document.querySelectorAll('.car3d:not(.ok, .failed, .live, [data-lazy])')].some((el) => F1.car3d.has(el.dataset.team));
+        if (more) paintCars(document);
+      }
     };
     step();
   }

@@ -2840,7 +2840,7 @@
   // remise à zéro unique : la carte « Animée » (décor, pluie animée) redevient le style par défaut sur chaque navigateur
   if (getPref('mapReset') !== '1') { setPref('mapStyle', ''); setPref('mapReset', '1'); }
   const lowMode = () => getPref('low') === '1';
-  const applyLow = () => { document.documentElement.classList.toggle('low', lowMode()); };
+  const applyLow = () => { document.documentElement.classList.toggle('low', lowMode()); if (F1.fx && F1.fx.setLow) F1.fx.setLow(lowMode()); };
   applyLow();
   // Plan d'arrêts exprimé en tours du prochain Grand Prix (remis à l'échelle si la course change de longueur)
   function planNow() { const NL = MG().lapsOf(mgrCtx().race); return { NL, st: MG().planFor(F1.store.mgr().next.plan, NL).stops.map((p) => ({ ...p })) }; }
@@ -3739,7 +3739,7 @@
   }
   // Animation de réclamation : badge qui éclate, jetons qui volent vers le portefeuille
   function achFly(btn, n) {
-    const r = btn.getBoundingClientRect(), w = $('#avatar').getBoundingClientRect();
+    const r = btn.getBoundingClientRect(), w = $('#wallet').getBoundingClientRect();
     for (let i = 0; i < Math.min(10, 3 + Math.round(n / 60)); i++) {
       const c = document.createElement('span'); c.className = 'coin-fly'; c.innerHTML = COIN_J;
       c.style.left = r.left + r.width / 2 + 'px'; c.style.top = r.top + r.height / 2 + 'px'; document.body.appendChild(c);
@@ -3851,9 +3851,12 @@
   const notifCount = () => notifItems().length;
   // Notifications et messages
   function avatarBadge() {
+    const av = $('#avatar'); if (!av) return;
     const n = notifCount();
-    document.getElementById('pitBell').classList.toggle('has-news', !!n);
-    $('#pitBell').setAttribute('aria-label', n ? `Notifications (${n})` : 'Notifications');
+    let b = av.querySelector('.av-badge');
+    if (!n) { if (b) b.remove(); return; }
+    if (!b) { b = document.createElement('i'); b.className = 'av-badge'; av.appendChild(b); }
+    b.textContent = n > 9 ? '9+' : n;
   }
   // Icônes du menu compte : trait 1,8 sur grille 24, couleur héritée, une teinte d'accent par rubrique
   const umSvg = (d) => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -4045,7 +4048,7 @@
     const av = $('#avatar');
     { const L = MG().leagueFor(F1.store.mgr()); av.classList.add('ring'); av.dataset.lg = L.id; av.style.setProperty('--lr', L.color); av.title = `Mon compte · ligue ${L.name}`; }
     if (p.avatar) { if (!av.querySelector('img') || av.querySelector('img').getAttribute('src') !== p.avatar) av.innerHTML = `<img src="${esc(p.avatar)}" alt="">`; }
-    else av.innerHTML = p.name ? esc(p.name.slice(0, 1).toUpperCase()) : hub.icon('user');
+    else av.textContent = (p.name || '?').slice(0, 1).toUpperCase();
     achBadge(); avatarBadge();
     // solde de PitCoins du mode affiché (F1 Manager ou Carrière), mis à jour à chaque achat ou gain, sans recharger la page
     { const v = Math.round(F1.store.mgr().pc || 0);

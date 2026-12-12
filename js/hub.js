@@ -12,54 +12,26 @@
     const url = (s) => /^https:\/\/\S+$/i.test(s) ? esc(s) : '#';
     const paths = {
       search: 'M20.5 20.5 16 16M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0',
-      user: 'M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4.5 20a7.5 6 0 0 1 15 0',
-      bell: 'M18 10a6 6 0 0 0-12 0c0 4-2.5 5.2-2.5 7.5h17C20.5 15.2 18 14 18 10M12 2v2M10 21h4',
-      next: 'm9 5 7 7-7 7', prev: 'm15 5-7 7 7 7', down: 'm6 9 6 6 6-6',
+      next: 'm9 5 7 7-7 7', prev: 'm15 5-7 7 7 7',
       go: 'M4 12h16m-7-7 7 7-7 7', back: 'M20 12H4m7-7-7 7 7 7', out: 'M5 19 19 5M6 5h13v13',
-      menu: 'M3 5h18M3 12h18M3 19h18', x: 'm5 5 14 14M19 5 5 19',
+      x: 'm5 5 14 14M19 5 5 19',
       calendar: 'M4 5h16q1 0 1 1v14q0 1-1 1H4q-1 0-1-1V6q0-1 1-1ZM8 3v4m8-4v4M3 10h18',
       pin: 'M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
       flash: 'M14 2 4 14h7l-1 8L20 9h-7z', save: 'M5 4q0-1 1-1h12q1 0 1 1v17l-7-5-7 5z',
-      news: 'M5 19V4h16v15q0 2-2 2H5q-2 0-2-2V9m6 0h8M9 13h8m-8 4h4',
-      home: 'm3 10 9-7 9 7v11h-7v-7h-4v7H3z', rank: 'M3 21v-9h6V4h6v5h6v12H3m6 0v-9m6-3v12',
       cup: 'M7 3h10v6a5 5 0 1 1-10 0V3m0 2H3v2q0 5 5 5m9-7h4v2q0 5-5 5m-4 2v5m-4 2h8',
       clock: 'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l3 2',
-      add: 'M12 4v16M4 12h16', download: 'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',
-      duel: 'M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4',
-      share: 'M12 15V2m-5 5 5-5 5 5M7 10H4v11h16V10h-3',
-      game: 'M8 5h8q4 0 5 6l1 6q0 5-5 0l-2-2H9l-2 2q-5 5-5 0l1-6q1-6 5-6ZM6 10h4M8 8v4m7-1h.2M18 9h.2'
+      download: 'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',
+      share: 'M12 15V2m-5 5 5-5 5 5M7 10H4v11h16V10h-3'
     };
     const icon = (k) => `<svg class="pit-i" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`;
-    const logo = `<a class="pit-brand" href="#/" aria-label="Pitwall, accueil"><img src="assets/hub/mark.svg" alt="">Pitwall</a>`;
-    const links = [['', 'Accueil', 'home'], ['paddock', 'Actualités', 'news'], ['calendrier', 'Calendrier', 'calendar'], ['classements', 'Classements', 'rank'], ['pilotes', 'Pilotes'], ['ecuries', 'Écuries']];
+    const logo = $('.topbar .logo').outerHTML;
+    const links = [['', 'Accueil'], ['paddock', 'Paddock Wire · Actualités'], ['calendrier', 'Calendrier'], ['classements', 'Classements'], ['pilotes', 'Pilotes'], ['ecuries', 'Écuries']];
     const community = [['communaute', 'Espace communauté'], ['quiz', 'Quiz du jour'], ['ligues', 'Pronostics et ligues'], ['amis', 'Mes amis'], ['messagerie', 'Messagerie'], ['favoris', 'Articles enregistrés']];
     const games = [['manager', 'F1 Manager'], ['carriere', 'Carrière'], ['paris', 'Paris virtuels'], ['mes-paris', 'Mes paris'], ['pass', 'Pass Pitwall'], ['succes', 'Mes succès']];
     const extra = [['circuits', 'Circuits'], ['duel', 'Comparateur de pilotes']];
-    const link = ([r, name, ic], mobile = false) => `<a href="#/${r}" data-r="${r}">${mobile ? icon(ic) : ''}${name}${r === 'amis' ? '<i id="friendsBadge" style="display:none"></i>' : ''}${r === 'pass' ? '<i id="passNb" hidden></i>' : ''}</a>`;
-    const group = (name, list) => `<details class="pit-menu"><summary>${name}${icon('down')}</summary><div>${list.map((l) => link(l)).join('')}</div></details>`;
-    $('#masthead').innerHTML = `<div class="pit-wrap pit-bar">${logo}
-      <nav id="pitNav" aria-label="Navigation principale">
-        ${links.map((l) => link(l)).join('')}
-        <div class="pit-more">${extra.map((l) => link(l)).join('')}</div>
-        ${group('Communauté', community)}${group('Jeux', games)}
-      </nav>
-      <div class="pit-tools">
-        <a href="#/mes-paris" id="wallet" title="Mes jetons"><span id="balance"></span> J</a>
-        <button data-pit="search" aria-label="Rechercher" title="Rechercher (/)">${icon('search')}</button>
-        <a href="#/notifications" id="pitBell" aria-label="Notifications">${icon('bell')}</a>
-        <button id="avatar" data-action="umenu" aria-label="Mon compte" aria-expanded="false" aria-haspopup="menu">${icon('user')}</button>
-        <button class="pit-more" data-pit="menu" aria-label="Menu" aria-expanded="false" aria-controls="pitNav">${icon('menu')}</button>
-      </div></div>`;
-    $('#mobileNav').innerHTML = links.slice(0, 4).map((l) => link(l, true)).join('') +
-      `<button data-pit="menu" aria-expanded="false" aria-controls="pitNav">${icon('menu')}Plus</button>`;
-    const footer = () => `<div class="pit-foot">${logo}<nav>${[...links.slice(1), ...extra, ...community.slice(0, 2), ...games.slice(0, 4)].map(([r, n]) => `<a href="#/${r}">${n}</a>`).join('')}</nav></div>`;
-    function menu(open) {
-      $('#pitNav').classList.toggle('open', open);
-      $$('[data-pit="menu"]').forEach((el) => el.setAttribute('aria-expanded', open));
-      if (!open) $$('.pit-menu').forEach((el) => { el.open = false; });
-    }
+    const footer = () => `<div class="pit-foot">${logo}<nav><button data-pit="search">${icon('search')}Rechercher</button>${[...links.slice(1), ...extra, ...community.slice(0, 2), ...games.slice(0, 4)].map(([r, n]) => `<a href="#/${r}">${n}</a>`).join('')}</nav></div>`;
+    document.fonts.ready.then(F1.fx.navIndicator);
     function navigation(r) {
-      menu(false);
       if ($('#finder').open) $('#finder').close();
       const current = ({ gp: 'calendrier', circuits: 'calendrier', pilote: 'pilotes', ecurie: 'ecuries', duel: 'pilotes' })[r] ?? r;
       $$('[data-r]').forEach((el) => {
@@ -67,9 +39,9 @@
         if (el.dataset.r === current) el.setAttribute('aria-current', 'page');
         else el.removeAttribute('aria-current');
       });
+      F1.fx.navIndicator();
     }
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') menu(false);
       if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.closest('input, textarea, select, [contenteditable]') && !$('#modal').children.length) {
         e.preventDefault();
         search();
@@ -115,7 +87,6 @@
     /* Recherche locale, y compris les liens profonds et les contenus du fil. */
     function search() {
       if (!S.f1) return;
-      menu(false);
       const box = $('#finder');
       box.innerHTML = `<div>${icon('search')}<input type="search" aria-label="Rechercher sur Pitwall" placeholder="Pilote, écurie, Grand Prix, article…" autofocus>
         <button data-pit="close" aria-label="Fermer">${icon('x')}</button></div><section></section>`;
@@ -241,9 +212,45 @@
     const person = (s, d, teams = false) => {
       const id = teams ? d.id : d.teamId;
       return `<a class="pit-person" href="#/${teams ? 'ecurie' : 'pilote'}/${esc(d.id)}/${s.year}" style="--team:${F1.teamColor(id)}">
-        ${teams ? '' : face(d)}<span>${esc(teams ? d.short : fullName(d))}<small>${esc(teams ? driversOf(s, id).map((x) => x.code).join(' · ') : F1.teamShort(id))}</small></span></a>`;
+        ${teams ? '' : face(d) + raceNumber(d)}<span>${esc(teams ? d.short : fullName(d))}<small>${esc(teams ? driversOf(s, id).map((x) => x.code).join(' · ') : F1.teamShort(id))}</small></span></a>`;
     };
     const driversOf = (s, id) => [...s.drivers.values()].filter((d) => d.teamId === id);
+    // Une seule visionneuse active, avec les modèles et numéros du garage.
+    const raceNumber = (d) => F1.num.html(d.number, d.teamId, { cls: 'pit-number' });
+    const car = (t, live = false) => `<div class="pit-car" role="group" aria-label="Monoplace ${esc(t.short)}">
+      ${F1.visuals.car(t.id, { live, lazy: true, view: live ? '34' : 'side', shadow: false })}
+      ${live ? '<small>Fais glisser pour tourner la voiture</small>' : ''}</div>`;
+    let selectedTeam;
+    function garage(s, direction = 0) {
+      const teams = sorted(s, true);
+      if (!teams.length) return '';
+      const current = Math.max(0, teams.findIndex((t) => t.id === selectedTeam));
+      const t = teams[(current + direction + teams.length) % teams.length];
+      selectedTeam = t.id;
+      const drivers = driversOf(s, t.id);
+      return `<div class="pit-garage" style="--team:${F1.teamColor(t.id)}">
+        <div><a class="pit-team-link" href="#/ecurie/${esc(t.id)}/${s.year}">${esc(t.short)} ${icon('out')}</a>
+          <div class="pit-lineup">${drivers.map((d) => person(s, d)).join('')}</div>
+          ${drivers.length > 1 ? more(`duel/${s.year}/${drivers[0].id}/${drivers[1].id}`, 'Comparer les pilotes') : ''}
+        </div>${car(t, true)}</div>`;
+    }
+    function showcase(s) {
+      if (!s.teams.size) return '';
+      const pages = `<div class="pit-actions">${more('pilotes', 'Pilotes')}${more('ecuries', 'Écuries')}</div>`;
+      return `<section>${title('La grille ' + s.year, pages)}
+        <div class="pit-showcase pit-panel">
+          <button data-pit="team-prev" aria-label="Écurie précédente">${icon('prev')}</button>
+          <div id="pitGarage" aria-live="polite">${garage(s)}</div>
+          <button data-pit="team-next" aria-label="Écurie suivante">${icon('next')}</button>
+        </div></section>`;
+    }
+    function changeTeam(direction) {
+      const el = $('#pitGarage');
+      el.querySelector('.car3d')?.__car3d?.dispose();
+      el.innerHTML = garage(S.f1, direction);
+      F1.visuals.hydrate(el);
+    }
+
     let miniTeams = false;
     function mini() {
       const s = season(0, true);
@@ -257,9 +264,11 @@
       const s = S.f1;
       const list = articles();
       const next = s.races.filter((r) => r.date > Date.now()).slice(0, 3);
-      return hero(s) + (list.length ? `<section class="pit-flash"><div class="pit-wrap"><b>${icon('flash')}Flash info</b>
+      return hero(s) + `<section class="pit-flash"><div class="pit-wrap">${list.length ? `<b>${icon('flash')}Flash info</b>
         <div id="pitFlash" aria-live="polite">${flash()}</div>
-        <button data-pit="prev" aria-label="Info précédente">${icon('prev')}</button><button data-pit="next" aria-label="Info suivante">${icon('next')}</button></div></section>` : '') +
+        <button data-pit="prev" aria-label="Info précédente">${icon('prev')}</button><button data-pit="next" aria-label="Info suivante">${icon('next')}</button>` : ''}
+        <button data-pit="search" aria-label="Rechercher sur Pitwall" title="Rechercher (/)">${icon('search')}<span>Rechercher</span></button>
+        </div></section>` +
         `<div class="pit-wrap pit-home"><div class="pit-columns">
           <section>${title('Dernières actus', more('paddock', 'Toutes les actus'))}
           ${features(list.slice(0, 2)) || empty('Fil indisponible. <button data-action="pw-sync">Réessayer</button>')}
@@ -267,6 +276,7 @@
           <section id="pitMini">${mini()}</section></div>
           <section>${title(next.length ? 'Prochains Grands Prix' : 'Derniers résultats', more('calendrier', 'Calendrier complet'))}
             <div class="pit-grid">${(next.length ? next : s.races.slice(-3)).map((r) => roundCard(s, r)).join('')}</div></section>
+          ${showcase(s)}
           <section>${title('Communauté', more('communaute', 'Tout découvrir'))}${tiles(modes.slice(0, 3))}${challenge()}${rewards()}</section>
         </div>`;
     }
@@ -424,7 +434,7 @@
     }
 
     /* Grille, fiches individuelles et comparateur. */
-    const car = (t) => `<div class="pit-car">${F1.visuals.svgCar(t.id)}</div>`;
+
     const nationalities = { British: 'Royaume-Uni', Dutch: 'Pays-Bas', Monegasque: 'Monaco', Spanish: 'Espagne', Mexican: 'Mexique', Australian: 'Australie', French: 'France', German: 'Allemagne', Finnish: 'Finlande', Canadian: 'Canada', Thai: 'Thaïlande', Japanese: 'Japon', Chinese: 'Chine', Danish: 'Danemark', American: 'États-Unis', Italian: 'Italie', Argentine: 'Argentine', Argentinian: 'Argentine', Brazilian: 'Brésil', 'New Zealander': 'Nouvelle-Zélande', Austrian: 'Autriche', Swiss: 'Suisse' };
     const nation = (d) => esc(nationalities[d.nationality] || d.nationality);
     const label = (d, teams) => esc(teams ? d.short : fullName(d));
@@ -440,7 +450,7 @@
         const color = F1.teamColor(teams ? d.id : d.teamId);
         return `<a href="#/${teams ? 'ecurie' : 'pilote'}/${esc(d.id)}/${s.year}" class="pit-entrant" style="--team:${color}">
           <div class="pit-ident"><small>${teams ? esc(d.name) : esc(F1.teamShort(d.teamId))}</small><span>${badge(d, teams, s)}</span></div>
-          <div class="pit-entry">${teams ? car(d) : `${face(d)}<em>${esc(d.number)}</em>`}</div>
+          <div class="pit-entry">${teams ? car(d) : `${face(d)}${raceNumber(d)}`}</div>
           <h3>${label(d, teams)}${icon('out')}</h3>
           <p>${teams ? driversOf(s, d.id).map((p) => esc(p.family)).join(' · ') : nation(d)}</p>
         </a>`;
@@ -471,7 +481,7 @@
         <div class="pit-actions">${teams ? driversOf(s, id).map((x) => person(s, x)).join('') :
           more('ecurie/' + team.id + '/' + s.year, esc(team.short)) + more('duel/' + s.year + '/' + id, 'Comparer')}
           ${action('share', 'Partager', 'share', true)}</div></div>
-        ${teams ? car(team) : `<div class="pit-entry">${face(d)}<em>${esc(d.number)}</em></div>`}</section>
+        ${teams ? car(team, true) : `<div class="pit-entry">${face(d)}${raceNumber(d)}</div>`}</section>
         ${title('Saison ' + s.year, more('classements/' + s.year + (teams ? '/teams' : ''), 'Classement'))}
         ${s.doneCount ? statsStrip(s, d, teams) : `<p class="pit-note">La saison n’a pas encore commencé.</p>`}
         ${list.length ? table(['Grand Prix', 'Grille', 'Course', 'Sprint', 'Points'], list.map(row)) : ''}
@@ -484,7 +494,7 @@
       const a = s.drivers.get(left) || drivers[0];
       const b = (right !== a.id && s.drivers.get(right)) || drivers.find((d) => d.id !== a.id);
       const select = (d, other, i) => `<div style="--team:${F1.teamColor(d.teamId)}">
-        <a href="#/pilote/${d.id}/${s.year}">${face(d)}<span>${esc(F1.teamShort(d.teamId))}</span></a>
+        <a href="#/pilote/${d.id}/${s.year}">${face(d)}${raceNumber(d)}<span>${esc(F1.teamShort(d.teamId))}</span></a>
         <select aria-label="Pilote ${i}" data-duel="${s.year}">${drivers.map((p) =>
           `<option ${p === d ? 'selected' : ''} ${p === other ? 'disabled' : ''} value="${esc(p.id)}">${esc(fullName(p))}</option>`).join('')}</select></div>`;
       const pair = (label, l, r, inverse = false) => {
@@ -642,15 +652,13 @@
 
     document.addEventListener('click', (e) => {
       const el = e.target.closest('[data-pit]');
-      const clicked = e.target.closest('.pit-menu');
-      $$('.pit-menu[open]').forEach((m) => { if (m !== clicked) m.open = false; });
-      if (e.target.closest('a') || (!e.target.closest('#pitNav') && el?.dataset.pit !== 'menu')) menu(false);
       if (e.target === $('#finder') || e.target.closest('#finder a')) $('#finder').close();
       if (!el) return;
       switch (el.dataset.pit) {
         case 'search': search(); break;
+        case 'team-prev': changeTeam(-1); break;
+        case 'team-next': changeTeam(1); break;
         case 'close': $('#finder').close(); break;
-        case 'menu': menu(!$('#pitNav').classList.contains('open')); break;
         case 'next': case 'prev': $('#pitFlash').innerHTML = flash(el.dataset.pit === 'next' ? 1 : -1); break;
         case 'save': save(el); break;
         case 'mini':
@@ -666,6 +674,6 @@
       }
     });
 
-    return { page, navigation, updateYears, season, driver, articles, features, bookmark, savedLink, heading, footer, icon };
+    return { page, navigation, updateYears, season, driver, articles, features, bookmark, savedLink, heading, footer };
   };
 })(window.F1);

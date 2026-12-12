@@ -30,6 +30,30 @@ async function check(browser, width) {
   await go('', '.pit-hero');
   assert.match(await content('h1'), /BAHREÏN/i);
   assert.match(await content('#pitMini'), /2026/);
+  const menu = (selector) => page.locator(selector).evaluateAll((items) => items.map((item) => item.dataset.r));
+  assert.deepEqual(await menu('#nav a'), ['', 'ligues', 'paris', 'mes-paris']);
+  assert.deepEqual(await menu('.top-right [data-r]'), ['paddock', 'manager', 'carriere', 'pass', 'amis', 'profil']);
+  assert.deepEqual(await menu('#bottomnav a'), ['', 'ligues', 'paris', 'mes-paris', 'calendrier', 'classements', 'succes', 'manager']);
+  assert.equal(await page.locator('#bottomnav').isVisible(), width <= 900);
+  const height = (selector) => page.locator(selector).evaluate((el) => Math.round(el.getBoundingClientRect().height));
+  assert.equal(await height('#avatar'), width <= 560 ? 32 : 36);
+  assert.equal(await height('.topbar'), width <= 560 ? 53 : 59);
+  if (width <= 900) assert.equal(await height('#bottomnav'), 64);
+  else {
+    assert.equal(await height('#nav [data-r="ligues"]'), 36);
+    assert.equal(await height('.top-right .nav-mgr'), 34);
+  }
+  await click('#avatar');
+  await page.waitForSelector('#umenu [href="#/notifications"]');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('#umenu', { state: 'detached' });
+  assert.equal(await page.locator('#pitMini svg.pit-number').count(), 5);
+  const model = () => page.getAttribute('#pitGarage .car3d.live', 'data-team');
+  const first = await model();
+  await click('[data-pit=team-next]');
+  assert.notEqual(await model(), first);
+  await click('[data-pit=team-prev]');
+  assert.equal(await model(), first);
   await click('[data-pit=mini][data-tab="1"]');
   assert.match(await content('.pit-mini-row'), /Mercedes/);
   if (await page.locator('#pitFlash').count()) {
@@ -71,9 +95,21 @@ async function check(browser, width) {
   await page.waitForSelector('.pit-duel');
   await page.locator('[data-duel]').first().selectOption('leclerc');
   await page.waitForURL(/duel\/2026\/leclerc\//);
+  await go('pilotes/2027', '.pit-entrant');
+  const numbers = await page.locator('.pit-entrant').evaluateAll((items) => items.map((item) => {
+    const d = F1.state.season.drivers.get(item.hash.split('/')[2]);
+    const drawing = F1.num.glyph(d.number, d.teamId);
+    return drawing && item.querySelector('.pit-number path')?.getAttribute('d') === drawing.p[0][0];
+  }));
+  assert.equal(numbers.length, 22);
+  assert.ok(numbers.every(Boolean));
+  await click('.pit-entrant[href*="/leclerc/"]');
+  await page.waitForSelector('.pit-entry svg[aria-label="Numéro 16"]');
   await go('ecuries', '.pit-entrant');
+  assert.equal(await page.locator('.pit-entrant .car3d').count(), 11);
   await click('.pit-entrant');
-  await page.waitForSelector('.pit-profile .pit-car');
+  await page.waitForSelector('.pit-profile .pit-car .car3d.live');
+  assert.equal(await page.getAttribute('.pit-car .car3d', 'data-team'), new URL(page.url()).hash.split('/')[2]);
   await go('communaute', '.pit-challenge');
   await click('.pit-challenge');
   for (let i = 0; i < 5; i++) {
@@ -94,11 +130,13 @@ async function check(browser, width) {
   await go('succes', '.ach-page');
   await go('manager', '.hq');
   await go('carriere', '.hq');
-  if (width < 700) {
-    await click('#mobileNav button');
-    await click('#pitNav [href="#/pilotes"]');
-    await page.waitForSelector('.pit-entrant');
-  }
+  const nav = width <= 900 ? '#bottomnav' : '#nav';
+  await click(nav + ' [data-r="ligues"]');
+  await page.waitForSelector('#grille');
+  await click(nav + ' [data-r=""]');
+  await page.waitForSelector('.pit-hero');
+  await click('.pit-home a[href="#/pilotes"]');
+  await page.waitForSelector('.pit-entrant');
   assert.deepEqual(errors, []);
   await page.close();
   console.log(`Parcours validés à ${width} px`);

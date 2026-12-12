@@ -4,7 +4,7 @@ Pitwall est un site francophone pour suivre les Grands Prix et jouer entre amis.
 
 ## Découvrir le site
 
-- **Accueil** — prochain Grand Prix, compte à rebours, dernières actualités et classements pilotes et constructeurs. La touche `/` ouvre la recherche.
+- **Accueil** — prochain Grand Prix, compte à rebours, dernières actualités et classements pilotes et constructeurs. La loupe du bandeau Flash info et la touche `/` ouvrent la recherche. Les menus d’origine restent accessibles en haut de page et dans la barre mobile.
 - **Calendrier et archives** — choisissez une saison sur `#/calendrier`, filtrez les week-ends sprint et ouvrez un Grand Prix pour consulter les séances dans votre fuseau horaire, exporter un calendrier iCalendar ou retrouver les résultats. Les horaires estimés sont signalés dans la fiche et dans le fichier exporté.
 - **Pilotes et écuries** — explorez les fiches, comparez deux pilotes de la même saison avec `#/duel` et partagez le lien du comparatif. Consulter une archive ne change pas la saison des jeux.
 - **Communauté** — retrouvez les ligues, les pronostics, les amis, les messages et les modes de jeu sur `#/communaute`. Les cinq questions de `#/quiz` se renouvellent chaque jour. La progression du quiz et les articles de `#/favoris` sont conservés dans le navigateur de l’appareil.
@@ -143,7 +143,8 @@ Ne mettez **jamais** la clé *service_role* dans le site.
   - **Conversion** : le fichier USDZ d'origine (1,16 million de triangles) a été converti en GLB, puis segmenté en zones de livrée (carrosserie, couleur secondaire, dessous de caisse, carbone, pneus, jantes).
   - **Allègement** : le modèle a été simplifié à environ 530 000 triangles et compressé avec meshopt (1,4 Mo).
   - **Peinture** : chaque écurie reçoit sa **livrée 2026** (couleurs, dégradés, découpes et filets d'après l'affiche officielle des monoplaces, sans les logos de sponsors). Ce sont les fonctions `LIVERY3D` de `js/visuals.js`, qui colorent chaque sommet selon sa position sur la voiture (avant/arrière, hauteur, côté).
-  - **Affichage** : le garage montre une voiture interactive, qu'on fait pivoter à la souris ou au doigt. Ailleurs, le site affiche des images 3D générées dans le navigateur.
+  - La section **La grille** de l’accueil, les fiches écuries et le garage permettent de faire pivoter la monoplace à la souris ou au doigt. La galerie `#/ecuries` affiche les vues de profil générées par le moteur 3D. Ces modèles se chargent à l’approche de l’écran. Haas utilise le modèle commun avec sa propre livrée.
+  - Sur les fiches, dans les classements et dans le comparateur, les numéros reprennent les tracés de `js/numbers.js` et `js/numbers-teams.js` avec l’écurie du pilote.
   - **Repli** : si WebGL est indisponible, des illustrations vectorielles prennent le relais.
   - ⚠️ Vérifiez la licence du modèle sur sa page d'origine. Si c'est une licence Creative Commons BY, ajoutez le crédit de l'auteur dans le pied de page.
 ## Saisons multiples (2026 → 2027)
