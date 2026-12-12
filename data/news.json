@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T09:06:34.622Z",
+ "updated": "2026-12-12T09:36:38.723Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T09:36:34.622Z",
+ "next": "2026-12-12T10:06:38.723Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 71
+   "n": 72
   },
   {
    "name": "F1i",
@@ -26,6 +26,71 @@
   }
  ],
  "items": [
+  {
+   "id": "news_74h84p",
+   "timestamp": "2026-12-12T09:21:31.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Le droit de révision de McLaren rejeté, Red Bull garde la troisième place du championnat Constructeurs",
+   "summary": "Suite à la pénalité infligée à Lando Norris à l’issue du Grand Prix d’Abou Dhabi, McLaren avait décidé d’exercer son droit de révision. Ce dernier implique que l’écurie de Woking fournisse de nouveaux éléments significatifs, afin que la pénalité infligée soit…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/le-droit-de-revision-de-mclaren-rejete-red-bull-garde-la-troisieme-place-du-championnat-constructeurs.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1460-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T09:36:38.723Z"
+  },
+  {
+   "id": "news_68n1ey",
+   "timestamp": "2026-12-12T09:06:35.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Pénalité de Norris à Abu Dhabi : la demande de McLaren rejetée",
+   "summary": "McLaren a échoué dans sa tentative de faire annuler la pénalité de cinq secondes infligée à Lando Norris au Grand Prix d'Abu Dhabi, ce qui permet à Red Bull de conserver la troisième place du championnat du monde des constructeurs de Formule 1 2026. L'écurie…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/penalite-norris-demande-mclaren-rejetee-abu-dhabi/10882393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrxwY/s6/lando-norris-mclaren.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "norris"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "mclaren"
+   },
+   "firstSeen": "2026-12-12T09:36:38.723Z"
+  },
+  {
+   "id": "news_oqi2hu",
+   "timestamp": "2026-12-12T09:04:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Officiel : McLaren F1 déboutée par la FIA, Red Bull conserve sa troisième place",
+   "summary": "McLaren F1 a définitivement perdu sa bataille pour la troisième place du championnat du monde des constructeurs 2026 après le rejet par la FIA de sa demande de droit de révision concernant la pénalité infligée à Lando Norris lors du Grand Prix d'Abu Dhabi. Si…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-mclaren-f1-deboutee-par-la-fia-red-bull-conserve-sa-troisieme-place,214327.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/norris-russell-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T09:36:38.723Z"
+  },
+  {
+   "id": "news_1pq6lbw",
+   "timestamp": "2026-12-12T08:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "Marko a déjà hâte de voir l'amitié entre Verstappen et Antonelli mise à l'épreuve",
+   "summary": "Helmut Marko semble particulièrement bien s'accommoder de sa nouvelle vie loin des paddocks de Formule 1, un an après son départ de Red Bull Racing. Alors que les récentes critiques de Lewis Hamilton concernant sa manière de gérer les jeunes pilotes ont…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/marko-a-deja-hate-de-voir-l-amitie-entre-verstappen-et-antonelli-mise-a-l,214177.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_271_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T09:36:38.723Z"
+  },
   {
    "id": "news_n2a14k",
    "timestamp": "2026-12-12T08:16:00.000Z",
@@ -844,70 +909,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456842_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-10T09:56:38.460Z"
-  },
-  {
-   "id": "news_mndvzt",
-   "timestamp": "2026-12-10T09:00:03.000Z",
-   "category": "PADDOCK",
-   "title": "\"Arrête de me dire des conneries\" : les échanges radio de Piastri à Abu Dhabi",
-   "summary": "Deuxième du Grand Prix d'Abu Dhabi le week-end dernier, Oscar Piastri a égalé son meilleur résultat de la saison 2026, lui qui avait déjà fini deuxième au Japon. Mais pour y parvenir, la tension est parfois montée, comme le montrent les échanges radio chez…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/echanges-radio-piastri-mclaren-abu-dhabi-2026/10881904/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6O7zVQO6/s6/oscar-piastri-mclaren-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T09:26:34.438Z"
-  },
-  {
-   "id": "news_jgd19u",
-   "timestamp": "2026-12-10T08:39:00.000Z",
-   "category": "PADDOCK",
-   "title": "Vasseur en a assez de voir les réactions autour de Ferrari passer de l'euphorie à la crise",
-   "summary": "Frédéric Vasseur déplore le manque de mesure dans les réactions qui accompagnent les performances de Ferrari en Formule 1. Alors que la Scuderia n'est pas parvenue à contester la domination de Mercedes en 2026, son directeur a régulièrement été confronté à des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-en-a-assez-de-voir-les-reactions-autour-de-ferrari-passer-de-l-euphorie,214271.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1424062_hires.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "ferrari"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": -1,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.04,
-    "impactLabel": "Aéro -1 pts | Cotes +4%"
-   },
-   "firstSeen": "2026-12-10T09:26:34.438Z"
-  },
-  {
-   "id": "news_p26hel",
-   "timestamp": "2026-12-10T08:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mekies révèle que Lambiase aurait de toute façon fini par quitter Verstappen",
-   "summary": "Laurent Mekies a rendu un vibrant hommage à la relation exceptionnelle nouée entre Max Verstappen et Gianpiero Lambiase, qui ont conclu leur collaboration par une ultime victoire lors du Grand Prix d'Abu Dhabi. Le directeur de Red Bull Racing a officiellement…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mekies-revele-que-lambiase-aurait-de-toute-facon-fini-par-quitter-verstappen,214190.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_317_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T08:26:26.845Z"
-  },
-  {
-   "id": "news_zt2wsi",
-   "timestamp": "2026-12-10T07:25:00.000Z",
-   "category": "PADDOCK",
-   "title": "Villeneuve : Leclerc a laissé Hamilton lui prendre le pouvoir chez Ferrari",
-   "summary": "Jacques Villeneuve estime que Charles Leclerc s'est laissé déborder par Lewis Hamilton dans la lutte d'influence qui oppose désormais les deux pilotes au sein de Ferrari. Le champion du monde 1997 considère que le Britannique, retrouvé sur le plan sportif en…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/villeneuve-leclerc-a-laisse-hamilton-lui-prendre-le-pouvoir-chez-ferrari,214263.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_7_-27.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T07:56:21.722Z"
   }
  ]
 }
