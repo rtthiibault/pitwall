@@ -2,6 +2,7 @@
 (function (F1) {
   'use strict';
   F1.createHub = function ({ S, esc, fmtJ, pwAgo, pwTags, route, toast, rewards }) {
+    const arcade = F1.arcade;
     const $ = (s) => document.querySelector(s);
     const $$ = (s) => [...document.querySelectorAll(s)];
     const pad = (n) => String(n).padStart(2, '0');
@@ -32,6 +33,25 @@
     const extra = [['circuits', 'Circuits'], ['duel', 'Comparateur de pilotes']];
     const footer = () => `<div class="pit-foot">${logo}<nav><button data-pit="search">${icon('search')}Rechercher</button>${[...links.slice(1), ...extra, ...community.slice(0, 2), ...games.slice(0, 4)].map(([r, n]) => `<a href="#/${r}">${n}</a>`).join('')}<a href="identite/">Identité visuelle</a></nav></div>`;
     document.fonts.ready.then(F1.fx.navIndicator);
+    // La barre principale garde ses raccourcis. Le second niveau suit la rubrique et la saison.
+    function sectionNav(route, parts) {
+      if (!route) return '';
+      const key = ({gp:'calendrier',pilote:'pilotes',ecurie:'ecuries'})[route] || route;
+      const section = [
+        ['Championnat', [['calendrier','Calendrier'],['circuits','Circuits 3D'],['classements','Classements'],['pilotes','Pilotes'],['ecuries','Écuries'],['duel','Comparateur']]],
+        ['Paddock', [['paddock','Actualités'],['favoris','Enregistrés']]],
+        ['Jeux', [['manager','F1 Manager'],['carriere','Carrière'],['pass','Pass'],['succes','Succès']]],
+        ['Communauté', [['communaute','Accueil'],['ligues','Mes ligues'],['paris','Paris'],['mes-paris','Statistiques'],['quiz','Quiz du jour']]],
+        ['Mon espace', [['profil','Profil'],['amis','Amis'],['messagerie','Messagerie'],['notifications','Notifications'],['parametres','Paramètres']]]
+      ].find(([,items])=>items.some(([k])=>k===key));
+      if (!section) return '';
+      const [name,items] = section;
+      const year = +parts[['gp','pilote','ecurie'].includes(route)?2:1];
+      const suffix = name === 'Championnat' && years().includes(year) ? '/'+year : '';
+      const tabs = items.map(([k,label])=>`<a href="#/${k}${k==='circuits'?'':suffix}" ${key===k?'aria-current="page"':''}>${label}</a>`).join('');
+      return `<nav class="pw-sections" aria-label="${name}"><b>${name}</b><div>${tabs}</div>
+        ${arcade.control()}<button data-pit="search" aria-label="Recherche Pitwall">${icon('search')}<kbd>/</kbd></button></nav>`;
+    }
     function navigation(r) {
       if ($('#finder').open) $('#finder').close();
       const current = ({ gp: 'calendrier', circuits: 'calendrier', pilote: 'pilotes', ecurie: 'ecuries', duel: 'pilotes' })[r] ?? r;
@@ -43,7 +63,7 @@
       F1.fx.navIndicator();
     }
     document.addEventListener('keydown', (e) => {
-      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.closest('input, textarea, select, [contenteditable]') && !$('#modal').children.length && !$('#lights[open]')) {
+      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.closest('input, textarea, select, [contenteditable]') && !$('#modal').children.length && !$('dialog[open],#lights[open],.pw-atlas[open]')) {
         e.preventDefault();
         search();
       }
@@ -203,7 +223,30 @@
       const start = first.getMonth() === r.date.getMonth() ? first.getDate() : day(first);
       return (first.toDateString() === r.date.toDateString() ? '' : start + ' – ') + time(r.date, { day: 'numeric', month: 'long', year: 'numeric' });
     }
+    const gallery = [
+      ['spielberg', 'Spielberg 2023'], ['singapour', 'Singapour 2026'],
+      ['zandvoort', 'Zandvoort 2026'], ['monza', 'Monza 2026']
+    ];
+    let photoIndex = 0;
+    try {
+      const key = localStorage.getItem('pitwall:photo');
+      photoIndex = Math.max(0, gallery.findIndex(([id]) => id === key));
+    } catch { /* navigation privée */ }
+    function photoCredit() {
+      const [key, label] = gallery[photoIndex];
+      return `${icon('camera')}${label}<span> · © ${photos[key].by}</span>`;
+    }
+    function changePhoto(step) {
+      photoIndex = (photoIndex + step + gallery.length) % gallery.length;
+      const [key] = gallery[photoIndex];
+      const img = $('.pit-scene');
+      img.alt = photos[key].title;
+      img.src = `assets/photos/${key}.jpg`;
+      $('.pit-credit').innerHTML = photoCredit();
+      try { localStorage.setItem('pitwall:photo', key); } catch { /* navigation privée */ }
+    }
     function hero(s) {
+      const [key] = gallery[photoIndex];
       const r = s.pending || s.next || s.lastDone;
       if (!r) return empty('Le prochain calendrier sera publié ici.');
       const next = r === s.next;
@@ -213,12 +256,14 @@
         <div class="pit-kicker"><span>${phase}</span><i></i>Manche ${pad(r.round)} / ${s.races.length}</div>
         <h1 class="${place.length > 13 ? 'long' : ''}">Grand Prix<br>${esc(place)} ${flag(r)}</h1>
         <div class="pit-photo">
-          <img class="pit-scene" fetchpriority="high" src="assets/photos/spielberg.jpg" alt="${photos.spielberg.title}">
-          <button type="button" class="pit-credit" data-action="credits" aria-label="Voir les crédits photos">
-            ${icon('camera')}Spielberg 2023<span> · © ${photos.spielberg.by}</span>
-          </button>
+          <img class="pit-scene" fetchpriority="high" src="assets/photos/${key}.jpg" alt="${photos[key].title}">
+          <div class="pit-gallery">
+            <button type="button" data-pit="photo-prev" aria-label="Photo précédente">${icon('prev')}</button>
+            <button type="button" class="pit-credit" data-action="credits" title="Voir les crédits photos" aria-live="polite">${photoCredit()}</button>
+            <button type="button" data-pit="photo-next" aria-label="Photo suivante">${icon('next')}</button>
+          </div>
         </div>
-        <div class="pit-when"><span>${icon('calendar')}${dateRange(r)}</span><i></i><span>${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)}</span></div>
+        <div class="pit-when"><span>${icon('calendar')}${dateRange(r)}</span><i></i>${F1.atlas.has(r.circuitId)?`<button class="pw-hero-pin" data-atlas="${r.circuitId}">${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)} <b>3D</b></button>`:`<span>${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)}</span>`}</div>
         ${next ? `<div class="pit-count" data-cd="${r.date.getTime()}" aria-label="Compte à rebours avant le départ${estimate(s) ? ' estimé' : ''}" title="Départ${estimate(s) ? ' estimé' : ''} à ${time(r.date)}">
           ${['Jours', 'Heures', 'Minutes', 'Secondes'].map((u, i) => `<div><b data-u="${i}">00</b><small>${u}</small></div>`).join('')}</div>` : ''}
         <div class="pit-actions"><a class="pit-btn" href="${gpUrl(r)}">${r.results ? 'Résultats du GP' : 'Voir le programme'}${icon('go')}</a>
@@ -289,8 +334,8 @@
       return hero(s) + `<section class="pit-flash"><div class="pit-wrap">${list.length ? `<b>${icon('flash')}Flash info</b>
         <div id="pitFlash" aria-live="polite">${flash()}</div>
         <button data-pit="prev" aria-label="Info précédente">${icon('prev')}</button><button data-pit="next" aria-label="Info suivante">${icon('next')}</button>` : ''}
-        <button data-pit="search" aria-label="Rechercher sur Pitwall" title="Rechercher (/)">${icon('search')}<span>Rechercher</span></button>
-        </div></section>` +
+        <button data-pit="search" aria-label="Rechercher sur Pitwall" title="Rechercher (/)">${icon('search')}<span>Rechercher</span></button>${arcade.control()}
+        </div></section>` + arcade.strip() +
         `<div class="pit-wrap pit-home"><div class="pit-columns">
           <section>${title('Dernières actus', more('paddock', 'Toutes les actus'))}
           ${features(list.slice(0, 2)) || empty('Fil indisponible. <button data-action="pw-sync">Réessayer</button>')}
@@ -305,6 +350,7 @@
 
     /* Tracés normalisés fournis par js/circuits.js. */
     function map(r) {
+      if (F1.atlas.has(r.circuitId)) return F1.atlas.poster(r.circuitId);
       const points = F1.CIRCUITS[r.circuitId];
       if (!points) return '';
       const coords = points.split(' ').map((p) => p.split(',').map(Number));
@@ -315,22 +361,24 @@
     }
     function roundCard(s, r) {
       const winner = s.drivers.get(r.results?.[0].driverId);
-      return `<a class="pit-round" href="${gpUrl(r)}" data-kind="${r.results ? 'done' : r.date > Date.now() ? 'next' : 'pending'}${r.sprint ? ' sprint' : ''}">
-        <div><small>Manche ${pad(r.round)} ${r.sprint ? '<strong>Sprint</strong>' : ''}</small>${map(r)}</div>
-        <h3>${flag(r)}${esc(r.nameFr.replace('Grand Prix ', 'GP '))}</h3>
+      const id = r.circuitId;
+      return `<article class="pit-round" style="--local:${F1.atlas.venues[id]?.[5]||'#e3e5ec'}" data-kind="${r.results ? 'done' : r.date > Date.now() ? 'next' : 'pending'}${r.sprint ? ' sprint' : ''}">
+        <div><small>Manche ${pad(r.round)} ${r.sprint ? '<strong>Sprint</strong>' : ''}
+          ${F1.atlas.has(id) ? `<button type="button" class="pw-shortcut" data-atlas="${id}" aria-label="Explorer en 3D · ${esc(r.circuit)}">${F1.atlas.cube} 3D</button>` : ''}</small>${map(r)}</div>
+        <h3>${flag(r)}<a href="${gpUrl(r)}">${esc(r.nameFr.replace('Grand Prix ', 'GP '))}</a></h3>
         <p>${esc(r.circuit)}${r.tbc ? ' · À confirmer' : ''}</p>
-        <div>${dateRange(r)}${winner ? `<b>${icon('cup')}${esc(winner.family)}</b>` : icon('go')}</div></a>`;
+        <div>${dateRange(r)}${winner ? `<b>${icon('cup')}${esc(winner.family)}</b>` : icon('go')}</div></article>`;
     }
     const modes = [
-      ['ligues', 'Pronostics et ligues', 'Sept pronostics par Grand Prix à jouer entre amis.', 'zandvoort'],
-      ['manager', 'F1 Manager', 'Recrute un pilote et développe ta monoplace.', 'monza'],
-      ['carriere', 'Carrière', 'Dispute une saison complète, course après course.', 'piastri'],
+      ['ligues', 'Pronostics et ligues', 'Sept pronostics par Grand Prix à jouer entre amis.', true],
+      ['manager', 'F1 Manager', 'Recrute un pilote et développe ta monoplace.', true],
+      ['carriere', 'Carrière', 'Dispute une saison complète, course après course.', true],
       ['paris', 'Paris virtuels', 'Mise tes jetons sur les résultats du week-end.'],
       ['pass', 'Pass Pitwall', 'Débloque des récompenses en jouant.'],
       ['manager/hebdo', 'GP hebdomadaire', 'Affronte les autres managers à armes égales.']
     ];
-    const tiles = (rows) => `<div class="pit-grid">${rows.map(([key, name, sub, photo]) => `<a class="pit-tile" href="#/${key}">
-      ${art(photo)}<h3>${name}${icon('go')}</h3><span>${sub}</span></a>`).join('')}</div>`;
+    const tiles = (rows) => `<div class="pit-grid">${rows.map(([key, name, sub, photo]) => `<a class="pit-tile ${photo ? 'pw-poster' : ''}" href="#/${key}">
+      ${photo ? `<img loading="lazy" decoding="async" width="1672" height="941" src="assets/modes/${key}.png" alt="${name}"><span>${sub}${icon('go')}</span>` : `<h3>${name}${icon('go')}</h3><span>${sub}</span>`}</a>`).join('')}</div>`;
 
 
     /* Calendrier, séances et résultats */
@@ -381,7 +429,7 @@
       const menu = `<div class="pit-actions"><button class="pit-btn alt" data-pit="export" data-year="${s.year}" data-round="${r.round}">${icon('download')}Agenda (.ics)</button>
         ${action('share', 'Partager', 'share', true)}</div>`;
       const info = `<a href="#/calendrier/${s.year}">${icon('back')} Calendrier ${s.year}</a> · Manche ${pad(round)}${r.sprint ? ' · Sprint' : ''}`;
-      const track = `<div class="pit-panel pit-circuit">${map(r)}<h3>${esc(r.circuit)}</h3><span>${esc(r.locality)}, ${esc(r.countryFr)}</span>
+      const track = `<div class="pit-panel pit-circuit">${F1.atlas.button(r.circuitId) || map(r)}<h3>${esc(r.circuit)}</h3><span>${esc(r.locality)}, ${esc(r.countryFr)}</span>
         <div class="pit-metrics">${metric('Tours', laps || '—')}${metric('Format', r.sprint ? 'Sprint' : 'Classique')}${weather ? metric('Prévisions', weather.temp + ' °C · ' + weather.rain + ' % de pluie') : ''}</div></div>`;
       const schedule = r.sessions.map((x) => {
         const active = s === S.f1, live = !estimate(s) && F1.live.phase(x.key, x.date) === 'live';
@@ -447,7 +495,11 @@
         return cells([s.doneCount ? i + 1 : '—', person(s, d, teams), `<b>${fmtJ(d.points)}</b>`, i && s.doneCount ? '−' + fmtJ(pts - d.points) : '—',
           st.wins, st.podiums, st.poles, st.best, st.outs, ...(sim ? [prob ? (prob < .001 ? '<0,1' : fmtJ(prob * 100)) + ' %' : '—'] : [])]);
       });
-      return heading('Classements', `Championnat ${s.year} · ${s.doneCount} / ${s.races.length} GP`, yearLinks('classements', s)) + tabs +
+      const podium = !s.doneCount ? '' : `<div class="pw-podium">${list.slice(0,3).map((d,i)=>`<a
+        href="#/${teams?'ecurie':'pilote'}/${esc(d.id)}/${s.year}" style="--team:${F1.teamColor(teams?d.id:d.teamId)}">
+        <em>${i+1}</em>${teams ? '' : face(d)}<div><small>${esc(teams?d.name:F1.teamShort(d.teamId))}</small>
+        <b>${esc(teams?d.short:d.family)}</b><span>${fmtJ(d.points)} pts</span></div>${teams ? car(d) : raceNumber(d)}</a>`).join('')}</div>`;
+      return heading('Classements', `Championnat ${s.year} · ${s.doneCount} / ${s.races.length} GP`, yearLinks('classements', s)) + tabs + podium +
         `<p class="pit-note">${s.doneCount ? source(s) : 'Aucune manche disputée. Les positions seront publiées après le premier Grand Prix.'}${sim ? ' · Chances de titre simulées par Pitwall' : ''}</p>` +
         table(['Pos.', teams ? 'Écurie' : 'Pilote', 'Points', 'Écart', 'Victoires', 'Podiums', 'Départs en tête', 'Meill. tours', 'Non classés', ...(sim ? ['Titre'] : [])], rows) +
         (s.doneCount ? `<section class="pit-chart">${title('Évolution des points')}
@@ -611,7 +663,7 @@
         ).join('')}${action('share', 'Partager mon score', 'share')}`;
       }
       const picked = answers[index];
-      return `${progress}<div class="pit-over">Question ${index + 1} / 5 · ${esc(q.r.nameFr)} ${s.year}</div>
+      return `${progress}${F1.atlas.ribbon(q.r.circuitId)}<div class="pit-over">Question ${index + 1} / 5 · ${esc(q.r.nameFr)} ${s.year}</div>
         <h2 tabindex="-1">${q.prompt}</h2><div class="pit-choices">
           ${q.choices.map((id) => `<button data-pit="answer" data-id="${esc(id)}" ${picked ? 'disabled' : ''} class="${!picked ? '' : id === q.answer ? 'correct' : id === picked ? 'miss' : ''}">${face(s.drivers.get(id))}${name(id)}</button>`).join('')}
         </div>${picked ? `<p>${picked === q.answer ? 'Bonne réponse !' : 'La bonne réponse était ' + name(q.answer) + '.'} <a href="${gpUrl(q.r)}">Voir les résultats ${icon('out')}</a></p>
@@ -678,6 +730,8 @@
       if (!el) return;
       switch (el.dataset.pit) {
         case 'search': search(); break;
+        case 'photo-prev': changePhoto(-1); break;
+        case 'photo-next': changePhoto(1); break;
         case 'team-prev': changeTeam(-1); break;
         case 'team-next': changeTeam(1); break;
         case 'close': $('#finder').close(); break;
@@ -696,6 +750,6 @@
       }
     });
 
-    return { page, navigation, updateYears, season, driver, articles, features, bookmark, savedLink, heading, footer, photos, art };
+    return { page, navigation, sectionNav, updateYears, season, driver, articles, features, bookmark, savedLink, heading, footer, photos, art };
   };
 })(window.F1);

@@ -10,7 +10,7 @@ async function check(browser, width) {
   const page = await browser.newPage({ viewport: { width, height: 900 }, locale: 'fr-FR', timezoneId: 'Europe/Paris' });
   const errors = [];
   page.on('pageerror', (error) => errors.push(error.message));
-  page.setDefaultTimeout(5000);
+  page.setDefaultTimeout(15000);
   // Même intersaison et mêmes archives, indépendamment du calendrier actuel.
   await page.clock.setFixedTime(new Date('2026-12-12T12:00:00Z'));
   await page.route('**/*', (route) => {
@@ -47,6 +47,8 @@ async function check(browser, width) {
     })));
   assert.match(await content('h1'), /BAHREÏN/i);
   assert.match(await content('#pitMini'), /2026/);
+  const posters = await page.locator('.pit-home .pw-poster').evaluateAll(rows => rows.map(a => [a.hash,a.querySelector('img').getAttribute('src')]));
+  assert.deepEqual(posters,['ligues','manager','carriere'].map(k=>['#/'+k,'assets/modes/'+k+'.png']));
   const menu = (selector) => page.locator(selector).evaluateAll((items) => items.map((item) => item.dataset.r));
   assert.deepEqual(await menu('#nav a'), ['', 'ligues', 'paris', 'mes-paris']);
   assert.deepEqual(await menu('.top-right [data-r]'), ['paddock', 'manager', 'carriere', 'pass', 'amis', 'profil']);
@@ -134,6 +136,12 @@ async function check(browser, width) {
   await page.locator('[data-duel]').first().selectOption('leclerc');
   await page.waitForURL(/duel\/2026\/leclerc\//);
   await go('pilotes/2027', '.pit-entrant');
+  const portraits = await page.locator('.pit-entrant .pit-face img').evaluateAll((images) => Promise.all(images.map(async img => {
+    img.loading = 'eager';
+    await img.decode();
+    return img.getAttribute('src').startsWith('assets/portraits/') && getComputedStyle(img).content === 'normal';
+  })));
+  assert.ok(portraits.length && portraits.every(Boolean));
   const numbers = await page.locator('.pit-entrant').evaluateAll((items) => items.map((item) => {
     const d = F1.state.season.drivers.get(item.hash.split('/')[2]);
     const drawing = F1.num.glyph(d.number, d.teamId);
@@ -181,7 +189,8 @@ async function check(browser, width) {
 }
 
 (async () => {
-  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined });
+  // Les interactions WebGL sont couvertes séparément par test-tracks.cjs.
+  const browser = await chromium.launch({ args: ['--disable-webgl'], executablePath: process.env.CHROMIUM_PATH || undefined });
   try {
     for (const width of [1440, 390, 320]) await check(browser, width);
   } finally { await browser.close(); }

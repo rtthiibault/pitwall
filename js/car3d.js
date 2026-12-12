@@ -4,12 +4,7 @@
    - mount(el, teamId, opts) : visionneuse interactive (rotation à la souris / au doigt)
    Repère : x = avant de la voiture, y = haut, z = côté. Unités = mètres (roue de 0,36 m de rayon). */
 import * as THREE from 'three';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
-import { toCreasedNormals, mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
-import { DecalGeometry } from 'three/addons/geometries/DecalGeometry.js';
+import { RoomEnvironment, OrbitControls, GLTFLoader, MeshoptDecoder, toCreasedNormals, mergeVertices, DecalGeometry } from '../assets/vendor/addons.js';
 
 const F1 = (globalThis.F1 = globalThis.F1 || {});
 const MODEL_URL = new URL('../assets/f1-2026.glb', import.meta.url).href;
@@ -1216,8 +1211,12 @@ F1.car3d = { snapshot, mount, mountPU, PU_OF, mountTrack, disposeAll, supported:
   // monoplaces dédiées : même principe
   has: (teamId) => (isWec(teamId) ? WEC_PARTS.has(wecKey(teamId)) : !f1Key(teamId) || F1_SETS.has(f1Key(teamId))),
   ensure: (teamId) => (isWec(teamId) ? loadWec(wecKey(teamId)) : f1Key(teamId) ? loadF1(f1Key(teamId)) : Promise.resolve()) };
-if (F1.car3d.supported) {
+let started = false;
+F1.car3d.prepare = () => {
+  if (started || !F1.car3d.supported) return;
+  started = true;
   loadModel()
     .then(() => { F1.car3d.ready = true; window.dispatchEvent(new Event('car3d-ready')); })
     .catch((e) => { F1.car3d.supported = false; console.warn('[PITWALL] modèle 3D indisponible :', e); });
-}
+};
+F1.visuals.hydrate();

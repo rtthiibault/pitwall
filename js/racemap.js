@@ -1,8 +1,8 @@
-/* PITWALL — course manager en vue 2D, strictement vue du dessus : tracé réel du circuit et un point par voiture (canvas 2D).
+/* PITWALL — course manager, maquette 3D interactive ou vue de dessus (canvas 2D).
    Position de chaque voiture : calculée à partir de SES temps au tour (et non de son écart au leader), sur l'horloge de course.
    Arrêts au stand : la voiture quitte la piste à 95 % du tour, roule dans une voie parallèle à la ligne droite des stands,
    s'immobilise à son stand, puis rejoint la piste à 5 % du tour suivant. Aucune téléportation, jamais ailleurs sur le circuit.
-   Deux styles : « anim » (ambiance, pluie animée) et « flat » (2D épurée, aplats, sans effets). Mode config basse : 24 images/s. */
+   En 2D : « anim » (ambiance, pluie animée) et « flat » (2D épurée, aplats, sans effets). Mode config basse : 24 images/s. */
 (function (F1) {
   const LT = 90; // durée de référence d'un tour (s), pour placer les voitures avant le départ
   const PIT_IN = 0.05, PIT_OUT = 0.05; // voie des stands : de 95 % du tour à 5 % du tour suivant
@@ -32,9 +32,14 @@
     const raw = [];
     for (let i = 0; i < n; i++) {
       const p0 = ctrl[(i - 1 + n) % n], p1 = ctrl[i], p2 = ctrl[(i + 1) % n], p3 = ctrl[(i + 2) % n];
+      // Les relevés réels sont irréguliers. Limiter les tangentes près des épingles.
+      const distance = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+      const len = distance(p1, p2), a = real ? len / (distance(p0, p1) + len || 1) : .5;
+      const b = real ? len / (distance(p2, p3) + len || 1) : .5;
       for (let k = 0; k < SUB; k++) {
         const t = k / SUB, t2 = t * t, t3 = t2 * t;
-        raw.push([0, 1].map((d) => 0.5 * (2 * p1[d] + (-p0[d] + p2[d]) * t + (2 * p0[d] - 5 * p1[d] + 4 * p2[d] - p3[d]) * t2 + (-p0[d] + 3 * p1[d] - 3 * p2[d] + p3[d]) * t3)));
+        raw.push([0, 1].map(d => p1[d] + (p2[d] - p1[d]) * (3 * t2 - 2 * t3)
+          + (p2[d] - p0[d]) * a * (t3 - 2 * t2 + t) + (p3[d] - p1[d]) * b * (t3 - t2)));
       }
     }
     const len = [0];
@@ -68,7 +73,7 @@
   }
   const NIGHT = ['vegas', 'marina_bay', 'losail', 'yas_marina', 'jeddah', 'bahrain'];
 
-  function mount(el, { res, seedStr, colorOf, getT, onIncident, style = 'anim', low = false, scene = '' }) {
+  function mount(el, { res, seedStr, colorOf, getT, onIncident, onFallback, style = 'anim', low = false, scene = '' }) {
     const cv = document.createElement('canvas'); cv.className = 'race-map-cv';
     el.innerHTML = '';
     /* Décor du circuit (paysage, lieux emblématiques), dessiné en SVG dans les coordonnées du tracé réel :
@@ -164,6 +169,30 @@
     const FLAT = () => opt.style === 'flat';
 
     let alive = true, raf = 0, prev = performance.now(), lastDraw = 0;
+    let viewer, generation = 0;
+    async function setStyle(next) {
+      const token = ++generation;
+      viewer?.dispose(); viewer = null;
+      opt.style = next;
+      el.classList.remove('pw-racing');
+      if (next !== '3d') return;
+      if (!F1.atlas?.has(seedStr)) return fallback();
+      function fallback(){
+        if(!alive || token !== generation)return;
+        setStyle('anim');
+        onFallback?.('anim');
+        const msg = document.createElement('span');
+        msg.className = 'pw-fallback';msg.textContent = '3D indisponible · Vue animée';
+        el.append(msg);setTimeout(()=>msg.remove(),4000);
+      }
+      try {
+        const {mount} = await import('./trackview.js');
+        if(!alive || token !== generation)return;
+        viewer = mount(el,seedStr,{race:true,low:opt.low,fail:fallback});
+        el.classList.add('pw-racing');
+      } catch {fallback();}
+    }
+    setStyle(style);
     const loop = () => {
       if (!alive) return; raf = requestAnimationFrame(loop);
       const now = performance.now();
@@ -176,66 +205,68 @@
       const rain = lerp(A.rain, B.rain, kk), wet = lerp(A.wet, B.wet, kk);
       const flat = FLAT();
       ctx.clearRect(0, 0, W, H);
-      // fond
-      if (sceneEl) { sceneEl.style.display = flat ? 'none' : ''; lblEl.style.display = flat ? 'none' : ''; }
-      if (flat) { ctx.fillStyle = wet > 0.12 ? '#141b24' : '#13171c'; ctx.fillRect(0, 0, W, H); }
-      else if (sceneEl) { ctx.fillStyle = `rgba(8,10,14,${(0.12 + rain * 0.35 + (night ? 0.08 : 0)).toFixed(3)})`; ctx.fillRect(0, 0, W, H); }
-      else {
-        const g = ctx.createLinearGradient(0, 0, 0, H);
-        g.addColorStop(0, `rgb(${Math.round(lerp(16, 12, rain))},${Math.round(lerp(19, 20, rain))},${Math.round(lerp(26, 38, rain))})`); g.addColorStop(1, '#0a0c11');
-        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-      }
       const cloud = lerp(A.cloud || 0, B.cloud || 0, kk), wind = lerp(A.wind || 10, B.wind || 10, kk);
-      // soleil (ou lune la nuit) : halo chaud dans le coin, rayons qui tournent lentement ; il s'efface derrière les nuages
-      const sunA = clamp((1 - cloud * 1.15) * (1 - rain * 2), 0, 1);
-      if (sunA > 0.04) {
-        const sx = W - 46, sy = 40;
-        const g = ctx.createRadialGradient(sx, sy, 4, sx, sy, Math.max(W, H) * (night ? 0.35 : 0.55));
-        if (night) { g.addColorStop(0, `rgba(170,195,255,${0.22 * sunA})`); g.addColorStop(1, 'rgba(170,195,255,0)'); }
-        else { g.addColorStop(0, `rgba(255,196,92,${0.32 * sunA})`); g.addColorStop(0.35, `rgba(255,170,60,${0.08 * sunA})`); g.addColorStop(1, 'rgba(255,170,60,0)'); }
-        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-        ctx.globalAlpha = sunA;
-        if (night) {
-          ctx.beginPath(); ctx.arc(sx, sy, 11, 0, 6.3); ctx.fillStyle = '#e9eef8'; ctx.fill();
-          ctx.beginPath(); ctx.arc(sx + 5, sy - 3, 9.5, 0, 6.3); ctx.fillStyle = flat ? '#13171c' : '#11151d'; ctx.fill();
-        } else {
-          if (!flat && !opt.low) { ctx.strokeStyle = 'rgba(255,214,110,.55)'; ctx.lineWidth = 1.6; ctx.beginPath(); const rot = now / 6000; for (let i = 0; i < 12; i++) { const a = rot + (i * Math.PI) / 6; ctx.moveTo(sx + Math.cos(a) * 17, sy + Math.sin(a) * 17); ctx.lineTo(sx + Math.cos(a) * (i % 2 ? 23 : 27), sy + Math.sin(a) * (i % 2 ? 23 : 27)); } ctx.stroke(); }
-          ctx.beginPath(); ctx.arc(sx, sy, 12, 0, 6.3); ctx.fillStyle = '#ffd36a'; ctx.fill();
-        }
-        ctx.globalAlpha = 1;
-      }
-      // nuages : ils défilent avec le vent ; leur ombre passe sur la piste
       const nCl = cloud > 0.08 ? Math.min(clouds.length, 1 + Math.round(cloud * 6)) : 0;
-      const wdx = Math.cos(windA), wdy = Math.sin(windA) * 0.35;
-      if (nCl) for (let i = 0; i < nCl; i++) {
-        const c = clouds[i];
-        if (!opt.low) { c.x += dt * (0.008 + wind * 0.0009) * wdx * (0.8 + c.s * 0.3); c.y += dt * 0.004 * wdy; }
-        c.x = ((c.x % 1.4) + 1.4) % 1.4; c.y = ((c.y % 1) + 1) % 1;
-        const cx = c.x * W * 1.4 / 1.4 * 1.25 - W * 0.12, cy = c.y * H, R0 = Math.min(W, H) * 0.13 * c.s;
-        ctx.fillStyle = `rgba(0,0,0,${(flat ? 0.1 : 0.16) * Math.min(1, cloud * 1.6)})`;
-        ctx.beginPath(); ctx.ellipse(cx + 18, cy + 22, R0 * 1.25, R0 * 0.62, 0, 0, 6.3); ctx.fill();
-      }
-      // piste
-      ctx.lineJoin = ctx.lineCap = 'round';
-      ctx.beginPath(); S.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); ctx.closePath();
-      const asphalt = wet > 0.08 ? `rgb(${Math.round(lerp(58, 40, wet))},${Math.round(lerp(63, 66, wet))},${Math.round(lerp(74, 104, wet))})` : flat ? '#2c333d' : '#3a3f4a';
-      if (flat) { ctx.strokeStyle = '#4a535f'; ctx.lineWidth = 13; ctx.stroke(); ctx.strokeStyle = asphalt; ctx.lineWidth = 10; ctx.stroke(); }
-      else {
-        ctx.strokeStyle = 'rgba(255,255,255,.07)'; ctx.lineWidth = 17; ctx.stroke();
-        ctx.strokeStyle = asphalt; ctx.lineWidth = 11; ctx.stroke();
-        ctx.strokeStyle = 'rgba(255,255,255,.16)'; ctx.lineWidth = 1; ctx.setLineDash([5, 9]); ctx.stroke(); ctx.setLineDash([]);
-      }
-      // voie des stands : parallèle à la ligne droite des stands, de 95 % à 5 % du tour
       const PIT = laneW * inSide;
-      const ramp = (u) => { const d = Math.min(Math.abs(u - (1 - PIT_IN)), Math.abs(u - PIT_OUT)); return smooth(clamp(d / 0.012, 0, 1)); };
-      ctx.beginPath();
-      for (let i = 0; i <= 60; i++) { const u = 1 - PIT_IN + (i / 60) * (PIT_IN + PIT_OUT), p = at(u, PIT * ramp(u % 1)); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }
-      ctx.strokeStyle = flat ? '#262c34' : '#2b2f38'; ctx.lineWidth = 6; ctx.stroke();
-      ctx.strokeStyle = flat ? '#55606d' : 'rgba(142,203,255,.35)'; ctx.lineWidth = 1; ctx.setLineDash([2, 4]); ctx.stroke(); ctx.setLineDash([]);
-      // ligne de départ / arrivée
-      { const a = at(0, -7), b = at(0, 7); ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.setLineDash([3, 3]); ctx.stroke(); ctx.setLineDash([]); }
-      // feux de départ
-      if (rawT < 0) { const p = at(0, -26 * inSide); for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.arc(p[0] - 24 + i * 12, p[1], 4, 0, 6.3); ctx.fillStyle = rawT > -0.5 + (i + 1) * 0.085 ? '#ff2b1c' : '#3a1512'; ctx.fill(); } }
+      if (!viewer) {
+        // fond
+        if (sceneEl) { sceneEl.style.display = flat ? 'none' : ''; lblEl.style.display = flat ? 'none' : ''; }
+        if (flat) { ctx.fillStyle = wet > 0.12 ? '#141b24' : '#13171c'; ctx.fillRect(0, 0, W, H); }
+        else if (sceneEl) { ctx.fillStyle = `rgba(8,10,14,${(0.12 + rain * 0.35 + (night ? 0.08 : 0)).toFixed(3)})`; ctx.fillRect(0, 0, W, H); }
+        else {
+          const g = ctx.createLinearGradient(0, 0, 0, H);
+          g.addColorStop(0, `rgb(${Math.round(lerp(16, 12, rain))},${Math.round(lerp(19, 20, rain))},${Math.round(lerp(26, 38, rain))})`); g.addColorStop(1, '#0a0c11');
+          ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        }
+        // soleil (ou lune la nuit) : halo chaud dans le coin, rayons qui tournent lentement ; il s'efface derrière les nuages
+        const sunA = clamp((1 - cloud * 1.15) * (1 - rain * 2), 0, 1);
+        if (sunA > 0.04) {
+          const sx = W - 46, sy = 40;
+          const g = ctx.createRadialGradient(sx, sy, 4, sx, sy, Math.max(W, H) * (night ? 0.35 : 0.55));
+          if (night) { g.addColorStop(0, `rgba(170,195,255,${0.22 * sunA})`); g.addColorStop(1, 'rgba(170,195,255,0)'); }
+          else { g.addColorStop(0, `rgba(255,196,92,${0.32 * sunA})`); g.addColorStop(0.35, `rgba(255,170,60,${0.08 * sunA})`); g.addColorStop(1, 'rgba(255,170,60,0)'); }
+          ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+          ctx.globalAlpha = sunA;
+          if (night) {
+            ctx.beginPath(); ctx.arc(sx, sy, 11, 0, 6.3); ctx.fillStyle = '#e9eef8'; ctx.fill();
+            ctx.beginPath(); ctx.arc(sx + 5, sy - 3, 9.5, 0, 6.3); ctx.fillStyle = flat ? '#13171c' : '#11151d'; ctx.fill();
+          } else {
+            if (!flat && !opt.low) { ctx.strokeStyle = 'rgba(255,214,110,.55)'; ctx.lineWidth = 1.6; ctx.beginPath(); const rot = now / 6000; for (let i = 0; i < 12; i++) { const a = rot + (i * Math.PI) / 6; ctx.moveTo(sx + Math.cos(a) * 17, sy + Math.sin(a) * 17); ctx.lineTo(sx + Math.cos(a) * (i % 2 ? 23 : 27), sy + Math.sin(a) * (i % 2 ? 23 : 27)); } ctx.stroke(); }
+            ctx.beginPath(); ctx.arc(sx, sy, 12, 0, 6.3); ctx.fillStyle = '#ffd36a'; ctx.fill();
+          }
+          ctx.globalAlpha = 1;
+        }
+        // nuages : ils défilent avec le vent ; leur ombre passe sur la piste
+        const wdx = Math.cos(windA), wdy = Math.sin(windA) * 0.35;
+        if (nCl) for (let i = 0; i < nCl; i++) {
+          const c = clouds[i];
+          if (!opt.low) { c.x += dt * (0.008 + wind * 0.0009) * wdx * (0.8 + c.s * 0.3); c.y += dt * 0.004 * wdy; }
+          c.x = ((c.x % 1.4) + 1.4) % 1.4; c.y = ((c.y % 1) + 1) % 1;
+          const cx = c.x * W * 1.4 / 1.4 * 1.25 - W * 0.12, cy = c.y * H, R0 = Math.min(W, H) * 0.13 * c.s;
+          ctx.fillStyle = `rgba(0,0,0,${(flat ? 0.1 : 0.16) * Math.min(1, cloud * 1.6)})`;
+          ctx.beginPath(); ctx.ellipse(cx + 18, cy + 22, R0 * 1.25, R0 * 0.62, 0, 0, 6.3); ctx.fill();
+        }
+        // piste
+        ctx.lineJoin = ctx.lineCap = 'round';
+        ctx.beginPath(); S.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); ctx.closePath();
+        const asphalt = wet > 0.08 ? `rgb(${Math.round(lerp(58, 40, wet))},${Math.round(lerp(63, 66, wet))},${Math.round(lerp(74, 104, wet))})` : flat ? '#2c333d' : '#3a3f4a';
+        if (flat) { ctx.strokeStyle = '#4a535f'; ctx.lineWidth = 13; ctx.stroke(); ctx.strokeStyle = asphalt; ctx.lineWidth = 10; ctx.stroke(); }
+        else {
+          ctx.strokeStyle = 'rgba(255,255,255,.07)'; ctx.lineWidth = 17; ctx.stroke();
+          ctx.strokeStyle = asphalt; ctx.lineWidth = 11; ctx.stroke();
+          ctx.strokeStyle = 'rgba(255,255,255,.16)'; ctx.lineWidth = 1; ctx.setLineDash([5, 9]); ctx.stroke(); ctx.setLineDash([]);
+        }
+        // voie des stands : parallèle à la ligne droite des stands, de 95 % à 5 % du tour
+        const ramp = (u) => { const d = Math.min(Math.abs(u - (1 - PIT_IN)), Math.abs(u - PIT_OUT)); return smooth(clamp(d / 0.012, 0, 1)); };
+        ctx.beginPath();
+        for (let i = 0; i <= 60; i++) { const u = 1 - PIT_IN + (i / 60) * (PIT_IN + PIT_OUT), p = at(u, PIT * ramp(u % 1)); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }
+        ctx.strokeStyle = flat ? '#262c34' : '#2b2f38'; ctx.lineWidth = 6; ctx.stroke();
+        ctx.strokeStyle = flat ? '#55606d' : 'rgba(142,203,255,.35)'; ctx.lineWidth = 1; ctx.setLineDash([2, 4]); ctx.stroke(); ctx.setLineDash([]);
+        // ligne de départ / arrivée
+        { const a = at(0, -7), b = at(0, 7); ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.setLineDash([3, 3]); ctx.stroke(); ctx.setLineDash([]); }
+        // feux de départ
+        if (rawT < 0) { const p = at(0, -26 * inSide); for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.arc(p[0] - 24 + i * 12, p[1], 4, 0, 6.3); ctx.fillStyle = rawT > -0.5 + (i + 1) * 0.085 ? '#ff2b1c' : '#3a1512'; ctx.fill(); } }
+      }
       // voitures
       const tau = clock(T);
       let lead = -1e9; const dots = [];
@@ -248,7 +279,7 @@
           const sec = (now - c.stopAt) / 1000, crash = c.x.out.why === 'Accident';
           off = (crash ? -inSide : inSide) * Math.min(13, sec * 9); state = crash ? 'crash' : 'mech'; fade = clamp(1.6 - sec / 9, 0, 1);
         } else if (pl.u > lead) lead = pl.u;
-        if (fade > 0) dots.push({ c, p: at(pl.u, off), state, fade, prog: pl.u, box: pl.box });
+        if (fade > 0) dots.push({ c, p: at(pl.u, off), state, fade, lane: pl.lane, prog: pl.u, box: pl.box });
       }
       dots.sort((a, b) => (a.c.me ? 1 : 0) - (b.c.me ? 1 : 0));
       // télémétrie de ma voiture : vitesse tirée du profil du tracé, rapport, régime, accélérateur / frein
@@ -271,44 +302,48 @@
         tele.straight = VP[j] > 300 && VP[(j + 20) % N] > 280;
       }
       const first = dots.filter((d) => d.state === 'run' || d.state === 'pit').sort((a, b) => b.prog - a.prog)[0];
-      for (const d of dots) {
-        const [x, y] = d.p, R = d.c.me ? 7.5 : 5.5;
-        ctx.globalAlpha = d.fade;
-        if (d.state === 'crash' || d.state === 'mech') {
-          if (!flat) { ctx.beginPath(); ctx.arc(x, y, 9 + Math.sin(now / 160) * 2, 0, 6.3); ctx.fillStyle = d.state === 'crash' ? 'rgba(255,212,0,.28)' : 'rgba(200,200,200,.22)'; ctx.fill(); }
-          ctx.beginPath(); ctx.arc(x, y, R, 0, 6.3); ctx.fillStyle = '#5b606b'; ctx.fill();
-          ctx.strokeStyle = d.state === 'crash' ? '#ffd400' : '#fff'; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(x - 3, y - 3); ctx.lineTo(x + 3, y + 3); ctx.moveTo(x + 3, y - 3); ctx.lineTo(x - 3, y + 3); ctx.stroke();
-        } else {
-          if (d.c.me && !flat) { ctx.beginPath(); ctx.arc(x, y, 12 + Math.sin(now / 240) * 1.5, 0, 6.3); ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 1.5; ctx.stroke(); }
-          ctx.beginPath(); ctx.arc(x, y, R, 0, 6.3); ctx.fillStyle = d.c.col; ctx.fill();
-          ctx.lineWidth = d.c.me ? 2.2 : 1.2; ctx.strokeStyle = d.state === 'pit' ? '#8ecbff' : d.c.me ? '#fff' : 'rgba(0,0,0,.65)'; ctx.stroke();
-        }
-        if (d.c.me || d === first || d.state === 'pit') {
-          const t = d.state === 'pit' ? (d.box ? 'ARRÊT' : 'STANDS') : d.c.me ? 'VOUS' : 'P1';
-          ctx.font = '700 10px Archivo, sans-serif'; const tw = ctx.measureText(t).width + 8;
-          ctx.fillStyle = 'rgba(8,9,14,.85)'; ctx.fillRect(x - tw / 2, y - R - 19, tw, 13);
-          ctx.fillStyle = d.state === 'pit' ? '#8ecbff' : '#fff'; ctx.textAlign = 'center'; ctx.fillText(t, x, y - R - 9);
-        }
-        ctx.globalAlpha = 1;
-      }
-      // voiture de sécurité, juste devant le leader
       const scOn = res.scLap > 0 && T > res.scLap - 0.75 && T < res.scLap + (res.scLen || 2) - 0.15;
-      if (scOn && lead > -1e8) {
-        const p = at(lead + 0.014);
-        ctx.beginPath(); ctx.arc(p[0], p[1], 6, 0, 6.3); ctx.fillStyle = flat || Math.sin(now / 110) > 0 ? '#ff8a00' : '#fff'; ctx.fill(); ctx.strokeStyle = '#111'; ctx.lineWidth = 1.5; ctx.stroke();
-        ctx.font = '700 10px Archivo, sans-serif'; ctx.fillStyle = '#ff8a00'; ctx.textAlign = 'center'; ctx.fillText('SC', p[0], p[1] - 10);
-      }
-      // nuages au-dessus du circuit (voile léger, ils laissent voir les voitures)
-      if (nCl) for (let i = 0; i < nCl; i++) {
-        const c = clouds[i], cx = c.x * W * 1.25 - W * 0.12, cy = c.y * H, R0 = Math.min(W, H) * 0.13 * c.s;
-        const a = (flat ? 0.16 : 0.42) * Math.min(1, cloud * 1.4) + rain * 0.06;
-        if (flat) { ctx.fillStyle = `rgba(200,210,222,${a})`; ctx.beginPath(); ctx.ellipse(cx, cy, R0 * 1.3, R0 * 0.6, 0, 0, 6.3); ctx.fill(); continue; }
-        [[0, 0, 1], [-0.75, 0.15, 0.7], [0.75, 0.18, 0.75], [0.3, -0.35, 0.65]].forEach(([dx, dy, rs]) => {
-          const x = cx + dx * R0, y = cy + dy * R0, rr2 = R0 * rs;
-          const g = ctx.createRadialGradient(x, y, rr2 * 0.1, x, y, rr2);
-          g.addColorStop(0, `rgba(${rain > 0.2 ? '150,160,175' : '228,234,242'},${a})`); g.addColorStop(0.55, `rgba(${rain > 0.2 ? '150,160,175' : '228,234,242'},${a * 0.6})`); g.addColorStop(1, 'rgba(228,234,242,0)');
-          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, rr2, 0, 6.3); ctx.fill();
-        });
+      if(viewer) {
+        viewer.frame(dots, first, scOn && lead > -1e8 ? lead + .014 : null, ctx, rawT);
+      } else {
+        for (const d of dots) {
+          const [x, y] = d.p, R = d.c.me ? 7.5 : 5.5;
+          ctx.globalAlpha = d.fade;
+          if (d.state === 'crash' || d.state === 'mech') {
+            if (!flat) { ctx.beginPath(); ctx.arc(x, y, 9 + Math.sin(now / 160) * 2, 0, 6.3); ctx.fillStyle = d.state === 'crash' ? 'rgba(255,212,0,.28)' : 'rgba(200,200,200,.22)'; ctx.fill(); }
+            ctx.beginPath(); ctx.arc(x, y, R, 0, 6.3); ctx.fillStyle = '#5b606b'; ctx.fill();
+            ctx.strokeStyle = d.state === 'crash' ? '#ffd400' : '#fff'; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(x - 3, y - 3); ctx.lineTo(x + 3, y + 3); ctx.moveTo(x + 3, y - 3); ctx.lineTo(x - 3, y + 3); ctx.stroke();
+          } else {
+            if (d.c.me && !flat) { ctx.beginPath(); ctx.arc(x, y, 12 + Math.sin(now / 240) * 1.5, 0, 6.3); ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 1.5; ctx.stroke(); }
+            ctx.beginPath(); ctx.arc(x, y, R, 0, 6.3); ctx.fillStyle = d.c.col; ctx.fill();
+            ctx.lineWidth = d.c.me ? 2.2 : 1.2; ctx.strokeStyle = d.state === 'pit' ? '#8ecbff' : d.c.me ? '#fff' : 'rgba(0,0,0,.65)'; ctx.stroke();
+          }
+          if (d.c.me || d === first || d.state === 'pit') {
+            const t = d.state === 'pit' ? (d.box ? 'ARRÊT' : 'STANDS') : d.c.me ? 'VOUS' : 'P1';
+            ctx.font = '700 10px Archivo, sans-serif'; const tw = ctx.measureText(t).width + 8;
+            ctx.fillStyle = 'rgba(8,9,14,.85)'; ctx.fillRect(x - tw / 2, y - R - 19, tw, 13);
+            ctx.fillStyle = d.state === 'pit' ? '#8ecbff' : '#fff'; ctx.textAlign = 'center'; ctx.fillText(t, x, y - R - 9);
+          }
+          ctx.globalAlpha = 1;
+        }
+        // voiture de sécurité, juste devant le leader
+        if (scOn && lead > -1e8) {
+          const p = at(lead + 0.014);
+          ctx.beginPath(); ctx.arc(p[0], p[1], 6, 0, 6.3); ctx.fillStyle = flat || Math.sin(now / 110) > 0 ? '#ff8a00' : '#fff'; ctx.fill(); ctx.strokeStyle = '#111'; ctx.lineWidth = 1.5; ctx.stroke();
+          ctx.font = '700 10px Archivo, sans-serif'; ctx.fillStyle = '#ff8a00'; ctx.textAlign = 'center'; ctx.fillText('SC', p[0], p[1] - 10);
+        }
+        // nuages au-dessus du circuit (voile léger, ils laissent voir les voitures)
+        if (nCl) for (let i = 0; i < nCl; i++) {
+          const c = clouds[i], cx = c.x * W * 1.25 - W * 0.12, cy = c.y * H, R0 = Math.min(W, H) * 0.13 * c.s;
+          const a = (flat ? 0.16 : 0.42) * Math.min(1, cloud * 1.4) + rain * 0.06;
+          if (flat) { ctx.fillStyle = `rgba(200,210,222,${a})`; ctx.beginPath(); ctx.ellipse(cx, cy, R0 * 1.3, R0 * 0.6, 0, 0, 6.3); ctx.fill(); continue; }
+          [[0, 0, 1], [-0.75, 0.15, 0.7], [0.75, 0.18, 0.75], [0.3, -0.35, 0.65]].forEach(([dx, dy, rs]) => {
+            const x = cx + dx * R0, y = cy + dy * R0, rr2 = R0 * rs;
+            const g = ctx.createRadialGradient(x, y, rr2 * 0.1, x, y, rr2);
+            g.addColorStop(0, `rgba(${rain > 0.2 ? '150,160,175' : '228,234,242'},${a})`); g.addColorStop(0.55, `rgba(${rain > 0.2 ? '150,160,175' : '228,234,242'},${a * 0.6})`); g.addColorStop(1, 'rgba(228,234,242,0)');
+            ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, rr2, 0, 6.3); ctx.fill();
+          });
+        }
       }
       // pluie : traits animés (style animé, hors config basse) ou simple voile bleuté
       if (rain > 0.04) {
@@ -324,13 +359,13 @@
     };
     loop();
     return {
-      setStyle(s) { opt.style = s; },
+      setStyle,
       tele() { return { ...tele }; },
       windDeg() { return (windA * 180) / Math.PI; },
-      setLow(v) { opt.low = !!v; fit(); },
-      dispose() { alive = false; cancelAnimationFrame(raf); if (ro) ro.disconnect(); el.innerHTML = ''; },
+      setLow(v) { opt.low = !!v; fit(); if (viewer) setStyle(opt.style); },
+      dispose() { alive = false; viewer?.dispose(); el.classList.remove('pw-racing'); cancelAnimationFrame(raf); if (ro) ro.disconnect(); el.innerHTML = ''; },
     };
   }
 
-  F1.racemap = { mount };
+  F1.racemap = { mount, makeTrack };
 })(window.F1 = window.F1 || {});
