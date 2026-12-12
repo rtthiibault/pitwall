@@ -63,7 +63,7 @@ Pitwall est un site francophone pour suivre les Grands Prix et jouer entre amis.
 - **Duels et imprévus** : rattraper une voiture ne suffit pas, il faut réussir le dépassement (combativité des deux pilotes, écart d'usure des pneus, rythme, longueur des lignes droites), sinon on reste bloqué derrière. S'y ajoutent les tours canon, blocages de roue, soucis électriques passagers, crevaisons sur débris, accrochages du premier virage, arrêts au stand plus irréguliers et une voiture de sécurité une course sur deux. La forme du jour pèse davantage et la hiérarchie est resserrée.
 - **Règle des 2 composés** (`ruleOk`) : sur course sèche, joueur et IA doivent utiliser deux composés secs différents, sinon +30 s à l'arrivée. La règle saute si des Intermédiaires ou des pneus Pluie ont servi.
 - **Radio stand** (`RADIO`) : à 25 %, 55 % et 80 % de la course, la course se fige et propose une opportunité tactique parmi 16 scénarios (voiture de sécurité, VSC, undercut, undercut adverse à couvrir, surchauffe, attaque, défense…). 15 secondes pour répondre, sinon le choix prudent s'applique. Le moteur de course avance tour par tour (`createRace`, `stepLap`, `applyChoice`) : chaque décision modifie la suite.
-- **Course en vue 2D** (`js/racemap.js`) : tracé réel du circuit (`js/circuits.js`, géométrie du projet libre f1-circuits de Tomislav Bacinger, licence MIT) et un point par voiture aux couleurs de son écurie, qui avance selon son rythme, ses arrêts au stand et son classement. Départ aux feux, voiture de sécurité, accidents et pannes signalés sur la carte.
+- **Circuit en course** — la vue 3D de F1 Manager, Carrière et du GP hebdomadaire reprend les maquettes du calendrier. Les positions des concurrents, les arrêts au stand, les abandons et la voiture de sécurité dépendent de la même horloge dans les trois vues. Les modes « Animée » et « 2D épurée » restent disponibles pendant la course et dans les paramètres. Une carte animée prend le relais si WebGL est indisponible.
 - **Météo en direct** : pluie et humidité de la piste évoluent tour par tour (`weatherTimeline`), à partir de la prévision réelle du prochain Grand Prix quand elle est disponible. Pneus pluie ou slicks : le stratège et la station météo décident de la vitesse de réaction. Un radar affiche les tours à venir.
 - **Stratégie** :
   - Chaque circuit a un profil (`CIRCUIT`) : Monza demande de la vitesse, Monaco de l'appui, Singapour de la fiabilité…
@@ -142,6 +142,16 @@ Les sources vectorielles se trouvent dans `scripts/brand.mjs`. Pour régénérer
 
 À l’ouverture du site, cinq colonnes de feux s’allument puis s’éteignent ensemble. Un clic ou la touche Échap passe l’introduction. Elle est raccourcie au rechargement du même onglet et reste statique avec l’option de réduction des animations. La navigation interne garde la page ouverte. Le calcul des cotes au démarrage utilise un Web Worker pour laisser l’animation fluide. Si le navigateur le bloque, le moteur effectue les mêmes calculs localement sur le fil principal.
 
+## Circuits et illustrations
+
+La galerie `#/circuits` réunit les 24 manches du calendrier Pitwall 2027. Barcelone, Zandvoort, Imola et Sepang restent accessibles dans les archives ou en jeu. Le tracé en plan vient de `js/circuits.js`, adapté de [f1-circuits de Tomislav Bacinger](https://github.com/bacinger/f1-circuits) sous licence MIT. Les dénivelés, les bâtiments et les paysages sont des interprétations stylisées à l’échelle de la miniature. Certains monuments de la région ont été rapprochés du circuit.
+
+- Le bouton 3D ouvre la maquette. Glissez pour tourner, utilisez la molette ou pincez pour zoomer. Les flèches du clavier, + et − fonctionnent aussi lorsque la vue a le focus.
+- Sélectionnez le nom du monument pour vous en approcher. « Tour de piste » lance une voiture de démonstration. La cible active ou désactive le suivi et la flèche circulaire rétablit le cadrage.
+- Les cartes utilisent des aperçus WebP calculés avec la même scène et la même caméra que la vue interactive. Cela évite de créer un contexte WebGL pour chaque carte. La galerie reste consultable sans accélération graphique.
+- Les trois affiches d’origine, fournies par le propriétaire du site, se trouvent dans `assets/modes/`. Les PNG de 1 672 × 941 pixels sont conservés sans recadrage.
+- Le moteur [Three.js 0.160.0](assets/vendor/three.LICENSE) et ses modules sont servis depuis `assets/vendor/`. Le chargeur GLB inclut [Meshoptimizer](assets/vendor/meshoptimizer.LICENSE). Les monoplaces du garage gardent leurs modèles dédiés. Des versions miniatures légères sont utilisées pour afficher le peloton.
+
 ## Pilotes et monoplaces
 - Les portraits proviennent de Wikimedia Commons. Les crédits et les licences figurent en pied de page, dans `data/portraits.json` et, pour les copies locales, dans [assets/portraits/credits.json](assets/portraits/credits.json).
 - Les photos de course de `assets/photos/` proviennent de Wikimedia Commons et sont sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Les miniatures de Lukas Raich, Liauzh, Gzzz, Steffen Prößdorf et Jason Puddephatt sont recadrées à l’affichage. Les liens vers chaque original sont dans `js/hub.js` et dans « Crédits et licences » en pied de page.
@@ -213,14 +223,20 @@ Pour exécuter les tests facultatifs, ouvrez un deuxième terminal à la racine 
 npm install --no-save --package-lock=false playwright
 npx playwright install chromium
 node scripts/test-hub.cjs
+node scripts/test-tracks.cjs
 ```
 
-Si Chromium est déjà installé, vous pouvez définir `CHROMIUM_PATH` au lieu de télécharger le navigateur. La variable `PITWALL_URL` permet de changer l’adresse du serveur. Le script fixe la date pendant l’intersaison 2026–2027, charge les archives locales, bloque les requêtes externes et vérifie les parcours sur trois largeurs d’écran. Aucun test ne crée de compte ni de message en production.
+Le second script vérifie les 24 cartes, les commandes de la maquette et une course dans un profil local, avec et sans WebGL. Pour mettre à jour les aperçus après une modification de la géométrie ou de l’éclairage, exécutez `node scripts/render-tracks.cjs` avec le serveur en marche. Ajoutez un ou plusieurs identifiants pour limiter le travail, par exemple `node scripts/render-tracks.cjs spa monaco`.
+
+Si Chromium est déjà installé, vous pouvez définir `CHROMIUM_PATH` au lieu de télécharger le navigateur. La variable `PITWALL_URL` permet de changer l’adresse du serveur. Le test du site fixe la date pendant l’intersaison 2026–2027, charge les archives locales, bloque les requêtes externes et vérifie les parcours sur trois largeurs d’écran. Aucun test ne crée de compte ni de message en production.
 
 ## Structure
 | Fichier | Rôle |
 |---|---|
 | `js/hub.js` | Navigation, recherche, pages F1, favoris et quiz |
+| `js/atlas.js` | Fiches des circuits et dialogue de navigation |
+| `js/diorama.js`, `js/trackview.js` | Géométrie, décors, caméra et rendu des courses |
+| `css/paddock.css` | Menus, cartes, sous-menus et commandes des maquettes |
 | `css/hub.css` | Identité visuelle, grilles et navigation mobile |
 | `scripts/test-hub.cjs` | Parcours de régression dans Chromium avec Playwright |
 | `js/season2027.js` | Calendrier et grille 2027 intégrés |

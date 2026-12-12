@@ -199,15 +199,17 @@
       if (!isIntersecting || !target.isConnected) continue;
       lazyCars.unobserve(target);
       target.removeAttribute('data-lazy');
-      paintCars(target.parentElement);
+      if (!F1.car3d.ready) F1.car3d.prepare();
+      else paintCars(target.parentElement);
     }
   }, { rootMargin: '220px' }) : null;
   let hydrating = false;
   function hydrate(root = document) {
     if (root === document || root.id === 'app') lazyCars?.disconnect();
-    if (!F1.car3d?.supported || !F1.car3d.ready) return;
+    if (!F1.car3d?.supported) return;
     root.querySelectorAll('.car3d[data-lazy]').forEach((el) => lazyCars.observe(el));
-    paintCars(root);
+    if (F1.car3d.ready) paintCars(root);
+    else if (root.querySelector('.car3d:not([data-lazy]), #pu3d')) F1.car3d.prepare();
   }
   function paintCars(root) {
     if (!root.isConnected) return;

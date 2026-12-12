@@ -218,6 +218,7 @@
     F1.store.setMode(r === 'carriere' ? 'career' : 'base');
     document.body.classList.toggle('on-home', r === '');
     document.body.dataset.page = r;
+    document.body.dataset.submenu = parts[1] || '';
     S.sel.clear();
     hub.navigation(r);
     if (S.slipOpen) { S.slipOpen = false; renderSlip(); }
@@ -242,7 +243,11 @@
       case 'parametres': html = pageSettings(); break;
       default: html = hub.page(parts);
     }
-    app.innerHTML = (['paris', 'ligues'].includes(r) ? sourceNotice() : '') + html;
+    app.innerHTML = hub.sectionNav(r, parts) + (['paris', 'ligues'].includes(r) ? sourceNotice() : '') + html;
+    for (const active of app.querySelectorAll('.pw-sections [aria-current],.crx-nav .on,.hq-rail .on,.tabs .tab.on')) {
+      const rail = active.parentElement;
+      if (rail.scrollWidth > rail.clientWidth) rail.scrollLeft = active.getBoundingClientRect().left - rail.getBoundingClientRect().left - (rail.clientWidth - active.clientWidth) / 2;
+    }
     if (r === 'duel') hub.updateYears();
     document.title = (r && $('h1', app) ? $('h1', app).textContent.trim() : 'Toute la Formule 1') + ' · Pitwall';
     // Fond du mode manager teinté aux couleurs du châssis équipé
@@ -665,7 +670,7 @@
     const lr = sessionStart(race, 'race'), lq = sessionStart(race, 'quali'), now = Date.now();
     const lockTxt = lr && now < new Date(lr).getTime() ? (lq && now < new Date(lq).getTime() ? `Pole fermée dans <b>${untilTxt(new Date(lq).getTime() - now)}</b> · le reste au départ` : `Fermeture au départ dans <b>${untilTxt(new Date(lr).getTime() - now)}</b>`) : judged ? 'Résultats officiels' : 'Grille fermée · en attente des résultats';
     return `<section class="gx" id="grille" data-key="${key}">
-      <div class="gx-h"><div class="gx-t"><small>Grille de pronos · manche ${race.round}</small><h3>${flag(race.iso)} ${esc(race.nameFr)}</h3><span class="gx-when">${lockTxt}</span></div>
+      <div class="gx-h">${F1.atlas.ribbon(race.circuitId)}<div class="gx-t"><small>Grille de pronos · manche ${race.round}</small><h3>${flag(race.iso)} ${esc(race.nameFr)}</h3><span class="gx-when">${lockTxt}</span></div>
         <div class="gx-kpis"><div><small>Remplis</small><b>${filled}<i>/${Q.length}</i></b></div><div class="hot"><small>${judged ? 'Marqués' : 'En jeu'}</small><b>${judged ? got : stake}<i>${judged ? '/' + max : ' pts'}</i></b></div><div><small>Saison ${season.year}</small><b>${season0}<i> pts</i></b></div></div>
         <div class="gx-prog" aria-hidden="true"><i style="width:${(filled / Q.length) * 100}%"></i></div></div>
       <div class="gx-cards">${cards}</div>
@@ -968,7 +973,7 @@
     const counts = { populaires: '', pilotes: M.filter((m) => m.layout === 'drivers').length, duels: by('h2h').length, ecuries: M.filter((m) => m.group === 'teams').length, speciaux: M.filter((m) => m.group === 'specials').length, tierce: '', saison: S.seasonMarkets.length + S.upMarkets.length };
     let h = `<div class="market-head"><div><div class="row" style="margin-bottom:8px">${nx ? `<span class="chip red live">Manche ${nx.round}</span>${nx.sprint ? '<span class="chip gold">⚡ Sprint</span>' : ''}${nx.qualifying ? '<span class="chip green">Grille connue</span>' : ''}` : '<span class="chip">Saison</span>'}</div>
       <h1>${nx ? flag(nx.iso, 'lg') + esc(nx.nameFr) : 'Marchés de saison'}</h1>${nx ? `<div class="muted" style="margin-top:6px">${esc(nx.circuit)} · départ ${DTF.format(nx.date)}</div>` : ''}</div>
-      ${nx ? `<div><div class="muted upper" style="font-size:11px;font-weight:700;text-align:right">Départ dans</div>${countdown(nx.date.getTime())}</div>` : ''}</div>`;
+      ${nx ? F1.atlas.ribbon(nx.circuitId) : ''}${nx ? `<div><div class="muted upper" style="font-size:11px;font-weight:700;text-align:right">Départ dans</div>${countdown(nx.date.getTime())}</div>` : ''}</div>`;
     h += rewards();
     h += `<div class="tabs">${TABS.map(([k, l]) => `<a class="tab ${k === tab ? 'on' : ''}" href="#/paris/${k}">${l}${counts[k] ? `<span class="cnt">${counts[k]}</span>` : ''}</a>`).join('')}</div>`;
     if (!nx && tab !== 'saison') return h + `<div class="empty"><div class="ic">🏆</div>Aucun Grand Prix à venir. Rendez-vous la saison prochaine !</div>`;
@@ -1646,7 +1651,13 @@
     ligues: ['Ligues', 'Votre saison, l\'échelle des ligues et le classement des managers.'],
     championnat: ['Championnat', 'Trois courses par Grand Prix, puis cap sur le suivant. Points F1 à chaque course.'],
   };
-  const mgHead = (tab) => { const h = MG_HEAD[tab]; return h ? `<header class="mg-head"><h1>${h[0]}</h1><p>${h[1]}</p></header>` : ''; };
+  function mgHead(tab) {
+    const h = MG_HEAD[tab];
+    const position = MRAIL.findIndex(([k]) => k === tab);
+    if (!h) return '';
+    return `<header class="mg-head"><div><h1>${h[0]}</h1><p>${h[1]}</p></div>
+      ${tab==='aero' || tab==='muret' ? F1.atlas.ribbon(mgrRace().circuitId) : `<em aria-hidden="true">${String(position + 1).padStart(2,'0')}</em>`}</header>`;
+  }
   const pnl = (n, title, body, cls = '', link = '') => `<section class="pnl ${cls}"><header class="pnl-h"><h2>${title}</h2>${link}</header><div class="pnl-b">${body}</div></section>`;
   const pnlLink = (href, txt) => `<a class="pnl-l" href="${href}">${txt}</a>`;
   // Fiche d'expérience d'un pilote (âge, potentiel, progression acquise avec l'écurie)
@@ -1771,7 +1782,7 @@
       ${step(3, q ? 'now' : 'wait', `Course ${c.run + 1} sur ${R}`, q ? `${MG().lapsOf(race)} tours · départ P${q.myPos}` : 'Disponible après les qualifications', q ? raceButton('btn crx-go') : '')}
     </ol>`;
     const runs = Array.from({ length: R }, (_, i) => { const r = gpRec && gpRec.res[i]; return `<div class="crx-run ${r ? 'done' : i === c.run ? 'next' : ''}"><small>Course ${i + 1}</small><b>${r ? (r.dnf ? 'Abandon' : 'P' + r.pos) : i === c.run ? 'À venir' : '—'}</b><span>${r ? `${r.q ? 'parti P' + r.q + ' · ' : ''}+${r.pts} pts` : ''}</span></div>`; }).join('');
-    const map = race.circuitId ? trackSvg(race.circuitId, F1.teamColor(ctx.ch.id), true) : '';
+    const map = F1.atlas.button(race.circuitId) || (race.circuitId ? trackSvg(race.circuitId, F1.teamColor(ctx.ch.id), true) : '');
     return `<section class="crx-gp"><div class="crx-gp-l"><small>Grand Prix ${c.gp + 1} sur ${N} · ${esc(race.circuit || '')}</small><h2>${flag(race.iso, 'lg')} ${esc(race.nameFr)}</h2>${steps}</div>
         <figure class="crx-gp-map hx-map">${map}</figure></section>
       <div class="crx-line">${crPilotCard(ctx, ctx.drvM, F1.store.mgr().number || ctx.drvM.number, 'Votre pilote', q && q.myPos, true)}${ctx.mate ? crPilotCard(ctx, ctx.mate, ctx.mate.number, 'Coéquipier', q && q.matePos, false) : ''}</div>
@@ -1946,7 +1957,7 @@
     const c = F1.store.career().cal;
     if (c.mediaGp !== c.gp) return crMediaOpen();
     if (F1.store.careerQualiFor()) return;
-    modal(`<div class="crq" id="crQuali"><small class="crq-k">Qualifications · course ${c.run + 1}</small><h2>Quelle approche pour le tour lancé ?</h2>
+    modal(`<div class="crq" id="crQuali">${F1.atlas.ribbon(mgrRace().circuitId)}<small class="crq-k">Qualifications · course ${c.run + 1}</small><h2>Quelle approche pour le tour lancé ?</h2>
       <div class="crq-opts">${[['safe', 'Tour propre', 'Peu de risque, un chrono fiable.'], ['push', 'Tour engagé', 'Plus rapide en moyenne, un peu plus aléatoire.'], ['all', 'Tout ou rien', 'Le meilleur chrono possible, mais 1 chance sur 4 de faire une erreur.']].map(([k, t, d]) => `<button class="crq-opt" data-crq="${k}"><b>${t}</b><span>${d}</span></button>`).join('')}</div></div>`);
     $('#crQuali').addEventListener('click', (e) => { const b = e.target.closest('[data-crq]'); if (b) crQualiRun(b.dataset.crq); });
   }
@@ -2073,7 +2084,7 @@
     const cal = s.races.map((r, i) => {
       const g = c.gps.find((x) => x.season === c.season && x.gp === i), cur = i === c.gp && !c.over;
       const res = g ? g.res.map((x) => `<span class="cr-res ${x.dnf ? 'dnf' : x.pos <= 3 ? 'pod' : ''}">${x.dnf ? 'AB' : 'P' + x.pos}</span>`).join('') : '';
-      return `<div class="cr-gp ${g && g.res.length >= F1.store.RUNS_PER_GP ? 'done' : ''} ${cur ? 'cur' : ''}"><span class="cr-gp-n">${String(i + 1).padStart(2, '0')}</span><b>${flag(r.iso, 'sm')} ${esc(r.nameFr.replace('Grand Prix', 'GP'))}</b><span class="cr-gp-r">${res || (cur ? '<span class="muted">En cours</span>' : '')}</span><span class="cr-gp-p num">${g ? g.res.reduce((a, x) => a + x.pts, 0) + ' pts' : ''}</span></div>`;
+      return `<div class="cr-gp ${g && g.res.length >= F1.store.RUNS_PER_GP ? 'done' : ''} ${cur ? 'cur' : ''}"><span class="cr-gp-n">${String(i + 1).padStart(2, '0')}</span>${F1.atlas.has(r.circuitId) ? `<button type="button" class="pw-thumb" data-atlas="${r.circuitId}">${F1.atlas.poster(r.circuitId)}</button>` : '<span></span>'}<b>${flag(r.iso, 'sm')} ${esc(r.nameFr.replace('Grand Prix', 'GP'))}</b><span class="cr-gp-r">${res || (cur ? '<span class="muted">En cours</span>' : '')}</span><span class="cr-gp-p num">${g ? g.res.reduce((a, x) => a + x.pts, 0) + ' pts' : ''}</span></div>`;
     }).join('');
     const champs = c.champs.length ? `<div class="mg-sec"><h2>Palmarès</h2></div><div class="cr-champs">${c.champs.map((x) => `<span class="chip ${x.myPos === 1 ? 'gold' : ''}">Saison ${x.season} : ${x.myPos === 1 ? 'champion' : 'P' + x.myPos} · ${x.pts} pts</span>`).join('')}</div>` : '';
     return `${careerStrip(ctx)}${howto('Comment marche la Carrière', `Chaque Grand Prix du calendrier se court ${F1.store.RUNS_PER_GP} fois. Chaque course attribue les points F1 (${P.slice(0, 10).join(', ')}) aux dix premiers, à vous comme aux pilotes de l'IA. Après la ${F1.store.RUNS_PER_GP}ᵉ course, on passe au Grand Prix suivant. Après le dernier, le champion est couronné et une nouvelle saison commence. La Carrière a sa propre écurie, ses pilotes, sa R&D, son garage, ses sponsors et ses PitCoins : rien n'est partagé avec le F1 Manager classique.`)}
@@ -2084,13 +2095,13 @@
   function mgrHome(ctx, nl) {
     const { m, drvM, ch, car, race, w, league, bots } = ctx;
     if (!drvM || !ch) {
-      const step = (ok, n, title, txt, href, cta) => `<div class="card mstep ${ok ? 'ok' : ''}"><div class="mnum">${ok ? '✓' : n}</div><h3>${title}</h3><div class="sub">${txt}</div>${ok ? '' : `<a class="btn sm" style="margin-top:14px" href="${href}">${cta}</a>`}</div>`;
-      return `<div class="card mintro"><div style="font-size:42px">🏗️</div><h3 style="font-size:22px">Montez votre écurie</h3>
-        <p class="muted">Vous démarrez avec <b>${fmtPC(MG().START_PC)}</b> mais sans pilote ni voiture. Les meilleurs pilotes et équipes coûtent cher : à vous de trouver le bon compromis, puis de développer la voiture.</p>
-        <p class="muted" style="font-size:14px">💡 Les PitCoins se gagnent uniquement en <b>courant</b> en mode manager : chaque course rapporte, même en fond de grille. Un jeune pilote progresse vite si vous le faites rouler.</p></div>
-        <div class="grid g3" style="margin-top:16px">${step(!!drvM, 1, 'Recruter un pilote', drvM ? drvM.name : 'Les vétérans sont bon marché, les jeunes coûtent plus cher : ils progressent.', '#/manager/pilotes', 'Voir le marché')}
-        ${step(!!ch, 2, 'Choisir son équipe', ch ? ch.name : 'De 25 PC (fond de grille) à 500 PC (top team).', '#/manager/chassis', 'Voir les équipes')}
-        ${step(false, 3, 'Courir !', `${F1.store.racesPerDay()} courses gratuites toutes les 5 heures, sur le circuit du prochain Grand Prix. Ensuite, des courses supplémentaires en jetons.`, '#', '')}</div>`;
+      const step = (ok, n, title, txt, href, cta) => `<div class="card mstep ${ok ? 'ok' : ''}"><div class="mnum">${ok ? '✓' : '0'+n}</div><h3>${title}</h3><div class="sub">${esc(txt)}</div>${ok ? '' : `<a class="btn sm" href="${href}">${cta} →</a>`}</div>`;
+      return `<div class="card mintro"><div><small>F1 Manager · ${Number(!!drvM)+Number(!!ch)} / 2 contrats signés</small><h3>Montez votre écurie</h3>
+        <p class="muted">Répartissez votre budget de départ de <b>${fmtPC(MG().START_PC)}</b> entre le pilote et la voiture. Chaque course rapporte des PitCoins, quelle que soit votre position.</p></div>
+        ${F1.atlas.button(race.circuitId)}</div>
+        <div class="grid g3" style="margin-top:16px">${step(!!drvM, 1, 'Recruter un pilote', drvM ? drvM.name : 'Un vétéran coûte moins cher. Un jeune pilote progresse davantage au fil des courses.', '#/manager/pilotes', 'Voir le marché')}
+        ${step(!!ch, 2, 'Choisir son équipe', ch ? ch.name : 'Comparez vitesse, appui et fiabilité pour trouver la voiture adaptée à votre pilote.', '#/manager/chassis', 'Voir les équipes')}
+        ${step(false, 3, 'Prendre le départ', `${F1.store.racesPerDay()} courses gratuites toutes les 5 heures. En attendant, explorez le prochain circuit.`, '#/circuits', 'Voir les circuits')}</div>`;
     }
     const left = F1.store.racesLeft();
     const prog = nl ? ((m.lp - league.min) / (nl.min - league.min)) * 100 : 100;
@@ -2140,7 +2151,7 @@
     const per = F1.store.racesPerDay();
     const lights = Array.from({ length: per }, (_, i) => `<i class="${i < left ? 'on' : ''}"></i>`).join('');
     const goStrip = `<section class="go-strip ${left ? '' : 'empty'}" style="--tc:${col};--tc-ink:${inkOn(col)}">
-      <div class="go-l"><small>Prochaine course · ${MG().lapsOf(race)} tours</small><h2>${flag(race.iso, 'lg')} ${esc(race.nameFr)}</h2><span class="muted">${esc(w.kind || '')} · ${esc(ch.name)} · ${esc(drvM.name)}</span></div>
+      <div class="go-l">${F1.atlas.ribbon(race.circuitId)}<small>Prochaine course · ${MG().lapsOf(race)} tours</small><h2>${flag(race.iso, 'lg')} ${esc(race.nameFr)}</h2><span class="muted">${esc(w.kind || '')} · ${esc(ch.name)} · ${esc(drvM.name)}</span></div>
       <div class="go-m"><div class="go-lights">${lights}</div><small>${left ? `<b>${left}</b> course${left > 1 ? 's' : ''} gratuite${left > 1 ? 's' : ''} sur ${per}` : 'Courses gratuites épuisées'}</small></div>
       <div class="go-r">${raceButton('btn go-big')}</div></section>`;
     return (isCareer() ? careerStrip(ctx) : '') + goStrip + `<div class="dash">
@@ -2579,7 +2590,7 @@
     const earn = [['Course F1 Manager ou Carrière', M.PASS_XP_RACE], ['Tentative au GP Hebdo', M.PASS_XP_WEEKLY], ['Grille de pronos complète', M.PASS_XP_GRILLE], ['Bonne réponse de grille', M.PASS_XP_GOOD], ['Objectif du jour', M.PASS_XP_OBJ], ['Point presse ou qualifs (Carrière)', M.PASS_XP_CAREER_ACT]];
     const hist = (P.done || []).filter((d) => d.gp).slice(-6).reverse().map((d) => `<span class="pp-h">${esc(d.name)} <b>${d.tier}/${T}</b></span>`).join('');
     return `<section class="pp-hero" style="--k1:${col[0]};--k2:${col[1]};--k3:${col[2] || col[1]}">
-        <div class="pp-l"><small>${PASS_ICON}${race ? flag(race.iso, 'sm') : ''} Pass Pitwall · tous les modes de jeu</small><h1>${esc(P.name)}</h1>
+        <div class="pp-l">${F1.atlas.ribbon(P.circuitId)}<small>${PASS_ICON}${race ? flag(race.iso, 'sm') : ''} Pass Pitwall · tous les modes de jeu</small><h1>${esc(P.name)}</h1>
           <div class="pp-end"><span>Se termine à l'arrivée de la course, dans</span><div class="pp-cd" data-cd="${P.end}">${['j', 'h', 'min', 's'].map((u, i) => `<span><b data-u="${i}">--</b><small>${u}</small></span>`).join('')}</div></div>
           <div class="pp-lvl"><div class="pp-ring"><b>${tier}</b><small>/ ${T}</small></div><div class="pp-prog"><div class="pp-bar"><i style="width:${(P.xp / M.PASS_XP_MAX) * 100}%"></i></div>
             <span>${tier >= T ? 'Pass terminé : toutes les récompenses sont atteintes' : `${fmt(pg.cur)} / ${fmt(pg.need)} XP vers le palier ${tier + 1} · ${fmt(P.xp)} / ${fmt(M.PASS_XP_MAX)} XP`}</span></div>
@@ -2822,7 +2833,11 @@
     const pu = $('#pu3d');
     if (pu) {
       const go = () => { if (!pu.isConnected || pu.__pu || !F1.car3d || !F1.car3d.supported) return; try { pu.__pu = F1.car3d.mountPU(pu, { part: pu.dataset.part || null }); pu.classList.add('ok'); } catch (e) { console.warn(e); } };
-      if (F1.car3d && F1.car3d.ready) go(); else window.addEventListener('car3d-ready', go, { once: true });
+      if (F1.car3d?.ready) go();
+      else {
+        window.addEventListener('car3d-ready', go, { once: true });
+        F1.car3d?.prepare();
+      }
       // clic sur une étiquette : sélectionne la première pièce de R&D liée à cet organe
       pu.addEventListener('click', (e) => { const t = e.target.closest('.pu-tag'); if (!t) return; const p = MG().RD_PARTS.find((x) => F1.car3d.PU_OF[x.id] === t.dataset.pu && MG().partState(x, F1.store.mgr().parts) !== 'unknown'); if (p) { S.rdCat = p.cat; S.rdSel = p.id; rdRefresh(); } else if (pu.__pu) pu.__pu.part(t.dataset.pu); });
     }
@@ -2867,9 +2882,14 @@
   // Préférences d'affichage (gardées sur cet appareil)
   const getPref = (k) => { try { return localStorage.getItem('pitwall:' + k) || ''; } catch (e) { return ''; } };
   const setPref = (k, v) => { try { if (v) localStorage.setItem('pitwall:' + k, v); else localStorage.removeItem('pitwall:' + k); } catch (e) { /* stockage indisponible */ } };
-  const mapStyle = () => (getPref('mapStyle') === 'flat' ? 'flat' : 'anim');
-  // remise à zéro unique : la carte « Animée » (décor, pluie animée) redevient le style par défaut sur chaque navigateur
-  if (getPref('mapReset') !== '1') { setPref('mapStyle', ''); setPref('mapReset', '1'); }
+  const mapStyle = () => ['flat','anim','3d'].includes(getPref('mapStyle')) ? getPref('mapStyle') : lowMode() ? 'flat' : '3d';
+  const mapOptions = () => `<div class="seg pw-style" role="group" aria-label="Style de la carte">${[['3d','3D'],['anim','Animée'],['flat','2D épurée']].map(([k,l]) => `<button class="${mapStyle() === k ? 'on' : ''}" aria-pressed="${mapStyle() === k}" data-action="map-style" data-v="${k}">${l}</button>`).join('')}</div>`;
+  function markMapStyle(style) {
+    $$('[data-action="map-style"]').forEach((btn) => {
+      btn.classList.toggle('on', btn.dataset.v === style);
+      btn.setAttribute('aria-pressed', String(btn.dataset.v === style));
+    });
+  }
   const lowMode = () => getPref('low') === '1';
   const applyLow = () => { document.documentElement.classList.toggle('low', lowMode()); if (F1.fx && F1.fx.setLow) F1.fx.setLow(lowMode()); };
   applyLow();
@@ -2904,7 +2924,7 @@
         <div class="ae-lh"><span>${esc(sl.lo)}</span><span>${esc(sl.hi)}</span></div></div>`;
     }).join('');
     const kindTxt = kind === 'weekly' ? 'Grand Prix Hebdomadaire' : isCareer() ? 'Carrière' : 'F1 Manager';
-    modal(`<div class="ae"><small class="ae-k">${kindTxt} · ${go ? 'avant le départ' : 'réglages de la voiture'}</small>
+    modal(`<div class="ae">${F1.atlas.ribbon(race.circuitId)}<small class="ae-k">${kindTxt} · ${go ? 'avant le départ' : 'réglages de la voiture'}</small>
       <h2>${flag(race.iso, 'sm')} Réglages · ${esc(race.nameFr)}</h2>
       <p class="muted ae-tip">${esc(w.kind)} · ${MG().lapsOf(race)} tours. Les zones vertes sont les fenêtres de vos ingénieurs : le réglage idéal s'y trouve, quelque part.</p>
       <div class="ae-xp"><span>Expérience sur ce circuit</span><b class="num">${nx} / ${MG().AERO_XP_MAX} courses</b><i><b style="width:${(nx / MG().AERO_XP_MAX) * 100}%"></b></i></div>
@@ -2986,7 +3006,7 @@
         <div class="wx-now" id="wxNow"></div>
         <div class="race-ctl">
           <div class="seg" role="group" aria-label="Vitesse de la course">${[1, 2, 4, 8].map((v) => `<button class="${v === 1 ? 'on' : ''}" data-action="race-speed" data-v="${v}">×${v}</button>`).join('')}</div>
-          <div class="seg" role="group" aria-label="Style de la carte">${[['anim', 'Animée'], ['flat', '2D épurée']].map(([k, l]) => `<button class="${mapStyle() === k ? 'on' : ''}" data-action="map-style" data-v="${k}">${l}</button>`).join('')}</div>
+          ${mapOptions()}
           <button class="btn sm ghost low-btn ${lowMode() ? 'on' : ''}" data-action="low-mode" title="Désactive les effets visuels lourds et limite la carte à 24 images par seconde">Config basse${lowMode() ? ' ✓' : ''}</button>
           <button class="btn sm ghost snd-btn" data-action="sound-tg" title="Sons du jeu" aria-label="Sons du jeu">${F1.sfx && F1.sfx.enabled() ? '🔊' : '🔇'}</button>
           <button class="btn sm ghost" data-rfs="1" title="Plein écran">⛶</button>
@@ -3481,10 +3501,10 @@
     S.raceFinish = finish;
     wx(0);
     towerTick(); rcTick(0); renderTele(); mapWxTick(); gridChoice();
-    // carte 2D : tracé du circuit et un point par voiture
+    // Le même état de course alimente la maquette 3D et les deux cartes 2D.
     try {
       S.raceMap = F1.racemap.mount($('#raceMap'), {
-        res, seedStr: ctx.race.circuitId || ctx.race.nameFr, colorOf, getT: () => T, style: mapStyle(), low: lowMode(),
+        res, seedStr: ctx.race.circuitId || ctx.race.nameFr, colorOf, getT: () => T, style: mapStyle(), low: lowMode(), onFallback: markMapStyle,
         // décor du circuit (paysage et lieux emblématiques de la page d'accueil), sous la piste
         scene: ctx.race.circuitId ? trackSvg(ctx.race.circuitId, '#ffffff', true) : '',
         onIncident: (x, out) => showFlag(out.crash ? `🟡 DRAPEAU JAUNE · accident de <b>${esc(x.c.me ? 'votre voiture' : x.name)}</b>` : `💨 ${esc(out.why)} · <b>${esc(x.c.me ? 'votre voiture' : x.name)}</b> s'arrête`, out.crash ? 'yellow' : 'mech'),
@@ -3536,7 +3556,7 @@
     const head = `<div class="wk-banner"><div class="wk-b-l"><small>Grand Prix Hebdomadaire · semaine ${ev.week}</small><h2>${flag(ev.race.iso, 'lg')} ${esc(ev.race.nameFr)}</h2>
         <div class="muted" style="font-size:13px">${ev.laps} tours · mêmes conditions pour tous les joueurs : circuit, météo tour par tour, pilotes IA</div>
         <div class="fc-segs">${fl.segs.map((g) => `<span>${g.icon} ${esc(g.txt)}</span>`).join('')}</div></div>
-      <div class="wk-b-r"><small>Clôture dimanche 23 h 59</small><b id="wkCount">${untilTxt(ev.endsAt - Date.now())}</b></div></div>`;
+      ${F1.atlas.ribbon(ev.race.circuitId)}<div class="wk-b-r"><small>Clôture dimanche 23 h 59</small><b id="wkCount">${untilTxt(ev.endsAt - Date.now())}</b></div></div>`;
     const trophies = (m.trophies || []).slice(0, 8).map((t) => `<span class="wk-trophy" title="${esc(t.circuit)} · semaine ${esc(t.week)}">${t.rank === 1 ? '🥇' : t.rank === 2 ? '🥈' : t.rank === 3 ? '🥉' : '🏅'} <b>${t.rank}${t.rank === 1 ? 'er' : 'e'}</b><small>${esc(t.week.replace('-W', ' · S'))}</small></span>`).join('');
     if (!drvM || !ch) return head + '<div class="notice">Recrutez un pilote et choisissez une équipe dans votre campagne pour participer.</div>';
     return head + `<div class="wk-grid">
@@ -3914,18 +3934,28 @@
       ${item('#/profil', 'profil', 'Mon profil', 0, 'Statistiques et photo')}
       ${item('#/messagerie', 'msg', 'Messagerie', nM, so.me ? (nM ? 'Nouveaux messages' : 'Discuter avec tes amis') : 'Profil en ligne requis')}
       ${item('#/notifications', 'notif', 'Notifications', nN)}
-      <div class="um-sep"></div>
+      <div class="um-sep">Championnat</div>
       ${item('#/calendrier', 'cal', 'Calendrier', 0, 'Les Grands Prix de la saison')}
       ${item('#/classements', 'rank', 'Classements', 0, 'Pilotes et constructeurs')}
-      ${item('#/circuits', 'circuit', 'Circuits', 0, 'Tous les tracés de la saison')}
+      ${item('#/circuits', 'circuit', 'Circuits', 0, 'Les 24 maquettes en 3D')}
       ${item('#/succes', 'ach', 'Succès', nA, nA ? 'Récompenses à récupérer' : `${Object.keys(F1.store.get().ach || {}).length} sur ${F1.store.ACH.length} débloqués`)}
-      <div class="um-sep"></div>
+      <div class="um-sep">Espace joueur</div>
       ${item('#/amis', 'amis', 'Amis', nF, nF ? 'Demandes en attente' : '')}
       <div class="um-sep"></div>${item('#/parametres', 'set', 'Paramètres', 0)}`;
     document.body.appendChild(el);
     const av = $('#avatar'), r = av.getBoundingClientRect();
     el.style.top = `${r.bottom + 10}px`; el.style.right = `${Math.max(8, innerWidth - r.right)}px`;
     av.setAttribute('aria-expanded', 'true');
+    el.addEventListener('keydown', (event) => {
+      const items = [...el.querySelectorAll('a')];
+      const index = items.indexOf(document.activeElement);
+      if (event.key === 'Escape') av.focus();
+      if (!['ArrowDown','ArrowUp','Home','End'].includes(event.key)) return;
+      event.preventDefault();
+      const direction = event.key === 'ArrowDown' ? 1 : -1;
+      items[event.key === 'Home' ? 0 : event.key === 'End' ? items.length-1 : (index+direction+items.length)%items.length].focus();
+    });
+    el.querySelector('a').focus({preventScroll:true});
   }
   document.addEventListener('click', (e) => { const el = $('#umenu'); if (!el) return; if (e.target.closest('#umenu a')) { userMenu(false); return; } if (!e.target.closest('#umenu') && !e.target.closest('#avatar')) userMenu(false); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('#umenu')) userMenu(false); });
@@ -3989,17 +4019,18 @@
 
   /* ---------- Circuits de la saison ---------- */
   function pageCircuits() {
-    const s = S.f1 || S.season, nx = s.next;
-    const cards = s.races.map((r) => {
-      const done = !!(r.results && r.results.length), win = done && drv(r.results[0].driverId), isNext = nx && nx.round === r.round;
-      const col = win ? team(win.teamId).color : isNext ? '#e10600' : '#5d6674';
-      // identifiants propres à chaque carte : sinon les 23 tracés se partagent les dégradés et symboles de la première
-      const pre = `c${r.round}-`, svg = trackSvg(r.circuitId, col, true).replace(/\bid="([^"]+)"/g, `id="${pre}$1"`).replace(/(href="#|url\(#)([^")]+)/g, `$1${pre}$2`);
-      return `<a class="cir ${isNext ? 'next' : ''} ${done ? 'done' : ''}" href="#/gp/${r.round}" style="--tc:${col}"><div class="cir-map">${svg || '<div class="muted" style="padding:40px;text-align:center">Tracé indisponible</div>'}</div>
-        <div class="cir-b"><div class="cir-top">${flag(r.iso, 'sm')}<span>Manche ${r.round}</span>${isNext ? '<span class="cir-tag">Prochain</span>' : ''}${r.sprint ? '<span class="cir-tag sp">Sprint</span>' : ''}</div><b>${esc(r.nameFr)}</b><small>${esc(r.circuit)}, ${esc(r.locality)}</small>
-        <span class="cir-res">${done ? `Vainqueur : <b>${esc(win ? win.given + ' ' + win.family : '—')}</b>` : DAYL.format(r.date)}</span></div></a>`;
+    const s = hub.season(2027) || S.f1 || S.season;
+    const cards = s.races.map(r => {
+      const id = r.circuitId, info = F1.atlas.venues[id];
+      return `<article class="pw-stop" style="--local:${info?.[5] || '#ff364c'}">
+        <header><small>${flag(r.iso,'sm')} Manche ${String(r.round).padStart(2,'0')}</small>${r.sprint ? '<strong>Sprint</strong>' : ''}</header>
+        ${F1.atlas.button(id)}
+        <a href="#/gp/${r.round}/${s.year}"><div><h2>${esc(info?.[0] || r.circuit)}</h2><p>${esc(info?.[1] || r.locality)}</p></div><b>Fiche GP →</b></a>
+      </article>`;
     }).join('');
-    return `<section class="cirs"><div class="market-head"><div><h1>Circuits ${s.year}</h1><div class="muted" style="margin-top:6px">Les ${s.races.length} tracés de la saison, avec leur décor et leurs lieux emblématiques. Touchez un circuit pour voir son Grand Prix.</div></div></div><div class="cir-grid">${cards}</div></section>`;
+    return `<section class="pw-tour"><div class="market-head"><div><h1>Circuits ${s.year}</h1>
+      <p>${s.races.length} tracés à explorer en 3D. Choisis une maquette, cherche son monument et suis la voiture sur un tour.</p></div>
+      <a class="pit-btn alt" href="#/calendrier/${s.year}">Calendrier →</a></div><div class="pit-grid">${cards}</div></section>`;
   }
 
   /* ---------- Paramètres ---------- */
@@ -4017,7 +4048,7 @@
           ${tg('engine', !F1.sfx || F1.sfx.engineOn() || getPref('engine') !== 'off', 'Bruit du moteur en course', 'Le régime suit la télémétrie de votre voiture')}</div>
         <div class="card set-c"><h3>Courses du F1 Manager</h3>
           ${tg('low', lowMode(), 'Mode économie', 'Moins d\'effets visuels pendant les courses, pour les appareils modestes')}
-          ${tg('mapFlat', mapStyle() === 'flat', 'Carte 2D épurée', 'Tracé simple, sans animation de décor')}
+          <b>Vue du circuit</b>${mapOptions()}
           ${tg('mapTele', getPref('mapTele') === '1', 'Télémétrie affichée au départ', 'Ouvre la télémétrie de ta voiture sur la carte')}</div>
         <div class="card set-c"><h3>Sauvegarde</h3><p class="muted" style="font-size:13px;margin:0">Tes données restent dans ce navigateur. Copie ce code pour les transférer sur un autre appareil.</p>
           <textarea class="field" id="expCode" readonly rows="3">${esc(F1.store.exportCode())}</textarea><button class="btn sm ghost" data-action="copy-code" style="justify-self:start">📋 Copier le code</button>
@@ -4029,7 +4060,6 @@
     const k = e.target && e.target.dataset && e.target.dataset.pref; if (!k) return;
     const on = e.target.checked;
     if (k === 'low') setPref('low', on ? '1' : '');
-    else if (k === 'mapFlat') setPref('mapStyle', on ? 'flat' : '');
     else if (k === 'mapTele') setPref('mapTele', on ? '1' : '');
     else if (k === 'sound') { if (F1.sfx) F1.sfx.setEnabled(on); }
     else if (k === 'engine') { if (F1.sfx) F1.sfx.setEngine(on); }
@@ -4235,7 +4265,7 @@
       case 'plan-add': { const { NL, st } = planNow(); const last = st[st.length - 1]; st.push({ lap: Math.min(NL - 1, (last ? last.lap : Math.round(NL * 0.3)) + Math.round(NL * 0.3)), tyre: 'S' }); F1.store.setPlan(st, NL); refreshWeekend(); break; }
       case 'plan-del': { const { NL, st } = planNow(); st.splice(+a.dataset.i, 1); F1.store.setPlan(st, NL); refreshWeekend(); break; }
       case 'race-speed': S.raceSpeed = +a.dataset.v || 1; $$('[data-action="race-speed"]').forEach((b) => b.classList.toggle('on', b === a)); break;
-      case 'map-style': setPref('mapStyle', a.dataset.v); if (S.raceMap) S.raceMap.setStyle(a.dataset.v); $$('[data-action="map-style"]').forEach((b) => b.classList.toggle('on', b === a)); break;
+      case 'map-style': setPref('mapStyle', a.dataset.v); markMapStyle(a.dataset.v); S.raceMap?.setStyle(a.dataset.v); break;
       case 'low-mode': { const v = !lowMode(); setPref('low', v ? '1' : ''); applyLow(); if (S.raceMap) S.raceMap.setLow(v); $$('[data-action="low-mode"]').forEach((b) => { b.classList.toggle('on', v); b.textContent = 'Config basse' + (v ? ' ✓' : ''); }); toast(v ? '🐢' : '✨', v ? 'Config basse activée : effets allégés, carte à 24 images/s' : 'Config basse désactivée', 'win'); break; }
       case 'rd-sel': S.rdSel = a.dataset.p || null; rdRefresh(); break;
       case 'rd-buy': {
@@ -4351,6 +4381,7 @@
     }
   });
   document.addEventListener('keydown', (e) => {
+    if ($('.pw-atlas[open]')) return;
     if (e.key === 'Escape') { if ($('#modal').innerHTML && F1.store.get().name) closeModal(); else if (S.slipOpen) { S.slipOpen = false; renderSlip(); } }
     if (e.key === 'Enter' && !e.shiftKey && e.target.id === 'msgIn') { e.preventDefault(); sendMsg(); return; }
     if (e.key === 'Enter' && e.target.id === 'nameIn') $('[data-action="rename"]')?.click();
