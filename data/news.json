@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T11:36:53.638Z",
+ "updated": "2026-12-12T12:06:57.085Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T12:06:53.638Z",
+ "next": "2026-12-12T12:36:57.085Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_y970we",
+   "timestamp": "2026-12-12T11:50:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "LIVE VIDÉO – Suivez le gala de la FIA en direct",
+   "summary": "Tous les champions du monde 2026 de la FIA recevront leurs trophées ce samedi à partir de 13h à Shanghaï, à commencer bien sûr par Kimi Antonelli, devenu le plus jeune champion du monde de l’Histoire de la Formule 1. L’Italien pourra toucher pour la première…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/live-video-suivez-le-gala-de-la-fia-en-direct.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_07225071_4751-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T12:06:57.085Z"
+  },
+  {
+   "id": "news_14x4kqi",
+   "timestamp": "2026-12-12T11:33:42.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren F1 prend acte du verdict mais met la FIA face à ses manquements",
+   "summary": "McLaren F1 a officiellement réagi au rejet de sa demande de droit de révision concernant la pénalité de cinq secondes infligée à Lando Norris lors du Grand Prix d'Abu Dhabi. Si l'écurie de Woking prend acte de la décision des commissaires sportifs de la FIA…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-prend-acte-du-verdict-mais-met-la-fia-face-a-ses-manquements,214332.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren2_160_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T12:06:57.085Z"
+  },
+  {
    "id": "news_1wru2cr",
    "timestamp": "2026-12-12T11:27:57.000Z",
    "category": "RÈGLEMENT",
@@ -38,6 +64,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_797-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T11:36:53.638Z"
+  },
+  {
+   "id": "news_ysacqx",
+   "timestamp": "2026-12-12T11:27:57.000Z",
+   "category": "RÈGLEMENT",
+   "title": "McLaren répond à la FIA suite au rejet de son droit de révision",
+   "summary": "L’écurie McLaren a publié un communiqué de presse ce samedi 12 décembre, suite à la décision par les commissaires du Grand Prix d’Abou Dhabi de rejeter la demande de droit de révision qu’elle avait déposée, concernant la pénalité infligée à Lando Norris en fin…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-repond-a-la-fia-suite-au-rejet-de-son-droit-de-revision.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_797-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T12:06:57.085Z"
   },
   {
    "id": "news_1tqbui8",
@@ -870,45 +909,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2GdKRoQY/s6/max-verstappen-red-bull-racing-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-10T12:27:19.868Z"
-  },
-  {
-   "id": "news_r1tcj0",
-   "timestamp": "2026-12-10T11:40:00.000Z",
-   "category": "PADDOCK",
-   "title": "Voici les dix pilotes de F1 les mieux rémunérés et leurs salaires en 2026",
-   "summary": "Max Verstappen devance de justesse Lewis Hamilton au classement des pilotes de Formule 1 les mieux rémunérés en 2026, établi par le magazine économique américain Forbes. Avec des revenus annuels estimés à 66,7 millions d'euros, le quadruple champion du monde…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/voici-les-dix-pilotes-de-f1-les-mieux-remuneres-et-leurs-salaires-en-2026,214281.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1450518_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T12:27:19.868Z"
-  },
-  {
-   "id": "news_5c9o52",
-   "timestamp": "2026-12-10T11:23:20.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Le retour du V8 en F1 officiellement confirmé par la FIA",
-   "summary": "« Le Conseil mondial du sport automobile de la FIA a approuvé le cadre réglementaire relatif aux unités de puissance pour 2030, marquant une étape majeure qui façonnera l’avenir du Championnat du monde de Formule 1 de la FIA. » De cette manière, l’organe…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/actu-auto/le-retour-du-v8-en-f1-officiellement-confirme-par-la-fia.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126014_1496.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T11:27:09.203Z"
-  },
-  {
-   "id": "news_5npyko",
-   "timestamp": "2026-12-10T11:23:20.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Le retour du V8 en F1 officiellement confirmé par la FIA",
-   "summary": "« Le Conseil mondial du sport automobile de la FIA a approuvé le cadre réglementaire relatif aux unités de puissance pour 2030, marquant une étape majeure qui façonnera l’avenir du Championnat du monde de Formule 1 de la FIA. » De cette manière, l’organe…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/le-retour-du-v8-en-f1-officiellement-confirme-par-la-fia.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126014_1496.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T11:57:13.381Z"
   }
  ]
 }
