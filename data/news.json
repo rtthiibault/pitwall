@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T09:36:38.723Z",
+ "updated": "2026-12-12T10:06:42.031Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T10:06:38.723Z",
+ "next": "2026-12-12T10:36:42.031Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 72
+   "n": 71
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1sm3z8h",
+   "timestamp": "2026-12-12T09:29:47.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Officiel : Verstappen ne s'est pas rendu au gala de la FIA pour sa 2e place au championnat",
+   "summary": "Max Verstappen ne participera finalement pas à la traditionnelle cérémonie de remise des prix de la FIA, organisée ce samedi à Shanghai, malgré sa deuxième place au championnat du monde des pilotes de Formule 1 en 2026. Le quadruple champion du monde n'a pas…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-verstappen-ne-s-est-pas-rendu-au-gala-de-la-fia-pour-sa-2e-place-au,214328.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/51750308282_cac0f13527_4k.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T10:06:42.031Z"
+  },
   {
    "id": "news_74h84p",
    "timestamp": "2026-12-12T09:21:31.000Z",
@@ -896,19 +909,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_12_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-10T10:26:43.167Z"
-  },
-  {
-   "id": "news_19q0oiu",
-   "timestamp": "2026-12-10T09:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren F1 se place déjà pour s'assurer un V8 Mercedes en 2030, Williams et Alpine sur le marché",
-   "summary": "McLaren F1 a entamé des discussions avec les dirigeants de Mercedes en vue de prolonger son partenariat moteur au-delà de 2029, alors que la Formule 1 se prépare à introduire de nouveaux groupes propulseurs V8 en 2030. Les premières indications laissent penser…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-se-place-deja-pour-s-assurer-un-v8-mercedes-en-2030-williams-et,214275.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1456842_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T09:56:38.460Z"
   }
  ]
 }
