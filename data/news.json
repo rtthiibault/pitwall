@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T15:37:41.938Z",
+ "updated": "2026-12-12T16:07:46.258Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-12T16:07:41.938Z",
+ "next": "2026-12-12T16:37:46.258Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_sa38x3",
+   "timestamp": "2026-12-12T15:49:00.000Z",
+   "category": "PADDOCK",
+   "title": "Kubica compare les qualités de Verstappen et Antonelli en Formule 1",
+   "summary": "Robert Kubica s'est livré à une rare analyse de la Formule 1 actuelle, désignant Max Verstappen comme le pilote qui l'impressionne le plus par sa détermination et son insatiable désir de victoire. L'ancien pilote BMW Sauber et Renault F1 estime que le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/kubica-compare-les-qualites-de-verstappen-et-antonelli-en-formule-1,214289.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1442244_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-12T16:07:46.258Z"
+  },
   {
    "id": "news_15u5vgp",
    "timestamp": "2026-12-12T15:07:39.000Z",
@@ -895,19 +908,6 @@
     "impactLabel": "Fiabilité -2 pts | Cotes +4%"
    },
    "firstSeen": "2026-12-10T16:58:22.188Z"
-  },
-  {
-   "id": "news_1wblgb5",
-   "timestamp": "2026-12-10T16:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Test d’Abou Dhabi : Journée contrariée pour Leclerc et Hamilton chez Ferrari, Beganovic enchaîne les tours",
-   "summary": "Ferrari n’a pas refermé sa saison 2026 de la meilleure des manières. Lors du test d’après-saison organisé mardi sur le circuit de Yas Marina, la Scuderia Ferrari alignait deux monoplaces. La première, partagée entre Charles Leclerc le matin et Lewis Hamilton…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/test-dabou-dhabi-journee-contrariee-pour-leclerc-et-hamilton-chez-ferrari-beganovic-enchaine-les-tours.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Charles-Leclerc.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-10T16:28:11.687Z"
   }
  ]
 }
