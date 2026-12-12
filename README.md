@@ -154,7 +154,8 @@ Le bouton **Raccourcis** ou **Alt + K** ouvre les cinq rubriques du site. Une é
 - Consultez librement les maquettes, y compris les pièces verrouillées. Un bouton indique quelle pièce développer en premier et ouvre directement sa fiche. Les règles d’achat et les coûts restent identiques.
 - Dans **Pièces 3D**, choisissez un composant et un niveau de série à Mk V. Le banc affiche les bonus cumulés de la pièce, le tarif de développement sûr avec la remise de l’équipe et le temps de fabrication cumulé. La prévisualisation ne dépense aucun PitCoin. Le développement se fait niveau par niveau sous la maquette.
 - Faites glisser la pièce ou utilisez les flèches du clavier pour tourner les deux vues ensemble. **Comparer** masque ou rétablit la référence. **Vue éclatée** sépare les éléments, **Agrandir** ouvre une vue verticale sur téléphone. Le catalogue reste accessible dans la vue agrandie. Un changement de pièce conserve le cadrage et la vue éclatée. Les vues Monoplace et Moteur éclaté restent disponibles avec une équipe.
-- `js/components.js` construit 65 maquettes stylisées pour le jeu. Les changements de forme matérialisent les paliers, sans prétention de reproduire des spécifications industrielles. `js/workshop.js` utilise un seul contexte WebGL pour les deux versions. Le mode économie et les appareils sans WebGL utilisent les mêmes géométries en vues fixes.
+- Les maquettes s’inspirent de plusieurs générations de F1, notamment pour l’aileron inférieur. Leurs dimensions et les évolutions Mk sont des interprétations pour le jeu. Elles ne reproduisent pas les plans d’une écurie ni un règlement précis. Pour la cartographie et le mode dépassement, l’atelier montre les commandes correspondantes au volant.
+- `js/components.js` choisit le modèle dans `js/parts/`. Les profils d’ailes, conduits, engrenages et autres sous-ensembles changent de forme selon le niveau. `js/parts/kit.js` regroupe les géométries par matériau et par élément mobile. `js/workshop.js` partage la caméra et l’éclairage entre les deux vues dans un seul contexte WebGL. Le catalogue, la soufflerie et le mode sans WebGL reprennent les rendus précalculés de ces modèles.
 
 ## Circuits et illustrations
 
@@ -241,6 +242,8 @@ node scripts/test-tracks.cjs
 node scripts/test-arcade.cjs
 ```
 
+Avec Node.js 22.15 ou plus récent, `node scripts/test-parts.mjs` vérifie les 390 géométries sans navigateur. Il contrôle les coordonnées, les indices des triangles, la différence de forme entre niveaux et le retour en position après une vue éclatée.
+
 Le test Arcade vérifie les raccourcis, le garage, la galerie photo et le changement de niveau sur des profils locaux avec et sans WebGL. Pour régénérer les six vues de chaque pièce avec Playwright, lancez `node scripts/render-parts.cjs`. La commande accepte aussi des identifiants tels que `node scripts/render-parts.cjs fw_main turbo`.
 
 Le test des circuits vérifie les 24 cartes, les commandes de la maquette et une course dans un profil local, avec et sans WebGL. Pour mettre à jour les aperçus après une modification de la géométrie ou de l’éclairage, exécutez `node scripts/render-tracks.cjs` avec le serveur en marche. Ajoutez un ou plusieurs identifiants pour limiter le travail, par exemple `node scripts/render-tracks.cjs spa monaco`.
@@ -258,7 +261,7 @@ Si Chromium est déjà installé, vous pouvez définir `CHROMIUM_PATH` au lieu d
 | `scripts/test-hub.cjs` | Parcours de régression dans Chromium avec Playwright |
 | `js/season2027.js` | Calendrier et grille 2027 intégrés |
 | `js/arcade.js`, `css/arcade.css` | Raccourcis, garage et bilan repliable |
-| `js/components.js`, `js/lab.js`, `js/workshop.js` | Géométrie, comparateur et rendu 3D de la R&D |
+| `js/components.js`, `js/parts/`, `js/lab.js`, `js/workshop.js` | Géométrie, comparateur et rendu 3D de la R&D |
 | `js/car3d.js` | Rendu 3D des monoplaces (Three.js, modèle GLB) |
 | `assets/f1-2026.glb` | Modèle 3D de la monoplace |
 | `assets/f1/*.glb` | Monoplaces dédiées (toutes les écuries sauf Haas) avec leur livrée d'origine |

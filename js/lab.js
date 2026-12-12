@@ -4,7 +4,7 @@
   const mg=F1.manager;
   const name=l=>l?mg.LV_NAME[l]:'Série';
   const numbers=Array.from({length:mg.MAX_LV+1},(_,i)=>i);
-  const sprite=(id,l)=>`<i aria-hidden="true" class="lab-sprite" style="background-image:url(assets/parts/${id}.webp);background-position:${l*100/mg.MAX_LV}% 50%"></i>`;
+  const sprite=(id,l)=>`<i aria-hidden="true" class="lab-sprite" style="background-image:url(assets/parts/${id}.webp${script.search});background-position:${l*100/mg.MAX_LV}% 50%"></i>`;
   const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const branches=mg.RD_CATS.flatMap(cat=>mg.rdBranches(cat.id).map(br=>({
     cat,br,parts:mg.RD_PARTS.filter(p=>p.cat===cat.id&&p.br===br)

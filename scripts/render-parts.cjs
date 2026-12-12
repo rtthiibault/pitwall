@@ -23,6 +23,10 @@ const assert=require('node:assert/strict');
           view.show(id,[l]);
           view.draw(w,h,[l]);
           ctx.drawImage(view.canvas,w*l,0);
+          const pixels=ctx.getImageData(w*l,0,w,h).data;
+          let visible=0;
+          for(let i=3;i<pixels.length;i+=4)if(pixels[i]>127)visible++;
+          if(visible<w*h*.008)throw Error('Rendu vide pour '+id+' / '+l);
           distinct.add(view.canvas.toDataURL());
         }
         return [sheet.toDataURL('image/webp',.94).split(',')[1],distinct.size];

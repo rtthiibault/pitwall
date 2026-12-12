@@ -1,7 +1,31 @@
 /* Banc de comparaison. Un seul contexte WebGL, deux cadrages synchronisés.
    Le même moteur produit les planches hors ligne pour la configuration basse. */
 import * as T from 'three';
-import {component} from './components.js';
+const {component}=await import(new URL('components.js'+new URL(import.meta.url).search,import.meta.url));
+
+// Panneaux diffus du banc photo, projetés sur les métaux et le vernis du carbone.
+function softboxes(){
+  const w=256,h=128,data=new Uint16Array(w*h*4);
+  const panels=[
+    [.24,.76,.105,.065,5.8,5.7,5.45],[.72,.63,.023,.20,4.4,5.1,6.2],
+    [.86,.33,.10,.018,2.4,3.2,4.8],[.54,.59,.056,.16,2.6,2.75,3.15],
+    [.13,.4,.022,.18,2.4,1.8,1.4],[.44,.22,.11,.015,2,2.45,3.15]
+  ];
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+    const u=x/w,v=y/h,b=.08+.21*v;
+    const c=[b*.88,b,b*1.16,1];
+    for(const [sx,sy,rx,ry,r,g,blue] of panels) {
+      const t=1/(1+Math.pow((u-sx)/rx,12)+Math.pow((v-sy)/ry,12));
+      c[0]+=r*t;c[1]+=g*t;c[2]+=blue*t;
+    }
+    data.set(c.map(T.DataUtils.toHalfFloat),4*(x+y*w));
+  }
+  const env=new T.DataTexture(data,w,h,T.RGBAFormat,T.HalfFloatType);
+  env.mapping=T.EquirectangularReflectionMapping;
+  env.minFilter=env.magFilter=T.LinearFilter;
+  env.needsUpdate=true;
+  return env;
+}
 
 export function studio(poster=false) {
   const renderer=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:poster,powerPreference:'low-power'});
@@ -13,11 +37,14 @@ export function studio(poster=false) {
     l.position.set(x,y,z);
     scene.add(l);
   };
-  scene.add(new T.HemisphereLight(0xfff9f2,0xa0bcff,1.9));
-  light(0xfff2d9,3.8,4,8,5);
-  light(0x87d6ff,4.2,-4,3,-4);
-  light(0xff8353,2.4,1,-2,-3);
-  light(0xcadfff,1.72,-2,.6,3);
+  scene.environment=softboxes();
+  renderer.toneMapping=T.ACESFilmicToneMapping;
+  renderer.toneMappingExposure=1.08;
+  scene.add(new T.HemisphereLight(0xfffaf0,0x8293af,.62));
+  light(0xfff6ec,2.55,3,7,5);
+  light(0xbcdcff,3.1,-3,3,-4);
+  light(0xffc7a6,1.35,6,-2,-4);
+  light(0xd0e0ff,.92,-3,.5,3);
   const items=new Map();
   function show(id,levels) {
     for(const [k,obj] of items) if(!levels.includes(k)||obj.name!==id){
@@ -42,7 +69,7 @@ export function studio(poster=false) {
     for(const obj of items.values()) {
       obj.rotation.set(pitch,yaw,0,'XYZ');
       obj.userData.expand(expand);
-      bounds.expandByObject(obj);
+      bounds.expandByObject(obj,true);
     }
     const size=bounds.getSize(new T.Vector3()),center=bounds.getCenter(new T.Vector3());
     const half=Math.max(size.y,size.x*h/w)*.553/zoom;
@@ -60,6 +87,7 @@ export function studio(poster=false) {
   }
   function dispose() {
     showEmpty();
+    scene.environment.dispose();
     renderer.dispose();
     renderer.forceContextLoss();
     canvas.remove();
