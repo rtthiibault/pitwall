@@ -1679,6 +1679,12 @@
       <div class="xp-bar"><i style="width:${inPt}%"></i></div>
       <div class="row" style="justify-content:space-between;font-size:12px"><span>Progression <b style="color:var(--win)">+${fmt(e.pts, 1)}</b> <span class="muted">/ +${fmt(e.cap, e.cap % 1 ? 1 : 0)} max</span></span><span class="muted">${e.maxed ? 'Plafond atteint' : `${e.next} XP avant le prochain point`}</span></div></div>`;
   }
+  // Remplacer les pictogrammes solaires de la simulation pour les Grands Prix de nuit.
+  function weatherIcon(icon, race) {
+    if (!F1.racemap.isNight(race.circuitId)) return icon;
+    const night = { '☀️': 'moon', '⛅': 'mooncloud', '🌦️': 'rain' };
+    return night[icon] ? F1.icon(night[icon]) : icon;
+  }
   // Panneau « Préparation du week-end » : météo prévue tour par tour, réglage aéro, pneus de départ et plan d'arrêts
   function weekendBody(ctx) {
     const { m, race, w } = ctx, T5 = MG().TYRES, fc = ctx.fc;
@@ -1689,9 +1695,9 @@
     const seq = [m.next.tyre, ...stops.map((p) => p.tyre)];
     const dryOnly = seq.every((t) => MG().isSlick(t)), ok = !dryOnly || new Set(seq).size >= 2;
     return `<div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div style="min-width:0"><div class="hq-name" style="font-size:18px">${flag(race.iso, 'sm')} ${esc(race.nameFr)}</div><div class="muted" style="font-size:12px">${esc(race.circuit)} · ${NL} tours</div></div></div>
-      <div class="bulletin"><span>${fc.icon}</span><div><small>Radar météo · prévision</small><b>${esc(fc.sky)} · ${fc.temp} °C au départ</b></div></div>
+      <div class="bulletin"><span>${weatherIcon(fc.icon, race)}</span><div><small>Radar météo · prévision</small><b>${esc(fc.sky)} · ${fc.temp} °C au départ</b></div></div>
       <div class="fc-strip">${fl.laps.map((x) => `<i class="${x.kind}" title="Tour ${x.lap} : pluie ${x.p} %"></i>`).join('')}</div>
-      <div class="fc-segs">${fl.segs.map((g) => `<span>${g.icon} ${esc(g.txt)}</span>`).join('')}</div>
+      <div class="fc-segs">${fl.segs.map((g) => `<span>${weatherIcon(g.icon, race)} ${esc(g.txt)}</span>`).join('')}</div>
       <div class="muted" style="font-size:11px">Prévision à ± ${Math.round(NL * 0.15)} tours près : une averse annoncée peut arriver plus tôt, plus tard, ou ne pas venir.</div>
       <div class="ctraits">${w.traits.map(([l, v]) => `<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
       <div class="ae-mini"><div class="row" style="justify-content:space-between;gap:4px 10px"><b style="font-size:13px">Réglages de la voiture</b><span class="muted num" style="font-size:12px" title="Courses disputées sur ce circuit">Exp. ${Math.min(F1.store.circXp(race.circuitId), 10)}/10</span></div>
@@ -3058,7 +3064,7 @@
       <div class="race-main">
         <div class="race-left">
           <div class="race-stage"><div class="race-map" id="raceMap"></div>
-            <div class="race-flag" id="raceFlag"></div><div class="race-fc" id="raceFc"></div>
+            <div class="race-flag" id="raceFlag"></div><div class="race-fc" id="raceFc"><span class="rf-state"></span><span class="rf-hum"></span><span class="rf-next"></span></div>
             <button class="mtl-btn" id="mtlBtn" title="Télémétrie de votre voiture en temps réel"><i></i>Télémétrie</button>
             <div class="mtele" id="mtele" hidden></div>
             <div class="map-wx" id="mapWx"></div>
@@ -3076,11 +3082,25 @@
     MG().stepLap(res); // le tour 1 est calculé d'avance : la carte interpole toujours vers le tour suivant
     const flagEl = $('#raceFlag');
     const showFlag = (html, cls, ms = 3800) => { flagEl.innerHTML = html; flagEl.className = 'race-flag on ' + cls; flagT = performance.now() + ms; };
-    const wx = (L) => {
-      const x = res.weather[Math.min(LAPS, L)];
-      $('#wxNow').innerHTML = `<span class="wx-ic">${MG().wxIcon(x)}</span><div><b>${MG().wxLabel(x)}</b><small>Air ${Math.round(x.air)} °C · Piste ${Math.round(x.track)} °C</small></div>`;
+    const nightRace = F1.racemap.isNight(ctx.race.circuitId);
+    let lastWeather = '';
+    function renderConditions(x) {
       const st = MG().trackState(x.wet);
-      $('#raceFc').innerHTML = `<span class="rf-state"><i class="${st === 'Sèche' ? 'dry' : st === 'Humide' ? 'damp' : 'soak'}"></i>Piste ${st.toLowerCase()}</span><span class="rf-hum">Humidité ${Math.round(x.wet * 100)} %</span><span class="rf-next">${esc(MG().trend(res, Math.max(3, Math.min(Math.round(5 * res.K), 2 + range)), Math.min(LAPS, L)))}</span>`;
+      const label = x.rain > .05 ? MG().wxLabel(x) : st !== 'Sèche' ? 'Piste ' + st.toLowerCase()
+        : x.cloud > .5 ? 'Couvert' : x.cloud > .2 ? 'Nuageux' : nightRace ? 'Nuit claire' : 'Soleil';
+      const icon = weatherIcon(MG().wxIcon(x), ctx.race);
+      const air = Math.round(x.air), track = Math.round(x.track), wet = Math.round(x.wet * 100);
+      const currentLap = Math.max(0, Math.min(LAPS, Math.floor(T)));
+      const trend = MG().trend(res, Math.max(3, Math.min(Math.round(5 * res.K), 2 + range)), currentLap, x);
+      const key = [label, icon, air, track, st, wet, trend].join('|');
+      if (key === lastWeather) return;
+      lastWeather = key;
+      $('#wxNow').innerHTML = `<span class="wx-ic">${icon}</span><div><b>${label}</b><small>Air ${air} °C · Piste ${track} °C</small></div>`;
+      $('#raceFc .rf-state').innerHTML = `<i class="${st === 'Sèche' ? 'dry' : st === 'Humide' ? 'damp' : 'soak'}"></i>Piste ${st.toLowerCase()}`;
+      $('#raceFc .rf-hum').textContent = `Humidité ${wet} %`;
+      $('#raceFc .rf-next').textContent = trend;
+    }
+    const wx = (L) => {
       $$('#wxStrip i').forEach((el) => { const l = +el.dataset.l; el.className = l <= L ? wxCls(res.weather[l]) + ' past' : l <= L + range ? wxCls(res.weather[l]) : 'unk'; el.classList.toggle('now', l === Math.max(1, L)); });
       renderWall(L);
     };
@@ -3534,8 +3554,9 @@
     // températures air / piste et vent : interpolées dans le tour, avec la tendance du tour suivant
     function mapWxTick() {
       const el = $('#mapWx'); if (!el) return;
-      const L = Math.max(0, Math.min(LAPS - 1, Math.floor(T))), f = Math.max(0, Math.min(1, T - L)), A = res.weather[L], B = res.weather[Math.min(LAPS, L + 1)] || A, C = res.weather[Math.min(LAPS, L + 3)] || B;
-      const air = A.air + (B.air - A.air) * f, trk = A.track + (B.track - A.track) * f, wind = (A.wind || 0) + ((B.wind || 0) - (A.wind || 0)) * f;
+      const current = F1.racemap.weatherAt(res, T), { air, track: trk, wind } = current;
+      renderConditions(current);
+      const L = Math.max(0, Math.min(LAPS - 1, Math.floor(T))), C = res.weather[Math.min(LAPS, L + 3)] || current;
       const tr = (now, fut) => (fut > now + 0.25 ? '<i class="up">▲</i>' : fut < now - 0.25 ? '<i class="dn">▼</i>' : '<i>■</i>');
       const deg = S.raceMap && S.raceMap.windDeg ? S.raceMap.windDeg() : 0;
       el.innerHTML = `<span><small>AIR</small><b class="num">${air.toFixed(1).replace('.', ',')}°</b>${tr(air, C.air)}</span><span><small>PISTE</small><b class="num">${trk.toFixed(1).replace('.', ',')}°</b>${tr(trk, C.track)}</span><span><small>VENT</small><b class="num">${Math.round(wind)}</b><em>km/h</em><svg class="wind-ar" viewBox="0 0 12 12" style="transform:rotate(${Math.round(deg)}deg)"><path d="M1 6h9M7 3l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>`;
@@ -3599,7 +3620,7 @@
     const maxA = F1.store.weeklyMax(w), left = maxA - w.attemptsUsed, tok = F1.store.pass().tokens || 0, canTok = left <= 0 && tok > 0;
     const head = `<div class="wk-banner"><div class="wk-b-l"><small>Grand Prix Hebdomadaire · semaine ${ev.week}</small><h2>${flag(ev.race.iso, 'lg')} ${esc(ev.race.nameFr)}</h2>
         <div class="muted" style="font-size:13px">${ev.laps} tours · mêmes conditions pour tous les joueurs : circuit, météo tour par tour, pilotes IA</div>
-        <div class="fc-segs">${fl.segs.map((g) => `<span>${g.icon} ${esc(g.txt)}</span>`).join('')}</div></div>
+        <div class="fc-segs">${fl.segs.map((g) => `<span>${weatherIcon(g.icon, ev.race)} ${esc(g.txt)}</span>`).join('')}</div></div>
       ${F1.atlas.ribbon(ev.race.circuitId)}<div class="wk-b-r"><small>Clôture dimanche 23 h 59</small><b id="wkCount">${untilTxt(ev.endsAt - Date.now())}</b></div></div>`;
     const trophies = (m.trophies || []).slice(0, 8).map((t) => `<span class="wk-trophy" title="${esc(t.circuit)} · semaine ${esc(t.week)}">${t.rank === 1 ? '🥇' : t.rank === 2 ? '🥈' : t.rank === 3 ? '🥉' : '🏅'} <b>${t.rank}${t.rank === 1 ? 'er' : 'e'}</b><small>${esc(t.week.replace('-W', ' · S'))}</small></span>`).join('');
     if (!drvM || !ch) return head + '<div class="notice">Recrutez un pilote et choisissez une équipe dans votre campagne pour participer.</div>';

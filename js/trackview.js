@@ -1,5 +1,6 @@
 import * as T from 'three';
-import { build, car } from './diorama.js';
+const moduleUrl=name=>new URL(name+new URL(import.meta.url).search,import.meta.url).href;
+const [{build,car},{atmosphere}]=await Promise.all([import(moduleUrl('diorama.js')),import(moduleUrl('atmosphere.js'))]);
 
 export function world(id, {low=false, poster=false}={}) {
   if (window.F1.car3d?.supported === false && !document.createElement('canvas').getContext('webgl')) throw Error('WebGL indisponible');
@@ -7,25 +8,28 @@ export function world(id, {low=false, poster=false}={}) {
   const model=build(id), {mesh,night,X,Z}=model;
   const scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.1,600);
   scene.add(mesh);
-  const sun=new T.DirectionalLight(night?0xe9efff:0xfff0d7,night?2.1:3.26);
+  const effects=atmosphere(scene,model,{low,poster});
+  const sun=new T.DirectionalLight(night?0x759cff:0xffebc9,night?.31:3.42);
   sun.position.set(-63,50,43);
-  sun.castShadow=!low;
+  sun.castShadow=!low&&!night;
   sun.shadow.mapSize.set(poster?2048:1024,poster?2048:1024);
   Object.assign(sun.shadow.camera,{left:-77,right:77,bottom:-75,top:75,near:.1,far:220});
   sun.shadow.normalBias=.09;sun.shadow.bias=-.00032;sun.shadow.radius=2;
-  scene.add(sun,new T.HemisphereLight(night?0xb7caff:0xf7fbff,0xa0acd6,night?1.02:1.28));
-  const rim=new T.DirectionalLight(night?0xf28bff:0x9fe5ff,night?1.64:.65);
+  const ambient=new T.HemisphereLight(night?0x7196fc:0xf7fbff,night?0x6050b4:0xa0acd6,night?.26:1.28);
+  scene.add(sun,ambient);
+  const rim=new T.DirectionalLight(night?0xaa8dff:0x9fe5ff,night?.34:.65);
   rim.position.set(35,21,-40); scene.add(rim);
-  renderer.shadowMap.enabled=!low; renderer.shadowMap.type=T.PCFSoftShadowMap;
+  renderer.shadowMap.enabled=sun.castShadow; renderer.shadowMap.type=T.PCFSoftShadowMap;
   renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;
-  const initial={detail:false,az:.21,tilt:Math.min(.82,Math.max(.54,Math.asin(Math.min(.81,24/Z)))),zoom:1,x:0,y:0,z:0};
+  const distance=210;
+  const initial={following:false,detail:false,az:.21,tilt:Math.min(.82,Math.max(.54,Math.asin(Math.min(.81,24/Z)))),zoom:1,x:0,y:0,z:0};
   const state={...initial};
   let w=1,h=1;
   function size(width,height,dpr=1) {
     w=width;h=height;
     renderer.setPixelRatio(dpr); renderer.setSize(w,h,false);
   }
-  function draw(){
+  function draw(weather={},dt=0,cars=[]){
     const {az,tilt,zoom,x,y,z}=state;
     const c=Math.cos(az),s=Math.sin(az),ct=Math.cos(tilt),st=Math.sin(tilt);
     const depth=Z*Math.abs(c)+X*Math.abs(s),span=X*Math.abs(c)+Z*Math.abs(s);
@@ -33,8 +37,15 @@ export function world(id, {low=false, poster=false}={}) {
     const half=state.detail ? 1.08*Math.max((extent.x+extent.z*.26)*h/w*.65,(ct*extent.y+st*extent.z)*.62+2,7)/zoom
       : Math.max((span+2)*h/w,depth*st+ct*8+2)/zoom;
     Object.assign(camera,{top:half,bottom:-half,left:-half*w/h,right:half*w/h});
-    camera.position.set(x+s*ct*210,y+st*210,z+c*ct*210);
+    camera.position.set(x+s*ct*distance,y+st*distance,z+c*ct*distance);
     camera.lookAt(x,y,z);camera.updateProjectionMatrix();
+    const cloud=Math.max(weather.cloud||0,Math.min(1,(weather.rain||0)*1.6));
+    if(!night){
+      sun.intensity=3.42*(1-cloud*.953);
+      ambient.intensity=1.28+cloud*.64;
+      rim.intensity=.65-cloud*.48;
+    }
+    effects.update(weather,dt,az,cars,w,h,renderer.getPixelRatio(),state.following?distance:0);
     renderer.render(scene,camera);
   }
   const screen=new T.Vector3();
@@ -43,10 +54,11 @@ export function world(id, {low=false, poster=false}={}) {
     return [(screen.x+1)*w/2,(1-screen.y)*h/2];
   }
   function dispose() {
-    scene.traverse(m=>{if(m.isMesh){m.geometry.dispose();m.material.dispose();}});
+    effects.dispose();
+    scene.traverse(m=>{if(m.isMesh||m.isPoints){m.geometry.dispose();m.material.dispose();}});
     sun.shadow.dispose(); renderer.dispose();renderer.forceContextLoss();renderer.domElement.remove();
   }
-  return {renderer,model,scene,state,initial,size,draw,project,dispose};
+  return {renderer,model,scene,state,initial,size,draw,project,illuminateCar:effects.illuminateCar,dispose};
 }
 
 const controls=[
@@ -65,17 +77,22 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
   ui.innerHTML=controls.map(([k,label,d])=>`<button type="button" aria-label="${label}" title="${label}" data-view="${k}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg></button>`).join('');
   el.append(canvas,ui);
   let alive=true, raf,prev=0,progress=.03,playing=false,follow=false,dirty=true;
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  let weather={};
   const pool=new Map(), pointers=new Map();
   function move(key,color,u,o,scale=1) {
     if(!pool.has(key)){
-      const m=car(color);pool.set(key,m);scene.add(m);
+      const m=car(color);view.illuminateCar(m);pool.set(key,m);scene.add(m);
     }
     const p=model.sample(u,o), m=pool.get(key);
     m.position.set(p.x,p.y+.077,p.z);m.rotation.set(0,-p.angle,p.slope,'YXZ');
     m.scale.setScalar(scale); m.visible=true;
     return m;
   }
-  const aim=m=>{if(follow&&m)Object.assign(state,{x:m.position.x,y:m.position.y,z:m.position.z});};
+  function aim(m){
+    state.following=follow&&!!m;
+    if(state.following)Object.assign(state,{x:m.position.x,y:m.position.y,z:m.position.z});
+  }
   function resize(){
     const w=el.clientWidth,h=el.clientHeight;
     if(!w||!h)return;
@@ -84,14 +101,18 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
   const ro=new ResizeObserver(resize);ro.observe(el);resize();
   function loop(now) {
     if(!alive||race)return;
-    if(playing||dirty){
+    const animated=!reduced.matches && (weather.cloud>.06||weather.rain>.05);
+    const dt=Math.min(.08,(now-prev)/1000);
+    if(playing||dirty||(animated&&dt>=1/30)){
       const p=model.sample(progress);
-      if(playing)progress=(progress+Math.min(64,now-prev)*p.speed/5100000)%1;
-      aim(move(0,'#ff2922',progress,0));
-      draw();dirty=false;
+      if(playing)progress=(progress+dt*p.speed/5100)%1;
+      const vehicle=move(0,'#ff2922',progress,0);
+      vehicle.userData.running=playing;
+      aim(vehicle);
+      draw(weather,reduced.matches?0:dt,pool.values());
+      dirty=false;prev=now;
     }
-    prev=now;
-    if(playing)raf=requestAnimationFrame(loop);
+    if(playing||animated)raf=requestAnimationFrame(loop);
   }
   function update() {
     dirty=true;
@@ -149,12 +170,13 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
   };
   canvas.addEventListener('webglcontextlost',()=>{if(alive)fail?.();});
   let previousTime, labels=[];
-  function frame(dots,first,sc,ctx,rawT) {
+  function frame(dots,first,sc,ctx,rawT,wx,windA,dt) {
     if (!dirty && rawT === previousTime && !dots.some(d=>d.state==='crash'||d.state==='mech')) {
       // Même à l'arrêt, les étiquettes sont redessinées sur la surcouche 2D.
       labels2D(ctx,rawT);
       return;
     }
+    const moving=previousTime!==rawT;
     previousTime=rawT;dirty=false;
     for(const m of pool.values())m.visible=false;
     labels=[];
@@ -163,12 +185,13 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
       const o=d.state==='crash'||d.state==='mech' ? Math.sign(model.lane)*(d.state==='crash'?-1:1)*1.61 :
         model.lane*d.lane+((d.c.x.i*7)%5-2)*.23*(1-d.lane);
       const m=move(d.c,d.c.col,d.prog,o,.78*d.fade);
+      m.userData.running=d.state==='run'&&rawT>0;
       if(d.c.me||d===first&&!target)target=m;
       const text=d.state==='pit'?(d.box?'ARRÊT':'STANDS'):d.state!=='run'?'×':d.c.me?'VOUS':d===first?'P1':'';
       labels.push([m,text,d.c.col,d.c.me]);
     }
     if(sc!==null)labels.push([move('sc','#ff9e14',sc,0),'SC','#ffc034']);
-    aim(target);draw();
+    aim(target);draw({...wx,windA},moving&&!reduced.matches?dt:0,pool.values());
     labels2D(ctx,rawT);
   }
   function labels2D(ctx,rawT){
@@ -190,6 +213,8 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
     }
   }
   update();
-  return {frame,command,play(on){playing=on;prev=performance.now();update();},
+  return {frame,command,preview(wx){
+    weather=wx;update();
+  },play(on){playing=on;prev=performance.now();update();},
     dispose(){alive=false;cancelAnimationFrame(raf);ro.disconnect();ui.remove();view.dispose();}};
 }

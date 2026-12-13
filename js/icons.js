@@ -97,6 +97,8 @@
     inbox: '<path d="M3 13l2.5-8h13L21 13v6.5H3z"/><path d="M3 13h5l1.5 2.5h5L16 13h5"/>',
     skip: '<path d="m5 6 6.5 6L5 18zM12 6l6.5 6L12 18zM20 6v12"/>',
     // météo
+    moon: '<path d="M20.7 14.3A9 9 0 0 1 9.7 3.2a9 9 0 1 0 11 11.1Z"/><path d="M16 3v5m-2.5-2.5h5M20 9v2m-1-1h2"/>',
+    mooncloud: '<path d="M17 9.4A6.5 6.5 0 0 1 9 2a6.5 6.5 0 1 0 8 7.4Z"/><path d="' + CLOUD + '" fill="var(--pi-bg, #14181e)"/>',
     sun: '<circle cx="12" cy="12" r="4.2"/><path d="' + sunRays(12, 12, 6.6, 9.4) + '"/>',
     suncloud: '<g stroke="var(--pi-sun, #f6c445)"><circle cx="8.6" cy="8.2" r="3"/><path d="' + sunRays(8.6, 8.2, 4.7, 6.4, 6, Math.PI) + '"/></g><path d="' + CLOUD + '" fill="var(--pi-bg, #14181e)"/>',
     cloud: '<path d="' + CLOUD + '"/>',
@@ -120,7 +122,7 @@
     '✏': 'pencil', '🔍': 'search', '📨': 'mail', '⏭': 'skip', '☀': 'sun', '🌤': 'suncloud', '⛅': 'suncloud', '☁': 'cloud', '🌦': 'sunrain', '🌧': 'rain',
     '⛈': 'storm', '💧': 'drop',
   };
-  const TONE = { warn: 'warn', ok: 'ok', no: 'no', flaggreen: 'ok', beacon: 'warn', trophy: 'gold', crown: 'gold', medal1: 'gold', medal0: 'gold', gem: 'gem', bolt: 'volt', battery: 'volt', flame: 'hot', snow: 'cold', sun: 'sun', drop: 'cold', bulb: 'gold', lock: 'mute' };
+  const TONE = { warn: 'warn', ok: 'ok', no: 'no', flaggreen: 'ok', beacon: 'warn', trophy: 'gold', crown: 'gold', medal1: 'gold', medal0: 'gold', gem: 'gem', bolt: 'volt', battery: 'volt', flame: 'hot', snow: 'cold', sun: 'sun', moon: 'cold', drop: 'cold', bulb: 'gold', lock: 'mute' };
 
   const svg = (name, cls = '') => { const b = I[name]; if (!b) return ''; return `<svg class="pi pi-${name} ${TONE[name] ? 'pt-' + TONE[name] : ''} ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${b}</svg>`; };
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
