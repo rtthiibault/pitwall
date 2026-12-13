@@ -63,6 +63,7 @@ export function world(id, {low=false, poster=false}={}) {
 
 const controls=[
   ['follow','Suivre la voiture','<circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/><circle cx="12" cy="12" r="1"/>'],
+  ['garage','Voir les stands','<path d="M2 21V7l10-4 10 4v14M6 21V10h12v11M6 14h12M6 18h12"/>'],
   ['top','Vue du dessus','<path d="m2 12 10-9 10 9-10 9zM2 17l10 5 10-5"/>'],
   ['out','Éloigner','<path d="M5 12h14"/>'],['in','Rapprocher','<path d="M5 12h14M12 5v14"/>'],
   ['reset','Vue initiale','<path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/>']
@@ -130,6 +131,12 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
       case 'out':zoom(.75);break;
       case 'follow':follow=!follow;Object.assign(state,initial);if(follow)state.zoom=3.6;break;
       case 'top':follow=false;Object.assign(state,initial,{tilt:1.569,az:0});break;
+      case 'garage': {
+        follow=false;
+        const [x,y,z]=model.pitCenter;
+        Object.assign(state,initial,{x,y,z,az:model.pitAz+.91,tilt:.72,zoom:Math.min(6,el.clientWidth/110+2.6)});
+        break;
+      }
       case 'landmark': {
         follow=false;
         const {x,y,z}=model.main.getCenter(new T.Vector3());
@@ -191,7 +198,8 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
       labels.push([m,text,d.c.col,d.c.me]);
     }
     if(sc!==null)labels.push([move('sc','#ff9e14',sc,0),'SC','#ffc034']);
-    aim(target);draw({...wx,windA},moving&&!reduced.matches?dt:0,pool.values());
+    const lights=rawT<0?T.MathUtils.clamp(Math.floor((rawT+.5)*12),0,5):0;
+    aim(target);draw({...wx,windA,lights},moving&&!reduced.matches?dt:0,pool.values());
     labels2D(ctx,rawT);
   }
   function labels2D(ctx,rawT){
@@ -208,7 +216,7 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
       }
     }
     if(rawT<0)for(let i=0;i<5;i++){
-      ctx.fillStyle=rawT>-.5+(i+1)*.085?'#ff2633':'#512231';ctx.beginPath();
+      ctx.fillStyle=rawT>=-.5+(i+1)/12?'#ff2633':'#512231';ctx.beginPath();
       ctx.arc(el.clientWidth/2+17*(i-2),el.clientWidth<600?55:24,6,0,Math.PI*2);ctx.fill();
     }
   }

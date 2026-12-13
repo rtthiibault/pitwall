@@ -91,7 +91,7 @@ function lightField(lamps) {
 const common = `
   uniform sampler2D pwNoise;
   uniform vec2 pwDrift;
-  uniform float pwRain, pwWet, pwCloud, pwTime, pwFocusDepth;
+  uniform float pwRain, pwWet, pwCloud, pwTime, pwFocusDepth, pwLights;
   uniform bool pwNight;
 `;
 function materialForTrack(mesh, uniforms) {
@@ -132,7 +132,7 @@ function materialForTrack(mesh, uniforms) {
       bool windowLight=pwKind>2.5 && pwKind<3.5;
       bool lamp=pwKind>3.5 && pwKind<4.5;
       bool monument=pwKind>4.5 && pwKind<5.5;
-      bool sea=pwKind>5.5;
+      bool sea=pwKind>5.5 && pwKind<6.5;
       if(pwNight){
         float spill=pool.r*clamp(1.11-pwWorld.y*.185,0.,1.);
         vec3 ambientNight=vec3(.014,.024,.062)*(1.-.75*shade);
@@ -158,6 +158,7 @@ function materialForTrack(mesh, uniforms) {
         outgoingLight+=vec3(.98,.741,.38)*sunlit*(.018+.046*smoothstep(.3,1.24,stripe))*(.2+albedo);
         outgoingLight=mix(outgoingLight,vec3(dot(outgoingLight,vec3(.21,.72,.07)))*vec3(.76,.92,1.12),.41*pwRain+.23*pwCloud);
       }
+      if(pwKind>6.5) outgoingLight=pwKind-6.<=pwLights?vec3(1.,.008,.005):vec3(.055,.007,.013);
       // Mouillage progressif : asphalte sombre et reflets discontinus le long de la trajectoire.
       if((road && pwWet>.002)||sea){
         vec2 uv=vec2(p.x*.029,p.y*.217);
@@ -498,6 +499,7 @@ export function atmosphere(scene, model, {low, poster}) {
     pwCloud: unit(0),
     pwTime: unit(0),
     pwFocusDepth: unit(0),
+    pwLights: unit(0),
     pwSize: unit(new T.Vector2()),
     pwDrift: unit(new T.Vector2()),
     pwFall: unit(new T.Vector2()),
@@ -517,6 +519,7 @@ export function atmosphere(scene, model, {low, poster}) {
     u.pwSize.value.set(width, height);
     u.pwHeight.value = height * dpr;
     u.pwFocusDepth.value = focusDepth;
+    u.pwLights.value = weather.lights ?? 0;
     u.pwRain.value = amount;
     u.pwWet.value = wet;
     u.pwCloud.value = max(cloud, min(1, amount * 1.6));
