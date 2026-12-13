@@ -247,6 +247,7 @@ node scripts/test-hub.cjs
 node scripts/test-tracks.cjs
 node scripts/test-lighting.cjs
 node scripts/test-arcade.cjs
+node scripts/test-manager.cjs
 ```
 
 Le test des circuits lance une course à Sakhir et une à Spa, puis essaie le muret sans WebGL. Pour tester uniquement les commandes, lancez `PITWALL_CONTROLS_ONLY=1 node scripts/test-tracks.cjs`. Le test d’éclairage compare les pixels des 28 maquettes pendant les transitions entre temps clair, nuages, asphalte mouillé et pluie. Il vérifie aussi l’allumage progressif des cinq paires de feux.
@@ -528,15 +529,15 @@ V=$(date -u +%Y%m%d%H%M) && sed -i -E "s#\?v=[0-9]+\"#?v=$V\"#g; s#var BUILD = '
 
 Dans la galerie de photos du profil, la tuile « Mon numéro » ouvre un atelier : numéro (0 à 99), typographie d'une des 11 écuries et style (Plaque argentée inclinée, Néon, Couleur), couleur du fond et couleur de la plaque (préréglages ou couleur libre). L'encre réelle du numéro est mesurée dans un canvas annexe : la plaque est toujours centrée sur le chiffre, à sa taille, puis l'ensemble est réduit pour tenir dans le cercle de l'avatar. Le rendu est dessiné dans un canvas (`js/numavatar.js`) à partir des tracés de `numbers.js` / `numbers-teams.js` (police de l'écurie pour un numéro sans dessin), puis enregistré comme photo de profil (JPEG 256 px, 128 px pour le profil en ligne). Le dernier réglage est mémorisé dans le navigateur.
 
-## F1 Manager : direction artistique « box des stands »
+## F1 Manager et quartier général
 
-Styles dans `css/manager.css`, tous rangés sous `.hq`. En-tête en porte de garage aux couleurs de l'écurie (nom en Archivo italique condensé, numéro du pilote en filigrane dans la typographie de l'écurie, marquage jaune du box et damier au sol), bande de chronométrage pour les compteurs, menu en tour de chronométrage (rangée active claire avec liseré écurie), panneaux à coin coupé sans numérotation, boutons principaux en parallélogramme. Aucune fonctionnalité retirée : seuls l'en-tête, le menu et l'en-tête des panneaux ont changé de balisage.
+`#/manager` ouvre le QG. Avant de signer les deux premiers contrats, les flèches permettent de parcourir les onze monoplaces. Une fois le pilote et le châssis choisis, le QG affiche la voiture de l’écurie, le Grand Prix à venir, les pilotes, les objectifs et la préparation de course. Sur mobile, le bouton en grille ouvre les onze rubriques.
 
-Mise à jour : titres du Manager dans la voix du titre de l'accueil (Archivo très large, graisse 900, droite), page en pleine largeur (`body.on-mgr`), numéro choisi et monoplace à droite du bandeau, tête d'onglet (titre + une phrase), explications longues repliées dans des blocs « mode d'emploi » (`howto()`), sections `mg-sec` avec trait de piste, cartes pilote/équipe/sponsor en fiches à coin coupé, marché des transferts en tour de chronométrage.
-
-R&D « bureau d'études » : fiches de pièces numérotées dans leur branche, rail Mk I→V, coût en pied de fiche, branches à l'horizontale avec barre d'avancement, onglets soulignés, compteurs en bande de chronométrage, fiche de spécification pour la pièce choisie. Bandeau du Manager : monoplace en rendu 3D vue de profil (`F1.visuals.car(id, { view: 'side' })`). Garage, Muret, Pass, GP Hebdo, Ligues et QG : surfaces à plat, liserés écurie, onglets soulignés.
-
-Passe « goût visuel » (plugin VectorLab UX : anti-slop, typography, spacing, colour-palette, ux-audit) : échelle 12/14/16/18/22/28/40 px, graisses 400/500/600 (grands titres ≥ 28 px en Archivo large 900, voix de l'accueil), surfaces L0–L3 bordées d'un trait 1 px avec reflet haut, listes en panneau avec séparateurs, chips sans fond, aucun flou ni bouton en dégradé, grille 8 px, aucun débordement à 375 px, transitions coupées en mouvement réduit.
+- `js/teamdesk.js` et `css/teamdesk.css` regroupent les composants du QG classique, les marchés et la navigation. Les prix, les achats, les prévisions et les sauvegardes utilisent les règles existantes du jeu.
+- Dans Équipe, Pilotes et Transferts, la recherche, le tri et le filtre « Accessibles » réduisent la liste des contrats. « Comparer » ouvre deux fiches modifiables. Les notes des monoplaces portent sur le modèle de base. Les barres de performances tiennent compte de Paddock Wire.
+- Dans la préparation du week-end, déplacez le curseur ou utilisez les flèches du clavier pour lire le risque de pluie et la gomme prévue à chaque tour. Les boutons d’arrêt positionnent le curseur à la fin du relais.
+- La caméra interactive se trouve dans `js/car3d.js`. Pour recréer les vues fixes de `assets/showroom/` à partir des modèles du dépôt, lancez le serveur de test et exécutez `node scripts/render-showroom.cjs`. Vous pouvez limiter le rendu à une écurie avec `node scripts/render-showroom.cjs mercedes`.
+- `scripts/test-manager.cjs` vérifie les contrats, les marchés, la préparation et les onze rubriques de 320 à 1 440 px. Les essais utilisent un profil temporaire et bloquent les requêtes externes.
 
 ## Icônes de la R&D
 

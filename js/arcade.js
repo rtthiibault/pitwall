@@ -42,7 +42,7 @@
   const pins=new Set(Array.isArray(stored)?stored.filter(k=>entries.has(k)).slice(0,5):[]);
 
   function decorate(route,sub) {
-    const head=$('#app .hq :is(.box,.crx-head)');
+    const head=$('#app .hq :is(.box,.crx-head,.fm-inner)');
     if(head&&sub&&!['weekend','ecurie'].includes(sub)){
       const team=head.closest('.hq'), key=route+':summary';
       const button=document.createElement('button');
@@ -60,7 +60,7 @@
         summary(open);
         save(key,open);
       };
-      head.append(button);
+      (head.querySelector('.fm-subtitle') || head).append(button);
     }
     if($('#arc-menu')?.open&&$('#arc-menu').dataset.route!==location.hash)$('#arc-menu').close();
   }

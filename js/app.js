@@ -292,6 +292,7 @@
     if (r === 'mes-paris') mountBankroll();
     if (r === 'amis') mountFriends(parts);
     if (r === 'ligues') { grOffP = null; grMissing = false; if (parts[1] === 'l') mountLeaguePage(); else { mountLeagues(); mountLeagueDash(); } }
+    if (r === 'manager') desk.bind(mgrCtx,parts[2]);
     if (isMgr) mountManager(parts[1]);
     if (r === 'manager' && parts[1] === 'hebdo') mountWeekly(); else { stopWeekly(); if (r === 'manager') weeklyClaim(); }
   }
@@ -1599,40 +1600,17 @@
       ${log ? `<div class="sp-tier"><div class="mg-sec"><h2>Contrats terminés</h2></div><div class="sp-logs">${log}</div></div>` : ''}`;
   }
   /* ---------- QG de l'écurie : coque (bandeau, rail de navigation) et tableau de bord ---------- */
-  // parcours d'un directeur d'écurie : le QG, l'équipe et ses pilotes, le personnel et la technique, les finances, puis la compétition et les récompenses
-  const MRAIL = [['ecurie', '🏁', 'QG'], ['chassis', '🏎️', 'Équipe'], ['pilotes', '👤', 'Pilotes'], ['transferts', '🤝', 'Transferts'], ['muret', '🎧', 'Muret'], ['rd', '🔬', 'R&D'], ['aero', '🌀', 'Bureau aéro'], ['garage', '🧰', 'Garage'], ['sponsors', '💼', 'Sponsors'], ['hebdo', '🌐', 'GP Hebdo'], ['ligues', '🏆', 'Ligues']];
   function pageManager(tab) {
     tab = tab || 'ecurie';
     const ctx = mgrCtx();
     // l'onglet Sponsors ouvert : les contrats terminés sont « vus », la pastille disparaît
     if (tab === 'sponsors' && ctx.m.sponsors && (ctx.m.sponsors.log || []).some((x) => x.t > (ctx.m.sponsors.seen || 0))) { ctx.m.sponsors.seen = Date.now(); F1.store.save(); }
-    const { m, league, ch, car, race } = ctx;
+    const { m, league } = ctx;
     const nl = MG().nextLeague(m.lp);
-    const col = ch ? F1.teamColor(ch.id) : '#e10600';
-    const hud = isCareer() ? careerHud(m, car) : [['PitCoins', m.pc < 0 ? `<span class="neg">${fmtPC(m.pc)}</span>` : fmtPC(m.pc)], ['Ligue', `${league.icon} ${esc(league.name)}`], ['Points de ligue', fmt(m.lp)], ['Courses gratuites', `${F1.store.racesLeft()} / ${F1.store.racesPerDay()}`], ['Note voiture', car ? MG().carRating(car) : '—']];
     const due = MG().licenceDue(m);
     const licB = due ? `<div class="lic-due" style="--lc:${due.league.color}"><span class="lic-ic">${due.league.icon}</span><div><b>Plafond atteint (${fmt(due.league.min)} LP) — Achète la Licence ${esc(due.league.name)} pour continuer à monter</b><small>Tu restes en ${esc(league.name)} et tes LP sont bloqués à ${fmt(due.league.min)} : ceux gagnés au-delà sont perdus. Avec la licence, tu passes en ${esc(due.league.name)} (gains ×${due.league.mult}).</small></div><button class="btn" data-action="m-licence" ${m.pc < due.cost ? 'disabled' : ''}>Payer ${fmtPC(due.cost)}</button>${m.pc < due.cost ? `<em>Il te manque ${fmt(Math.ceil(due.cost - m.pc))} PC</em>` : ''}</div>` : '';
     const debt = licB + (m.pc < 0 ? `<div class="notice red" style="margin:0 0 14px">Solde de PitCoins négatif (${fmtPC(m.pc)}) après une pénalité de sponsor : vos achats sont bloqués jusqu'au retour au positif. Les courses, les objectifs du jour et les prochains sponsors vous renflouent.</div>` : '');
-    // en-tête : la porte du box, aux couleurs de l'écurie, avec le numéro du pilote en filigrane
-    const numTeam = ch ? ch.id : (ctx.drvM && ctx.drvM.teamId) || '';
-    const num = m.number || (ctx.drvM && ctx.drvM.number) || '';
-    // à droite du bandeau : le numéro choisi, en grand, dans la typographie de l'écurie, et la monoplace aux couleurs de la livrée
-    // scène de droite : projecteur, numéro géant derrière la voiture, reflet au sol
-    const ghost = (num || ch) ? `<div class="box-r" aria-hidden="true"><i class="box-spot"></i>${num ? `<div class="box-bignum">${F1.num.html(num, numTeam, { color: 'currentColor' })}</div>` : ''}${ch ? `<div class="box-car">${F1.visuals.car(ch.id, { view: 'side', number: num, numTeam: ch.id, sponsor: livery(m) })}</div>` : ''}<i class="box-floor"></i></div>` : '';
-    const crew = ctx.drvM ? `<span class="box-drv">${num ? `<span class="box-num">${F1.num.html(num, numTeam, { color: 'currentColor' })}</span>` : ''}<b>${esc(ctx.drvM.name)}</b></span>${ctx.mate ? `<span class="box-mate">avec <b>${esc(ctx.mate.name)}</b></span>` : ''}` : '<span class="box-mate">Pas encore de pilote</span>';
-    const cc = isCareer() ? F1.store.career().cal : null;
-    let h = `<div class="hq ${cc ? 'is-career' : ''}" style="--tc:${col};--tc-ink:${inkOn(col)}">`;
-    if (cc) h += `<div class="crr-band"><span class="crr-tag">${CUP_ICO}Mode Carrière</span><b>Saison ${cc.over ? cc.over.season : cc.season}</b><span>${cc.over ? 'Saison terminée' : `Grand Prix ${cc.gp + 1} sur ${(S.f1 || S.season).races.length} · course ${cc.run + 1} sur ${F1.store.RUNS_PER_GP}`}</span><a href="#/carriere/championnat">Voir le championnat</a></div>`;
-    h += `
-      <header class="box">
-        ${ghost || `<div class="pit-game-art" aria-hidden="true">${hub.art('monza')}</div>`}
-        <div class="box-l"><div class="box-crumb">${isCareer() ? CAREER_ICON : MANAGER_ICON}${isCareer() ? 'Quartier général de la Carrière' : 'Quartier général du F1 Manager'}</div>
-          <h1 class="box-team">${ch ? esc(ch.name) : 'Votre écurie'}</h1>
-          <div class="box-crew">${crew}${leagueBadge(league)}</div>${pcWallet(m.pc, isCareer() ? 'Carrière' : 'F1 Manager')}</div>
-        <i class="box-line" aria-hidden="true"></i>
-      </header>
-      <div class="hq-hud">${hud.map(([l, v]) => `<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
-      <div class="hq-body"><nav class="hq-rail" aria-label="Sections du F1 Manager">${isCareer() ? '<span class="rail-h">Saison</span>' : ''}${(isCareer() ? [['championnat', '🏆', 'Championnat'], ['ecurie', '🏁', 'Prochaine course'], ['__', '', 'Écurie']].concat(MRAIL.filter(([k]) => !['hebdo', 'ligues', 'ecurie'].includes(k))) : MRAIL).map(([k, ic, l]) => k === '__' ? `<span class="rail-h">${l}</span>` : `<a class="${k === tab ? 'on' : ''}" href="#/manager/${k}"${k === tab ? ' aria-current="page"' : ''}><span>${ic}</span><em>${l}</em>${railPing(k)}</a>`).join('')}</nav><div class="hq-main">${debt}${mgHead(tab)}`;
+    let h = debt;
     if (tab === 'pilotes') h += mgrDrivers(ctx);
     else if (tab === 'chassis') h += mgrChassis(ctx);
     else if (tab === 'transferts') h += mgrTransfers(ctx);
@@ -1644,32 +1622,11 @@
     else if (tab === 'sponsors') h += mgrSponsors(ctx);
     else if (tab === 'hebdo') h += mgrWeekly(ctx);
 
-    else if (tab === 'championnat' && isCareer()) h += mgrChampionship(ctx);
     else h += mgrHome(ctx, nl);
-    void race;
-    h += '</div></div></div>';
-    return isCareer() ? h.replace(/href="#\/manager/g, 'href="#/carriere') : h;
+    return desk.layout(ctx,tab,h);
   }
   // mode d'emploi replié : le texte reste accessible sans encombrer l'onglet
   const howto = (summary, body) => `<details class="howto"><summary><span class="howto-i" aria-hidden="true">i</span>${summary}</summary><div class="howto-b">${body}</div></details>`;
-  const MG_HEAD = {
-    chassis: ['Équipe', 'La monoplace que vous dirigez : vitesse, appui, fiabilité et livrée.'],
-    pilotes: ['Pilotes', 'Votre titulaire et le marché : note, potentiel et valeur.'],
-    transferts: ['Transferts', 'Votre coéquipier et le marché des transferts, au prix du jour.'],
-    muret: ['Muret des stands', 'Le personnel qui vous entoure le dimanche.'],
-    aero: ['Bureau aéro', 'Cinq ingénieurs, cinq réglages : plus ils sont bons, plus vous tombez juste sur chaque circuit.'],
-    garage: ['Garage', 'Équipements du box, mécaniciens et livrées de la monoplace.'],
-    sponsors: ['Sponsors', 'Deux emplacements sur la voiture, des objectifs à tenir course après course.'],
-    ligues: ['Ligues', 'Votre saison, l\'échelle des ligues et le classement des managers.'],
-    championnat: ['Championnat', 'Trois courses par Grand Prix, puis cap sur le suivant. Points F1 à chaque course.'],
-  };
-  function mgHead(tab) {
-    const h = MG_HEAD[tab];
-    const position = MRAIL.findIndex(([k]) => k === tab);
-    if (!h) return '';
-    return `<header class="mg-head"><div><h1>${h[0]}</h1><p>${h[1]}</p></div>
-      ${tab==='aero' || tab==='muret' ? F1.atlas.ribbon(mgrRace().circuitId) : `<em aria-hidden="true">${String(position + 1).padStart(2,'0')}</em>`}</header>`;
-  }
   const pnl = (n, title, body, cls = '', link = '') => `<section class="pnl ${cls}"><header class="pnl-h"><h2>${title}</h2>${link}</header><div class="pnl-b">${body}</div></section>`;
   const pnlLink = (href, txt) => `<a class="pnl-l" href="${href}">${txt}</a>`;
   // Fiche d'expérience d'un pilote (âge, potentiel, progression acquise avec l'écurie)
@@ -1696,7 +1653,7 @@
     const dryOnly = seq.every((t) => MG().isSlick(t)), ok = !dryOnly || new Set(seq).size >= 2;
     return `<div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div style="min-width:0"><div class="hq-name" style="font-size:18px">${flag(race.iso, 'sm')} ${esc(race.nameFr)}</div><div class="muted" style="font-size:12px">${esc(race.circuit)} · ${NL} tours</div></div></div>
       <div class="bulletin"><span>${weatherIcon(fc.icon, race)}</span><div><small>Radar météo · prévision</small><b>${esc(fc.sky)} · ${fc.temp} °C au départ</b></div></div>
-      <div class="fc-strip">${fl.laps.map((x) => `<i class="${x.kind}" title="Tour ${x.lap} : pluie ${x.p} %"></i>`).join('')}</div>
+      ${isCareer() ? `<div class="fc-strip">${fl.laps.map((x) => `<i class="${x.kind}" title="Tour ${x.lap} : pluie ${x.p} %"></i>`).join('')}</div>` : desk.timeline(fl.laps,seq,stops)}
       <div class="fc-segs">${fl.segs.map((g) => `<span>${weatherIcon(g.icon, race)} ${esc(g.txt)}</span>`).join('')}</div>
       <div class="muted" style="font-size:11px">Prévision à ± ${Math.round(NL * 0.15)} tours près : une averse annoncée peut arriver plus tôt, plus tard, ou ne pas venir.</div>
       <div class="ctraits">${w.traits.map(([l, v]) => `<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
@@ -1720,14 +1677,21 @@
     kids.slice(0, i).forEach((k) => c1.appendChild(k)); kids.slice(i).filter((k) => k !== strat).forEach((k) => c2.appendChild(k)); c3.appendChild(strat);
     cols.append(c1, c2, c3); b.appendChild(cols);
   }
-  function bindSetup() {
+  function bindSetup(lap) {
     layoutWeek();
+    desk.bindTimeline(lap);
     const si = $('#setupIn');
     if (!si) return;
     si.addEventListener('input', () => { const v = +si.value; $('#setupLbl').textContent = v <= -0.35 ? 'Faible appui (vitesse)' : v >= 0.35 ? 'Fort appui (virages)' : 'Réglage médian'; });
     si.addEventListener('change', () => F1.store.setSetup(+si.value));
   }
-  function refreshWeekend() { const el = $('.p-week .pnl-b'); if (el) { el.innerHTML = weekendBody(mgrCtx()); bindSetup(); } }
+  function refreshWeekend() {
+    const el = $('.p-week .pnl-b');
+    if (!el) return;
+    const lap = el.querySelector('.fm-timeline input')?.value;
+    el.innerHTML = weekendBody(mgrCtx());
+    bindSetup(lap);
+  }
 
   /* =====================================================================================
      CARRIÈRE — une expérience à part : week-end (point presse, qualifs, 3 courses), duel, contrats
@@ -2061,11 +2025,6 @@
   }
 
   /* ---------- Carrière : progression dans le calendrier, championnat ---------- */
-  function careerHud(m, car) {
-    const c = F1.store.career().cal, N = (S.f1 || S.season).races.length, st = F1.store.careerStandings(), me = st.findIndex((x) => x.id === 'me') + 1;
-    return [['PitCoins', m.pc < 0 ? `<span class="neg">${fmtPC(m.pc)}</span>` : fmtPC(m.pc)], ['Championnat', me ? 'P' + me : '—'], ['Points', fmt(c.pts.me || 0)],
-      ['Grand Prix', c.over ? 'Saison finie' : `${c.gp + 1} / ${N}`], ['Course', c.over ? '—' : `${c.run + 1} / ${F1.store.RUNS_PER_GP}`]];
-  }
   function careerStrip(ctx) {
     const c = F1.store.career().cal, s = S.f1 || S.season, N = s.races.length, R = F1.store.RUNS_PER_GP;
     const st = F1.store.careerStandings(), myPos = st.findIndex((x) => x.id === 'me') + 1, lead = st[0];
@@ -2112,20 +2071,10 @@
   }
   function mgrHome(ctx, nl) {
     const { m, drvM, ch, car, race, w, league, bots } = ctx;
-    if (!drvM || !ch) {
-      const step = (ok, n, title, txt, href, cta) => `<div class="card mstep ${ok ? 'ok' : ''}"><div class="mnum">${ok ? '✓' : '0'+n}</div><h3>${title}</h3><div class="sub">${esc(txt)}</div>${ok ? '' : `<a class="btn sm" href="${href}">${cta} →</a>`}</div>`;
-      return `<div class="card mintro"><div><small>F1 Manager · ${Number(!!drvM)+Number(!!ch)} / 2 contrats signés</small><h3>Montez votre écurie</h3>
-        <p class="muted">Répartissez votre budget de départ de <b>${fmtPC(MG().START_PC)}</b> entre le pilote et la voiture. Chaque course rapporte des PitCoins, quelle que soit votre position.</p></div>
-        ${F1.atlas.button(race.circuitId)}</div>
-        <div class="grid g3" style="margin-top:16px">${step(!!drvM, 1, 'Recruter un pilote', drvM ? drvM.name : 'Un vétéran coûte moins cher. Un jeune pilote progresse davantage au fil des courses.', '#/manager/pilotes', 'Voir le marché')}
-        ${step(!!ch, 2, 'Choisir son équipe', ch ? ch.name : 'Comparez vitesse, appui et fiabilité pour trouver la voiture adaptée à votre pilote.', '#/manager/chassis', 'Voir les équipes')}
-        ${step(false, 3, 'Prendre le départ', `${F1.store.racesPerDay()} courses gratuites toutes les 5 heures. En attendant, explorez le prochain circuit.`, '#/circuits', 'Voir les circuits')}</div>`;
-    }
+    if (!drvM || !ch) return desk.welcome(ctx);
     const left = F1.store.racesLeft();
     const prog = nl ? ((m.lp - league.min) / (nl.min - league.min)) * 100 : 100;
-    const p = F1.visuals.portrait(drvM.id);
     const col = F1.teamColor(ch.id);
-    const setupLbl = (v) => (v <= -0.35 ? 'Faible appui (vitesse)' : v >= 0.35 ? 'Fort appui (virages)' : 'Réglage médian');
     const botAvg = (k) => bots.reduce((a, b) => a + b.car[k], 0) / bots.length;
     const owned = m.parts || {};
     // 01 — stand : la voiture et sa télémétrie face à la moyenne de la ligue
@@ -2133,13 +2082,7 @@
     const nwm = F1.news && F1.news.teamMods()[ch.id];
     const nwTxt = nwm ? [['speed', 'Vitesse'], ['df', 'Appui'], ['rel', 'Fiabilité']].filter(([k]) => nwm[k]).map(([k, l]) => `${l} ${nwm[k] > 0 ? '+' : ''}${nwm[k]}`).join(' · ') : '';
     const pwStrip = nwm ? `<a class="pdw-strip ${nwm.speed + nwm.df + nwm.rel < 0 ? 'neg' : 'pos'}" href="#/paddock">${PW_ICON}<span><b>Paddock Wire</b> · l'actualité ${esc(ch.name)} pèse sur votre châssis en course : <b class="num">${nwTxt}</b></span><span class="pdw-go">Voir les dépêches →</span></a>` : '';
-    const stand = pwStrip + `<div class="hq-car">${F1.visuals.car(ch.id, { live: true, number: m.number || drvM.number, numTeam: ch.id, sponsor: livery(m) })}</div><div class="tele-grid">${tele}</div>${mechChips(car)}`;
-    // 02 — pilote
-    const e = drvM.exp;
-    const dstat = (l, k) => statBar(l, drvM[k], drvM.base[k], 'var(--gold)');
-    const pilot = `<div class="row" style="flex-wrap:nowrap"><div class="gphoto" style="--tc:${tcol(drvM.teamId)};width:70px;height:70px">${p ? `<img src="${esc(p.img)}" alt="" onerror="this.remove()">` : ''}<i>${esc(drvM.code)}</i>${dnum(drvM.number, ch ? ch.id : drvM.teamId, 'gnum', '#fff')}</div>
-        <div style="min-width:0"><div class="muted upper" style="font-size:10px;font-weight:700">${flag(drvM.iso, 'sm')} ${esc(drvM.team || MG().TEAM_NAME[drvM.teamId] || '')}</div><div class="hq-name">${esc(drvM.family)}</div></div><div class="sp"></div><div class="rating-big">${drvM.rating}</div></div>
-      ${xpBlock(e)}<div style="display:grid;gap:6px;margin-top:12px">${dstat('Rythme', 'pace')}${dstat('Combativité', 'craft')}${dstat('Régularité', 'cons')}</div>${driverTip(ctx)}`;
+    const stand = pwStrip + `<div class="tele-grid">${tele}</div>${mechChips(car)}`;
     // 03 — châssis
     const chassis = `<div class="row" style="justify-content:space-between"><div class="hq-name">${esc(ch.name)}</div><div class="rating-big sm">${MG().carRating(car)}</div></div>
       ${ctx.mate ? `<a class="hq-mate" href="#/manager/transferts" style="--tc:${col}"><small>Coéquipier</small><b>${esc(ctx.mate.name)}</b><span class="num">${ctx.mate.rating}</span></a>` : '<a class="hq-mate empty" href="#/manager/transferts"><small>Coéquipier</small><b>Aucun · recruter au marché des transferts</b></a>'}
@@ -2151,7 +2094,7 @@
     // 05 — week-end
     const weekend = weekendBody(ctx);
     // 06 — grille de départ
-    const start = seasonBox(ctx) + `<div class="row" style="justify-content:space-between">${leagueBadge(league, 'lg')}<span class="muted" style="font-size:12px">Gains ×${league.mult} · ${MG().FIELD - 1} piloters IA</span></div>
+    const start = seasonBox(ctx) + `<div class="row" style="justify-content:space-between">${leagueBadge(league, 'lg')}<span class="muted" style="font-size:12px">Gains ×${league.mult} · ${MG().FIELD - 1} pilotes IA</span></div>
       <div style="margin-top:12px"><div class="row" style="justify-content:space-between;font-size:12px"><span>${fmt(m.lp)} LP</span><span class="muted">${nl ? `${nl.icon} ${nl.name} à ${nl.min} LP` : 'Sommet atteint !'}</span></div><div class="ptsbar" style="height:9px;margin-top:5px"><i style="width:${prog}%;background:linear-gradient(90deg,${league.color},#fff)"></i></div></div>
       <div class="hq-kpi"><div><small>Courses gratuites</small><b>${left} / ${F1.store.racesPerDay()}</b></div><div><small>Victoire</small><b>${fmtPC(MG().PC_TABLE[0] * league.mult * (1 + ctx.tb.pc))}</b></div><div><small>Dernière place</small><b>${fmtPC(MG().PC_TABLE[19] * league.mult * (1 + ctx.tb.pc))}</b></div></div>
 `;
@@ -2159,28 +2102,15 @@
     const staff = MG().STAFF_ROLES.map((r) => { const x = MG().staffOf(m, r.id); return `<div class="stf ${x ? 'on' : ''}"><span>${r.icon}</span><div><small>${esc(r.name)}</small><b>${x ? esc(x.name) : 'Poste vacant'}</b></div>${x ? stars(x.tier) : ''}</div>`; }).join('');
     const gTot = MG().GARAGE.reduce((a, g) => a + MG().garageLevel(m, g.id), 0);
     const crew = `${staff}<a class="stf on" href="#/manager/garage"><span>🧰</span><div><small>Garage</small><b>${gTot} / ${MG().GARAGE.length * MG().MAX_LV} niveaux · ${2 + MG().garageLevel(m, 'crew') * 2} mécaniciens</b></div></a>`;
-    const obs = F1.store.objectives(), mult = MG().objMult(league);
-    const objs = obs.map((o) => `<div class="obj2 ${o.done ? 'done' : ''} ${o.claimed ? 'claimed' : ''}"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><b>${esc(o.txt)}</b><span class="chip gold">${fmtPC(o.pc * mult)}</span></div>
-      <div class="ptsbar" style="height:6px;margin-top:8px"><i style="width:${(o.val / o.goal) * 100}%;background:${o.done ? 'var(--win)' : 'linear-gradient(90deg,#a259ff,#ff4fa3)'}"></i></div>
-      <div class="row" style="justify-content:space-between;margin-top:6px"><span class="muted num" style="font-size:12px">${o.val} / ${o.goal}</span>${o.claimed ? '<span class="chip green">✓ Récupéré</span>' : o.done ? `<button class="btn sm gold" data-action="obj-claim" data-id="${o.id}">Récupérer</button>` : ''}</div></div>`).join('');
     const log = m.races.length ? `<div class="table-wrap"><table class="tbl" style="font-size:13px"><thead><tr><th>Date</th><th>Circuit</th><th class="c">Départ</th><th class="c">Arrivée</th><th class="r">LP</th><th class="r">PitCoins</th><th class="r">XP pilote</th></tr></thead><tbody>
         ${m.races.slice(0, 5).map((r) => `<tr><td class="muted">${DTF.format(new Date(r.t))}</td><td>${esc(r.gp || '')}</td><td class="c num">P${r.grid || '—'}</td><td class="c"><b>${r.dnf ? 'AB' : 'P' + r.pos}</b></td><td class="r"><span class="gain ${r.lp >= 0 ? 'up' : 'down'}">${r.lp >= 0 ? '+' : ''}${r.lp}</span></td><td class="r num">+${r.pc}</td><td class="r num">${r.xp != null ? '+' + r.xp : '—'}</td></tr>`).join('')}</tbody></table></div>` : '<div class="muted" style="font-size:13px">Aucune course disputée pour l\'instant.</div>';
-    // bandeau de départ : la course à lancer, bien visible dès l'arrivée sur le QG
-    const per = F1.store.racesPerDay();
-    const lights = Array.from({ length: per }, (_, i) => `<i class="${i < left ? 'on' : ''}"></i>`).join('');
-    const goStrip = `<section class="go-strip ${left ? '' : 'empty'}" style="--tc:${col};--tc-ink:${inkOn(col)}">
-      <div class="go-l">${F1.atlas.ribbon(race.circuitId)}<small>Prochaine course · ${MG().lapsOf(race)} tours</small><h2>${flag(race.iso, 'lg')} ${esc(race.nameFr)}</h2><span class="muted">${esc(w.kind || '')} · ${esc(ch.name)} · ${esc(drvM.name)}</span></div>
-      <div class="go-m"><div class="go-lights">${lights}</div><small>${left ? `<b>${left}</b> course${left > 1 ? 's' : ''} gratuite${left > 1 ? 's' : ''} sur ${per}` : 'Courses gratuites épuisées'}</small></div>
-      <div class="go-r">${raceButton('btn go-big')}</div></section>`;
-    return (isCareer() ? careerStrip(ctx) : '') + goStrip + `<div class="dash">
-      ${pnl('01', 'Stand · télémétrie', stand, 'p-stand')}
-      ${pnl('02', 'Pilote', pilot, 'p-pilot', pnlLink('#/manager/pilotes', 'Marché'))}
-      ${pnl('03', 'Équipe', chassis, 'p-chassis', pnlLink('#/manager/chassis', 'Changer'))}
-      ${pnl('04', 'Développement R&D', rd, 'p-rd', pnlLink('#/manager/rd', 'Bureau d\'études'))}
+    return desk.dashboard(ctx) + `<div class="fm-panels">
       ${pnl('05', 'Préparation du week-end', weekend, 'p-week')}
-      ${pnl('06', 'Grille de départ', start, 'p-start')}
+      ${pnl('01', 'Télémétrie de la ligue', stand, 'p-stand', pnlLink('#/manager/aero', 'Réglages'))}
+      ${pnl('03', 'Performances de la voiture', chassis, 'p-chassis', pnlLink('#/manager/chassis', 'Équipe'))}
+      ${pnl('04', 'Développement', rd, 'p-rd', pnlLink('#/manager/rd', 'Atelier R&D'))}
       ${pnl('07', 'Muret et garage', `<div class="stf-grid">${crew}</div>`, 'p-crew', pnlLink('#/manager/muret', 'Recruter'))}
-      ${pnl('08', 'Objectifs du jour', `<div class="obj-grid">${objs}</div>`, 'p-obj')}
+      ${pnl('06', 'Championnat', start, 'p-start', pnlLink('#/manager/ligues', 'Ligues'))}
       ${pnl('09', 'Journal de course', log, 'p-log')}
     </div>`;
   }
@@ -2194,7 +2124,7 @@
         const p = F1.visuals.portrait(d.id);
         const x = MG().withExperience(d, m.drvXp), e = x.exp;
         const val = MG().driverPrice(x), net = val - (own ? 0 : res), lock = own ? null : lockOf(ctx, d.id);
-        return `<div class="mcard ${own ? 'own' : ''}" style="--tc:${tcol(d.teamId)}"><div class="row" style="flex-wrap:nowrap;align-items:start">
+        return `<div data-fm-id="${esc(d.id)}" data-fm-name="${esc(d.name + " " + d.code + " " + (d.team||""))}" data-fm-score="${x.rating}" data-fm-price="${val}" class="mcard ${own ? 'own' : ''}" style="--tc:${tcol(d.teamId)}"><div class="row" style="flex-wrap:nowrap;align-items:start">
           <div class="gphoto" style="width:64px;height:64px">${p ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<i>${esc(d.code)}</i>${dnum(d.number, d.teamId, 'gnum', '#fff')}</div>
           <div style="min-width:0;flex:1"><div class="muted" style="font-size:12px">${flag(d.iso, 'sm')} ${esc(d.team || MG().TEAM_NAME[d.teamId] || '')}${d.reserve ? ' · réserviste' : ''} · ${e.age} ans</div><div class="mc-name">${esc(d.family)}</div>
           <div class="row" style="gap:4px;margin-top:4px"><span class="chip ${e.mult >= 1.6 ? 'gold' : ''}" title="Vitesse d'apprentissage : XP ×${e.mult} · progression maximale +${e.cap}">📈 ${esc(e.label)}</span>${own ? '<span class="chip green">Votre pilote</span>' : ''}</div></div>
@@ -2260,9 +2190,13 @@
         const idx = MG().compat(c, w, MG().bestSetup(c, w));
         const nm = NM[c.id];
         const pw = nm ? Object.entries(lbl).filter(([k]) => nm[k]).map(([k, l]) => `<span class="tm-pw ${nm[k] > 0 ? 'up' : 'down'}">${nm[k] > 0 ? '▲' : '▼'} ${l} ${nm[k] > 0 ? '+' : ''}${fmt(nm[k], 1)}</span>`).join('') : '';
-        const duo = MG().GRID.filter((g) => g[3] === c.id).map((g) => { const dd = mk.byDriver.get(g[0]); return esc(g[1]) + (dd && dd.number ? dnum(dd.number, c.id, 'in') : ''); }).join(' · ');
-        return `<div class="mcard tm-card ${own ? 'own' : ''}" style="--tc:${F1.teamColor(c.id)}"><div class="row" style="justify-content:space-between;align-items:start"><div><div class="tm-name">${esc(c.name)}</div><div class="muted" style="font-size:12px">Pilotes officiels : ${duo || '—'}</div><div class="muted" style="font-size:12px">Indice au prochain GP : <b>${idx}</b></div></div>${own ? '<span class="chip green">Votre équipe</span>' : ''}</div>
-          <div style="margin:4px -6px">${F1.visuals.car(c.id, { view: '34', shadow: false, sponsor: own ? livery(m) : null })}</div>
+        const duo = MG().GRID.filter((g) => g[3] === c.id).map((g) => { const dd = mk.byDriver.get(g[0]); return `<span>${esc(g[1])}${dd && dd.number ? dnum(dd.number, c.id, 'in') : ''}</span>`; }).join(' · ');
+        return `<div data-fm-id="${esc(c.id)}" data-fm-name="${esc(c.name)}" data-fm-score="${MG().carRating(c)}" data-fm-price="${c.price}" class="mcard tm-card ${own ? 'own' : ''}" style="--tc:${F1.teamColor(c.id)}"><header class="fm-stock-title">
+            <div class="tm-name">${esc(c.name)}</div><b title="Note de base">${MG().carRating(c)}</b>
+            <div class="fm-factory">${duo || '—'}</div>
+            <div class="fm-match">Indice au prochain GP <strong>${idx}</strong>${own ? '<span>Votre équipe</span>' : ''}</div>
+          </header>
+          <div class="fm-stock"><img loading="lazy" src="${desk.modelImg(c.id)}" alt="${esc(c.name)}">${own && livery(m) ? F1.visuals.car(c.id, { view: 'studio', sponsor: livery(m) }) : ''}</div>
           <div style="display:grid;gap:6px;margin-bottom:10px">${MG().STATS.map((st) => statBar(st.short, c[st.k] + ((nm && nm[st.k]) || 0), c[st.k], F1.teamColor(c.id), st.icon)).join('')}</div>
           <div class="tm-pws">${pw ? `<small>📰 Paddock Wire</small>${pw}` : '<small class="muted">📰 Aucune actualité ne pèse sur cette équipe en ce moment</small>'}</div>
           <div class="row" style="justify-content:space-between;margin-top:10px"><b style="font-size:18px">${fmtPC(c.price)}</b>${own ? '' : tLock(ctx, c.id) ? `<span class="chip" title="Écurie de pointe : réservée aux managers confirmés">🔒 Dès la ligue ${esc(tLock(ctx, c.id).name)}</span>` : `<button class="btn sm" data-action="m-buy-c" data-id="${esc(c.id)}" ${net > m.pc + 1e-9 ? 'disabled' : ''}>${m.chassis ? `Changer d'équipe (${net >= 0 ? '−' : '+'}${Math.abs(net)})` : 'Prendre la direction'}</button>`}</div></div>`;
@@ -2288,7 +2222,7 @@
       const x = MG().withExperience(d, {}), nf = MG().newsForm(x), price = MG().mateValue(d), own = m.mate && m.mate.id === d.id;
       const base = Math.max(10, Math.round((d.price * MG().MATE_K) / 5) * 5), dp = price - base;
       const net = price - (m.mate && !own ? res : 0), p = F1.visuals.portrait(d.id), lock = own ? null : lockOf(ctx, d.id), dayLock = F1.store.mateLocked();
-      return `<div class="tr-row ${own ? 'own' : ''}" style="--tc:${tcol(d.teamId)}"><div class="gphoto" style="width:44px;height:44px">${p ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<i>${esc(d.code)}</i>${dnum(d.number, d.teamId, 'gnum', '#fff')}</div>
+      return `<div data-fm-id="${esc(d.id)}" data-fm-name="${esc(d.name + " " + d.code + " " + (d.team||""))}" data-fm-score="${x.rating+nf.perf}" data-fm-price="${price}" class="tr-row ${own ? 'own' : ''}" style="--tc:${tcol(d.teamId)}"><div class="gphoto" style="width:44px;height:44px">${p ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<i>${esc(d.code)}</i>${dnum(d.number, d.teamId, 'gnum', '#fff')}</div>
         <div class="tr-who"><b>${esc(d.name)}</b><small>${esc(d.team || '')}${d.reserve ? ' · réserviste' : ''} · ${x.exp.age} ans</small></div>
         <div class="tr-perf"><small>Cote</small><b class="num">${x.rating + nf.perf}</b>${nf.perf ? `<i class="${nf.perf > 0 ? 'up' : 'dn'}">${nf.perf > 0 ? '▲' : '▼'}${Math.abs(nf.perf)}</i>` : ''}</div>
         <div class="tr-price"><small>Prix</small><b>${fmtPC(price)}</b>${dp ? `<i class="${dp > 0 ? 'up' : 'dn'}" title="Effet Paddock Wire sur la valeur">${dp > 0 ? '▲' : '▼'} ${Math.abs(dp)}</i>` : ''}</div>
@@ -2700,7 +2634,8 @@
   }
   function rdRefresh(reset=false) {
     const tmp = document.createElement('div');
-    tmp.innerHTML = mgrRD(mgrCtx());
+    const ctx = mgrCtx();
+    tmp.innerHTML = mgrRD(ctx);
     const next = tmp.querySelector('#rdLab .lab');
     if (next) F1.lab.refresh(next,reset);
     for (const id of ['rdTabs', 'rdKpis', 'rdCap', 'rdJobs', 'rdDetail', 'rdTree', 'rdBottom']) { const a = $('#' + id), b = tmp.querySelector('#' + id); if (a && b) a.innerHTML = b.innerHTML; }
@@ -2711,7 +2646,9 @@
     const id = p?.id || '';
     if (el) { el.dataset.part = id; if (el.__car3d) el.__car3d.part(id || null); }
     const pu = $('#pu3d'); if (pu) { pu.dataset.part = id; if (pu.__pu) pu.__pu.part(id || null); }
-    const pc = $(".hq-hud b"); if (pc) pc.innerHTML = fmtPC(F1.store.mgr().pc);
+    desk.updateBalance(ctx.m.pc);
+    const rating = $('[data-fm-rating]');
+    if (rating && ctx.car) rating.textContent = MG().carRating(ctx.car);
     const wallet = $('.pc-wallet b');
     if (wallet) wallet.textContent = fmt(Math.round(F1.store.mgr().pc));
   }
@@ -4352,6 +4289,7 @@
     achBadge(); avatarBadge();
     // solde de PitCoins du mode affiché (F1 Manager ou Carrière), mis à jour à chaque achat ou gain, sans recharger la page
     { const v = Math.round(F1.store.mgr().pc || 0);
+      desk.updateBalance(v);
       $$('.pc-wallet').forEach((w) => { const b = w.querySelector('b'); if (b) b.textContent = fmt(v); w.classList.toggle('neg', v < 0); });
       $$('.hq-hud > div').forEach((d) => { const l = d.querySelector('small'); if (l && l.textContent === 'PitCoins') d.querySelector('b').innerHTML = v < 0 ? `<span class="neg">${fmtPC(v)}</span>` : fmtPC(v); }); }
     if (shownBal === null) { shownBal = target; el.textContent = fmtJ(target); return; }
@@ -4644,6 +4582,7 @@
   });
   window.addEventListener('resize', updateSlipLayout);
 
+  const desk = F1.createTeamDesk({ esc, fmt, fmtPC, flag, railPing, weatherIcon, raceButton, livery, tLock, driverTip, xpBlock, inkOn });
   const hub = F1.createHub({ S, esc, fmtJ, pwAgo, pwTags, route, toast, rewards });
   boot();
 })(globalThis.F1);

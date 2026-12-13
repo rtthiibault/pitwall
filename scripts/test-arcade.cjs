@@ -180,12 +180,13 @@ async function check(gl) {
       await p.evaluate(()=>{window.labCanvas=document.querySelector('.lab canvas');});
     }
     await p.setViewportSize({width:1440,height:536});
-    await p.waitForTimeout(300);
-    await shot('lab-compact-'+gl);
-    assert.ok(await p.locator('.lab-list').evaluate(el=>{
+    // Le redimensionnement de la vue WebGL et le recentrage de la liste sont asynchrones.
+    await p.waitForFunction(()=>{
+      const el=document.querySelector('.lab-list');
       const list=el.getBoundingClientRect(),selected=el.querySelector('[aria-current=true]').getBoundingClientRect();
       return el.clientHeight>180&&selected.top>=list.top-1&&selected.bottom<=list.bottom+1;
-    }));
+    },null,{timeout:10000});
+    await shot('lab-compact-'+gl);
     await p.click('[data-lab=prior]');
     await on('nose');
     await p.waitForSelector('.lab-zoom[open]');
