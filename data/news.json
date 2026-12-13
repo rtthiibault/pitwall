@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T11:41:30.352Z",
+ "updated": "2026-12-13T12:11:34.060Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-13T12:11:30.352Z",
+ "next": "2026-12-13T12:41:34.060Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 65
+   "n": 63
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1a6ekzk",
+   "timestamp": "2026-12-13T11:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Alonso intouchable, Pérez et Bottas inséparables… Le bilan des duels en qualifications de la saison 2026 de F1",
+   "summary": "S’il fallait désigner le pilote le plus dominant face à son coéquipier en 2026, la réponse ne ferait guère débat. Dans une saison très compliquée pour Aston Martin, Fernando Alonso a devancé Lance Stroll lors de 21 des 23 qualifications. Le Canadien ne l’a…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/alonso-intouchable-perez-et-bottas-inseparables-le-bilan-des-duels-en-qualifications-de-la-saison-2026-de-f1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Fernando-Alonso-Abou-Dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T12:11:34.060Z"
+  },
   {
    "id": "news_t6v9m9",
    "timestamp": "2026-12-13T11:14:00.000Z",
@@ -857,19 +870,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458685_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T10:32:07.081Z"
-  },
-  {
-   "id": "news_19j7rn4",
-   "timestamp": "2026-12-11T09:51:54.000Z",
-   "category": "RÈGLEMENT",
-   "title": "McLaren \"mise tout\" sur le V8 Mercedes en 2030",
-   "summary": "Zak Brown se dit confiant dans la capacité de son équipe à conserver son moteur Mercedes en 2030, alors que la marque allemande devra délaisser au moins une écurie cliente. Réuni jeudi à Shanghai, le Conseil mondial du Sport automobile de la FIA a validé le…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mclaren-mise-tout-moteur-v8-mercedes-2030/10882157/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NQ1z30/s6/george-russell-mercedes-oscar-.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T10:02:02.868Z"
   }
  ]
 }
