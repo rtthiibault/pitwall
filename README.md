@@ -163,6 +163,9 @@ La galerie `#/circuits` réunit les 24 manches du calendrier Pitwall 2027. Barce
 
 - Le bouton 3D ouvre la maquette. Glissez pour tourner, utilisez la molette ou pincez pour zoomer. Les flèches du clavier, + et − fonctionnent aussi lorsque la vue a le focus.
 - Sélectionnez le nom du monument pour vous en approcher. « Tour de piste » lance une voiture de démonstration. La cible active ou désactive le suivi et la flèche circulaire rétablit le cadrage.
+- Les maquettes reposent sur une table quadrillée. À Sakhir, Djeddah, Singapour, Las Vegas, Lusail et Yas Marina, les projecteurs éclairent le circuit de nuit. Les vitrines et les monuments ont leur propre éclairage.
+- Dans la fiche 3D, choisissez « Soleil » ou « Nuit claire », « Nuages » ou « Pluie » pour comparer les rendus. La sélection suit les flèches de navigation entre circuits. Elle ne modifie aucune course.
+- En course, la vue 3D et le muret suivent la météo simulée du jeu, interpolée entre deux tours. Les nuages et la pluie se déplacent avec le vent. Après une averse, les reflets du bitume et les projections derrière les voitures diminuent à mesure que la piste sèche. Sans WebGL, le jeu repasse en vue animée 2D.
 - Les cartes utilisent des aperçus WebP calculés avec la même scène et la même caméra que la vue interactive. Cela évite de créer un contexte WebGL pour chaque carte. La galerie reste consultable sans accélération graphique.
 - Les trois affiches d’origine, fournies par le propriétaire du site, se trouvent dans `assets/modes/`. Les PNG de 1 672 × 941 pixels sont conservés sans recadrage.
 - Le moteur [Three.js 0.160.0](assets/vendor/three.LICENSE) et ses modules sont servis depuis `assets/vendor/`. Le chargeur GLB inclut [Meshoptimizer](assets/vendor/meshoptimizer.LICENSE). Les monoplaces du garage gardent leurs modèles dédiés. Des versions miniatures légères sont utilisées pour afficher le peloton.
@@ -246,7 +249,7 @@ Avec Node.js 22.15 ou plus récent, `node scripts/test-parts.mjs` vérifie les 3
 
 Le test Arcade vérifie les raccourcis, le garage, la galerie photo et le changement de niveau sur des profils locaux avec et sans WebGL. Pour régénérer les six vues de chaque pièce avec Playwright, lancez `node scripts/render-parts.cjs`. La commande accepte aussi des identifiants tels que `node scripts/render-parts.cjs fw_main turbo`.
 
-Le test des circuits vérifie les 24 cartes, les commandes de la maquette et une course dans un profil local, avec et sans WebGL. Pour mettre à jour les aperçus après une modification de la géométrie ou de l’éclairage, exécutez `node scripts/render-tracks.cjs` avec le serveur en marche. Ajoutez un ou plusieurs identifiants pour limiter le travail, par exemple `node scripts/render-tracks.cjs spa monaco`.
+Le test des circuits vérifie les 24 cartes du calendrier, les 28 géométries, les projecteurs et le sélecteur météo. Deux courses locales à Sakhir et à Spa passent du sec à la pluie puis à la piste humide. Un essai sans WebGL vérifie le retour à la vue 2D. Pour mettre à jour les aperçus après une modification de la géométrie ou de l’éclairage, exécutez `node scripts/render-tracks.cjs` avec le serveur en marche. Ajoutez un ou plusieurs identifiants pour limiter le travail, par exemple `node scripts/render-tracks.cjs spa monaco`.
 
 Si Chromium est déjà installé, vous pouvez définir `CHROMIUM_PATH` au lieu de télécharger le navigateur. La variable `PITWALL_URL` permet de changer l’adresse du serveur. Le test du site fixe la date pendant l’intersaison 2026–2027, charge les archives locales, bloque les requêtes externes et vérifie les parcours sur trois largeurs d’écran. Aucun test ne crée de compte ni de message en production.
 
@@ -256,6 +259,7 @@ Si Chromium est déjà installé, vous pouvez définir `CHROMIUM_PATH` au lieu d
 | `js/hub.js` | Navigation, recherche, pages F1, favoris et quiz |
 | `js/atlas.js` | Fiches des circuits et dialogue de navigation |
 | `js/diorama.js`, `js/trackview.js` | Géométrie, décors, caméra et rendu des courses |
+| `js/atmosphere.js` | Table, éclairage, nuages, pluie, reflets et projections d’eau |
 | `css/paddock.css` | Menus, cartes, sous-menus et commandes des maquettes |
 | `css/hub.css` | Identité visuelle, grilles et navigation mobile |
 | `scripts/test-hub.cjs` | Parcours de régression dans Chromium avec Playwright |

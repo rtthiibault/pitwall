@@ -727,19 +727,21 @@
     return { laps: out, segs, startWet: wx[0].wet, total: laps };
   }
   // Tendance annoncée en course pour les n prochains tours
-  function trend(R, n = 3, from = null) {
-    const LAPS = R.LAPS, lap = from == null ? R.lap : from, wet = R.weather[Math.min(LAPS, lap)].wet;
+  function trend(R, n = 3, from = null, current = null) {
+    const LAPS = R.LAPS, lap = from == null ? R.lap : from;
+    const { rain, wet } = current || R.weather[Math.min(LAPS, lap)];
     const nx = []; for (let d = 1; d <= n && lap + d <= LAPS; d++) nx.push(R.weather[lap + d]);
     if (!nx.length) return 'Dernier tour';
-    const rainNow = R.weather[Math.min(LAPS, lap)].rain > 0.15;
+    const rainNow = rain > 0.05;
     const k = nx.findIndex((x) => x.rain > 0.15);
     const maxWet = Math.max(...nx.map((x) => x.wet)), minWet = Math.min(...nx.map((x) => x.wet)), maxRain = Math.max(...nx.map((x) => x.rain));
     if (!rainNow && k >= 0) return `${maxRain > 0.6 ? 'Forte averse' : 'Averse'} prévue dans ${k + 1} tour${k ? 's' : ''}`;
-    if (rainNow && maxRain > R.weather[lap].rain + 0.15) return 'La pluie s\'intensifie';
-    if (rainNow && nx[nx.length - 1].rain < 0.1) return 'La pluie s\'arrête bientôt';
+    if (rainNow && maxRain > rain + 0.15) return 'La pluie s\'intensifie';
+    if (rainNow && nx[nx.length - 1].rain <= 0.05) return 'La pluie s\'arrête bientôt';
     if (wet > 0.12 && minWet < wet - 0.08) return 'La piste sèche progressivement';
     if (maxWet > wet + 0.1) return 'La piste se mouille';
-    return wet > 0.12 ? 'Conditions stables, piste mouillée' : 'Temps sec et stable';
+    if (rainNow) return rain > .25 ? 'Pluie persistante' : 'Bruine persistante';
+    return wet >= 0.12 ? 'Conditions stables, piste mouillée' : 'Temps sec et stable';
   }
 
   /* ---------- Pneus : rythme (s/tour, négatif = plus rapide) et usure par tour ---------- */
@@ -934,8 +936,8 @@
       else neu.cause = 'Débris sur la piste';
       events.push({ lap, type: 'sc', txt: neu.kind === 'sc' ? `Voiture de sécurité : ${neu.cause.toLowerCase()}.` : `Voiture de sécurité virtuelle : ${neu.cause.toLowerCase()}.` });
     }
-    if (wx.rain > 0.05 && R.weather[lap - 1].rain <= 0.05) events.push({ lap, type: 'wx', txt: `${wxIcon(wx)} La pluie arrive sur le circuit !` });
-    if (wx.rain <= 0.05 && R.weather[lap - 1].rain > 0.05) events.push({ lap, type: 'wx', txt: '🌤️ La pluie s\'arrête, la piste va sécher.' });
+    if (wx.rain > 0.05 && R.weather[lap - 1].rain <= 0.05) events.push({ lap, type: 'wx', txt: `${wx.rain <= .25 ? '🌧️' : wxIcon(wx)} La pluie arrive sur le circuit !` });
+    if (wx.rain <= 0.05 && R.weather[lap - 1].rain > 0.05) events.push({ lap, type: 'wx', txt: '💧 La pluie s\'arrête, la piste va sécher.' });
     if (trackState(wet) !== trackState(R.weather[lap - 1].wet)) events.push({ lap, type: 'wx', txt: `Piste ${trackState(wet).toLowerCase()}` });
     // écart de chaque voiture avec celle qui la précède au début du tour (air sale, déploiement de l'IA, actions)
     const run0 = R.prevOrder.map((i) => field.find((y) => y.i === i)).filter((y) => y && !y.out);

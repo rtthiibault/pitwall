@@ -73,6 +73,16 @@
   }
   const NIGHT = ['vegas', 'marina_bay', 'losail', 'yas_marina', 'jeddah', 'bahrain'];
 
+  const isNight=id=>NIGHT.includes(id);
+  // Une seule interpolation entre deux tours pour la scène, le muret et la télémétrie.
+  function weatherAt(res,time) {
+    const laps=res.LAPS || res.laps.length;
+    const lap=clamp(Math.floor(time),0,laps-1), f=clamp(time-lap,0,1);
+    const a=res.weather[lap], b=res.weather[lap+1]||a;
+    const value=(key,defaultValue=0)=>lerp(a[key]??defaultValue,b[key]??defaultValue,f);
+    return {rain:value('rain'),wet:value('wet'),cloud:value('cloud'),wind:value('wind',10),air:value('air'),track:value('track')};
+  }
+
   function mount(el, { res, seedStr, colorOf, getT, onIncident, onFallback, style = 'anim', low = false, scene = '' }) {
     const cv = document.createElement('canvas'); cv.className = 'race-map-cv';
     el.innerHTML = '';
@@ -96,7 +106,7 @@
     const ctx = cv.getContext('2d');
     const LAPS = res.LAPS || res.laps.length;
     const { P, N, speed: VP } = makeTrack(seedStr, res.w);
-    const night = NIGHT.includes(seedStr);
+    const night = isNight(seedStr);
     const wr = rng(hash('wind-' + seedStr + LAPS)), windA = wr() * Math.PI * 2;   // direction du vent (fixe pour la course)
     const clouds = Array.from({ length: 7 }, (_, i) => ({ x: wr(), y: 0.08 + wr() * 0.84, s: 0.7 + wr() * 0.9, k: i }));
     const tele = { v: 0, gear: 1, rpm: 0, thr: 0, brk: 0, straight: false, u: 0, pit: false, out: false };
@@ -186,7 +196,7 @@
         el.append(msg);setTimeout(()=>msg.remove(),4000);
       }
       try {
-        const {mount} = await import('./trackview.js');
+        const {mount} = await F1.atlas.loadView();
         if(!alive || token !== generation)return;
         viewer = mount(el,seedStr,{race:true,low:opt.low,fail:fallback});
         el.classList.add('pw-racing');
@@ -201,11 +211,11 @@
       const dt = Math.min(0.05, (now - prev) / 1000); prev = now;
       if (document.hidden || !W) return;
       const rawT = getT(), T = clamp(rawT, -1, LAPS);
-      const L = clamp(Math.floor(T), 0, LAPS - 1), kk = clamp(T - L, 0, 1), A = res.weather[L], B = res.weather[L + 1] || A;
-      const rain = lerp(A.rain, B.rain, kk), wet = lerp(A.wet, B.wet, kk);
+      const L = clamp(Math.floor(T), 0, LAPS - 1);
+      const weather=weatherAt(res,T);
+      const {rain,wet,cloud,wind}=weather;
       const flat = FLAT();
       ctx.clearRect(0, 0, W, H);
-      const cloud = lerp(A.cloud || 0, B.cloud || 0, kk), wind = lerp(A.wind || 10, B.wind || 10, kk);
       const nCl = cloud > 0.08 ? Math.min(clouds.length, 1 + Math.round(cloud * 6)) : 0;
       const PIT = laneW * inSide;
       if (!viewer) {
@@ -304,7 +314,7 @@
       const first = dots.filter((d) => d.state === 'run' || d.state === 'pit').sort((a, b) => b.prog - a.prog)[0];
       const scOn = res.scLap > 0 && T > res.scLap - 0.75 && T < res.scLap + (res.scLen || 2) - 0.15;
       if(viewer) {
-        viewer.frame(dots, first, scOn && lead > -1e8 ? lead + .014 : null, ctx, rawT);
+        viewer.frame(dots, first, scOn && lead > -1e8 ? lead + .014 : null, ctx, rawT, weather, windA, dt);
       } else {
         for (const d of dots) {
           const [x, y] = d.p, R = d.c.me ? 7.5 : 5.5;
@@ -346,7 +356,7 @@
         }
       }
       // pluie : traits animés (style animé, hors config basse) ou simple voile bleuté
-      if (rain > 0.04) {
+      if (!viewer && rain > 0.04) {
         if (flat || opt.low) { ctx.fillStyle = `rgba(80,130,200,${clamp(rain * 0.12, 0.03, 0.12)})`; ctx.fillRect(0, 0, W, H); }
         else {
           ctx.strokeStyle = `rgba(190,215,245,${clamp(rain * 0.5, 0.08, 0.4)})`; ctx.lineWidth = 1; ctx.beginPath();
@@ -367,5 +377,5 @@
     };
   }
 
-  F1.racemap = { mount, makeTrack };
+  F1.racemap = { mount, makeTrack, isNight, weatherAt };
 })(window.F1 = window.F1 || {});

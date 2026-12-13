@@ -60,6 +60,19 @@ body:has(.pw-atlas[open]){overflow:hidden}
 .pw-stage .pw-model{position:absolute;height:90%;top:4%}
 .pw-stage.ready .pw-model,.pw-racing :is(.rm-scene,.rm-labels){display:none!important}
 .pw-stage .pw-gl,.pw-racing .pw-gl{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.pw-conditions{position:relative;display:none;align-items:stretch;gap:3px;padding:3px;margin:-52px 0 10px 12px;width:fit-content;z-index:3;background:#0b1122ed;border:1px solid #fff3;box-shadow:0 3px 12px #0004;border-radius:11px}
+.pw-stage.ready+.pw-conditions{display:flex}
+.pw-conditions button{display:inline-flex;gap:7px;align-items:center;justify-content:center;min-height:34px;padding:0 12px;font:700 13px Archivo;border-radius:7px;color:#d9e3f6}
+.pw-conditions button[aria-pressed=true]{color:#fff;background:#314460;box-shadow:inset 0 0 0 1px #b4d7ff70}
+.pw-conditions button:hover{background:#263146}
+.pw-conditions button:focus-visible{outline:2px solid #fff}
+.pw-conditions .pi{font-size:18px}
+.pw-conditions .pi-sun{color:#ffdc79}
+.pw-conditions .pi-moon,.pw-conditions .pi-rain{color:#93d4ff}
+@media(max-width:680px){
+  .pw-conditions{margin:10px auto;width:calc(100% - 24px)}
+  .pw-conditions button{flex:1 1 auto;padding:0 4px;gap:4px;font-size:12px;min-height:37px}
+}
 .pw-stage .pw-gl:active,.pw-racing .pw-gl:active{cursor:grabbing}
 .pw-racing .race-map-cv{z-index:2;pointer-events:none}
 .pw-camera{position:absolute;bottom:12px;right:12px;z-index:3}

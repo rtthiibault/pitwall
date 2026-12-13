@@ -38,11 +38,19 @@
   Object.assign(venues,legacy);
   const has = id => Object.hasOwn(venues, id) && !!F1.CIRCUITS[id];
   const cube = '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 22 7.5v9L12 22 2 16.5v-9zM2 7.5 12 13l10-5.5M12 13v9"/></svg>';
-  const poster = id => `<img class="pw-model" src="assets/circuits/${id}.webp" width="1152" height="680" loading="lazy" decoding="async" alt="Circuit de ${venues[id][0]} en miniature">`;
+  const source=new URL(document.currentScript.src);
+  const loadView=()=>import(new URL('trackview.js'+source.search,source).href);
+  const poster = id => `<img class="pw-model" src="assets/circuits/${id}.webp${source.search}" width="1152" height="680" loading="lazy" decoding="async" alt="Circuit de ${venues[id][0]} en miniature">`;
   const button = id => has(id) ? `<button type="button" class="pw-explore" style="--local:${venues[id][5]}" data-atlas="${id}" aria-label="Explorer en 3D · ${venues[id][0]}">${poster(id)}<b>${cube} Explorer en 3D</b></button>` : '';
   const ribbon = id => has(id) ? `<button class="pw-ribbon" type="button" data-atlas="${id}" style="--local:${venues[id][5]}">${poster(id)}<span><small>${venues[id][0]}</small>${cube} Circuit 3D</span></button>` : '';
+  // Ces réglages ne changent jamais la simulation d'une course.
+  const skies = {
+    clear: {cloud:0},
+    cloud: {cloud:.77,wind:17,windA:.5},
+    rain: {cloud:.96,rain:.82,wet:.85,wind:18,windA:.5}
+  };
   let current;
-  async function open(id,origin) {
+  async function open(id,origin,sky='clear') {
     if(!has(id))return;
     current?.close();
     const [city,place,story,,,accent]=venues[id];
@@ -51,6 +59,8 @@
     dialog.className='pw-atlas';
     dialog.style.setProperty('--local',accent);
     dialog.setAttribute('aria-labelledby','pw-place');
+    const night=F1.racemap.isNight(id);
+    const conditions=[['clear',night?'moon':'sun',night?'Nuit claire':'Soleil'],['cloud','cloud','Nuages'],['rain','rain','Pluie']];
     const archive=Object.hasOwn(legacy,id);
     const ids=archive?Object.keys(legacy):season;
     const index=ids.indexOf(id);
@@ -59,6 +69,9 @@
       <div class="pw-step"><button data-next="-1" aria-label="Circuit précédent">←</button><button data-next="1" aria-label="Circuit suivant">→</button>
       <button data-close aria-label="Fermer" autofocus>×</button></div></header>
       <div class="pw-stage">${poster(id)}</div>
+      <div class="pw-conditions" role="group" aria-label="Aperçu météo hors course">
+        ${conditions.map(([key,icon,title])=>`<button type="button" data-sky="${key}" aria-pressed="${key===sky}">${F1.icon(icon)}${title}</button>`).join('')}
+      </div>
       <section><div><button class="pw-pin" disabled>${cube} ${place}</button><p>${story}</p></div>
         <div class="pw-acts"><button class="pw-play" disabled>Lancer un tour</button>
         ${archive?'<a href="#/circuits">Circuits 2027</a>':`<a href="#/gp/${index+1}/2027">Fiche GP →</a>`}</div>
@@ -87,17 +100,24 @@
     }
     dialog.onclick=e=>{
       if(e.target.closest('[data-close],a')||e.target===dialog)close();
+      const wx=e.target.closest('[data-sky]');
+      if(wx&&controller){
+        sky=wx.dataset.sky;
+        dialog.querySelectorAll('[data-sky]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn===wx)));
+        controller.preview(skies[sky]);
+      }
       const step=e.target.closest('[data-next]');
-      if(step){close();open(ids[(index+Number(step.dataset.next)+ids.length)%ids.length],origin);}
+      if(step){close();open(ids[(index+Number(step.dataset.next)+ids.length)%ids.length],origin,sky);}
     };
     dialog.onclose=close;
     dialog.oncancel=e=>{e.preventDefault();close();};
     window.addEventListener('hashchange',close);
     document.body.append(dialog);dialog.showModal();
     try{
-      const {mount}=await import('./trackview.js');
+      const {mount}=await loadView();
       if(!active||!dialog.open)return;
       controller=mount(stage,id,{fail:fallback});
+      controller.preview(skies[sky]);
       stage.classList.add('ready');
       play.disabled=pin.disabled=false;
       info.textContent='Glisser pour tourner · Pincer ou utiliser + / − pour zoomer · Décor et relief stylisés';
@@ -110,5 +130,5 @@
     const button=e.target.closest('[data-atlas]');
     if(button){e.preventDefault();open(button.dataset.atlas,button);}
   });
-  F1.atlas = {venues, has, poster, button, ribbon, open, cube};
+  F1.atlas = {loadView, venues, has, poster, button, ribbon, open, cube};
 })(window.F1);
