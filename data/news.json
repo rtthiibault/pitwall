@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T08:40:46.107Z",
+ "updated": "2026-12-13T09:10:49.411Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-13T09:10:46.107Z",
+ "next": "2026-12-13T09:40:49.411Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 68
+   "n": 67
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1it86jw",
+   "timestamp": "2026-12-13T08:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Câmara révèle l'aide reçue par Hamilton après un Grand Prix éprouvant",
+   "summary": "Rafael Câmara a confirmé que Lewis Hamilton était venu prendre de ses nouvelles à l'issue d'un Grand Prix du Qatar particulièrement éprouvant pour le jeune pilote de Haas F1. Le Brésilien, membre de la Ferrari Driver Academy, a révélé que ce n'était pas la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/camara-revele-l-aide-recue-par-hamilton-apres-un-grand-prix-eprouvant,214312.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas3_16_-18.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T09:10:49.411Z"
+  },
   {
    "id": "news_1xws3om",
    "timestamp": "2026-12-13T07:42:09.000Z",
@@ -857,19 +870,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bearman-Abou-Dhabi.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T08:31:25.388Z"
-  },
-  {
-   "id": "news_qec62k",
-   "timestamp": "2026-12-11T07:36:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 se prépare à affronter une Red Bull 'impressionnante' en 2027",
-   "summary": "Le directeur adjoint de l'équipe Mercedes F1, Bradley Lord, a rejeté l'idée que le renouveau de Red Bull lors de la seconde moitié de la saison de F1 soit une source d'inquiétude, mais maintient que remporter les deux titres ne garantit rien pour l'année…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-se-prepare-a-affronter-une-red-bull-impressionnante-en-2027,214277.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_47_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T08:01:20.934Z"
   }
  ]
 }
