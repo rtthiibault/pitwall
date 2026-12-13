@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T19:43:06.408Z",
+ "updated": "2026-12-13T20:13:10.460Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-13T20:13:06.408Z",
+ "next": "2026-12-13T20:43:10.460Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -11,8 +11,8 @@
   },
   {
    "name": "Nextgen-Auto",
-   "ok": false,
-   "err": "HTTP 415"
+   "ok": true,
+   "n": 60
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1tqe492",
+   "timestamp": "2026-12-13T19:43:40.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin rompt son partenariat controversé avec un fabricant de drones pour Israël",
+   "summary": "L'écurie de Formule 1 Aston Martin a mis fin à son partenariat controversé avec Ondas, entreprise américaine travaillant pour l'armée, après les réactions provoquées par la fourniture de drones militaires à Israël. Aston Martin avait annoncé discrètement cet…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/aston-martin-rompt-partenariat-controverse-ondas-drones-militaires-israel/10882655/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T20:13:10.460Z"
+  },
+  {
+   "id": "news_1mi6cty",
+   "timestamp": "2026-12-13T17:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin F1 dans la tourmente à cause d'un nouveau sponsor, des employés quittent l'équipe !",
+   "summary": "Aston Martin F1 se retrouve au cœur d'une polémique à la suite de la signature d'un nouveau partenariat commercial et technologique avec Ondas, une entreprise notamment impliquée dans le développement de drones militaires pour l'armée israélienne. Selon les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-dans-la-tourmente-a-cause-d-un-nouveau-sponsor-des-employes,214345.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_71_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T20:13:10.460Z"
+  },
+  {
+   "id": "news_q5cllv",
+   "timestamp": "2026-12-13T17:08:00.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull est encore 'très, très loin' de pouvoir exploiter sa nouvelle soufflerie",
+   "summary": "Red Bull Racing espère toujours pouvoir mettre en service sa nouvelle soufflerie au cours de la saison 2027, mais Laurent Mekies a reconnu que l'écurie de Milton Keynes était encore loin de pouvoir exploiter cette installation pour le développement de ses…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-est-encore-tres-tres-loin-de-pouvoir-exploiter-sa-nouvelle-soufflerie,214301.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si201412179233.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T20:13:10.460Z"
+  },
   {
    "id": "news_fqngpl",
    "timestamp": "2026-12-13T16:46:42.000Z",
@@ -51,6 +90,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Antonelli-gala-FIA.jpg",
    "impact": null,
    "firstSeen": "2026-12-13T16:42:26.755Z"
+  },
+  {
+   "id": "news_1o20h8y",
+   "timestamp": "2026-12-13T15:53:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Mercedes F1 doit-elle s'inquiéter d'avoir 'dilapidé' son avance du début d'année ?",
+   "summary": "Nico Rosberg a fait le bilan des pilotes qui ont été gagnants et perdants de la nouvelle réglementation de la Formule 1, alors que la hiérarchie a été légèrement bouleversée entre 2025 et 2026. Après la fin des monoplaces à effet de sol, le début de la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-doit-elle-s-inquieter-d-avoir-dilapide-son-avance-du-debut-d-annee,214254.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_53_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T20:13:10.460Z"
   },
   {
    "id": "news_136g4tp",
@@ -804,71 +856,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_107_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T16:03:09.733Z"
-  },
-  {
-   "id": "news_10fxhpq",
-   "timestamp": "2026-12-11T14:39:22.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes fête ses titres en Malaisie avec Petronas",
-   "summary": "Avant de partir en vacances, Mercedes avait un dernier rendez-vous en Malaisie. L’écurie de Brackley a fêté ce jeudi 11 décembre à Kuala Lumpur sa saison 2026, couronnée par le titre mondial pilotes de Kimi Antonelli et par une neuvième couronne constructeurs…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/mercedes-fete-ses-titres-en-malaisie-avec-petronas.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/M663743_PETRONAS_Demo__2026.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T15:02:59.578Z"
-  },
-  {
-   "id": "news_1ua40dl",
-   "timestamp": "2026-12-11T14:34:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Une voix emblématique de la Formule 1 quitte le paddock après plus de 30 ans",
-   "summary": "L'une des voix les plus familières du paddock de la Formule 1 s'apprête à tirer sa révérence. Tom Clarkson, journaliste et présentateur britannique qui officiait notamment lors des conférences de presse officielles de la FIA et à la présentation des podcasts…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-voix-emblematique-de-la-formule-1-quitte-le-paddock-apres-plus-de-30-ans,214287.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1389663_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T15:02:59.578Z"
-  },
-  {
-   "id": "news_1j8sfds",
-   "timestamp": "2026-12-11T13:49:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Mercedes F1 et Antonelli parachèvent leur domination avec deux nouvelles récompenses",
-   "summary": "Déjà couronnés champions du monde des constructeurs et des pilotes en Formule 1 cette saison, dans l'attente de leurs trophées au gala de la FIA dans quelques heures, Mercedes F1 et Kimi Antonelli ont également remporté les deux trophées décernés par DHL à…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-et-antonelli-parachevent-leur-domination-avec-deux-nouvelles,214192.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes4_10_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T14:32:55.547Z"
-  },
-  {
-   "id": "news_v3baeu",
-   "timestamp": "2026-12-11T13:00:02.000Z",
-   "category": "PADDOCK",
-   "title": "Les trois facteurs qui ont privé Antonelli de la victoire à Abu Dhabi",
-   "summary": "Kimi Antonelli aurait-il pu signer une 11e victoire en Grand Prix dans sa saison 2026, achevée par un titre mondial en Formule 1 ? Sans deux arrêts au stand qui ont compromis une situation pourtant idéale au départ, le pilote Mercedes en aurait eu une réelle…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/trois-facteurs-prive-antonelli-victoire-abu-dhabi/10882207/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7QEMy6/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "antonelli"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mercedes"
-   },
-   "firstSeen": "2026-12-11T13:32:30.855Z"
   }
  ]
 }
