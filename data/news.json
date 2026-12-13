@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T09:40:52.809Z",
+ "updated": "2026-12-13T10:10:56.434Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-13T10:10:52.809Z",
+ "next": "2026-12-13T10:40:56.434Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 67
+   "n": 66
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_jlqbgk",
+   "timestamp": "2026-12-13T10:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton cherche-t-il à reproduire la méthode Schumacher chez Ferrari ?",
+   "summary": "Jenson Button estime que Ferrari doit se montrer beaucoup plus ferme dans la gestion de la rivalité entre Lewis Hamilton et Charles Leclerc si elle souhaite véritablement se battre pour les titres mondiaux en Formule 1. L'ancien équipier d'Hamilton chez…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-cherche-t-il-a-reproduire-la-methode-schumacher-chez-ferrari,214080.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458731_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T10:10:56.434Z"
+  },
+  {
+   "id": "news_i32v8l",
+   "timestamp": "2026-12-13T10:08:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren devient la première équipe de F1 à atteindre un milliard de dollars de revenus selon Zak Brown",
+   "summary": "Fin 2016, alors que McLaren avait connu deux saisons particulièrement délicates avec le moteur Honda, Zak Brown, gourou du marketing sportif aux États-Unis prenait les commandes de l’écurie de course, en lieu et place de Ron Dennis. Ce dernier avait placé…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-devient-la-premiere-equipe-de-f1-a-atteindre-un-milliard-de-dollars-de-revenus-selon-zak-brown.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_650-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T10:10:56.434Z"
+  },
+  {
+   "id": "news_11pkhow",
+   "timestamp": "2026-12-13T09:45:02.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull assume sa part de responsabilité dans les résultats d'Isack Hadjar",
+   "summary": "À regarder les résultats d'Isack Hadjar depuis la trêve estivale, le bilan tient en deux podiums et une seule autre arrivée dans le top 5. Des chiffres bruts qui sont pourtant loin de montrer à quel point le jeune Français a pu impressionner par sa vitesse…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/red-bull-assume-responsabilite-resultats-hadjar/10882286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1pD2/s6/isack-hadjar-red-bull-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T10:10:56.434Z"
+  },
   {
    "id": "news_13bgze7",
    "timestamp": "2026-12-13T09:17:00.000Z",
@@ -831,45 +870,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/norris-russell.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T09:01:54.097Z"
-  },
-  {
-   "id": "news_9ewii9",
-   "timestamp": "2026-12-11T08:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "Test d’Abou Dhabi : Cadillac termine sa première saison par une journée sans accroc",
-   "summary": "Cadillac a terminé sa saison inaugurale en Formule 1 sur une journée sans fausse note. Lors du test d’après-saison organisé mardi sur le circuit de Yas Marina, chaque écurie alignait deux monoplaces. La première servait à évaluer les gommes que Pirelli prépare…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/test-dabou-dhabi-cadillac-termine-sa-premiere-saison-par-une-journee-sans-accroc.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Felipe-Drugovich-Abou-Dhabi.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T09:01:54.097Z"
-  },
-  {
-   "id": "news_bo80b8",
-   "timestamp": "2026-12-11T08:13:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen se présente comme le nouveau 'chef d'orchestre' de Red Bull",
-   "summary": "Max Verstappen estime que Red Bull Racing a retrouvé son unité après les conflits internes qui avaient marqué les dernières années de Christian Horner à la tête de l'écurie. Le quadruple champion du monde de Formule 1 reconnaît avoir pris conscience des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-se-presente-comme-le-nouveau-chef-d-orchestre-de-red-bull,214273.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_198_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T08:31:25.388Z"
-  },
-  {
-   "id": "news_njqno9",
-   "timestamp": "2026-12-11T08:00:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Un bon point final pour Haas au Grand Prix d’Abou Dhabi",
-   "summary": "Pour la deuxième fois en trois ans, Esteban Ocon manquait à l’appel à Abou Dhabi. Remercié par Alpine avant la dernière manche fin 2024, mis au ban par Haas dès le Mexique cette année : pour des raisons diverses, le Normand n’a pas toujours pu profiter du feu…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/?p=713670",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bearman-Abou-Dhabi.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T08:01:20.934Z"
   }
  ]
 }
