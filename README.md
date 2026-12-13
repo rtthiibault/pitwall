@@ -163,6 +163,9 @@ La galerie `#/circuits` réunit les 24 manches du calendrier Pitwall 2027. Barce
 
 - Le bouton 3D ouvre la maquette. Glissez pour tourner, utilisez la molette ou pincez pour zoomer. Les flèches du clavier, + et − fonctionnent aussi lorsque la vue a le focus.
 - Sélectionnez le nom du monument pour vous en approcher. « Tour de piste » lance une voiture de démonstration. La cible active ou désactive le suivi et la flèche circulaire rétablit le cadrage.
+- La caméra « Voir les stands » cadre les garages, les mécaniciens, le muret et la grille. Les cinq paires de feux du portique suivent le décompte au départ. Les dégagements et les fanions reprennent les couleurs locales.
+- Dans le muret, utilisez les interrupteurs pour confier séparément le carburant, l’ERS, le refroidissement, le rythme et les arrêts à l’ingénieur. Choisir un réglage rend la main sur ce réglage. Ces choix en course ne modifient pas les préférences de la grille de départ.
+- Ouvrez « Radar » pour lire les prévisions tour par tour selon la portée de la station météo. Sur piste mouillée, une flèche signale la gomme conseillée. Sélectionnez un train puis « BOX » pour confirmer le composé. L’arrêt reste annulable avant l’entrée des stands.
 - Les maquettes reposent sur une table quadrillée. À Sakhir, Djeddah, Singapour, Las Vegas, Lusail et Yas Marina, les projecteurs éclairent le circuit de nuit. Les vitrines et les monuments ont leur propre éclairage.
 - Dans la fiche 3D, choisissez « Soleil » ou « Nuit claire », « Nuages » ou « Pluie » pour comparer les rendus. La sélection suit les flèches de navigation entre circuits. Elle ne modifie aucune course.
 - En course, la vue 3D et le muret suivent la météo simulée du jeu, interpolée entre deux tours. Les nuages et la pluie se déplacent avec le vent. Après une averse, les reflets du bitume et les projections derrière les voitures diminuent à mesure que la piste sèche. Sans WebGL, le jeu repasse en vue animée 2D.
@@ -242,8 +245,11 @@ npm install --no-save --package-lock=false playwright
 npx playwright install chromium
 node scripts/test-hub.cjs
 node scripts/test-tracks.cjs
+node scripts/test-lighting.cjs
 node scripts/test-arcade.cjs
 ```
+
+Le test des circuits lance une course à Sakhir et une à Spa, puis essaie le muret sans WebGL. Pour tester uniquement les commandes, lancez `PITWALL_CONTROLS_ONLY=1 node scripts/test-tracks.cjs`. Le test d’éclairage compare les pixels des 28 maquettes pendant les transitions entre temps clair, nuages, asphalte mouillé et pluie. Il vérifie aussi l’allumage progressif des cinq paires de feux.
 
 Avec Node.js 22.15 ou plus récent, `node scripts/test-parts.mjs` vérifie les 390 géométries sans navigateur. Il contrôle les coordonnées, les indices des triangles, la différence de forme entre niveaux et le retour en position après une vue éclatée.
 

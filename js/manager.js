@@ -871,7 +871,10 @@
   // Recalcule le dernier tour avec les commandes actuelles du muret (même aléa : seul l'effet des ordres change)
   function redoLap(R) {
     const s0 = R.snap; if (!s0 || s0.lap !== R.lap - 1 || R.lap >= R.LAPS + 1) return false;
-    const keep = { box: R.ctl.box, tyre: R.ctl.tyre };
+    // stepLap consomme l'appel et peut déjà précharger la gomme du relais suivant.
+    // Un changement de réglage ne doit pas annuler un arrêt confirmé sur ce tour.
+    const retainBox = s0.box && !R.ctl.box && R.ctl.skip !== R.lap;
+    const keep = { box: retainBox || R.ctl.box, tyre: retainBox ? s0.ctlTyre : R.ctl.tyre };
     R.neutral = s0.neutral.map((n) => ({ ...n })); if (R.flags) R.flags.length = s0.lap + 1;
     R.st.rs = s0.rs; R.lap = s0.lap; R.events.length = s0.nEv; R.lastOther = s0.lastOther; R.fastest = { ...s0.fastest }; R.prevOrder = s0.prevOrder.slice(); R.asked = s0.asked.slice();
     R.field.forEach((x, k) => Object.assign(x, s0.cars[k], { used: s0.cars[k].used.slice(), pitLaps: s0.cars[k].pitLaps.slice(), tyreLog: s0.cars[k].tyreLog.slice(), pitLoss: { ...s0.cars[k].pitLoss }, tr: { ...s0.cars[k].tr }, out: s0.cars[k].out ? { ...s0.cars[k].out } : null }));

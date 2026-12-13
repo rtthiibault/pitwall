@@ -3070,9 +3070,18 @@
             <div class="map-wx" id="mapWx"></div>
             <div class="tr-radio" id="trRadio" aria-live="polite"></div>
             <div class="radio" id="radio"></div><div class="race-end" id="raceEnd"></div></div>
-          <div class="rtele" id="tele"></div>
-          <div class="wx-strip" id="wxStrip" style="grid-template-columns:repeat(${LAPS}, 1fr)" title="Radar météo : ${range} tour${range > 1 ? 's' : ''} de prévision (améliorez la station météo du garage pour voir plus loin)">${res.weather.slice(1).map((x, i) => `<i data-l="${i + 1}"></i>`).join('')}</div>
-          <div class="pitwall" id="pitwall"></div>
+          <section class="strategy-console" aria-label="Muret de course">
+            <div id="tele"></div>
+            <div class="mw-weather">
+              <button id="raceRadar" aria-expanded="false" aria-controls="wxDetail">
+                ${F1.icon('radar')}<strong>Radar</strong>
+                <span class="wx-strip" id="wxStrip" style="grid-template-columns:repeat(${LAPS},1fr)" aria-hidden="true">${res.weather.slice(1).map((_, i) => `<i data-l="${i + 1}"></i>`).join('')}</span>
+                <span data-range></span><i class="mw-arrow"></i>
+              </button>
+              <div id="wxDetail" hidden></div>
+            </div>
+            <div id="pitwall"></div>
+          </section>
         </div>
         <div class="race-side"><div class="rc" id="rcBox" aria-live="polite"></div><div class="tower-h"><span>Classement</span><div class="seg tw-mode"><button class="on" data-tw="gap">Leader</button><button data-tw="int">Intervalle</button></div></div><div class="tower" style="height:${res.field.length * ROW}px;--row:${ROW}px">${tower}</div><div class="feed" id="feed"><div class="ev"><b>Départ</b> — vous partez P${meX.grid} sur la grille, en ${MG().TYRES[meX.tyre].name.toLowerCase()}${res.weather[0].wet > 0.12 ? `, sur piste ${MG().trackState(res.weather[0].wet).toLowerCase()}` : ''}</div></div></div>
       </div></div></div>`;
@@ -3084,10 +3093,13 @@
     const showFlag = (html, cls, ms = 3800) => { flagEl.innerHTML = html; flagEl.className = 'race-flag on ' + cls; flagT = performance.now() + ms; };
     const nightRace = F1.racemap.isNight(ctx.race.circuitId);
     let lastWeather = '';
+    function conditionLabel(x) {
+      if (x.rain > .05) return MG().wxLabel(x);
+      return x.cloud > .5 ? 'Couvert' : x.cloud > .2 ? 'Nuageux' : nightRace ? 'Nuit claire' : 'Soleil';
+    }
     function renderConditions(x) {
       const st = MG().trackState(x.wet);
-      const label = x.rain > .05 ? MG().wxLabel(x) : st !== 'Sèche' ? 'Piste ' + st.toLowerCase()
-        : x.cloud > .5 ? 'Couvert' : x.cloud > .2 ? 'Nuageux' : nightRace ? 'Nuit claire' : 'Soleil';
+      const label = x.rain <= .05 && st !== 'Sèche' ? 'Piste ' + st.toLowerCase() : conditionLabel(x);
       const icon = weatherIcon(MG().wxIcon(x), ctx.race);
       const air = Math.round(x.air), track = Math.round(x.track), wet = Math.round(x.wet * 100);
       const currentLap = Math.max(0, Math.min(LAPS, Math.floor(T)));
@@ -3100,20 +3112,59 @@
       $('#raceFc .rf-hum').textContent = `Humidité ${wet} %`;
       $('#raceFc .rf-next').textContent = trend;
     }
-    const wx = (L) => {
-      $$('#wxStrip i').forEach((el) => { const l = +el.dataset.l; el.className = l <= L ? wxCls(res.weather[l]) + ' past' : l <= L + range ? wxCls(res.weather[l]) : 'unk'; el.classList.toggle('now', l === Math.max(1, L)); });
-      renderWall(L);
-    };
+    let forecastKey = '';
+    function renderRadar(L) {
+      const forecast = res.weather.slice(L + 1, Math.min(LAPS, L + range) + 1);
+      const key = [L, ...forecast.map(x => conditionLabel(x) + Math.round(x.wet * 100))].join('|');
+      if (key === forecastKey) return;
+      forecastKey = key;
+      $$('#wxStrip i').forEach(el => {
+        const l = +el.dataset.l;
+        el.className = l <= L ? wxCls(res.weather[l]) + ' past' : l <= L + range ? wxCls(res.weather[l]) : 'unk';
+        el.classList.toggle('now', l === Math.max(1, L));
+      });
+      $('#raceRadar [data-range]').textContent = `${forecast.length} tour${forecast.length > 1 ? 's' : ''}`;
+      $('#wxDetail').innerHTML = `<strong>Prévisions · humidité de la piste</strong><div>${forecast.map((x, i) =>
+        `<div><b>T${L + 1 + i}</b>${weatherIcon(MG().wxIcon(x), ctx.race)}<span>${conditionLabel(x)}</span><b>${Math.round(x.wet * 100)} %</b></div>`
+      ).join('')}</div>`;
+    }
+    const consoleEl = $('.strategy-console');
+    const radar = $('#raceRadar');
+    function showForecast(open) {
+      radar.setAttribute('aria-expanded', String(open));
+      $('#wxDetail').hidden = !open;
+    }
+    radar.onclick = () => showForecast($('#wxDetail').hidden);
+    $('.race-main').addEventListener('pointerdown', e => {
+      if (!e.target.closest('.mw-weather') && !$('#wxDetail').hidden) showForecast(false);
+    });
+    $('.race-main').addEventListener('keydown', e => {
+      if (e.key === 'Escape' && $('#radio.mw-choice.on')) {
+        e.stopPropagation(); $('[data-tc-cancel]').click(); return;
+      }
+      if (e.key === 'Escape' && !$('#wxDetail').hidden) {
+        e.stopPropagation(); showForecast(false); radar.focus();
+      }
+    });
+    consoleEl.addEventListener('focusin', e => {
+      if (!e.target.closest('.mw-weather') && !$('#wxDetail').hidden) showForecast(false);
+    });
+    // La simulation calcule déjà la fin du tour. Afficher la gomme réellement montée.
+    const carAt = L => res.snap?.lap === L ? res.snap.cars.find(x => x.i === meX.i) : meX;
+    function recommendedTyre(car, wet, left) {
+      if (wet < (MG().isSlick(car.tyre) ? .20 : .12)) return MG().dryFor(left, res.abr, car);
+      return wet < .6 ? 'I' : 'W';
+    }
     // Choix des pneus au moment de rentrer au stand : chaque composé avec son relais estimé, et une recommandation
     const tyreChoice = (L) => {
-      const wet = res.weather[Math.min(LAPS, Math.max(0, L))].wet, left = Math.max(1, LAPS - L), need = wet < (MG().isSlick(meX.tyre) ? 0.2 : 0.12) ? 'dry' : wet < 0.6 ? 'I' : 'W';
+      const left = Math.max(1, LAPS - L), car = carAt(L);
+      const reco = recommendedTyre(car, F1.racemap.weatherAt(res, T).wet, left);
+      const need = MG().isSlick(reco) ? 'dry' : reco;
       const stint = (t) => Math.round(0.75 / (MG().TYRES[t].wear * res.abr));
-      const dryBest = MG().dryFor(left, res.abr, meX);
-      const reco = need === 'dry' ? dryBest : need;
       return `<div class="tc-grid">${Object.values(MG().TYRES).map((t) => {
         const ok = need === 'dry' ? MG().isSlick(t.id) : t.id === need, n = stint(t.id);
         const note = !ok ? (need === 'dry' ? 'piste sèche : inadapté' : 'piste mouillée : inadapté') : n >= left ? `tient jusqu'à l'arrivée (${left} t.)` : `≈ ${n} tours · encore 1 arrêt`;
-        const rule = MG().isSlick(t.id) && need === 'dry' && !MG().ruleOk({ used: [...meX.used, t.id] }) ? ' · ⚠️ même composé' : '';
+        const rule = MG().isSlick(t.id) && need === 'dry' && !MG().ruleOk({ used: [...car.used, t.id] }) ? ' · ⚠️ même composé' : '';
         return `<button class="tc-opt ${t.id === reco ? 'reco' : ''} ${ok ? '' : 'bad'}" data-tc="${t.id}" style="--ty:${t.color}"><span class="tyre2">${t.id}</span><b>${esc(t.name)}${t.id === reco ? ' <i>conseillé</i>' : ''}</b><small>${note}${rule}</small></button>`;
       }).join('')}</div>`;
     };
@@ -3122,28 +3173,97 @@
     function renderWall(L) {
       const el = $('#pitwall'); if (!el) return;
       if (done || (meX.out && L >= meX.out.lap)) { el.innerHTML = ''; return; }
-      const o = L > 0 && res.laps[L - 1] ? res.laps[L - 1].find((y) => y.i === meX.i) : null;
-      const ty = o ? o.ty : meX.tyre, wear = o ? o.wear : 0, c = res.ctl;
-      const ts = MG().tyreStatus(ty, wear, res.weather[Math.min(LAPS, L)].wet, c.mode, L > 0 && meX.pitLaps.includes(L));
-      const tTy = (res.tele[Math.min(L, res.tele.length - 1)] || res.tele[0]).tTyre;
-      const ps = c.plan && !(c.auto || {}).pits ? res.plan.stops[(meX.planIdx || 0) - (meX.planLap === res.lap && res.lap > L ? 1 : 0)] : null;
-      const boxLap = canRedo() || paused || T < 0 ? lap + 1 : lap + 2;
-      const pending = res.lap > L && meX.pitLaps.includes(res.lap); // l'arrêt est acquis pour la fin du tour en cours
-      const rule = MG().ruleOk(meX);
-      el.innerHTML = `<div class="pw-cell pw-tyre">${tyreDot(ty)}<div><b>${MG().TYRES[ty].name}</b><div class="wearbar ${wear > 0.75 ? 'bad' : wear > 0.5 ? 'mid' : ''}"><i style="width:${Math.round(wear * 100)}%"></i></div><small>Usure <b>${Math.round(wear * 100)} %</b> · <span class="${tTy > MG().TYRE_HI ? 'hot' : tTy < 85 ? 'cold' : ''}">${Math.round(tTy)} °C</span> · perf. ${ts.perf} %</small></div></div>
-        <div class="pw-cell"><small>Rythme pneus ${(c.auto || {}).tyre ? '<em class="auto-tag">AUTO</em>' : ''}</small><div class="pw-mode ${(c.auto || {}).tyre ? 'is-auto' : ''}">${Object.entries(MG().MODES).map(([k, v]) => `<button class="${((c.auto || {}).tyre ? (res.tele[Math.min(L + 1, res.tele.length - 1)] || {}).mode || c.mode : c.mode) === k ? 'on' : ''} m-${k}" data-pw="mode" data-v="${k}" title="${k === 'push' ? 'Plus rapide de 0,4 s par tour, usure +50 %' : k === 'save' ? 'Plus lent de 0,3 s par tour, usure −35 %' : 'Rythme et usure normaux'}">${v.name}</button>`).join('')}</div></div>
-        <div class="pw-cell"><small>Prochain train</small><div class="pw-next">${Object.values(MG().TYRES).map((t) => `<button class="${c.tyre === t.id ? 'on' : ''}" data-pw="tyre" data-v="${t.id}" style="--ty:${t.color}" title="${esc(t.name)}"><span class="tyre2 sm"></span></button>`).join('')}</div></div>
-        <div class="pw-cell pw-boxc"><button class="pw-box ${c.box || pending ? 'on' : ''}" data-pw="box">${pending ? 'BOX CE TOUR ✓' : c.box ? `BOX ${boxLap === lap + 1 ? 'CE TOUR' : 'AU PROCHAIN TOUR'} ✓` : 'BOX · rentrer au stand'}</button><small>${pending ? `Arrêt en fin de tour ${res.lap} → ${MG().TYRES[meX.tyre].name}${canRedo() ? ' · cliquer pour annuler' : ''}` : c.box ? `Arrêt en fin de tour ${Math.min(LAPS, boxLap)} → ${MG().TYRES[c.tyre].name} · cliquer pour annuler` : ps && ps.lap > L ? `Plan : arrêt au tour ${ps.lap} → ${MG().TYRES[ps.tyre].name} <button class="pw-link" data-pw="plan">annuler le plan</button>` : (c.auto || {}).pits ? '<em class="auto-tag">AUTO</em> Arrêts gérés par l\'ingénieur (usure, météo, voiture de sécurité)' : c.plan ? 'Aucun autre arrêt prévu' : 'Plan annulé : arrêts manuels <button class="pw-link" data-pw="plan">reprendre le plan</button>'}</small></div>
-        <div class="pw-rule ${rule ? 'ok' : 'ko'}">${rule ? '✓ Règle des 2 composés respectée' : `⚠️ Un seul composé utilisé : +${MG().RULE_PENALTY} s à l'arrivée sans changement de gomme`}</div>`;
+      const current = carAt(L);
+      const ty = current.tyre, c = res.ctl;
+      const ps = c.plan && !AUTO.pits ? res.plan.stops[current.planIdx || 0] : null;
+      const pending = res.lap > L && meX.pitLaps.includes(res.lap);
+      const selected = pending ? meX.tyre : c.tyre;
+      const rule = MG().ruleOk(current);
+      const locked = pending && !canRedo();
+      const scheduled = pending || c.box;
+      const stopAt = pending ? res.lap : lap + (canRedo() ? 1 : 2);
+      const action = locked ? 'Entrée aux stands' : scheduled ? 'Annuler l’arrêt' : 'Rentrer au stand';
+      const plan = scheduled ? `T${stopAt} · ${MG().TYRES[selected].name}` : AUTO.pits ? 'Selon les conditions'
+        : ps && ps.lap > L ? `T${ps.lap} · ${MG().TYRES[ps.tyre].name}` : c.plan ? 'Aucun arrêt prévu' : 'Sans plan';
+      el.innerHTML = `<div class="mw-pit">
+        <div class="mw-fitted">
+          <span class="mw-rubber" style="--rubber:${MG().TYRES[ty].color}">${ty}</span>
+          <div><strong>${MG().TYRES[ty].name}</strong><span>Usure <b data-wear></b></span>
+            <div class="mw-meter"><i></i></div>
+            <span>Performance <b data-perf></b></span>
+          </div>
+        </div>
+        <div class="mw-pace">
+          <div class="mw-heading">Rythme ${engineer('tyre')}</div>
+          <div class="mw-choices">${Object.entries(MG().MODES).map(([k, v]) =>
+            `<button aria-pressed="${setting('mode', 'tyre') === k}" data-pw="mode" data-v="${k}" title="${k === 'push' ? 'Gain de 0,4 s par tour, usure +50 %' : k === 'save' ? 'Perte de 0,3 s par tour, usure −35 %' : 'Rythme et usure normaux'}">${k === 'save' ? 'Éco' : v.name}</button>`).join('')}</div>
+        </div>
+        <div class="mw-compounds">
+          <div class="mw-heading">Prochain train</div>
+          <div>${Object.values(MG().TYRES).map(t =>
+            `<button aria-pressed="${selected === t.id}" data-pw="tyre" data-v="${t.id}" style="--rubber:${t.color}" title="${esc(t.name)}" aria-label="${esc(t.name)}" ${locked ? 'disabled' : ''}><span class="mw-rubber">${t.id}</span></button>`).join('')}</div>
+        </div>
+        <div class="mw-stop">
+          <div class="mw-heading">Arrêt ${engineer('pits')}</div>
+          <button class="mw-box" data-pw="box" aria-pressed="${scheduled}" ${locked || T < 0 ? 'disabled' : ''}>
+            ${F1.icon(scheduled ? 'refresh' : 'jack')}<strong>${scheduled ? 'BOX · T' + stopAt : 'BOX'}</strong><span>${action}</span>
+          </button>
+        </div></div>
+        <div class="mw-note">
+          <span class="mw-advice" aria-live="polite" hidden></span>
+          <span class="${rule ? 'met' : ''}">${F1.icon(rule ? 'ok' : 'warn')}${rule ? 'Règle des gommes respectée' : `Changez de gomme avant l’arrivée pour éviter +${MG().RULE_PENALTY} s`}</span>
+          <span>${plan}${!scheduled && !AUTO.pits && (ps || !c.plan) ? `<button data-pw="plan">${c.plan ? 'Annuler le plan' : 'Reprendre le plan'}</button>` : ''}</span>
+        </div>`;
+      updateTyres(F1.racemap.weatherAt(res, T).wet);
     }
-    $('#pitwall').addEventListener('click', (e) => {
-      const b = e.target.closest('[data-pw]'); if (!b || done) return;
+    function updateTyres(wet) {
+      const el = $('#pitwall .mw-fitted');
+      if (!el || done) return;
+      const current = carAt(lap), ty = current.tyre;
+      const stop = meX.pitLaps.includes(lap + 1);
+      const progress = Math.max(0, Math.min(1, T - lap));
+      // Ne pas faire diminuer l'usure avant le changement de train.
+      const wear = current.wear + (stop ? 0 : (meX.wear - current.wear) * progress);
+      const pct = Math.min(100, Math.round(wear * 100));
+      const {perf} = MG().tyreStatus(ty, wear, wet, setting('mode', 'tyre'), current.pitLaps.includes(lap));
+      el.querySelector('[data-wear]').textContent = pct + ' %';
+      el.querySelector('[data-perf]').textContent = perf + ' %';
+      const bar = el.querySelector('.mw-meter i');
+      bar.style.width = pct + '%';
+      bar.style.background = wear > .75 ? '#ff5967' : wear > .5 ? '#ffbf52' : '#58ebbc';
+      const advice = $('#pitwall .mw-advice');
+      const reco = recommendedTyre(current, wet, Math.max(1, LAPS - lap));
+      const change = MG().isSlick(reco) ? !MG().isSlick(ty) : reco !== ty;
+      const target = change ? reco : '';
+      if (advice.dataset.tyre !== target) {
+        advice.dataset.tyre = target;
+        advice.hidden = !change;
+        advice.nextElementSibling.hidden = change;
+        const state = MG().trackState(wet);
+        const reason = state === 'Sèche' ? 'Retour au sec' : 'Piste ' + state.toLowerCase();
+        const compound = MG().TYRES[reco].name.toLowerCase();
+        advice.innerHTML = change ? `${F1.icon('drop')}${reason} · Pneus ${compound} conseillés` : '';
+        $$('#pitwall [data-pw=tyre]').forEach(b => b.classList.toggle('advised', b.dataset.v === target));
+      }
+    }
+    $('#pitwall').addEventListener('click', e => {
+      const b = e.target.closest('[data-pw]'); if (!b || done || paused) return;
       const c = res.ctl, k = b.dataset.pw;
-      if (k === 'box' && !c.box && !(res.lap > lap && meX.pitLaps.includes(res.lap))) { openBoxChoice(); return; }
-      if (k === 'mode') { c.mode = b.dataset.v; if (c.auto && c.auto.tyre) c.auto.tyre = false; } else if (k === 'tyre') c.tyre = b.dataset.v; else if (k === 'box') { if (res.lap > lap && meX.pitLaps.includes(res.lap)) { if (!canRedo()) return; c.skip = res.lap; c.box = false; } else { c.box = !c.box; if (c.box && c.skip === res.lap) c.skip = 0; } } else if (k === 'plan') c.plan = !c.plan;
-      // l'ordre s'applique au tour en cours tant que la voiture n'a pas atteint l'entrée des stands : le tour est recalculé
-      if (canRedo()) MG().redoLap(res);
-      renderWall(lap);
+      if (k === 'box' && T < 0) return;
+      const pending = res.lap > lap && meX.pitLaps.includes(res.lap);
+      if (k === 'box' && !c.box && !pending) { openBoxChoice(); return; }
+      if (k === 'mode') {
+        c.mode = b.dataset.v; AUTO.tyre = false;
+      } else if (k === 'tyre') {
+        if (pending && !canRedo()) return;
+        c.tyre = b.dataset.v;
+        if (pending) { c.box = true; AUTO.pits = false; }
+      } else if (k === 'box') {
+        if (pending && !canRedo()) return;
+        if (pending) c.skip = res.lap;
+        c.box = false; AUTO.pits = false;
+      } else if (k === 'plan') c.plan = !c.plan;
+      refreshConsole();
     });
     // Crevaison sur débris : la course se fige, le joueur choisit les pneus montés au prochain passage
     function checkPunct() {
@@ -3166,13 +3286,16 @@
       box.innerHTML = `<div class="radio-box">${RHEAD('Box, box · quels pneus monter ?')}
         <p>Arrêt en fin de tour ${Math.min(LAPS, wasRedo ? lap + 1 : lap + 2)}. Le composé choisi décide de la suite de votre stratégie.</p>${tyreChoice(lap)}
         <div class="row" style="justify-content:flex-end;margin-top:10px"><button class="btn sm ghost" data-tc-cancel="1">Annuler, rester en piste</button></div></div>`;
-      box.classList.add('on');
+      box.classList.add('on', 'mw-choice');
+      const preferred = box.querySelector(`[data-tc="${res.ctl.tyre}"]`);
+      if (preferred) { preferred.classList.add('preferred'); preferred.focus({ preventScroll: true }); }
       box.onclick = (e) => {
         const t = e.target.closest('[data-tc]'), x = e.target.closest('[data-tc-cancel]');
         if (!t && !x) return;
-        box.classList.remove('on'); box.innerHTML = ''; box.onclick = null; paused = false;
-        if (t) { res.ctl.tyre = t.dataset.tc; res.ctl.box = true; if (res.ctl.skip === res.lap) res.ctl.skip = 0; if (wasRedo && res.lap === lap + 1) MG().redoLap(res); }
-        renderWall(lap);
+        box.classList.remove('on', 'mw-choice'); box.innerHTML = ''; box.onclick = null; paused = false;
+        if (t) { AUTO.pits = false; res.ctl.tyre = t.dataset.tc; res.ctl.box = true; if (res.ctl.skip === res.lap) res.ctl.skip = 0; if (wasRedo && res.lap === lap + 1) MG().redoLap(res); }
+        renderWall(lap); renderTele();
+        $('[data-pw="box"]')?.focus({ preventScroll: true });
       };
     }
     const render = (L) => {
@@ -3183,7 +3306,7 @@
       });
       towerTick(); rcTick(L);
       $('#lapN').textContent = L;
-      wx(L);
+      renderRadar(L);
       const feed = $('#feed');
       const evs = res.events.filter((e) => e.lap <= L).sort((a, b) => a.lap - b.lap);
       for (; evI < evs.length; evI++) {
@@ -3398,69 +3521,112 @@
       const mix = (k) => a[k] + (b[k] - a[k]) * f;
       return { fuel: mix('fuel'), bat: mix('bat'), tEng: mix('tEng'), tTyre: mix('tTyre'), lapsLeft: Math.max(0, LAPS - T) };
     };
-    const lvl = (v, warn, crit, low) => (v >= crit ? 'crit' : v >= warn ? 'warn' : low != null && v < low ? 'cold' : 'ok');
-    const gauge = (k, label) => `<div class="tg-g" data-g="${k}"><div class="tg-h"><small>${label}</small><b class="num" data-v></b><em data-s></em></div><div class="tg-bar">${k === 'tyre' ? '<span class="tg-win" style="left:42.9%;width:21.4%"></span>' : k === 'eng' ? '<span class="tg-red" style="left:70%;width:30%"></span>' : ''}<i data-b></i></div></div>`;
-    // valeur effectivement utilisée sur le tour en cours (choix du joueur ou de l'ingénieur si la commande est automatique)
     const AUTO = res.ctl.auto || (res.ctl.auto = {});
     const usedNow = () => res.tele[Math.min(lap + 1, res.tele.length - 1)] || {};
-    const ctlSeg = (key, opts, autoKey) => { const auto = AUTO[autoKey], cur = auto ? usedNow()[key] || res.ctl[key] : res.ctl[key]; return `<div class="seg tl-seg ${auto ? 'is-auto' : ''}" data-tl="${key}" data-auto="${autoKey}">${Object.entries(opts).map(([k, v]) => `<button data-v="${k}" class="${cur === k ? 'on' : ''} tl-${k}"><i class="led"></i>${esc(v.name)}</button>`).join('')}</div>`; };
-    const autoTag = (k) => (AUTO[k] ? '<em class="auto-tag" title="Géré par l\'ingénieur : touchez une commande pour reprendre la main">AUTO</em>' : '');
-    const REV = 15;
+    const setting = (key, autoKey = key) => AUTO[autoKey] ? (usedNow()[key] ?? res.ctl[key]) : res.ctl[key];
+    const engineer = k => {
+      const [,label,help] = AUTO_OPTS.find(([id]) => id === k);
+      return `<button data-engineer="${k}" aria-label="Gestion automatique · ${label}" aria-pressed="${!!AUTO[k]}" title="${esc(help)}. ${AUTO[k] ? 'Reprendre la main' : 'Confier à l’ingénieur'}"><i></i>${AUTO[k] ? 'Auto' : 'Manuel'}</button>`;
+    };
+    const gauge = (key, icon, label) => `<div data-g="${key}">
+      <div class="mw-label">${F1.icon(icon)}${label}</div><div class="mw-value"><b data-v></b><small data-s></small></div>
+      <div class="mw-meter"><i data-b></i></div></div>`;
+    const ctlSeg = (key, opts) => {
+      const short = { eco: 'Éco', ot: 'Boost', hotlap: 'Qualif.' };
+      return `<div class="mw-choices" data-tl="${key}">${Object.entries(opts).map(([k, v]) => {
+        const help = key === 'mix' ? `Conso ${Math.round(v.burn * 100)} %` : `Batterie ${v.d > 0 ? '+' : ''}${v.d} %`;
+        return `<button data-v="${k}" aria-pressed="${setting(key) === k}" title="${esc(v.name)} · ${help} · ${v.dt > 0 ? '+' : ''}${String(v.dt).replace('.', ',')} s par tour">${short[k] || esc(v.name)}</button>`;
+      }).join('')}</div>`;
+    };
     function renderTele() {
       const el = $('#tele'); if (!el) return;
-      if (done || meX.out && lap >= meX.out.lap) { el.innerHTML = ''; return; }
-      const act = res.ctl.act, actLap = act ? act.lap : 0, pend = act && actLap > lap;
-      el.innerHTML = `<div class="rev" aria-hidden="true">${Array.from({ length: REV }, (_, i) => `<i class="${i < 5 ? 'g' : i < 10 ? 'r' : 'b'}"></i>`).join('')}</div>
-        <div class="tl-gauges">${gauge('fuel', 'Carburant')}${gauge('bat', 'Batterie ERS')}${gauge('tyre', 'Temp. pneus')}${gauge('eng', 'Temp. moteur')}</div>
-        <div class="tl-ctl">
-          <div class="tl-c"><small>Mix · carburant ${autoTag('mix')}</small>${ctlSeg('mix', TE.MIX, 'mix')}</div>
-          <div class="tl-c"><small>ERS · déploiement ${autoTag('ers')}</small>${ctlSeg('ers', TE.ERS, 'ers')}</div>
-          <div class="tl-c tl-acts"><small>Consignes pilote ${autoTag('cool')}</small><div class="tl-btns">
-            <button class="tl-act atk ${pend && act.k === 'attack' ? 'on' : ''}" data-act="attack" title="Manœuvre agressive au prochain freinage si l'écart est sous 1,0 s : batterie −18 %, pneus et moteur chauffent, risque de blocage si mal préparée">⚔ Tenter un dépassement<span data-hint="attack"></span></button>
-            <button class="tl-act def ${pend && act.k === 'defend' ? 'on' : ''}" data-act="defend" title="Fermer les portes face à une voiture à moins d'1 s : batterie −12 %, gomme sollicitée">🛡 Défendre la position<span data-hint="defend"></span></button>
-            <button class="tl-act cool ${(AUTO.cool ? usedNow().cool : res.ctl.cool) ? 'on' : ''}" data-act="cool" title="Lift & coast hors de l'aspiration : −0,25 s par tour, mais le moteur et les pneus refroidissent, consommation −4 %">❄ Air propre / Refroidir${(AUTO.cool ? usedNow().cool : res.ctl.cool) ? ' ✓' : ''}</button></div></div>
-        </div>`;
+      if (done || meX.out && lap >= meX.out.lap) { el.innerHTML = ''; consoleEl.hidden = true; return; }
+      const act = res.ctl.act, pend = act && act.lap > lap;
+      const order = (k, icon, label, title) => {
+        const on = k === 'cool' ? !!setting('cool') : !!pend && act.k === k;
+        return `<button data-act="${k}" aria-pressed="${on}" class="${on ? 'on' : ''}" title="${title}">${F1.icon(icon)}${label}${k === 'cool' ? '' : `<span data-hint="${k}"></span>`}</button>`;
+      };
+      el.innerHTML = `<div class="mw-metrics">
+        <div class="mw-speed">
+          <div><em id="mwGear" title="Rapport engagé">N</em><b id="mwSpeed">0</b><small>km/h</small></div>
+          <div class="rev" aria-hidden="true">${Array.from({ length: 15 }, (_, i) => `<i class="${i < 5 ? 'g' : i < 10 ? 'r' : 'b'}"></i>`).join('')}</div>
+        </div>
+        ${gauge('fuel', 'fuel', 'Carburant')}${gauge('bat', 'bolt', '<span>Batterie </span>ERS')}${gauge('tyre', 'tyre', 'Pneus')}${gauge('eng', 'gear', 'Moteur')}
+      </div>
+      <div class="mw-energy">
+        <div class="mw-mix"><div class="mw-heading">Mélange carburant ${engineer('mix')}</div>${ctlSeg('mix', TE.MIX)}</div>
+        <div class="mw-ers"><div class="mw-heading">Déploiement ERS ${engineer('ers')}</div>${ctlSeg('ers', TE.ERS)}</div>
+      </div>
+      <div class="mw-orders">
+        <div class="mw-label">${F1.icon('headset')}Pilote</div>
+        ${order('attack', 'swords', 'Dépasser', 'Attaque à moins de 1 s de la voiture devant dès le deuxième tour. Batterie −18 %, risque de blocage.')}
+        ${order('defend', 'shield', 'Défendre', 'Défense à moins de 1 s de la voiture derrière. Batterie −12 %.')}
+        ${order('cool', 'snow', 'Refroidir', 'Lever le pied pour refroidir moteur et pneus. Consommation −4 %.')}
+        ${engineer('cool')}
+      </div>`;
       teleTick();
     }
+    function refreshConsole() {
+      const focused = document.activeElement;
+      const index = [...consoleEl.querySelectorAll('button')].indexOf(focused);
+      if (canRedo()) MG().redoLap(res);
+      renderTele(); renderWall(lap);
+      if (index >= 0) consoleEl.querySelectorAll('button')[index]?.focus({ preventScroll: true });
+    }
+    consoleEl.addEventListener('click', e => {
+      const b = e.target.closest('[data-engineer]');
+      if (!b || done || paused) return;
+      const k = b.dataset.engineer, key = k === 'tyre' ? 'mode' : k;
+      if (AUTO[k] && k !== 'pits') res.ctl[key] = setting(key, k);
+      AUTO[k] = !AUTO[k];
+      refreshConsole();
+    });
     function teleTick() {
       const el = $('#tele'); if (!el || !el.firstChild) return;
+      const speed = S.raceMap?.tele?.();
+      if (speed) {
+        $('#mwSpeed').textContent = Math.round(speed.v);
+        $('#mwGear').textContent = speed.gear || 'N';
+      }
       const v = teleAt(), burn = (TE.MIX[(AUTO.mix && usedNow().mix) || res.ctl.mix] || TE.MIX.std).burn;
       const fd = TE.fuelDelta(v.fuel, burn, v.lapsLeft), fuel0 = res.tele[0].fuel;
       const set = (k, val, pct, cls, sub) => {
         const g = el.querySelector(`[data-g="${k}"]`); if (!g) return;
-        g.className = 'tg-g ' + cls; g.querySelector('[data-v]').textContent = val; g.querySelector('[data-s]').textContent = sub || '';
+        g.dataset.level = cls; g.querySelector('[data-v]').textContent = val; g.querySelector('[data-s]').textContent = sub || '';
         g.querySelector('[data-b]').style.width = Math.max(0, Math.min(100, pct)) + '%';
       };
       const fr = (n, d = 1) => n.toFixed(d).replace('.', ',');
       set('fuel', `${fr(Math.max(0, TE.KG(v.fuel, LAPS)))} kg`, (v.fuel / fuel0) * 100, v.fuel <= 0 ? 'crit' : fd < 0 ? 'crit' : fd < 0.6 ? 'warn' : 'ok', `${fd >= 0 ? '+' : '−'}${fr(Math.abs(fd))} tour${Math.abs(fd) >= 2 ? 's' : ''}`);
       set('bat', `${Math.round(v.bat)} %`, v.bat, v.bat < 12 ? 'crit' : v.bat < 35 ? 'warn' : 'ok', (TE.ERS[(AUTO.ers && usedNow().ers) || res.ctl.ers] || {}).name || '');
-      set('tyre', `${Math.round(v.tTyre)} °C`, ((v.tTyre - 60) / 70) * 100, v.tTyre > TE.TYRE_HI + 5 ? 'crit' : v.tTyre > TE.TYRE_HI ? 'warn' : v.tTyre < 85 ? 'cold' : 'ok', v.tTyre > TE.TYRE_HI ? 'surchauffe' : v.tTyre < 85 ? 'froids' : 'fenêtre 90–105');
-      set('eng', `${Math.round(v.tEng)} °C`, ((v.tEng - 80) / 50) * 100, v.tEng > TE.ENG_CRIT ? 'crit' : v.tEng > TE.ENG_CRIT - 5 ? 'warn' : 'ok', v.tEng > TE.ENG_CRIT ? 'critique' : 'limite 115');
+      set('tyre', `${Math.round(v.tTyre)} °C`, ((v.tTyre - 60) / 70) * 100, v.tTyre > TE.TYRE_HI + 5 ? 'crit' : v.tTyre > TE.TYRE_HI ? 'warn' : v.tTyre < 85 ? 'cold' : 'ok', v.tTyre > TE.TYRE_HI ? 'surchauffe' : v.tTyre < 85 ? 'froids' : '90–105 °C');
+      set('eng', `${Math.round(v.tEng)} °C`, ((v.tEng - 80) / 50) * 100, v.tEng > TE.ENG_CRIT ? 'crit' : v.tEng > TE.ENG_CRIT - 5 ? 'warn' : 'ok', v.tEng > TE.ENG_CRIT ? 'critique' : 'max. 115 °C');
       // consignes possibles selon les écarts du moment
       const ha = el.querySelector('[data-hint="attack"]'), hd = el.querySelector('[data-hint="defend"]');
-      if (ha) ha.textContent = near.ahead < 90 ? ` · ${fr(near.ahead)} s` : '';
-      if (hd) hd.textContent = near.behind < 90 ? ` · ${fr(near.behind)} s` : '';
+      if (ha) ha.textContent = near.ahead < 90 ? `${fr(near.ahead)} s` : '';
+      if (hd) hd.textContent = near.behind < 90 ? `${fr(near.behind)} s` : '';
       const ba = el.querySelector('[data-act="attack"]'), bd = el.querySelector('[data-act="defend"]');
       if (ba) { ba.classList.toggle('ready', near.ahead <= 1.0); ba.disabled = near.ahead >= 90 && !ba.classList.contains('on'); }   // en tête : personne à attaquer
       if (bd) { bd.classList.toggle('ready', near.behind <= 1.0); bd.disabled = near.behind >= 90 && !bd.classList.contains('on'); }
     }
     $('#tele').addEventListener('click', (e) => {
-      if (done || T < 0) return;
+      if (done || paused) return;
       const seg = e.target.closest('[data-tl] [data-v]'), a = e.target.closest('[data-act]');
       if (!seg && !a) return;
-      if (seg) { res.ctl[seg.parentElement.dataset.tl] = seg.dataset.v; const ak = seg.parentElement.dataset.auto; if (AUTO[ak]) { AUTO[ak] = false; toast('🎧', 'Vous reprenez la main : commande manuelle'); } }
+      if (seg) {
+        const key = seg.parentElement.dataset.tl;
+        res.ctl[key] = seg.dataset.v; AUTO[key] = false;
+      }
       if (a) {
         const k = a.dataset.act;
-        if (k === 'cool') { if (AUTO.cool) { AUTO.cool = false; res.ctl.cool = !usedNow().cool; } else res.ctl.cool = !res.ctl.cool; }
+        if (k === 'cool') { res.ctl.cool = !setting('cool'); AUTO.cool = false; }
         else {
-          const forLap = canRedo() ? lap + 1 : lap + 2;
-          if (res.ctl.act && res.ctl.act.k === k && res.ctl.act.lap === forLap) res.ctl.act = null; // second clic : annuler
+          const forLap = Math.max(2, canRedo() ? lap + 1 : lap + 2);
+          if (res.ctl.act && res.ctl.act.k === k && res.ctl.act.lap > lap) res.ctl.act = null; // second clic : annuler
           else res.ctl.act = { k, lap: forLap };
         }
       }
       // l'ordre s'applique au tour en cours tant que la voiture n'a pas atteint le point de freinage : le tour est recalculé
-      if (canRedo()) MG().redoLap(res);
-      renderTele(); renderWall(lap);
+      refreshConsole();
     });
 
     /* ---------- Radio du pilote : encart flottant (numéro, couleurs de l'écurie, égaliseur pendant le message) ---------- */
@@ -3556,6 +3722,8 @@
       const el = $('#mapWx'); if (!el) return;
       const current = F1.racemap.weatherAt(res, T), { air, track: trk, wind } = current;
       renderConditions(current);
+      renderRadar(lap);
+      updateTyres(current.wet);
       const L = Math.max(0, Math.min(LAPS - 1, Math.floor(T))), C = res.weather[Math.min(LAPS, L + 3)] || current;
       const tr = (now, fut) => (fut > now + 0.25 ? '<i class="up">▲</i>' : fut < now - 0.25 ? '<i class="dn">▼</i>' : '<i>■</i>');
       const deg = S.raceMap && S.raceMap.windDeg ? S.raceMap.windDeg() : 0;
@@ -3564,7 +3732,7 @@
     $('.race-ctl').addEventListener('click', (e) => { if (e.target.closest('[data-rfs]')) { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else goFull(); } });
 
     S.raceFinish = finish;
-    wx(0);
+    renderWall(0);
     towerTick(); rcTick(0); renderTele(); mapWxTick(); gridChoice();
     // Le même état de course alimente la maquette 3D et les deux cartes 2D.
     try {
@@ -3584,17 +3752,19 @@
       T = Math.min(lap + 1, LAPS, T + (el / LAP_MS) * (T < 0 ? 1 : S.raceSpeed || 1)); // ne dépasse jamais le dernier tour calculé
       // procédure de départ : les 5 feux rouges s'allument un à un (un bip chacun), puis s'éteignent
       if (T < 0) { const li = Math.floor(((T + 0.5) / 0.5) * 6); if (li > litN && li <= 5) { litN = li; SFX('light'); } }
-      if (!started && T >= 0) { started = true; showFlag('🚦 Extinction des feux : c\'est parti !', 'mech', 2200); SFX('go'); setTimeout(() => { if (!done) SFX('engineStart'); }, 500); }
+      if (!started && T >= 0) { started = true; renderWall(lap); showFlag('🚦 Extinction des feux : c\'est parti !', 'mech', 2200); SFX('go'); setTimeout(() => { if (!done) SFX('engineStart'); }, 500); }
       if (nowT - hfT >= 250) { hfT = nowT; towerTick(); teleTick(); mapWxTick(); if (started) { const tl = S.raceMap && S.raceMap.tele ? S.raceMap.tele() : null; SFX('engineSet', tl && !tl.out ? tl.rpm : 10500, tl && (tl.pit || tl.out) ? 0.35 : 1); } }
       mtTick(nowT);
       if (S.raceMap && S.raceMap.tele && nowT - revT > 70) { revT = nowT; const t = S.raceMap.tele(), lit = Math.round(((t.rpm - 9000) / 3600) * 15); $$('#tele .rev i').forEach((el, i) => el.classList.toggle('on', i < lit)); }
+      if (T - lap >= .9 && meX.pitLaps.includes(res.lap) && $('.mw-box:enabled')) renderWall(lap);
       const L = Math.floor(T + 1e-6);
       if (L > lap) {
         lap = L;
         if (lap >= LAPS) return finish(false);
-        render(lap); renderTele();
+        render(lap);
         const dil = res.DL.includes(lap) || (MG().neutralStart && MG().neutralStart(res, lap)) ? MG().dilemmaFor(res) : null;
-        if (dil) { T = lap; askRadio(dil, () => { MG().stepLap(res); checkPunct(); }); } else { MG().stepLap(res); checkPunct(); }
+        const nextLap = () => { MG().stepLap(res); renderTele(); renderWall(lap); checkPunct(); };
+        if (dil) { T = lap; askRadio(dil, nextLap); } else nextLap();
       }
     }, STEP);
   }

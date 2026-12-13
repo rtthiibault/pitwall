@@ -32,6 +32,13 @@ async function check(gl,day=false) {
       });
       if(gl){
         const audit=await p.evaluate(async()=>{
+          // Un épisode produit par le jeu, sans forcer les valeurs des tours.
+          const laps=57, weather=F1.manager.weatherTimeline(()=>.4,1,25,laps);
+          const peak=weather.reduce((i,x,n)=>x.rain>weather[i].rain?n:i,0);
+          const conditions=t=>F1.racemap.weatherAt({LAPS:laps,weather},t);
+          if(conditions(0).wet!==0 || conditions(peak).rain<.6 ||
+              conditions(peak).wet<=0 || conditions(laps).wet>=conditions(peak).wet ||
+              conditions(peak).track>=conditions(0).track)throw Error('Épisode de pluie');
           const {build}=await import('./js/diorama.js');
           const nights=[];
           for(const id of Object.keys(F1.atlas.venues)){
@@ -65,6 +72,8 @@ async function check(gl,day=false) {
         await selectSky('cloud');await shot('cloud');
         await selectSky('rain');await shot('rain');
         await selectSky('clear');
+        await p.click('[data-view=garage]');
+        await p.waitForTimeout(500);await shot('pitlane');
         await p.click('.pw-pin');
         await p.waitForTimeout(400);await shot('wheel');
         await p.click('.pw-play');
@@ -94,6 +103,7 @@ async function check(gl,day=false) {
       const createRace=manager.createRace;
       manager.createRace=options=>{
         const res=createRace({...options,seed:2027,wxSeed:2027,rainProb:0});
+        window.testRace=res;
         window.testSky=wx=>res.weather.forEach(w=>Object.assign(w,wx));
         window.testSky({rain:0,cloud:0,wet:0});
         return res;
@@ -130,7 +140,11 @@ async function check(gl,day=false) {
       await p.locator('#wxNow b').getByText('Forte pluie').waitFor();
       assert.equal(await p.textContent('.rf-hum'),'Humidité 70 %');
       assert.equal(await p.textContent('.rf-next'),'Pluie persistante');
+      await p.waitForSelector('[data-pw=tyre][data-v=W].advised');
+      assert.match(await p.textContent('.mw-advice'),/pluie/i);
       await shot('raceRain');
+      await p.click('#raceMap [data-view=garage]');
+      await p.waitForTimeout(500);await shot('rainPitlane');
       await p.click('#raceMap [data-view=follow]');
       await p.waitForTimeout(400);await shot('racezoom');
       await p.click('[data-action=map-style][data-v=flat]');
@@ -146,13 +160,74 @@ async function check(gl,day=false) {
       await p.evaluate(()=>testSky({rain:0,cloud:.35,wet:.22}));
       await p.waitForSelector(day?'#wxNow .pi-suncloud':'#wxNow .pi-mooncloud');
       assert.equal(await p.textContent('#wxNow b'),'Piste humide');
+      await p.waitForSelector('[data-pw=tyre][data-v=I].advised');
       await shot('raceDrying');
     }else {
       assert.equal(await p.locator('.pw-gl').count(),0);
       assert.equal(await p.getAttribute('[data-action=map-style][data-v=anim]', 'aria-pressed'),'true');
     }
+    if(!gl){
+      const dash=p.locator('.strategy-console');
+      const ctl=()=>p.evaluate(()=>window.testRace.ctl);
+      const screen=async name=>{
+        if(process.env.PITWALL_SHOTS)await dash.screenshot({path:process.env.PITWALL_SHOTS+'/'+name+'.png'});
+      };
+      for(const width of [1440,1200,1024,900,768,390,320]){
+        await p.setViewportSize({width,height:width>900?768:844});
+        await screen('console'+width);
+        const overflow=await dash.evaluate(el=>[el,...el.querySelectorAll('button,.mw-value,.mw-heading,.mw-fitted')].filter(n=>n.scrollWidth>n.clientWidth+1).map(n=>n.className+' / '+n.textContent.slice(0,35)));
+        assert.deepEqual(overflow,[],'Débordement à '+width+'px '+overflow);
+      }
+      await p.setViewportSize({width:390,height:844});
+      await p.click('#raceRadar');
+      await p.waitForSelector('#wxDetail');
+      assert.equal(await p.locator('#wxDetail>div>div').count(),parseInt(await p.textContent('[data-range]')));
+      await screen('radar');
+      await p.keyboard.press('Escape');
+      assert.equal(await p.isVisible('#wxDetail'),false);
+      await p.waitForFunction(()=>F1.state.raceMap.tele().v>1);
+      await p.evaluate(()=>testSky({rain:.9,wet:.82,cloud:1}));
+      await p.waitForSelector('.mw-compounds .advised[data-v=W]');
+      assert.ok(await p.locator('#wxStrip i.heavy').count()>0);
+      await screen('wet');
+      await p.evaluate(()=>testSky({rain:0,wet:0,cloud:0}));
+      await p.waitForSelector('.mw-compounds .advised',{state:'detached'});
+      const select=async(sel)=>p.locator(sel).click({timeout:8000});
+      for (const [k,selector] of Object.entries({mix:'[data-tl=mix] [data-v=eco]',ers:'[data-tl=ers] [data-v=rech]',tyre:'[data-pw=mode][data-v=save]',cool:'[data-act=cool]'})){
+        await select(selector);
+        assert.equal((await ctl()).auto[k],false,k);
+        assert.equal(await p.getAttribute(selector,'aria-pressed'),'true',selector);
+        await select('[data-engineer='+k+']');
+        assert.equal((await ctl()).auto[k],true,k);
+      }
+      // Garder assez de temps avant l'entrée des stands pour vérifier l'annulation.
+      await p.waitForFunction(()=>F1.state.raceMap.tele().u<.55);
+      await select('[data-pw=tyre][data-v=H]');
+      await select('[data-pw=box]');
+      await p.waitForSelector('.mw-choice.on [data-tc=H].preferred');
+      await shot('box');
+      await p.keyboard.press('Escape');
+      await p.waitForSelector('.mw-choice.on',{state:'detached'});
+      await select('[data-pw=box]');
+      await select('[data-tc=H]');
+      assert.equal((await ctl()).auto.pits,false);
+      await select('[data-tl=mix] [data-v=std]');
+      assert.equal(await p.getAttribute('[data-pw=box]','aria-pressed'),'true');
+      await screen('pending');
+      await select('[data-pw=box]');
+      assert.equal(await p.getAttribute('[data-pw=box]','aria-pressed'),'false');
+      await select('[data-engineer=pits]');
+      assert.equal((await ctl()).auto.pits,true);
+      await p.click('[data-action=m-skip]');
+      await p.waitForSelector('.debrief');
+      await p.click('.debrief h2,.debrief header',{timeout:6000});
+      console.log('Commandes, radar, arrêts et fin de course validés');
+    }
     assert.deepEqual(errors,[]);
     console.log('Course validée',day?'Spa':'Sakhir',gl);
   }finally{await b.close();}
 }
-(async()=>{await check(true);await check(true,true);await check(false);})().catch(err=>{console.error(err);process.exitCode=1;});
+(async()=>{
+  if (!process.env.PITWALL_CONTROLS_ONLY) { await check(true); await check(true,true); }
+  await check(false);
+})().catch(err=>{console.error(err);process.exitCode=1;});
