@@ -832,6 +832,9 @@ function makeScene(renderer, teamId, { ground = true, xray = false, sponsor = nu
   return { scene, car };
 }
 const VIEWS = {
+  studio: { pos: [3.38, 1.86, 5.53], target: [0.2, 0.39, 0], fov: 23 },
+  profil: { pos: [0, 1, 6.28], target: [0, 0.46, 0], fov: 23 },
+  plan: { pos: [0, 7.72, .24], target: [0, 0.42, 0], fov: 23 },
   '34': { pos: [5.0, 2.0, -4.9], target: [0.2, 0.2, 0.1], fov: 26 },
   side: { pos: [0, 0.6, 8.2], target: [0, 0.45, 0], fov: 24 },
   front: { pos: [6.6, 1.6, -2.4], target: [0.2, 0.4, 0], fov: 30 },
@@ -874,7 +877,7 @@ function mount(el, teamId, { autoRotate = true, view = '34', speed = 1.2, focus 
   const size = () => [Math.max(200, el.clientWidth), Math.max(120, el.clientHeight || el.clientWidth * 0.52)];
   let [w, h] = size();
   const r = newRenderer(canvas, w, h);
-  r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1)); r.setSize(w, h, false);
+  r.setPixelRatio(Math.min(view === 'studio' ? 1.7 : 2, window.devicePixelRatio || 1)); r.setSize(w, h, false);
   const { scene, car } = makeScene(r, teamId, { xray: workshop, sponsor });
   const v = VIEWS[view] || VIEWS['34'];
   const cam = new THREE.PerspectiveCamera(v.fov, w / h, 0.1, 60);
@@ -891,7 +894,9 @@ function mount(el, teamId, { autoRotate = true, view = '34', speed = 1.2, focus 
   let anim = null; // animation de la pièce affichée
   // écran étroit (mobile) : on recule la caméra pour que la voiture tienne en entier
   const fit = (pos, target, k = Math.max(1, Math.min(2, Math.pow(1.9 / (w / h), 0.85)))) => pos.map((p, i) => target[i] + (p - target[i]) * k);
-  cam.position.set(...fit(v.pos, v.target));
+  const showroom = view === 'studio';
+  const displayPos = preset => fit(preset.pos, preset.target, Math.max(1, 2.4 / (w / h)));
+  cam.position.set(...(showroom ? displayPos(v) : fit(v.pos, v.target)));
   const ctl = new OrbitControls(cam, canvas);
   ctl.target.set(...v.target); ctl.enableZoom = false; ctl.enablePan = false; ctl.enableDamping = true;
   ctl.minPolarAngle = 0.6; ctl.maxPolarAngle = 1.45; ctl.autoRotate = autoRotate; ctl.autoRotateSpeed = speed;
@@ -905,13 +910,27 @@ function mount(el, teamId, { autoRotate = true, view = '34', speed = 1.2, focus 
   marker.visible = false; marker.renderOrder = 10; scene.add(marker);
   let tween = null;
   const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+  let dirty = true;
+  if (showroom) {
+    // Les ombres sont fixes dans le studio. Ne redessiner que lors des mouvements de caméra.
+    r.shadowMap.autoUpdate = false;
+    r.shadowMap.needsUpdate = true;
+    ctl.addEventListener('change', () => { dirty = true; });
+    ctl.minPolarAngle = .015;
+    ctl.maxPolarAngle = 1.53;
+    ctl.addEventListener('start', () => {
+      tween = null;
+      ctl.autoRotate = false;
+      el.dispatchEvent(new Event('car-drag', { bubbles: true }));
+    });
+  }
   function flyTo(pos, target, ms = 1100) {
     tween = { p0: cam.position.clone(), t0: ctl.target.clone(), p1: new THREE.Vector3(...pos), t1: new THREE.Vector3(...target), start: performance.now(), ms };
   }
   let alive = true, raf = 0, visible = true;
   const io = 'IntersectionObserver' in window ? new IntersectionObserver((e) => { visible = e[0].isIntersecting; }) : null;
   if (io) io.observe(el);
-  const ro = 'ResizeObserver' in window ? new ResizeObserver(() => { [w, h] = size(); r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }) : null;
+  const ro = 'ResizeObserver' in window ? new ResizeObserver(() => { [w, h] = size(); r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); dirty = true; }) : null;
   if (ro) ro.observe(el);
   const loop = () => {
     if (!alive) return;
@@ -948,10 +967,18 @@ function mount(el, teamId, { autoRotate = true, view = '34', speed = 1.2, focus 
       }
     }
     ctl.update();
+    if (showroom && !dirty) return;
     r.render(scene, cam);
+    dirty = false;
   };
   loop();
   const api = {
+    camera(viewName, spin = false) {
+      if (!showroom) return;
+      ctl.autoRotate = spin;
+      const preset = spin && ctl.getPolarAngle() < 1 ? VIEWS.studio : VIEWS[viewName];
+      if (preset) flyTo(displayPos(preset), preset.target, matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 560);
+    },
     // atelier R&D : ouvre la carrosserie / met la pièce en surbrillance / la fait ressortir, puis cadre la caméra
     part(id) {
       const S = id ? PART3D[id] : null;
