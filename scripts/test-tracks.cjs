@@ -89,14 +89,15 @@ async function check(gl,day=false) {
       console.log('Atlas validé',gl);
     }
     await p.evaluate(id=>{
-      // Conditions imposées seulement à la simulation locale de ce test.
-      const mount=F1.racemap.mount;
-      F1.racemap.mount=(el,options)=>{
-        window.testSky=wx=>options.res.weather.forEach(w=>Object.assign(w,wx));
-        window.testSky({rain:0,cloud:0,wet:0});
-        return mount(el,options);
-      };
+      // Fixer les conditions avant que le jeu prépare la grille, la radio et les pneus.
       const {manager,state,store}=window.F1;
+      const createRace=manager.createRace;
+      manager.createRace=options=>{
+        const res=createRace({...options,seed:2027,wxSeed:2027,rainProb:0});
+        window.testSky=wx=>res.weather.forEach(w=>Object.assign(w,wx));
+        window.testSky({rain:0,cloud:0,wet:0});
+        return res;
+      };
       state.f1.next=state.f1.races.find(r=>r.circuitId===id);
       const mk=manager.market(state.f1);
       const cheapest=xs=>xs.sort((a,b)=>a.price-b.price)[0];
