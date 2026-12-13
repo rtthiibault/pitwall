@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T06:40:31.058Z",
+ "updated": "2026-12-13T07:10:34.608Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-13T07:10:31.058Z",
+ "next": "2026-12-13T07:40:34.608Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 71
+   "n": 70
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_bdqvlu",
+   "timestamp": "2026-12-13T06:48:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Voici ce que chaque pilote aurait dû payer pour sa Super Licence F1 en 2027",
+   "summary": "La conquête de son premier titre de champion du monde de Formule 1 aurait normalement dû s'accompagner d'une facture de plus de 1,1 million d'euros pour Kimi Antonelli au moment de renouveler sa Super Licence FIA. Mais le système de tarification de ce précieux…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/voici-ce-que-chaque-pilote-aurait-du-payer-pour-sa-super-licence-f1-en-2027,214231.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_38_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T07:10:34.608Z"
+  },
   {
    "id": "news_1kixjzn",
    "timestamp": "2026-12-13T05:57:00.000Z",
@@ -857,32 +870,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1444145_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T07:01:11.681Z"
-  },
-  {
-   "id": "news_1qsvfi6",
-   "timestamp": "2026-12-11T06:08:00.000Z",
-   "category": "PADDOCK",
-   "title": "Les excuses de Lambiase à Verstappen avant leur ultime victoire en F1",
-   "summary": "Gianpiero Lambiase a révélé avoir présenté ses excuses à Max Verstappen avant le départ du Grand Prix d'Abu Dhabi, tant leur dernier week-end de collaboration semblait prendre une tournure éloignée de celle dont ils avaient rêvé. Le Néerlandais est néanmoins…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-excuses-de-lambiase-a-verstappen-avant-leur-ultime-victoire-en-f1,214297.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_254_.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "max_verstappen"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-11T06:31:06.483Z"
   }
  ]
 }
