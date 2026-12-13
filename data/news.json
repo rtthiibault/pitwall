@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T05:40:24.712Z",
+ "updated": "2026-12-13T06:10:27.849Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-13T06:10:24.712Z",
+ "next": "2026-12-13T06:40:27.849Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1kixjzn",
+   "timestamp": "2026-12-13T05:57:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes F1 pourrait mettre fin à 64 années d'attente ce dimanche",
+   "summary": "Mercedes F1 pourrait conclure sa remarquable saison 2026 par une nouvelle distinction, cette fois en dehors des circuits. L'écurie de Brackley figure parmi les trois nommés pour le prestigieux prix de l'équipe sportive de l'année décerné par la BBC, dont la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-pourrait-mettre-fin-a-64-annees-d-attente-ce-dimanche,214279.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_102_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T06:10:27.849Z"
+  },
   {
    "id": "news_1cxp7zi",
    "timestamp": "2026-12-13T05:00:00.000Z",
@@ -869,19 +882,6 @@
     "impactLabel": "Cotes -5%",
     "teamId": "red_bull"
    },
-   "firstSeen": "2026-12-11T06:31:06.483Z"
-  },
-  {
-   "id": "news_15g7zuz",
-   "timestamp": "2026-12-11T06:00:04.000Z",
-   "category": "TECHNIQUE",
-   "title": "Pourquoi Alonso veut croire à un rebond d'Aston Martin en 2027",
-   "summary": "Quand Fernando Alonso est descendu de son AMR26 à Abu Dhabi, après sa 16e place, il n'a affiché ni soulagement ni satisfaction d'avoir au moins vu le drapeau à damier. Ce n'était pourtant que la sixième fois de la saison que les deux Aston Martin terminaient…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-fernando-alonso-croire-rebond-aston-martin-2027/10881829/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNO9G2/s6/fernando-alonso-aston-martin-r-2.jpg",
-   "impact": null,
    "firstSeen": "2026-12-11T06:31:06.483Z"
   }
  ]
