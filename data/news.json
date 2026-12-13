@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T09:10:49.411Z",
+ "updated": "2026-12-13T09:40:52.809Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-13T09:40:49.411Z",
+ "next": "2026-12-13T10:10:52.809Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_13bgze7",
+   "timestamp": "2026-12-13T09:17:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen compte désormais autant de victoires que les sept premiers champions du monde de F1 réunis",
+   "summary": "En remportant le Grand Prix d'Abu Dhabi, Max Verstappen a conclu sa saison 2026 de Formule 1 avec une cinquième victoire, portant son total en carrière à 76 succès. Le quadruple champion du monde compte désormais autant de victoires que les sept premiers…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-compte-desormais-autant-de-victoires-que-les-sept-premiers-champions,214316.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_301_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-13T09:40:52.809Z"
+  },
   {
    "id": "news_1it86jw",
    "timestamp": "2026-12-13T08:24:00.000Z",
@@ -857,19 +870,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bearman-Abou-Dhabi.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T08:01:20.934Z"
-  },
-  {
-   "id": "news_9i7w4h",
-   "timestamp": "2026-12-11T08:00:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Un bon point final pour Haas au Grand Prix d’Abou Dhabi",
-   "summary": "Pour la deuxième fois en trois ans, Esteban Ocon manquait à l’appel à Abou Dhabi. Remercié par Alpine avant la dernière manche fin 2024, mis au ban par Haas dès le Mexique cette année : pour des raisons diverses, le Normand n’a pas toujours pu profiter du feu…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/un-bon-point-final-pour-haas-au-grand-prix-dabou-dhabi.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bearman-Abou-Dhabi.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T08:31:25.388Z"
   }
  ]
 }
