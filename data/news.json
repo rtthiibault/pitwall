@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T09:15:56.313Z",
+ "updated": "2026-12-14T09:46:00.297Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T09:45:56.313Z",
+ "next": "2026-12-14T10:16:00.297Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_po25rv",
+   "timestamp": "2026-12-14T09:29:14.000Z",
+   "category": "PADDOCK",
+   "title": "Frédéric Vasseur démissionne de son poste de Team Principal de Ferrari",
+   "summary": "D’un lundi matin tranquille, ce 14 décembre est devenu le théâtre d’un véritable séisme pour le paddock de la Formule 1. À l’issue d’une saison quelque peu délicate pour Ferrari dans la catégorie reine, Frédéric Vasseur a pris la décision de remettre sa…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/frederic-vasseur-demissionne-de-son-poste-de-team-principal-de-ferrari.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/07/DPPI_00126012_472.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T09:46:00.297Z"
+  },
+  {
+   "id": "news_1o0ynz9",
+   "timestamp": "2026-12-14T09:26:00.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : Frédéric Vasseur démissionne de son poste de directeur de Ferrari",
+   "summary": "Coup de théâtre chez Ferrari à l'intersaison ! Frédéric Vasseur a présenté sa démission de ses fonctions de directeur d'écurie et de directeur général de la Scuderia, une décision acceptée avec effet immédiat par le constructeur italien. Le Français, qui…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-frederic-vasseur-demissionne-de-son-poste-de-directeur-de-ferrari,214364.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459787_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T09:46:00.297Z"
+  },
+  {
+   "id": "news_1j2qx5k",
+   "timestamp": "2026-12-14T09:25:34.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari annonce la démission de Frédéric Vasseur",
+   "summary": "... Continuez de lire",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/ferrari-annonce-demission-frederic-vasseur/10882694/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6Vy7vynY/s6/frederic-vasseur-ferrari-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T09:46:00.297Z"
+  },
   {
    "id": "news_e47nz1",
    "timestamp": "2026-12-14T09:00:00.000Z",
@@ -803,59 +842,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_32_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T08:06:27.671Z"
-  },
-  {
-   "id": "news_16ja32s",
-   "timestamp": "2026-12-12T07:25:24.000Z",
-   "category": "TECHNIQUE",
-   "title": "Hamilton : Ferrari aurait remporté le titre avec un meilleur moteur",
-   "summary": "Lewis Hamilton estime que Ferrari aurait remporté le titre mondial cette année avec une unité de puissance comparable à celle de Mercedes. Les Flèches d'Argent ont décroché leur neuvième titre constructeurs avec 191 points d'avance sur Ferrari, tandis que le…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-ferrari-aurait-remporte-titre-2026-avec-meilleur-moteur/10882097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8Zo432/s6/lewis-hamilton-ferrari.jpg",
-   "impact": {
-    "targetType": "engine",
-    "targetIds": [
-     "ferrari",
-     "haas",
-     "cadillac"
-    ],
-    "managerModifiers": {
-     "powerUnit": 2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.92,
-    "impactLabel": "Moteur +2 pts | Cotes -8%"
-   },
-   "firstSeen": "2026-12-12T07:36:23.868Z"
-  },
-  {
-   "id": "news_lzquuk",
-   "timestamp": "2026-12-12T06:33:00.000Z",
-   "category": "PADDOCK",
-   "title": "Wheatley et Newey veulent reformer leur tandem gagnant chez Aston Martin F1",
-   "summary": "Jonathan Wheatley entend s'appuyer sur la relation de confiance et la compréhension mutuelle développées avec Adrian Newey durant leurs dix-huit années de collaboration chez Red Bull Racing pour mener à bien sa nouvelle mission à la tête d'Aston Martin F1. Le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wheatley-et-newey-veulent-reformer-leur-tandem-gagnant-chez-aston-martin-f1,214321.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/04_conormcdphoto-z91_0988-edit__1__14x12_v3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T07:06:20.295Z"
-  },
-  {
-   "id": "news_h2eoh7",
-   "timestamp": "2026-12-12T06:00:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La FIA lance le Global Kart, un kart de compétition à moins de 4 000 euros, avec Kimi Antonelli comme ambassadeur",
-   "summary": "La FIA s’attaque au coût du karting. En marge de la semaine des Assemblées Générales organisée à Shanghai, son président Mohammed Ben Sulayem a dévoilé le Global Kart, un nouveau kart de compétition conçu pour faire baisser la facture des jeunes pilotes. Livré…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/autres-courses/la-fia-lance-le-global-kart-un-kart-de-competition-a-moins-de-4-000-euros-avec-kimi-antonelli-comme-ambassadeur.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/fia-global-kart.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T06:05:56.633Z"
   }
  ]
 }
