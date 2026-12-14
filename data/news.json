@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T06:15:15.169Z",
+ "updated": "2026-12-14T06:45:19.402Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T06:45:15.169Z",
+ "next": "2026-12-14T07:15:19.402Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 59
+   "n": 60
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1od3t49",
+   "timestamp": "2026-12-14T06:38:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ocon chez Aston Martin F1 : Stroll évoque la possibilité de travailler avec son ami",
+   "summary": "Lance Stroll n'écarte pas la possibilité de retrouver son ami de longue date Esteban Ocon au sein d'Aston Martin F1 à l'avenir, alors que le pilote français se retrouve sans volant depuis son éviction de Haas. Si l'écurie de Silverstone dispose pour l'instant…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ocon-chez-aston-martin-f1-stroll-evoque-la-possibilite-de-travailler-avec-son,214347.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1440620_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T06:45:19.402Z"
+  },
   {
    "id": "news_wf3au0",
    "timestamp": "2026-12-14T05:49:00.000Z",
@@ -843,19 +856,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_28_-7.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T16:33:13.784Z"
-  },
-  {
-   "id": "news_1umqmaw",
-   "timestamp": "2026-12-11T15:35:03.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull doit corriger un sérieux problème de \"dégradation\" cet hiver",
-   "summary": "Quand Max Verstappen a expliqué, après les qualifications du Grand Prix d'Italie en septembre, que sa voiture lui donnait l'impression d'être \"faite en papier\", il cherchait à décrire un problème technique qui contrarie Red Bull depuis des mois, et qui a…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/red-bull-serieux-probleme-degradation-corriger/10882096/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T16:03:09.733Z"
   }
  ]
 }
