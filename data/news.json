@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T17:47:27.821Z",
+ "updated": "2026-12-14T18:17:32.752Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T18:17:27.821Z",
+ "next": "2026-12-14T18:47:32.752Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 61
+   "n": 60
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_h7cgw",
+   "timestamp": "2026-12-14T18:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "L’année Formule 1 2026 à la Une du N°2592 d’AUTOhebdo",
+   "summary": "À la Une d’AUTOhebdo cette semaine : Notre grand bilan de la saison 2026 de Formule 1 Frédéric Vasseur quitte la Scuderia Ferrari Le covoiturage de Jacques Samalens Notre décryptage de la saison de Formule 2 Hommage à Clay Regazzoni, le pilote du peuple !…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/magazine/lannee-formule-1-2026-a-la-une-du-n2592-dautohebdo.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/1200x800-2592.png",
+   "impact": null,
+   "firstSeen": "2026-12-14T18:17:32.752Z"
+  },
   {
    "id": "news_q27oqe",
    "timestamp": "2026-12-14T17:19:00.000Z",
@@ -63,7 +76,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-14T17:47:27.821Z"
+   "firstSeen": "2026-12-14T18:17:32.752Z"
   },
   {
    "id": "news_13cd9de",
@@ -816,19 +829,6 @@
     "impactLabel": "Moteur -2 pts | Cotes +8%"
    },
    "firstSeen": "2026-12-12T15:07:37.122Z"
-  },
-  {
-   "id": "news_1mv7ode",
-   "timestamp": "2026-12-12T13:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Malgré son excellente saison, Lawson a identifié son point faible face à Lindblad",
-   "summary": "Auteur d'une remarquable saison 2026 de Formule 1 avec Racing Bulls, Liam Lawson a déjà identifié l'un de ses principaux axes de travail pour la trêve hivernale : améliorer ses performances en qualifications. Si le Néo-Zélandais a largement dominé son équipier…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/malgre-son-excellente-saison-lawson-a-identifie-son-point-faible-face-a,214189.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_110_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T14:07:28.424Z"
   }
  ]
 }
