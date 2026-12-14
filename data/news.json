@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T13:16:25.155Z",
+ "updated": "2026-12-14T13:46:29.509Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T13:46:25.155Z",
+ "next": "2026-12-14T14:16:29.509Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 62
+   "n": 63
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_183jo58",
+   "timestamp": "2026-12-14T13:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le départ de Lambiase a fait capoter un recrutement chez Williams F1",
+   "summary": "Williams F1 devra encore patienter jusqu'au début de l'année prochaine pour officialiser l'identité du nouvel ingénieur de course d'Alex Albon, après avoir échoué à recruter son premier choix, Tom Hart. L'ingénieur britannique a finalement décidé de rester…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-depart-de-lambiase-a-fait-capoter-un-recrutement-chez-williams-f1,214183.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1446705_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T13:46:29.509Z"
+  },
   {
    "id": "news_ftbyg0",
    "timestamp": "2026-12-14T12:59:57.000Z",
@@ -816,19 +829,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_797-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T12:06:57.085Z"
-  },
-  {
-   "id": "news_1tqbui8",
-   "timestamp": "2026-12-12T11:06:00.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff refuse encore de qualifier Antonelli de talent générationnel",
-   "summary": "Devenu le plus jeune champion du monde de l'histoire de la Formule 1 au terme d'une saison 2026 durant laquelle il aura dépassé toutes les attentes, Kimi Antonelli peut-il déjà être considéré comme un talent générationnel ? Malgré la précocité des succès de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-refuse-encore-de-qualifier-antonelli-de-talent-generationnel,214050.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_34_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T11:36:53.638Z"
   }
  ]
 }
