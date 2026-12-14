@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T16:17:12.208Z",
+ "updated": "2026-12-14T16:47:17.757Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T16:47:12.208Z",
+ "next": "2026-12-14T17:17:17.757Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_r2aow4",
+   "timestamp": "2026-12-14T16:29:00.000Z",
+   "category": "PADDOCK",
+   "title": "Zak Brown aborde 2027 avec une ambition claire : « Nous visons l’un des plus grands accomplissements du sport automobile »",
+   "summary": "Au terme d’une année 2026 que l’on pourrait qualifier de saison de transition, McLaren vise un retour en grande pompe en 2027. En cette fin d’année, Zak Brown, directeur exécutif de McLaren Racing, a d’abord dressé le bilan d’une saison prolifique certes, mais…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T16:47:17.757Z"
+  },
+  {
+   "id": "news_13cd9de",
+   "timestamp": "2026-12-14T16:15:46.000Z",
+   "category": "PADDOCK",
+   "title": "Qui pour remplacer Vasseur à la tête de Ferrari ?",
+   "summary": "Ferrari est à la recherche d'un nouveau directeur d'écurie, après la démission de Frédéric Vasseur ce lundi. Selon le communiqué annonçant le départ du Français, Benedetto Vigna, directeur général de Ferrari, assurera l'intérim pendant le processus. La…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/qui-pour-remplacer-vasseur-chez-ferrari-candidats/10882777/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmdnP10/s6/frederic-vasseur-ferrari-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T16:47:17.757Z"
+  },
   {
    "id": "news_1nsg2dl",
    "timestamp": "2026-12-14T15:50:00.000Z",
@@ -803,32 +829,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_166_.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T13:37:24.109Z"
-  },
-  {
-   "id": "news_1ba0weh",
-   "timestamp": "2026-12-12T12:32:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le 12 décembre 2021, Max Verstappen arrachait son premier titre dans l’ultime tour",
-   "summary": "Trois cent soixante-neuf points et demi chacun. Il fallait remonter à 1974 et au duel entre Emerson Fittipaldi et Clay Regazzoni pour retrouver deux prétendants à égalité parfaite avant la dernière manche de la saison. Après vingt et un Grands Prix ponctués…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/le-12-decembre-2021-max-verstappen-arrachait-son-premier-titre-dans-lultime-tour.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Max-Verstappen-Abou-Dhabi-2021.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T12:37:15.404Z"
-  },
-  {
-   "id": "news_18vulef",
-   "timestamp": "2026-12-12T12:12:00.000Z",
-   "category": "PADDOCK",
-   "title": "Abu Dhabi 2021, cinq ans déjà : comment cette soirée a changé la Formule 1",
-   "summary": "Il y a cinq ans jour pour jour, le 12 décembre 2021, le Grand Prix d'Abu Dhabi donnait lieu à l'une des conclusions de championnat les plus controversées de l'histoire de la Formule 1. Les décisions prises par Michael Masi concernant la procédure de voiture de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/abu-dhabi-2021-cinq-ans-deja-comment-cette-soiree-a-change-la-formule-1,214330.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/abu-dhabi-2021_2_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T12:37:15.404Z"
   }
  ]
 }
