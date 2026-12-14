@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T07:15:23.000Z",
+ "updated": "2026-12-14T07:45:28.304Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T07:45:23.000Z",
+ "next": "2026-12-14T08:15:28.304Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 58
+   "n": 57
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_18r4iuc",
+   "timestamp": "2026-12-14T07:23:00.000Z",
+   "category": "PADDOCK",
+   "title": "La fin de saison de Verstappen devrait effrayer ses rivaux selon Villeneuve",
+   "summary": "Jacques Villeneuve estime que la spectaculaire fin de saison 2026 de Max Verstappen devrait constituer une véritable source d'inquiétude pour ses adversaires à l'approche du prochain championnat du monde de Formule 1. Le champion du monde 1997 considère que…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-fin-de-saison-de-verstappen-devrait-effrayer-ses-rivaux-selon-villeneuve,214344.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_140_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T07:45:28.304Z"
+  },
   {
    "id": "news_hd7j9t",
    "timestamp": "2026-12-14T07:00:03.000Z",
@@ -843,19 +856,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1431905_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T18:33:30.871Z"
-  },
-  {
-   "id": "news_1hknmzr",
-   "timestamp": "2026-12-11T17:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren F1 devient la première écurie de course milliardaire en dollars selon Brown",
-   "summary": "McLaren serait devenue la première écurie de sport automobile à atteindre le milliard de dollars de chiffre d'affaires, soit environ 920 millions d'euros, selon son directeur général Zak Brown. Dix ans après son arrivée à la tête de la structure de Woking…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-f1-devient-la-premiere-ecurie-de-course-milliardaire-en-dollars-selon,214300.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_43_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T17:33:22.464Z"
   }
  ]
 }
