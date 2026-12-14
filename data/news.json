@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T18:17:32.752Z",
+ "updated": "2026-12-14T18:47:37.276Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T18:47:32.752Z",
+ "next": "2026-12-14T19:17:37.276Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1nbp7ry",
+   "timestamp": "2026-12-14T18:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "Colton Herta, un retour timide porteur d’espoir ?",
+   "summary": "Dire que la saison de Colton Herta en Formule 2 cette année n’a pas été optimale serait un sacré euphémisme. Le Californien a tenté sa chance dans l’antichambre de la Formule 1 après sept saisons passées en IndyCar, où il est devenu le plus jeune pilote à…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/monoplace/indycar/colton-herta-un-retour-timide-porteur-despoir.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_03326010_059-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T18:47:37.276Z"
+  },
   {
    "id": "news_h7cgw",
    "timestamp": "2026-12-14T18:00:00.000Z",
@@ -76,7 +89,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-14T18:17:32.752Z"
+   "firstSeen": "2026-12-14T18:47:37.276Z"
   },
   {
    "id": "news_13cd9de",
@@ -803,31 +816,6 @@
    "url": "https://www.autohebdo.fr/actualites/f1/max-verstappen-enterre-sa-red-bull-2026-je-ne-toucherai-plus-jamais-a-cette-voiture.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Max-Verstappen-conference-de-presse.jpg",
    "impact": null,
-   "firstSeen": "2026-12-12T15:07:37.122Z"
-  },
-  {
-   "id": "news_1lmrdmx",
-   "timestamp": "2026-12-12T14:41:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Watanabe regrette de quitter Honda F1 au plus mauvais moment",
-   "summary": "Koji Watanabe n'a pas caché sa peine au moment de quitter ses fonctions de président de Honda Racing Corporation, alors que le constructeur japonais vient de connaître une saison particulièrement difficile pour sa première année de collaboration avec Aston…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/watanabe-regrette-de-quitter-honda-f1-au-plus-mauvais-moment,214317.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_26_-5.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "aston_martin"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
-   },
    "firstSeen": "2026-12-12T15:07:37.122Z"
   }
  ]
