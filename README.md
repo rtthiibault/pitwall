@@ -248,6 +248,7 @@ node scripts/test-tracks.cjs
 node scripts/test-lighting.cjs
 node scripts/test-arcade.cjs
 node scripts/test-manager.cjs
+node scripts/test-career.cjs
 ```
 
 Le test des circuits lance une course à Sakhir et une à Spa, puis essaie le muret sans WebGL. Pour tester uniquement les commandes, lancez `PITWALL_CONTROLS_ONLY=1 node scripts/test-tracks.cjs`. Le test d’éclairage compare les pixels des 28 maquettes pendant les transitions entre temps clair, nuages, asphalte mouillé et pluie. Il vérifie aussi l’allumage progressif des cinq paires de feux.
@@ -557,23 +558,16 @@ Chaque photo de profil est entourée d'un anneau à la couleur de la ligue du F1
 
 ## Carrière (F1 Manager)
 
-Route `#/carriere` : bouton « Carrière » dans la barre du haut, tuile sur l'accueil (le F1 Manager classique ne contient aucun élément de la Carrière), bande « Mode Carrière » et compteurs propres (championnat, points, Grand Prix, course), menu en deux groupes (Saison : Championnat, Prochaine course ; Écurie). Sauvegarde indépendante (`state.career`) : écurie, pilotes, R&D, garage, muret, sponsors, Pass, PitCoins et quota de courses propres ; `F1.store.setMode()` choisit la partie, toutes les pages du Manager servent aux deux. Calendrier : chaque Grand Prix de la saison se court 3 fois (`RUNS_PER_GP`), points F1 au top 10 de chaque course pour tous les pilotes (championnat avec l'IA), puis Grand Prix suivant ; après le dernier, titre, palmarès et nouvelle saison avec la même écurie et le même développement. Onglet Championnat (classement, calendrier, palmarès), bande de progression sur le QG, carte Carrière dans le débriefing. Les ligues en ligne et le GP Hebdo restent propres au mode classique.
+La page `#/carriere` s’ouvre sur le recrutement si un contrat manque. Une écurie complète retrouve directement son week-end. Les dix rubriques de `js/careerdesk.js` et `css/career.css` partagent le studio 3D, la préparation et le comparateur du Manager (`js/teamdesk.js`). Sur mobile, le bouton à quatre cases déplie le menu.
+
+- **Contrats**. Comparez les écuries, le titulaire et le coéquipier, filtrez les offres accessibles et vérifiez le solde après signature. En saison 1, le marché compte quatre écuries et sept pilotes. Deux écuries et trois pilotes supplémentaires le rejoignent à chaque saison jusqu’à l’ouverture du plateau complet. Les contrats sont modifiables avant la première course et à la fin de chaque saison.
+- **Week-end**. Faites tourner la monoplace, explorez le circuit et consultez la météo tour par tour. Chaque Grand Prix commence par trois questions de la presse en une minute. Les réponses influencent la popularité et la forme. Un tour de qualification détermine ensuite la grille de chacune des trois courses (`RUNS_PER_GP`).
+- **Championnat et Duel**. Le classement cumule les points des dix premiers de chaque course. Filtrez les Grands Prix du calendrier 3D par avancement et retrouvez les résultats face au coéquipier. En fin de saison, le palmarès conserve le classement et la nouvelle saison reprend l’écurie et ses développements.
+- **Presse**. Les dépêches fictives suivent les déclarations, les qualifications et les résultats. Le journal conserve jusqu’à 80 articles (`career.cal.news`) et signale les nouveautés à la première lecture.
+- **Écurie**. Le bureau d’études, le garage, le muret, le bureau aéro et les sponsors utilisent la partie active sélectionnée par `F1.store.setMode()`. La Carrière (`state.career`) garde ses propres contrats, PitCoins, améliorations et courses gratuites. Le GP Hebdo et les ligues en ligne restent propres au mode classique.
+
+`scripts/test-career.cjs` utilise un profil temporaire et bloque les requêtes externes. Il couvre le recrutement, les qualifications, le départ, le passage au débriefing par « Passer » et le retour au week-end. Des résultats de test permettent ensuite de contrôler les filtres et le changement de saison. Les dix rubriques sont vérifiées de 320 à 1 440 px.
 
 ## Décor des circuits en course
 
 La carte 2D de course (`js/racemap.js`, option `scene`) affiche sous la piste le décor du circuit de la page d'accueil (`trackSvg`) : paysage (désert, ville, mer, forêt, montagne, nuit), lieux emblématiques peints ou dessinés. Le SVG est recalé sur la transformation du canvas à chaque redimensionnement (`viewBox` calculé depuis l'échelle et le décalage de la piste) ; les étiquettes des lieux sont sur un calque au-dessus des voitures. Valable pour le F1 Manager classique, la Carrière et le GP Hebdo ; masqué en style « 2D épurée ».
-
-## Carrière : nouvelle expérience (v2)
-
-Page propre (`pageCareer`, styles `css/career.css` : nuit bleue, or et ivoire, navigation horizontale). Onglets : Week-end, Championnat, Duel, Contrats, Bureau d'études, Garage, Muret, Sponsors.
-- **Départ modeste** : seules les 4 écuries les plus faibles et les 7 pilotes les moins bien notés sont proposés en saison 1 (+2 écuries et +3 pilotes par saison).
-- **Mercato** (`F1.store.careerOpen`) : écurie, pilote et coéquipier ne changent qu'avant la 1re course ou en fin de saison.
-- **Point presse obligatoire** par Grand Prix : 3 questions, 60 secondes ; popularité (prime de course jusqu'à +25 %) et forme du pilote (-3 à +3 sur rythme, combativité, régularité pour le Grand Prix).
-- **Qualifications** avant chaque course (tour propre, engagé, ou tout ou rien) : la grille de la course en découle (`createRace({ qualiOrder })`).
-- **Duel des coéquipiers** : qualifs, courses, points, historique course par course.
-
-## Carrière : presse et visuels
-
-- PitCoins : plus de solde dans la barre du haut ; chaque mode affiche le sien (bandeau du F1 Manager, en-tête de la Carrière), deux soldes séparés dans la sauvegarde.
-- Onglet **Presse** (`crPress`) aux codes de Paddock Wire (bandeau défilant, BREAKING, une, fil par jour, cote médiatique) : dépêches **fictives** générées au fil de la carrière (`crNewsMedia`, `crNewsQuali`, `crNewsRace`, rumeurs), tirées au hasard pour chaque joueur, avec les citations du point presse. Stockées dans `career.cal.news` (80 au plus).
-- Visuels : pilotes avec photo et numéro dans la typographie de l'écurie (en-tête, week-end, qualifs, championnat, contrats), les deux monoplaces du week-end avec leur numéro en grand.

@@ -244,7 +244,7 @@
       case 'amis': html = pageFriends(parts); break;
       case 'manager': if (parts[1] === 'passe') { location.replace('#/pass'); return; } html = pageManager(parts[1]); break;
       case 'pass': html = pagePass(); break;
-      case 'carriere': html = pageCareer(parts[1]); break;
+      case 'carriere': html = careerDesk.page(mgrCtx(), (S.f1 || S.season).races, parts[1], parts[2]); break;
       case 'paddock': html = pagePaddock(); F1.store.noteStat('pwVisits'); break;
       case 'succes': html = pageAch(); break;
       case 'profil': html = pageProfile(); break;
@@ -292,7 +292,8 @@
     if (r === 'mes-paris') mountBankroll();
     if (r === 'amis') mountFriends(parts);
     if (r === 'ligues') { grOffP = null; grMissing = false; if (parts[1] === 'l') mountLeaguePage(); else { mountLeagues(); mountLeagueDash(); } }
-    if (r === 'manager') desk.bind(mgrCtx,parts[2]);
+    if (isMgr) desk.bind(mgrCtx,r==='manager'?parts[2]:undefined);
+    if (r === 'carriere') careerDesk.bind();
     if (isMgr) mountManager(parts[1]);
     if (r === 'manager' && parts[1] === 'hebdo') mountWeekly(); else { stopWeekly(); if (r === 'manager') weeklyClaim(); }
   }
@@ -1507,8 +1508,6 @@
   const MG = () => F1.manager;
   const pcoin = `<span class="coin sm pcoin" title="PitCoins">${COIN_P}</span>`;
   const fmtPC = (n) => `${pcoin}${fmt(Math.round(n))}`;
-  // encart de solde, propre à chaque mode (les PitCoins du F1 Manager et de la Carrière sont séparés)
-  const pcWallet = (n, label) => `<div class="pc-wallet ${n < 0 ? 'neg' : ''}" title="PitCoins ${label}"><span class="coin pcoin">${COIN_P}</span><div><small>PitCoins · ${label}</small><b>${fmt(Math.round(n))}</b></div></div>`;
   function mgrRace() {
     const s = S.f1 || S.season;
     if (F1.store.getMode() === 'career') { const c = F1.store.career().cal; return s.races[Math.min(c.gp, s.races.length - 1)]; }
@@ -1653,7 +1652,7 @@
     const dryOnly = seq.every((t) => MG().isSlick(t)), ok = !dryOnly || new Set(seq).size >= 2;
     return `<div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div style="min-width:0"><div class="hq-name" style="font-size:18px">${flag(race.iso, 'sm')} ${esc(race.nameFr)}</div><div class="muted" style="font-size:12px">${esc(race.circuit)} · ${NL} tours</div></div></div>
       <div class="bulletin"><span>${weatherIcon(fc.icon, race)}</span><div><small>Radar météo · prévision</small><b>${esc(fc.sky)} · ${fc.temp} °C au départ</b></div></div>
-      ${isCareer() ? `<div class="fc-strip">${fl.laps.map((x) => `<i class="${x.kind}" title="Tour ${x.lap} : pluie ${x.p} %"></i>`).join('')}</div>` : desk.timeline(fl.laps,seq,stops)}
+      ${desk.timeline(fl.laps,seq,stops)}
       <div class="fc-segs">${fl.segs.map((g) => `<span>${weatherIcon(g.icon, race)} ${esc(g.txt)}</span>`).join('')}</div>
       <div class="muted" style="font-size:11px">Prévision à ± ${Math.round(NL * 0.15)} tours près : une averse annoncée peut arriver plus tôt, plus tard, ou ne pas venir.</div>
       <div class="ctraits">${w.traits.map(([l, v]) => `<div><small>${l}</small><b>${v}</b></div>`).join('')}</div>
@@ -1696,111 +1695,23 @@
   /* =====================================================================================
      CARRIÈRE — une expérience à part : week-end (point presse, qualifs, 3 courses), duel, contrats
      ===================================================================================== */
-  const CR_TABS = [['weekend', 'Week-end', '<path d="M4 20V5m0 0h11l-2 3 2 3H4"/>'], ['championnat', 'Championnat', '<path d="M8 4h8v5a4 4 0 0 1-8 0Z"/><path d="M12 13v4M8.5 20h7"/>'], ['duel', 'Duel', '<path d="M5 19 19 5M5 5l14 14"/>'],
-    ['presse', 'Presse', '<path d="M4 5h13v14H6a2 2 0 0 1-2-2Z"/><path d="M17 8h3v9a2 2 0 0 1-2 2M8 9h5M8 13h5M8 16h3"/>'], ['contrats', 'Contrats', '<path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>'], ['rd', 'Bureau d\'études', '<path d="M9 3v6l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9V3M8 3h8"/>'],
-    ['garage', 'Garage', '<path d="M3 21V9l9-6 9 6v12"/><path d="M7 21v-7h10v7"/>'], ['muret', 'Muret', '<path d="M5 14v-2a7 7 0 0 1 14 0v2"/><rect x="3.5" y="13" width="4" height="6" rx="1"/><rect x="16.5" y="13" width="4" height="6" rx="1"/>'],
-    ['aero', 'Bureau aéro', '<path d="M3 15h18M5 15l2-5h10l2 5"/><path d="M8 10V7M16 10V7"/>'], ['sponsors', 'Sponsors', '<path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/>']];
-  const crIco = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
   // écuries et pilotes accessibles : les plus faibles du plateau en début de carrière, un peu plus chaque saison
   function crAllowed(ctx) {
     const c = F1.store.career().cal, mk = ctx.mk;
     const teams = mk.chassis.slice().sort((a, b) => MG().carRating(MG().carStats(a, {}, {})) - MG().carRating(MG().carStats(b, {}, {}))).slice(0, Math.min(mk.chassis.length, 4 + 2 * (c.season - 1)));
     const drivers = mk.drivers.slice().sort((a, b) => a.rating - b.rating).slice(0, Math.min(mk.drivers.length, 7 + 3 * (c.season - 1)));
-    return { teams, drivers, tIds: new Set(teams.map((x) => x.id)), dIds: new Set(drivers.map((x) => x.id)) };
-  }
-  // pastille pilote : photo, numéro dans la typographie de l'écurie, nom
-  function crDrvChip(d, num, ch, role) {
-    const p = F1.visuals.portrait(d.id), team = ch ? ch.id : d.teamId, col = F1.teamColor(team);
-    return `<div class="crx-dc" style="--dc:${col}"><span class="crx-dc-ph"><i>${esc(d.code || '')}</i>${p ? `<img src="${esc(p.img)}" alt="" onerror="this.remove()">` : ''}</span>${num ? `<span class="crx-dc-n">${F1.num.html(num, team, { color: '#fff' })}</span>` : ''}<span class="crx-dc-t"><small>${role}</small><b>${esc(d.name)}</b></span></div>`;
+    return { teams, drivers };
   }
   const crNum = (id, team) => { const n = id === 'me' ? F1.store.mgr().number || (mgrCtx().drvM || {}).number : F1.num.ofDriver(id) || ((S.mk && S.mk.byDriver.get(id)) || {}).number; return n ? `<span class="crx-num">${F1.num.html(n, team, { color: 'currentColor' })}</span>` : ''; };
-  function pageCareer(tab) {
-    const ctx = mgrCtx(), { m, ch, drvM, mate } = ctx, c = F1.store.career().cal, s = S.f1 || S.season, N = s.races.length;
-    const signed = !!(ch && drvM && mate);
-    if (!signed) tab = 'contrats';
-    tab = tab || 'weekend';
-    const col = ch ? F1.teamColor(ch.id) : '#e9be3e';
-    const st = F1.store.careerStandings(), myPos = st.findIndex((x) => x.id === 'me') + 1;
-    const race = mgrRace();
-    const formTxt = (f) => (f >= 2 ? 'En feu' : f >= 1 ? 'Confiant' : f <= -2 ? 'Sous pression' : f <= -1 ? 'Tendu' : 'Neutre');
-    const pop = c.pop || 40;
-    const ring = (v, lbl, sub) => `<div class="crx-ring" style="--v:${v}"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" class="t"/><circle cx="22" cy="22" r="19" class="v" pathLength="100" stroke-dasharray="${v} 100"/></svg><b>${v}</b><span><small>${lbl}</small>${sub}</span></div>`;
-    const head = `<header class="crx-head" style="--tc:${col}">${ch ? `<div class="crx-head-car" aria-hidden="true">${F1.visuals.car(ch.id, { view: 'side', shadow: false, number: m.number || (drvM && drvM.number), numTeam: ch.id, sponsor: livery(m) })}</div>` : `<div class="pit-game-art" aria-hidden="true">${hub.art('singapour')}</div>`}
-        <div class="crx-id"><span class="crx-kicker">${CAREER_ICON}Carrière · saison ${c.over ? c.over.season : c.season}</span>
-          <h1>${ch ? esc(ch.name) : 'Nouvelle écurie'}</h1>
-          ${drvM ? `<div class="crx-drivers">${crDrvChip(drvM, m.number || drvM.number, ch, 'Pilote')}${mate ? crDrvChip(mate, mate.number, ch, 'Coéquipier') : ''}</div>` : '<p>Signez une écurie et deux pilotes pour lancer la saison.</p>'}${pcWallet(m.pc, 'Carrière')}</div>
-        <div class="crx-stats">${ring(pop, 'Popularité', pop >= 70 ? 'Star du paddock' : pop >= 50 ? 'Apprécié' : pop >= 30 ? 'Discret' : 'Contesté')}
-          <div class="crx-stat"><small>Forme</small><b class="${(drvM && drvM.form) > 0 ? 'up' : (drvM && drvM.form) < 0 ? 'down' : ''}">${formTxt(c.form || 0)}</b><span>${c.form > 0 ? '+' : ''}${c.form || 0} pour ce Grand Prix</span></div>
-          <div class="crx-stat"><small>Championnat</small><b>${myPos ? 'P' + myPos : '—'}</b><span>${c.pts.me || 0} points</span></div>
-          <div class="crx-stat"><small>Calendrier</small><b>${c.over ? 'Fin' : `${c.gp + 1}<i>/${N}</i>`}</b><span>${c.over ? 'Saison bouclée' : esc(race.nameFr.replace('Grand Prix', 'GP'))}</span></div>
-          <div class="crx-stat"><small>Courses</small><b>${F1.store.racesLeft()}<i>/${F1.store.racesPerDay()}</i></b><span>gratuites disponibles</span></div></div>
-      </header>
-      <nav class="crx-nav" aria-label="Sections de la Carrière">${CR_TABS.map(([k, l, ic]) => `<a href="#/carriere/${k}" class="${k === tab ? 'on' : ''}${!signed && k !== 'contrats' ? ' off' : ''}"${k === tab ? ' aria-current="page"' : ''}>${crIco(ic)}<span>${l}</span></a>`).join('')}</nav>`;
-    let body = '';
-    if (tab === 'weekend') body = crWeekend(ctx);
-    else if (tab === 'championnat') body = mgrChampionship(ctx);
-    else if (tab === 'duel') body = crDuel(ctx);
-    else if (tab === 'presse') body = crPress(ctx);
-    else if (tab === 'contrats') body = crContracts(ctx);
-    else if (tab === 'rd') body = `<div class="rd-team" style="--tc:${col};--tc-ink:${inkOn(col)}">${mgrRD(ctx)}</div>`;
-    else if (tab === 'garage') body = mgrGarage(ctx);
-    else if (tab === 'muret') body = mgrStaff(ctx);
-    else if (tab === 'aero') body = mgrAero(ctx);
-    else if (tab === 'sponsors') body = mgrSponsors(ctx);
-    const html = `<div class="hq crx" style="--tc:${col};--tc-ink:${inkOn(col)}">${head}<div class="crx-body">${body}</div></div>`;
-    return html.replace(/href="#\/manager/g, 'href="#/carriere');
+  // Un nouveau contrat ouvre le prochain poste vacant. Un remplacement laisse le marché affiché.
+  function afterContract(ctx) {
+    if (isCareer() && careerDesk.nextRole(ctx)) {
+      const role = careerDesk.nextRole(mgrCtx());
+      history.replaceState(history.state, '', role ? '#/carriere/contrats/' + role[0] : '#/carriere/weekend');
+      window.scrollTo(0, 0);
+    }
+    route();
   }
-
-  // ---------- Week-end : point presse → qualifications → course (×3 par Grand Prix) ----------
-  function crWeekend(ctx) {
-    const c = F1.store.career().cal, R = F1.store.RUNS_PER_GP, race = mgrRace(), s = S.f1 || S.season, N = s.races.length;
-    if (c.over) return careerStrip(ctx);
-    const media = c.mediaGp === c.gp, q = F1.store.careerQualiFor();
-    const gpRec = c.gps.find((g) => g.season === c.season && g.gp === c.gp);
-    const step = (n, state, title, txt, act) => `<li class="crx-step ${state}"><span class="crx-n">${state === 'done' ? '✓' : n}</span><div><b>${title}</b><span>${txt}</span></div>${act || ''}</li>`;
-    const steps = `<ol class="crx-steps">
-      ${step(1, media ? 'done' : 'now', 'Point presse', media ? `Forme ${c.form > 0 ? '+' : ''}${c.form} · popularité ${c.pop}` : 'Trois questions, une minute : obligatoire avant les qualifs', media ? '' : '<button class="btn" data-action="cr-media">Répondre aux médias</button>')}
-      ${step(2, q ? 'done' : media ? 'now' : 'wait', `Qualifications · course ${c.run + 1}`, q ? `Vous partez <b>P${q.myPos}</b>${q.matePos ? ` · coéquipier P${q.matePos}` : ''}` : 'Un tour lancé fixe votre place sur la grille', !q && media ? '<button class="btn" data-action="cr-quali">Lancer les qualifs</button>' : '')}
-      ${step(3, q ? 'now' : 'wait', `Course ${c.run + 1} sur ${R}`, q ? `${MG().lapsOf(race)} tours · départ P${q.myPos}` : 'Disponible après les qualifications', q ? raceButton('btn crx-go') : '')}
-    </ol>`;
-    const runs = Array.from({ length: R }, (_, i) => { const r = gpRec && gpRec.res[i]; return `<div class="crx-run ${r ? 'done' : i === c.run ? 'next' : ''}"><small>Course ${i + 1}</small><b>${r ? (r.dnf ? 'Abandon' : 'P' + r.pos) : i === c.run ? 'À venir' : '—'}</b><span>${r ? `${r.q ? 'parti P' + r.q + ' · ' : ''}+${r.pts} pts` : ''}</span></div>`; }).join('');
-    const map = F1.atlas.button(race.circuitId) || (race.circuitId ? trackSvg(race.circuitId, F1.teamColor(ctx.ch.id), true) : '');
-    return `<section class="crx-gp"><div class="crx-gp-l"><small>Grand Prix ${c.gp + 1} sur ${N} · ${esc(race.circuit || '')}</small><h2>${flag(race.iso, 'lg')} ${esc(race.nameFr)}</h2>${steps}</div>
-        <figure class="crx-gp-map hx-map">${map}</figure></section>
-      <div class="crx-line">${crPilotCard(ctx, ctx.drvM, F1.store.mgr().number || ctx.drvM.number, 'Votre pilote', q && q.myPos, true)}${ctx.mate ? crPilotCard(ctx, ctx.mate, ctx.mate.number, 'Coéquipier', q && q.matePos, false) : ''}</div>
-      <div class="crx-runs">${runs}</div>
-      <div class="crx-two"><section class="crx-card">${crDuelMini(ctx)}</section><section class="crx-card">${crPressLog(c)}</section></div>
-      <section class="crx-card crx-prep"><header><h3>Préparation de la course</h3><span>Réglage aéro, pneus et stratégie : ils s'appliquent aux qualifs et à la course</span></header><div class="p-week"><div class="pnl-b">${weekendBody(ctx)}</div></div></section>`;
-  }
-  // fiche pilote : numéro géant dans la typographie de l'écurie, photo, monoplace, jauges et place sur la grille
-  function crPilotCard(ctx, d, n, role, gridPos, mine) {
-    const team = ctx.ch.id, col = F1.teamColor(team), pt = F1.visuals.portrait(d.id), c = F1.store.career().cal;
-    const bar = (l, v) => `<div class="cpc-bar"><small>${l}</small><span><i style="width:${Math.max(4, Math.min(100, (v - 50) * 2))}%"></i></span><b>${Math.round(v)}</b></div>`;
-    const form = mine && c.form ? `<span class="cpc-form ${c.form > 0 ? 'up' : 'down'}">Forme ${c.form > 0 ? '+' : ''}${c.form}</span>` : '';
-    return `<article class="cpc" style="--dc:${col};--di:${inkOn(col)}">
-      <div class="cpc-num" aria-hidden="true">${n ? F1.num.html(n, team, { color: 'currentColor' }) : ''}</div>
-      <div class="cpc-stripe" aria-hidden="true"></div>
-      <header class="cpc-h"><span class="cpc-ph"><i>${esc(d.code || '')}</i>${pt ? `<img src="${esc(pt.img)}" alt="" onerror="this.remove()">` : ''}</span>
-        <div class="cpc-id"><small>${role} · ${esc(ctx.ch.name)}</small><b>${esc(d.given || '')} <strong>${esc(d.family || d.name)}</strong></b>${form}</div>
-        ${n ? `<span class="cpc-plate">${F1.num.html(n, team, { color: 'currentColor' })}</span>` : ''}</header>
-      <div class="cpc-car">${F1.visuals.car(team, { view: 'side', shadow: false, number: n, numTeam: team, sponsor: livery(F1.store.mgr()) })}</div>
-      <div class="cpc-f"><div class="cpc-bars">${bar('Rythme', d.pace)}${bar('Combativité', d.craft)}${bar('Régularité', d.cons)}</div>
-        <div class="cpc-grid"><small>${gridPos ? 'Grille' : 'Note'}</small><b>${gridPos ? 'P' + gridPos : d.rating}</b></div></div></article>`;
-  }
-  // revue de presse du week-end : les dernières dépêches, dont celles qui citent le pilote
-  function crPressLog(c) {
-    const items = (c.news || []).slice(0, 5), CAT = { presse: 'Presse', qualif: 'Qualifs', course: 'Course', rumeur: 'Rumeur' };
-    return `<header><h3>Revue de presse</h3><a href="#/carriere/presse">Toutes les dépêches</a></header><div class="crx-pop"><i style="width:${c.pop}%"></i></div><small class="muted crx-popl">Popularité ${c.pop} / 100</small>
-      ${items.length ? `<ul class="crx-news">${items.map((x) => `<li class="${x.quote ? 'q' : ''}"><span class="crx-news-c c-${x.cat}">${CAT[x.cat] || 'Presse'}</span><div><b>${esc(x.title)}</b>${x.quote ? `<q>${esc(x.quote)}</q>` : ''}<small>${esc(x.src)} · ${pwAgo(x.t)}</small></div></li>`).join('')}</ul>`
-        : '<p class="muted">Aucune dépêche pour l\'instant : répondez aux médias pour faire parler de vous.</p>'}`;
-  }
-  function crPressLogOld(c) {
-    const last = c.media.slice(0, 4);
-    return `<header><h3>Revue de presse</h3><span>Popularité ${c.pop} / 100</span></header><div class="crx-pop"><i style="width:${c.pop}%"></i></div>
-      ${last.length ? `<ul class="crx-press">${last.map((x) => `<li><span>Saison ${x.season} · GP ${x.gp + 1}</span><b class="${x.pop >= 0 ? 'up' : 'down'}">${x.pop >= 0 ? '+' : ''}${x.pop} popularité</b><b class="${x.form >= 0 ? 'up' : 'down'}">forme ${x.form >= 0 ? '+' : ''}${x.form}</b></li>`).join('')}</ul>` : '<p class="muted">Aucune conférence de presse pour l\'instant.</p>'}
-      <p class="muted crx-note">La popularité augmente la prime de chaque course (jusqu'à +25 %). La forme agit sur le rythme, la combativité et la régularité du pilote pendant tout le Grand Prix.</p>`;
-  }
-
 
   /* ---------- Presse de la Carrière : actualités fictives, générées au fil de la saison ----------
      Chaque joueur obtient ses propres articles (tirages aléatoires), écrits à partir de ses résultats et de ses déclarations. */
@@ -1857,45 +1768,6 @@
     }
     if (rec.career && rec.career.seasonDone) crNewsPost('course', rec.career.myPos === 1 ? `${v.nom} champion du monde !` : `Saison ${v.saison} bouclée : ${v.nom} P${rec.career.myPos} au championnat`, `Fin de saison pour ${v.ecurie}. ${rec.career.myPos === 1 ? 'Un titre historique pour une écurie modeste.' : 'Rendez-vous la saison prochaine pour viser plus haut.'}`, { hot: true });
   }
-  const CR_CAT = { presse: ['pad', 'Presse'], qualif: ['tech', 'Qualifs'], course: ['reg', 'Course'], rumeur: ['wx', 'Rumeur'] };
-  function crPressVisual(x) {
-    // monoplace de l'écurie en fond, photo du pilote par-dessus (retirée si elle ne charge pas)
-    const p = x.drv && F1.visuals.portrait(x.drv);
-    return `<div class="crp-vis">${x.team ? `<div class="pw-car">${F1.visuals.car(x.team, { view: 'side', shadow: false })}</div>` : ''}${p ? `<img class="pw-img portrait" src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</div>`;
-  }
-  function crPress(ctx) {
-    const c = F1.store.career().cal, items = c.news || [], col = ctx.ch ? F1.teamColor(ctx.ch.id) : '#e9be3e';
-    const seen = c.newsSeen || 0; c.newsSeen = Date.now(); F1.store.save();
-    const isNew = (x) => x.t > seen;
-    const ago = (t) => pwAgo(t);
-    const num = (x) => { const n = x.drv === (ctx.drvM && ctx.drvM.id) ? F1.store.mgr().number || ctx.drvM.number : x.drv && F1.num.ofDriver(x.drv); return n ? `<div class="pwb-num">${F1.num.html(n, x.team || 'red_bull', { color: 'currentColor' })}</div>` : ''; };
-    if (!items.length) return `<section class="pdw-page crx-press"><div class="pdw-hero"><div class="pdw-title">${PW_ICON}<h1 class="pdw-word">Paddock Wire · Carrière</h1></div><p class="muted">Les journalistes suivent votre écurie : conférences de presse, qualifs, courses et rumeurs apparaîtront ici au fil de la saison.</p></div><div class="empty">Aucune dépêche pour l'instant. Répondez aux médias avant le premier Grand Prix.</div></section>`;
-    const tick = items.slice(0, 12).map((x) => `<a><time>${new Date(x.t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</time>${esc(x.title)}</a>`).join('<span class="pw-sep">◆</span>');
-    const brk = items.find((x) => x.hot) || items[0], tops = items.filter((x) => x !== brk).slice(0, 3);
-    const tag = (x) => x.tag ? `<span class="pw-tag" style="--tc:${col}">${esc(x.tag)}</span>` : '';
-    const cat = (x) => CR_CAT[x.cat] || CR_CAT.presse;
-    const breaking = `<article class="pwb" style="--tc:${col};--ti:${inkOn(col)}"><div class="pwb-bg"></div><div class="pwb-vis">${crPressVisual(brk)}</div>${num(brk)}
-      <div class="pwb-top"><span class="pwb-alert"><i></i>Alerte paddock</span><b class="pwb-word">Breaking</b></div>
-      <div class="pwb-body"><div class="pwb-meta"><span class="pdw-cat ${cat(brk)[0]}">${cat(brk)[1]}</span><span>${esc(brk.src)}</span><time>${ago(brk.t)}</time>${isNew(brk) ? '<span class="pw-new">Nouveau</span>' : ''}</div>
-        <h2 class="pwb-head">${esc(brk.title)}</h2><p class="pwb-sub">${esc(brk.body)}</p>${brk.quote ? `<blockquote class="crp-quote">« ${esc(brk.quote)} »</blockquote>` : ''}<div class="pwb-foot"><div class="pw-tags">${tag(brk)}</div></div></div></article>`;
-    const top = (x) => `<div class="pwt" style="--tc:${col}"><div class="pwt-vis">${crPressVisual(x)}<span class="pdw-cat ${cat(x)[0]}">${cat(x)[1]}</span></div><div class="pwt-b"><div class="pwt-meta"><span>${esc(x.src)}</span><time>${ago(x.t)}</time>${isNew(x) ? '<span class="pw-new">Nouveau</span>' : ''}</div><h3>${esc(x.title)}</h3><div class="pw-tags">${tag(x)}</div></div></div>`;
-    const dayKey = (t) => { const x = new Date(t), td = new Date(); const diff = Math.round((new Date(td.toDateString()) - new Date(x.toDateString())) / 864e5); return diff === 0 ? "Aujourd'hui" : diff === 1 ? 'Hier' : x.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }); };
-    const groups = []; items.forEach((x) => { const k = dayKey(x.t); const g = groups[groups.length - 1]; if (g && g.k === k) g.items.push(x); else groups.push({ k, items: [x] }); });
-    const row = (x) => `<article class="pwr ${isNew(x) ? 'new' : ''}" style="--tc:${col}"><div class="pwr-time"><b>${new Date(x.t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</b><small>${ago(x.t)}</small></div><i class="pwr-dot"></i>
-      <div class="pwr-card"><div class="pwr-main"><header class="pdw-meta"><span class="pdw-cat ${cat(x)[0]}">${cat(x)[1]}</span><span>${esc(x.src)}</span>${isNew(x) ? '<span class="pw-new">Nouveau</span>' : ''}</header>
-        <h3>${esc(x.title)}</h3><p>${esc(x.body)}</p>${x.quote ? `<blockquote class="crp-quote">« ${esc(x.quote)} »</blockquote>` : ''}<div class="pw-tags">${tag(x)}</div></div><div class="pwr-vis">${crPressVisual(x)}</div></div></article>`;
-    const quotes = c.media.length ? items.filter((x) => x.quote).slice(0, 5).map((x) => `<li><q>${esc(x.quote)}</q><small>${esc(x.src)} · ${ago(x.t)}</small></li>`).join('') : '';
-    const side = `<aside class="pdw-side"><div class="card pdw-board"><div class="pdw-bh"><h3>Cote médiatique</h3><span class="muted">${esc((ctx.drvM || {}).name || '')}</span></div>
-        <div class="crp-meter"><b>${c.pop}</b><small>/ 100 popularité</small><div class="crx-pop"><i style="width:${c.pop}%"></i></div></div>
-        <div class="crp-meter"><b class="${c.form > 0 ? 'up' : c.form < 0 ? 'down' : ''}">${c.form > 0 ? '+' : ''}${c.form}</b><small>forme pour ce Grand Prix</small></div>
-        ${quotes ? `<h4>Vos déclarations</h4><ul class="crp-quotes">${quotes}</ul>` : ''}</div>
-      <details class="card pdw-how"><summary>D'où viennent ces dépêches ?</summary><ul><li>Ce sont des <b>actualités fictives</b>, écrites au fil de votre carrière : vos conférences de presse, vos qualifs, vos courses, et les rumeurs du paddock.</li><li>Elles sont tirées au hasard pour chaque joueur : deux carrières ne racontent jamais la même histoire.</li></ul></details></aside>`;
-    return `<section class="pdw-page crx-press"><div class="pdw-hero"><div class="pdw-title">${PW_ICON}<h1 class="pdw-word">Paddock Wire · Carrière</h1></div><p class="muted">Ce que la presse raconte de votre écurie. Dépêches fictives, propres à votre carrière.</p></div>
-      <div class="pw-ticker"><span class="pw-onair"><i></i>En direct</span><div class="pw-tk"><div class="pw-tk-in">${tick}<span class="pw-sep">◆</span>${tick}</div></div></div>
-      ${breaking}${tops.length ? `<div class="pwt-row">${tops.map(top).join('')}</div>` : ''}
-      <div class="pdw-grid"><div class="pdw-feed">${groups.map((g) => `<section class="pw-day"><h4 class="pw-day-h">${esc(g.k)}<span>${g.items.length} dépêche${g.items.length > 1 ? 's' : ''}</span></h4>${g.items.map(row).join('')}</section>`).join('')}</div>${side}</div></section>`;
-  }
-
   // ---------- Point presse : 3 questions, 60 secondes ----------
   const CR_Q = [
     ['Votre monoplace est l\'une des plus lentes du plateau. Quel est l\'objectif ce week-end ?', [['Marquer des points, rien de moins.', 4, -1], ['Progresser course après course, sans brûler les étapes.', 1, 2], ['On fera avec ce qu\'on a.', -3, 0]]],
@@ -1978,70 +1850,6 @@
     requestAnimationFrame(tick);
   }
 
-  // ---------- Duel entre coéquipiers ----------
-  function crDuelData(ctx) {
-    const c = F1.store.career().cal, mate = ctx.mate;
-    const mePts = c.pts.me || 0, matePts = mate ? c.pts[mate.id] || 0 : 0;
-    const res = c.gps.filter((g) => g.season === c.season).flatMap((g) => g.res);
-    return { q: c.duel.q, r: c.duel.r, pts: [mePts, matePts], res };
-  }
-  function crDuelMini(ctx) {
-    if (!ctx.mate) return '<header><h3>Duel des coéquipiers</h3></header><p class="muted">Signez un coéquipier dans Contrats.</p>';
-    const d = crDuelData(ctx), bar = (a, b) => { const t = a + b || 1; return `<div class="crd-bar"><i style="width:${(a / t) * 100}%"></i></div>`; };
-    return `<header><h3>Duel des coéquipiers</h3><a href="#/carriere/duel">Détail</a></header>
-      ${[['Qualifs', d.q], ['Courses', d.r], ['Points', d.pts]].map(([l, v]) => `<div class="crd-row"><b>${v[0]}</b><div><small>${l}</small>${bar(v[0], v[1])}</div><b>${v[1]}</b></div>`).join('')}
-      <div class="crd-names"><span>${esc(ctx.drvM.family || ctx.drvM.name)}</span><span>${esc(ctx.mate.family || ctx.mate.name)}</span></div>`;
-  }
-  function crDuel(ctx) {
-    if (!ctx.mate) return '<div class="crx-card"><p>Signez un coéquipier dans l\'onglet Contrats pour lancer le duel.</p></div>';
-    const d = crDuelData(ctx), me = ctx.drvM, mt = ctx.mate, col = F1.teamColor(ctx.ch.id);
-    const side = (x, num, win) => { const p = F1.visuals.portrait(x.id); return `<div class="crd-side ${win ? 'lead' : ''}"><div class="crd-ph"><i>${esc(x.code || (x.name || '?').slice(0, 3).toUpperCase())}</i>${p ? `<img src="${esc(p.img)}" alt="" onerror="this.remove()">` : ''}</div>${num ? `<span class="crd-num">${F1.num.html(num, ctx.ch.id, { color: '#fff' })}</span>` : ''}<h3>${esc(x.name)}</h3><span>Note ${x.rating}</span></div>`; };
-    const tot = d.q[0] + d.r[0] - d.q[1] - d.r[1];
-    const cell = (a, b) => `<td class="${a > b ? 'win' : ''}">${a}</td><td class="${b > a ? 'win' : ''}">${b}</td>`;
-    const lines = d.res.slice(-12).map((r, i) => `<div class="crd-h"><span>${i + 1}</span><b class="${(r.dnf ? 99 : r.pos) < (r.mate === 'AB' ? 99 : r.mate || 99) ? 'win' : ''}">${r.dnf ? 'AB' : 'P' + r.pos}</b><b class="${(r.mate === 'AB' ? 99 : r.mate || 99) < (r.dnf ? 99 : r.pos) ? 'win' : ''}">${r.mate == null ? '—' : r.mate === 'AB' ? 'AB' : 'P' + r.mate}</b></div>`).join('');
-    return `<section class="crd" style="--tc:${col}">${side(me, F1.store.mgr().number || me.number, tot > 0)}
-        <div class="crd-mid"><small>Saison ${F1.store.career().cal.season}</small><b class="crd-score">${d.q[0] + d.r[0]}<i>–</i>${d.q[1] + d.r[1]}</b><span>${tot > 0 ? 'Vous menez le duel' : tot < 0 ? 'Votre coéquipier mène' : 'Égalité parfaite'}</span>
-          <table class="crd-tbl"><tbody><tr><th>Qualifs</th>${cell(...d.q)}</tr><tr><th>Courses</th>${cell(...d.r)}</tr><tr><th>Points</th>${cell(...d.pts)}</tr></tbody></table></div>
-        ${side(mt, mt.number, tot < 0)}</section>
-      <section class="crx-card"><header><h3>Course par course</h3><span>Vous · coéquipier</span></header>${lines ? `<div class="crd-hist">${lines}</div>` : '<p class="muted">Aucune course disputée cette saison.</p>'}</section>`;
-  }
-
-  // ---------- Contrats : écurie, pilote, coéquipier (mercato) ----------
-  function crContracts(ctx) {
-    const { m, mk, ch, drvM, mate } = ctx, c = F1.store.career().cal, open = F1.store.careerOpen(), al = crAllowed(ctx);
-    const lockMsg = open ? `<div class="crx-merc on">${crIco('<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>')}<div><b>Mercato ouvert</b><span>Choisissez votre écurie et vos deux pilotes. Dès la première course, les contrats sont figés jusqu'à la fin de la saison.</span></div></div>`
-      : `<div class="crx-merc">${crIco('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>')}<div><b>Mercato fermé</b><span>Écurie et pilotes sont sous contrat jusqu'à la fin de la saison ${c.season}.</span></div></div>`;
-    const cur = `<div class="crc-cur">${[['Écurie', ch ? ch.name : 'À signer', ch ? F1.teamColor(ch.id) : '#555', ch ? `Note voiture ${MG().carRating(ctx.car)}` : ''], ['Pilote', drvM ? drvM.name : 'À signer', ch ? F1.teamColor(ch.id) : '#555', drvM ? `Note ${drvM.rating}` : ''], ['Coéquipier', mate ? mate.name : 'À signer', ch ? F1.teamColor(ch.id) : '#555', mate ? `Note ${mate.rating}` : '']].map(([l, v, cc, sub]) => `<div class="crc-slot" style="--cc:${cc}"><small>${l}</small><b>${esc(v)}</b><span>${sub}</span></div>`).join('')}</div>`;
-    if (!open) return lockMsg + cur;
-    const tCards = al.teams.map((t) => { const own = ch && ch.id === t.id, car = MG().carStats(t, {}, {}); return `<div class="crc-card ${own ? 'own' : ''}" style="--cc:${F1.teamColor(t.id)}"><div class="crc-car">${F1.visuals.car(t.id, { view: 'side', shadow: false })}</div><b>${esc(t.name)}</b><span>Note voiture ${MG().carRating(car)} · vitesse ${Math.round(car.speed)} · appui ${Math.round(car.df)}</span>
-      <div class="crc-foot"><b>${fmtPC(t.price)}</b>${own ? '<span class="chip green">Sous contrat</span>' : `<button class="btn sm" data-action="m-buy-c" data-id="${esc(t.id)}" ${t.price - resaleC(ctx) > m.pc + 1e-9 ? 'disabled' : ''}>Signer</button>`}</div></div>`; }).join('');
-    const dCard = (d, role) => { const x = MG().withExperience(d, m.drvXp), price = role === 'mate' ? MG().mateValue(d) : MG().driverPrice(x), own = role === 'mate' ? mate && mate.id === d.id : drvM && drvM.id === d.id, other = role === 'mate' ? drvM && drvM.id === d.id : mate && mate.id === d.id, p = F1.visuals.portrait(d.id);
-      return `<div class="crc-dr ${own ? 'own' : ''}" style="--cc:${F1.teamColor(d.teamId)}"><div class="crc-ph">${p ? `<img src="${esc(p.img)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<i>${esc(d.code || '')}</i></div><div class="crc-dn"><b>${d.number ? `<span class="crx-num" style="color:${F1.teamColor(d.teamId)}">${F1.num.html(d.number, d.teamId, { color: 'currentColor' })}</span>` : ''}${esc(d.name)}</b><span>${x.exp.age} ans · ${esc(x.exp.label)}</span></div><b class="crc-rt">${x.rating}</b>
-        <div class="crc-act">${own ? '<span class="chip green">Signé</span>' : other ? '<span class="chip">Déjà pris</span>' : `<button class="btn sm" data-action="${role === 'mate' ? 'mate-buy' : 'm-buy-d'}" data-id="${esc(d.id)}">${fmtPC(price)}</button>`}</div></div>`; };
-    return `${lockMsg}${cur}
-      <section class="crx-sec"><header><h2>1. Écurie</h2><span>Seules les ${al.teams.length} écuries les plus modestes du plateau acceptent un manager débutant${c.season > 1 ? ' (de nouvelles portes s\'ouvrent chaque saison)' : ''}.</span></header><div class="crc-grid">${tCards}</div></section>
-      <section class="crx-sec"><header><h2>2. Pilote titulaire</h2><span>Pilotes peu expérimentés ou en manque de résultats : à vous de les faire grandir.</span></header><div class="crc-list">${al.drivers.map((d) => dCard(d, 'drv')).join('')}</div></section>
-      <section class="crx-sec"><header><h2>3. Coéquipier</h2><span>Le second baquet : votre premier rival dans le duel interne.</span></header><div class="crc-list">${al.drivers.map((d) => dCard(d, 'mate')).join('')}</div></section>`;
-  }
-
-  /* ---------- Carrière : progression dans le calendrier, championnat ---------- */
-  function careerStrip(ctx) {
-    const c = F1.store.career().cal, s = S.f1 || S.season, N = s.races.length, R = F1.store.RUNS_PER_GP;
-    const st = F1.store.careerStandings(), myPos = st.findIndex((x) => x.id === 'me') + 1, lead = st[0];
-    if (c.over) {
-      const champ = c.over.myPos === 1;
-      return `<section class="cr-strip over"><div class="cr-l"><small>Saison ${c.over.season} terminée</small><h2>${champ ? 'Champion du monde !' : `Vous terminez P${c.over.myPos}`}</h2>
-        <span class="muted">${c.over.pts} points · podium du championnat : ${c.over.top.map((x, i) => `${i + 1}. ${esc(x.id === 'me' ? 'Vous' : x.n || x.id)}`).join(' · ')}</span></div>
-        <div class="cr-r"><button class="btn" data-action="cr-new">Lancer la saison ${c.season + 1}</button><small class="muted">Votre écurie et son développement sont conservés.</small></div></section>`;
-    }
-    const race = mgrRace(), gpRec = c.gps.find((g) => g.season === c.season && g.gp === c.gp);
-    const runs = Array.from({ length: R }, (_, i) => { const r = gpRec && gpRec.res[i]; return `<span class="cr-run ${r ? 'done' : i === c.run ? 'next' : ''}"><small>Course ${i + 1}</small><b>${r ? (r.dnf ? 'AB' : 'P' + r.pos) : i === c.run ? 'À courir' : '—'}</b>${r ? `<i>+${r.pts} pts</i>` : ''}</span>`; }).join('');
-    const prog = ((c.gp * R + c.run) / (N * R)) * 100;
-    return `<section class="cr-strip"><div class="cr-l"><small>Saison ${c.season} · Grand Prix ${c.gp + 1} sur ${N}</small><h2>${flag(race.iso, 'sm')} ${esc(race.nameFr)}</h2>
-        <div class="cr-prog" title="Avancement de la saison"><i style="width:${prog}%"></i></div></div>
-      <div class="cr-runs">${runs}</div>
-      <a class="cr-champ" href="#/carriere/championnat"><small>Championnat</small><b>${myPos ? 'P' + myPos : '—'}</b><span>${c.pts.me || 0} pts${lead && lead.id !== 'me' ? ` · leader ${esc(lead.n || '')} ${lead.pts}` : myPos === 1 ? ' · en tête' : ''}</span></a></section>`;
-  }
   // débriefing en Carrière : course n sur 3 du Grand Prix, points marqués, place au championnat, Grand Prix bouclé
   function careerDebrief(rec) {
     const c = F1.store.career().cal, ev = rec.career, R = F1.store.RUNS_PER_GP, P = MG().F1_POINTS;
@@ -2051,23 +1859,7 @@
     return `<section class="db-card cr-db"><header><span>Carrière · saison ${c.over ? c.over.season : c.season}</span><small>${gp ? 'Grand Prix bouclé' : `Course ${runNo} sur ${R}`}</small></header>
       <div class="db-money"><div><small>Points marqués</small><b class="${pts ? 'up' : ''}">+${pts}</b></div><div><small>Championnat</small><b>${myPos ? 'P' + myPos : '—'}</b></div><div><small>Total</small><b>${c.pts.me || 0} pts</b></div></div>
       ${gp ? `<div class="cr-db-gp"><b>${esc(gp.name || 'Grand Prix')}</b> : ${gp.res.map((x) => `<span class="cr-res ${x.dnf ? 'dnf' : x.pos <= 3 ? 'pod' : ''}">${x.dnf ? 'AB' : 'P' + x.pos}</span>`).join('')} <span class="muted">${gp.res.reduce((a, x) => a + x.pts, 0)} pts</span></div>` : ''}
-      ${ev && ev.seasonDone ? `<div class="cr-db-end">${ev.myPos === 1 ? '🏆 Champion du monde !' : `Saison terminée : P${ev.myPos} au championnat`}. Lancez la saison suivante depuis le QG.</div>` : gp ? '<small class="muted">Cap sur le Grand Prix suivant au prochain départ.</small>' : ''}</section>`;
-  }
-  function mgrChampionship(ctx) {
-    const c = F1.store.career().cal, s = S.f1 || S.season, P = MG().F1_POINTS;
-    const st = F1.store.careerStandings();
-    const rows = st.length ? st.map((x, i) => `<tr class="${x.id === 'me' ? 'me-row' : ''}"><td class="pos">${i + 1}</td><td><span class="row" style="gap:10px;flex-wrap:nowrap"><span class="tstripe" style="background:${x.id === 'me' ? F1.teamColor(ctx.ch ? ctx.ch.id : 'mclaren') : F1.teamColor(x.t)}"></span>${crNum(x.id, x.id === 'me' && ctx.ch ? ctx.ch.id : x.t)}<b>${x.id === 'me' ? esc((ctx.drvM && ctx.drvM.name) || 'Vous') + ' <small class="muted">(vous)</small>' : esc(x.n || x.id)}</b></span></td><td class="r num"><b>${x.pts}</b></td><td class="r num muted">${i ? '−' + (st[0].pts - x.pts) : '—'}</td></tr>`).join('')
-      : '<tr><td colspan="4" class="muted">Aucune course disputée cette saison : lancez la première course depuis le QG.</td></tr>';
-    const cal = s.races.map((r, i) => {
-      const g = c.gps.find((x) => x.season === c.season && x.gp === i), cur = i === c.gp && !c.over;
-      const res = g ? g.res.map((x) => `<span class="cr-res ${x.dnf ? 'dnf' : x.pos <= 3 ? 'pod' : ''}">${x.dnf ? 'AB' : 'P' + x.pos}</span>`).join('') : '';
-      return `<div class="cr-gp ${g && g.res.length >= F1.store.RUNS_PER_GP ? 'done' : ''} ${cur ? 'cur' : ''}"><span class="cr-gp-n">${String(i + 1).padStart(2, '0')}</span>${F1.atlas.has(r.circuitId) ? `<button type="button" class="pw-thumb" data-atlas="${r.circuitId}">${F1.atlas.poster(r.circuitId)}</button>` : '<span></span>'}<b>${flag(r.iso, 'sm')} ${esc(r.nameFr.replace('Grand Prix', 'GP'))}</b><span class="cr-gp-r">${res || (cur ? '<span class="muted">En cours</span>' : '')}</span><span class="cr-gp-p num">${g ? g.res.reduce((a, x) => a + x.pts, 0) + ' pts' : ''}</span></div>`;
-    }).join('');
-    const champs = c.champs.length ? `<div class="mg-sec"><h2>Palmarès</h2></div><div class="cr-champs">${c.champs.map((x) => `<span class="chip ${x.myPos === 1 ? 'gold' : ''}">Saison ${x.season} : ${x.myPos === 1 ? 'champion' : 'P' + x.myPos} · ${x.pts} pts</span>`).join('')}</div>` : '';
-    return `${careerStrip(ctx)}${howto('Comment marche la Carrière', `Chaque Grand Prix du calendrier se court ${F1.store.RUNS_PER_GP} fois. Chaque course attribue les points F1 (${P.slice(0, 10).join(', ')}) aux dix premiers, à vous comme aux pilotes de l'IA. Après la ${F1.store.RUNS_PER_GP}ᵉ course, on passe au Grand Prix suivant. Après le dernier, le champion est couronné et une nouvelle saison commence. La Carrière a sa propre écurie, ses pilotes, sa R&D, son garage, ses sponsors et ses PitCoins : rien n'est partagé avec le F1 Manager classique.`)}
-      <div class="cr-2col"><div><div class="mg-sec"><h2>Classement des pilotes</h2><span>Saison ${c.season}</span></div><div class="table-wrap"><table class="tbl"><thead><tr><th>#</th><th>Pilote</th><th class="r">Points</th><th class="r">Écart</th></tr></thead><tbody>${rows}</tbody></table></div></div>
-      <div><div class="mg-sec"><h2>Calendrier</h2><span>${c.gp} sur ${s.races.length} Grands Prix bouclés</span></div><div class="cr-cal">${cal}</div>${champs}</div></div>
-      <div class="row" style="justify-content:flex-end;margin-top:24px"><button class="btn ghost sm" data-action="cr-reset">Recommencer la Carrière à zéro</button></div>`;
+      ${ev && ev.seasonDone ? `<div class="cr-db-end">${ev.myPos === 1 ? '🏆 Champion du monde !' : `Saison terminée : P${ev.myPos} au championnat`}. Lancez la saison suivante depuis l’onglet Week-end.</div>` : gp ? '<small class="muted">Cap sur le Grand Prix suivant au prochain départ.</small>' : ''}</section>`;
   }
   function mgrHome(ctx, nl) {
     const { m, drvM, ch, car, race, w, league, bots } = ctx;
@@ -3395,7 +3187,7 @@
             ${rec.passXp ? passChip(rec.passXp) : ''}
             ${spRows ? `<div class="db-sps"><small class="muted">Objectifs sponsors</small>${spRows}</div>` : '<div class="muted" style="font-size:12px">Aucun sponsor sous contrat : signez-en un dans l\'onglet Sponsors.</div>'}</section>
         </div>
-        <div class="db-actions"><button class="btn" data-action="m-qg">Retourner au QG</button></div></div>`;
+        <div class="db-actions"><button class="btn" data-action="m-qg">${isCareer() ? 'Retour au week-end' : 'Retourner au QG'}</button></div></div>`;
       $('.race-ctl').classList.add('done');
       // barre d'XP animée
       if (xpAfter) requestAnimationFrame(() => { const el = $('#dbXp'); if (!el) return; const to = frac(xpAfter) * 100; if (rec.grew && !xpAfter.maxed) { el.style.width = '100%'; setTimeout(() => { el.style.transition = 'none'; el.style.width = '0%'; requestAnimationFrame(() => { el.style.transition = ''; el.style.width = to + '%'; }); }, 900); } else setTimeout(() => { el.style.width = to + '%'; }, 120); });
@@ -4304,7 +4096,19 @@
     $('#modal').innerHTML = `<div class="modal" data-action="modal-bg"><div class="modal-box">${html}</div></div>`;
     const f = $('#modal input'); if (f) setTimeout(() => f.focus(), 50);
   }
-  const closeModal = () => { SFX('engineStop'); if (S.raceFinish) S.raceFinish(true); if (raceTimer) { clearInterval(raceTimer); raceTimer = null; } if (S.raceMap) { S.raceMap.dispose(); S.raceMap = null; } const wasRace = !!$('#modal .race-modal'); if (wasRace && document.fullscreenElement) document.exitFullscreen().catch(() => {}); document.documentElement.classList.remove('race-lock'); $('#modal').innerHTML = ''; if (wasRace && /^#\/manager/.test(location.hash)) route(); };
+  const closeModal = () => {
+    SFX('engineStop');
+    if (S.raceFinish) S.raceFinish(true);
+    if (raceTimer) { clearInterval(raceTimer); raceTimer = null; }
+    if (S.raceMap) { S.raceMap.dispose(); S.raceMap = null; }
+    const wasRace = !!$('#modal .race-modal');
+    const wasSession = !!$('#crMedia .crm-end, #crQuali');
+    if (wasRace && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    document.documentElement.classList.remove('race-lock');
+    $('#modal').innerHTML = '';
+    // La touche Échap et le clic sur le fond doivent également actualiser l'étape du week-end.
+    if ((wasRace && /^#\/(manager|carriere)/.test(location.hash)) || (wasSession && isCareer())) route();
+  };
   function profile() {
     const p = F1.store.get();
     const so = SO(), cur = (so.me && so.me.username) || p.name || '';
@@ -4423,11 +4227,11 @@
       case 'ach-claim': { try { const n = F1.store.claimAch(a.dataset.id); achFly(a, n); toast('🏆', `+${jt(n)} crédités`, 'win'); setTimeout(route, 900); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'ach-claim-all': { let t = 0; F1.store.achClaimable().forEach((x) => { t += F1.store.claimAch(x.id); }); achFly(a, t); confetti(140); toast('🏆', `+${jt(t)} crédités`, 'win'); setTimeout(route, 900); break; }
       case 'credits': credits(); break;
-      case 'm-buy-d': { const ctx = mgrCtx(); const d0 = ctx.mk.byDriver.get(a.dataset.id); const d = { ...d0, price: MG().driverPrice(MG().withExperience(d0, ctx.m.drvXp)) }; const lk = lockOf(ctx, d0.id); if (lk) { toast('🔒', `${esc(d0.name)} ne signe qu'à partir de la ligue ${lk.icon} ${esc(lk.name)}`, 'err'); break; } try { F1.store.buyDriver(d, resaleD(ctx)); toast('🤝', `<b>${esc(d.name)}</b> rejoint votre écurie !`, 'win'); confetti(80); showAchievements(); F1.social.sync(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
-      case 'mate-buy': { const ctx = mgrCtx(); const d0 = ctx.mk.byDriver.get(a.dataset.id); const lk = lockOf(ctx, d0.id); if (lk) { toast('🔒', `${esc(d0.name)} ne signe qu'à partir de la ligue ${lk.icon} ${esc(lk.name)}`, 'err'); break; } try { F1.store.buyMate(d0, MG().mateValue(d0), resaleM(ctx)); toast('🤝', `<b>${esc(d0.name)}</b> devient votre coéquipier !`, 'win'); confetti(70); showAchievements(); F1.social.sync(); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
+      case 'm-buy-d': { const ctx = mgrCtx(); const d0 = ctx.mk.byDriver.get(a.dataset.id); const d = { ...d0, price: MG().driverPrice(MG().withExperience(d0, ctx.m.drvXp)) }; const lk = lockOf(ctx, d0.id); if (lk) { toast('🔒', `${esc(d0.name)} ne signe qu'à partir de la ligue ${lk.icon} ${esc(lk.name)}`, 'err'); break; } try { F1.store.buyDriver(d, resaleD(ctx)); toast('🤝', `<b>${esc(d.name)}</b> rejoint votre écurie !`, 'win'); confetti(80); showAchievements(); F1.social.sync(); afterContract(ctx); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
+      case 'mate-buy': { const ctx = mgrCtx(); const d0 = ctx.mk.byDriver.get(a.dataset.id); const lk = lockOf(ctx, d0.id); if (lk) { toast('🔒', `${esc(d0.name)} ne signe qu'à partir de la ligue ${lk.icon} ${esc(lk.name)}`, 'err'); break; } try { F1.store.buyMate(d0, MG().mateValue(d0), resaleM(ctx)); toast('🤝', `<b>${esc(d0.name)}</b> devient votre coéquipier !`, 'win'); confetti(70); showAchievements(); F1.social.sync(); afterContract(ctx); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'mate-release': { const ctx = mgrCtx(); if (!confirm(`Libérer ${ctx.m.mate.name} ? Vous récupérez ${resaleM(ctx)} PitCoins (un seul changement de coéquipier par jour).`)) break; let g; try { g = F1.store.releaseMate(resaleM(ctx)); } catch (err) { toast('⚠️', esc(err.message), 'err'); break; } toast('🤝', `Coéquipier libéré : +${fmtPC(g)}`, 'win'); F1.social.sync(); route(); break; }
       case 'sp-sign': { try { const t = F1.store.signSponsor(a.dataset.id, a.dataset.slot); const sp = MG().SPONSOR_BY_ID.get(a.dataset.id); toast('💼', `Contrat signé avec <b>${esc(sp.name)}</b> : +${t.sign} PitCoins de prime de signature`, 'win'); route(); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
-      case 'm-buy-c': { const ctx = mgrCtx(); const c = ctx.mk.byChassis.get(a.dataset.id); if (ctx.m.chassis && ctx.m.rdSpent > 0 && !confirm('Changer d\'équipe : chaque pièce de R&D garde la moitié de ses niveaux. Continuer ?')) break; try { F1.store.buyChassis(c, resaleC(ctx)); toast('🏎️', `Vous prenez la direction de <b>${esc(c.name)}</b> !`, 'win'); confetti(80); showAchievements(); F1.social.sync(); route(); setTimeout(() => openNumberPicker(true), 350); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
+      case 'm-buy-c': { const ctx = mgrCtx(); const c = ctx.mk.byChassis.get(a.dataset.id); if (ctx.m.chassis && ctx.m.rdSpent > 0 && !confirm('Changer d\'équipe : chaque pièce de R&D garde la moitié de ses niveaux. Continuer ?')) break; try { F1.store.buyChassis(c, resaleC(ctx)); toast('🏎️', `Vous prenez la direction de <b>${esc(c.name)}</b> !`, 'win'); confetti(80); showAchievements(); F1.social.sync(); afterContract(ctx); setTimeout(() => openNumberPicker(true), 350); } catch (err) { toast('⚠️', esc(err.message), 'err'); } break; }
       case 'rd-cat': S.rdCat = a.dataset.c; S.rdSel = null; rdRefresh(true); break;
       case 'series': setSeries(a.dataset.s); break;
       case 'rd-view': {
@@ -4509,7 +4313,7 @@
       case 'cr-reset-ok': F1.store.careerReset(); closeModal(); location.hash = '#/carriere'; route(); toast('🔄', 'Carrière remise à zéro', 'win'); break;
       case 'sound-tg': { const on = !(F1.sfx && F1.sfx.enabled()); if (F1.sfx) F1.sfx.setEnabled(on); $$('[data-action="sound-tg"]').forEach((b) => { b.textContent = on ? '🔊' : '🔇'; }); if (on && $('#modal .race-modal')) SFX('engineStart'); break; }
       case 'm-skip': if (S.raceFinish && raceTimer) S.raceFinish(); break;
-      case 'm-close': closeModal(); if (isCareer()) route(); break;
+      case 'm-close': closeModal(); break;
       case 'f-retry': F1.social.init().then(route); break;
       case 'f-refresh': socialAct(() => F1.social.refresh()); break;
       case 'lg-sel': S.lgSel = a.dataset.id; mountLeagues(); break;
@@ -4583,6 +4387,11 @@
   window.addEventListener('resize', updateSlipLayout);
 
   const desk = F1.createTeamDesk({ esc, fmt, fmtPC, flag, railPing, weatherIcon, raceButton, livery, tLock, driverTip, xpBlock, inkOn });
+  const careerDesk = F1.createCareerDesk({ desk, esc, fmt, fmtPC, flag, inkOn, railPing, crAllowed, resaleC, resaleM, resaleD,
+    lockOf, myNumberBar, weekendBody, crNum, howto, pwAgo, technical: {
+      rd: ctx => `<div class="rd-team">${mgrRD(ctx)}</div>`, garage: mgrGarage, muret: mgrStaff, aero: mgrAero, sponsors: mgrSponsors
+    }
+  });
   const hub = F1.createHub({ S, esc, fmtJ, pwAgo, pwTags, route, toast, rewards });
   boot();
 })(globalThis.F1);
