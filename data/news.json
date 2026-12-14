@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T12:16:17.592Z",
+ "updated": "2026-12-14T12:46:21.531Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T12:46:17.592Z",
+ "next": "2026-12-14T13:16:21.531Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 62
+   "n": 63
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1s9j1zt",
+   "timestamp": "2026-12-14T12:35:00.000Z",
+   "category": "PADDOCK",
+   "title": "Qui pour succéder à Vasseur chez Ferrari ? Quatre candidats se détachent",
+   "summary": "L'annonce de la démission de Frédéric Vasseur de son poste de directeur de la Scuderia Ferrari ouvre une nouvelle période d'incertitude à Maranello, où la direction du constructeur italien souhaite avoir trouvé son successeur avant le début de la saison 2027…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/qui-pour-succeder-a-vasseur-chez-ferrari-quatre-candidats-se-detachent,214369.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1344560_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T12:46:21.531Z"
+  },
+  {
+   "id": "news_1lj2f43",
+   "timestamp": "2026-12-14T12:19:50.000Z",
+   "category": "PADDOCK",
+   "title": "Isack Hadjar regrette ses échanges radio tendus avec son ex-ingénieur",
+   "summary": "Isack Hadjar n'a jamais vraiment cherché à masquer ses émotions dans un cockpit de Formule 1. Mais la fin de sa première saison chez Red Bull a donné au pilote de 22 ans l'occasion de revenir sur les moments où son tempérament avait pris le dessus. Invité du…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/isack-hadjar-regrette-echanges-tendus-ex-ingenieur/10882536/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YXR3bgP0/s6/isack-hadjar-rb-f1-team-vcarb--3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T12:46:21.531Z"
+  },
   {
    "id": "news_4fhtkm",
    "timestamp": "2026-12-14T11:55:43.000Z",
@@ -803,32 +829,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_121_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T11:06:49.995Z"
-  },
-  {
-   "id": "news_1jwvuz3",
-   "timestamp": "2026-12-12T10:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "Colton Herta a refusé le poste de réserviste chez Cadillac F1 : « Je veux courir »",
-   "summary": "La tentative du pilote californien de rejoindre le championnat du monde de Formule 1 aura été un sacré feuilleton qui semble arriver à son terme. Cadillac lui ayant préféré Valtteri Bottas pour 2027, malgré les points de Super Licence requis, Colton Herta a…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/colton-herta-a-refuse-le-poste-de-reserviste-chez-cadillac-f1-je-veux-courir.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_03326004_121-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T10:36:45.819Z"
-  },
-  {
-   "id": "news_1sm3z8h",
-   "timestamp": "2026-12-12T09:29:47.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Officiel : Verstappen ne s'est pas rendu au gala de la FIA pour sa 2e place au championnat",
-   "summary": "Max Verstappen ne participera finalement pas à la traditionnelle cérémonie de remise des prix de la FIA, organisée ce samedi à Shanghai, malgré sa deuxième place au championnat du monde des pilotes de Formule 1 en 2026. Le quadruple champion du monde n'a pas…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-verstappen-ne-s-est-pas-rendu-au-gala-de-la-fia-pour-sa-2e-place-au,214328.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/51750308282_cac0f13527_4k.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T10:06:42.031Z"
   }
  ]
 }
