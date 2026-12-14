@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T05:45:11.418Z",
+ "updated": "2026-12-14T06:15:15.169Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T06:15:11.418Z",
+ "next": "2026-12-14T06:45:15.169Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 60
+   "n": 59
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_wf3au0",
+   "timestamp": "2026-12-14T05:49:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Mercedes F1 annonce une bataille des moteurs relancée avec Red Bull Ford en 2027",
+   "summary": "La bataille entre Mercedes et Red Bull-Ford Powertrains sur le plan de la motorisation sera totalement relancée lors de la saison 2027 de Formule 1. Si le motoriste de Milton Keynes a été considéré par la FIA comme la référence du plateau en matière de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-annonce-une-bataille-des-moteurs-relancee-avec-red-bull-ford-en,214349.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_47_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T06:15:15.169Z"
+  },
   {
    "id": "news_1tqe492",
    "timestamp": "2026-12-13T19:43:40.000Z",
@@ -841,19 +854,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/red-bull-serieux-probleme-degradation-corriger/10882096/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-11T16:03:09.733Z"
-  },
-  {
-   "id": "news_1wbboi7",
-   "timestamp": "2026-12-11T15:27:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La FIA aurait placé les motoristes F1 face à un ultimatum pour le retour des V8",
-   "summary": "L'accord trouvé entre la FIA et les motoristes de Formule 1 concernant l'introduction d'une nouvelle génération de moteurs V8 en 2030 aurait été précipité par une menace de Mohammed Ben Sulayem d'abandonner totalement la technologie hybride. Le président de la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-fia-aurait-place-les-motoristes-f1-face-a-un-ultimatum-pour-le-retour-des-v8,214124.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_107_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-11T16:03:09.733Z"
   }
