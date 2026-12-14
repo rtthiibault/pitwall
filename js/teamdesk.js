@@ -64,7 +64,7 @@
         ${nav(tab)}<div class="hq-main">${header(ctx,tab)}${body}</div></div>`;
     }
     const heroNumber=(num,team)=>num?`<div class="fm-watermark" aria-hidden="true">${F1.num.html(num,team,{color:'currentColor'})}</div>`:'';
-    function studio(ctx) {
+    function studio(ctx,career='') {
       const {m,ch,drvM,mk,car}=ctx;
       const preview=!ch;
       const shown=ch || mk.byChassis.get(showcase) || mk.chassis.find(c=>!tLock(ctx,c.id)&&c.price<=m.pc) || mk.chassis[0];
@@ -96,27 +96,29 @@
           <div class="fm-base">
             ${preview?`<a class="fm-price" href="#/manager/chassis/${id}" aria-label="Voir la fiche de ${esc(name)}">
               <strong>${fmtPC(price)}</strong><small>${available?'Voir la fiche':tLock(ctx,id)?'Ligue '+esc(tLock(ctx,id).name):'Hors budget'}</small> ${more}</a>`:
-             `<a href="#/manager/chassis">${F1.icon('gear')} Gérer l’équipe ${more}</a>`}
+             career==='contrats'?`<button type="button" class="jc-edit" data-action="np-open">Mon numéro ${more}</button>`:
+             `<a href="${career?'#/carriere/contrats':'#/manager/chassis'}">${F1.icon('gear')} ${career?'Mes contrats':'Gérer l’équipe'} ${more}</a>`}
             ${controls}
           </div>
         </div>
         <div class="fm-stats">${stats}</div>
       </section>`;
     }
-    function gp(ctx,ready) {
+    function gp(ctx,ready,week={}) {
       const {race,fc}=ctx, id=race.circuitId;
       const local=F1.atlas.venues[id]?.[0] || race.circuitName || '';
       const night=F1.racemap.isNight(id);
       const start=F1.store.racesLeft()>0?`<button class="fm-launch" data-action="m-race">Lancer la course ${arrow}</button>`:raceButton('fm-launch');
       return `<section class="fm-event ${night?'fm-night':''}">
-        <div class="fm-event-top"><span class="fm-kicker">Prochaine course</span>
+        <div class="fm-event-top"><span class="fm-kicker">${week.title||'Prochaine course'}</span>
           <span>${weatherIcon(fc.icon,race)}${fmt(Math.round(fc.temp))} °C</span></div>
         <h2>${flag(race.iso,'lg')}<span>${esc(race.nameFr)}</span></h2>
         <div class="fm-location">${esc(local)} <i></i> ${mg.lapsOf(race)} tours <i></i> ${night?'Nuit':'Jour'}</div>
         <div class="fm-venue">${F1.atlas.button(id)}</div>
+        ${week.steps||''}
         <div class="fm-launches">
           ${ready?`<button class="fm-tune" data-fm-jump=".p-week" title="Préparation et stratégie" aria-label="Préparation et stratégie">${svg('M3 7h3m5 0h10M3 17h10m5 0h3M6 4h5v6H6zM13 14h5v6h-5z')}</button>
-            <div>${start}</div>`:
+            <div>${week.action||start}</div>`:
           `<a class="fm-launch" href="#/manager/${ctx.drvM?'chassis':'pilotes'}">${ctx.drvM?'Choisir mon équipe':'Recruter mon pilote'} ${arrow}</a>`}
         </div>
       </section>`;
@@ -172,7 +174,7 @@
     function compare(root,ctx,tab,rows,show) {
       const cars=tab==='chassis', transfers=tab==='transferts';
       const labels=cars?mg.STATS.map(s=>s.short):['Rythme','Combativité','Régularité'];
-      const news=cars&&F1.news?F1.news.teamMods():{};
+      const news=cars&&!ctx.m.cal&&F1.news?F1.news.teamMods():{};
       const options=rows.map(row=>{
         const {fmId:id,fmPrice,fmScore}=row.dataset;
         const item=cars?ctx.mk.byChassis.get(id):mg.withExperience(ctx.mk.byDriver.get(id),transfers?{}:ctx.m.drvXp);
@@ -208,7 +210,7 @@
         results.style.setProperty('--second',b.color);
         results.innerHTML=`<div class="fm-pair">${pair.map(o=>`<figure class="${cars?'stock':'driver'}" style="--paint:${o.color}">
           ${o.src?`<img src="${esc(o.src)}" alt="">`:''}<figcaption>${esc(o.name)}${o.own?'<small>Sous contrat</small>':''}</figcaption></figure>`).join('')}</div>
-          ${stat(a.score,b.score,transfers?'Cote':cars?'Note de base':'Note')}
+          ${stat(a.score,b.score,transfers&&!ctx.m.cal?'Cote':cars?'Note de base':'Note')}
           ${labels.map((label,i)=>stat(a.metrics[i],b.metrics[i],label)).join('')}
           ${stat(a.price,b.price,'Prix',true)}
           <div class="fm-pair">${pair.map((o,i)=>`<button data-see="${i}" aria-label="Voir la fiche de ${esc(o.name)}">Voir la fiche ${arrow}</button>`).join('')}</div>`;
@@ -229,8 +231,9 @@
       dlg.showModal();
     }
     function market(root,tab,context,featured) {
-      if(lastMarket!==tab) Object.assign(marketState,{query:'',sort:'default',available:false});
-      lastMarket=tab;
+      const marketKey=(root.dataset.market?'career/':'manager/')+tab;
+      if(lastMarket!==marketKey) Object.assign(marketState,{query:'',sort:'default',available:false});
+      lastMarket=marketKey;
       const list=root.querySelector('.mgrid:has([data-fm-name]),.tr-list:has([data-fm-name])');
       if(!list)return;
       const cars=tab==='chassis';
@@ -242,10 +245,10 @@
       if(contract!==lastContract)marketState.available=false;
       lastContract=contract;
       list.insertAdjacentHTML('beforebegin',`<div class="fm-tools">
-        <label>${F1.icon('search')}<input type="search" aria-label="Recherche" placeholder="${cars?'Rechercher une équipe':'Pilote ou écurie'}"></label>
+        <label>${F1.icon('search')}<input type="search" aria-label="Recherche" placeholder="${root.dataset.market?(cars?'Écurie':'Pilote'):cars?'Rechercher une équipe':'Pilote ou écurie'}"></label>
         <select aria-label="Trier le marché">
           <option value="default">Ordre du marché</option><option value="low">Prix croissant</option>
-          <option value="high">Prix décroissant</option><option value="score">${tab==='transferts'?'Cote':'Note'} décroissante</option>
+          <option value="high">Prix décroissant</option><option value="score">${tab==='transferts'&&!root.dataset.market?'Cote':'Note'} décroissante</option>
         </select>
         <button aria-pressed="false" title="Dans votre budget et accessible à votre niveau">${coinIcon()} Accessibles</button>
         <button data-compare aria-haspopup="dialog">${svg('M3 5h6v14H3zM15 5h6v14h-6z')} Comparer</button>
@@ -289,7 +292,7 @@
     function bind(context,featured) {
       const root=document.querySelector('.fm.hq');
       if(!root)return;
-      market(root,root.dataset.section,context,featured);
+      market(root,root.dataset.market||root.dataset.section,context,featured);
       const circuit=root.querySelector('.fm-subtitle [data-atlas]');
       if(circuit)circuit.setAttribute('aria-label','Explorer le circuit en 3D');
       const full=root.querySelector('.fm-all');
@@ -365,6 +368,6 @@
       label.textContent=fmt(Math.round(v));
       label.classList.toggle('negative',v<0);
     }
-    return { layout, welcome, dashboard, bind, updateBalance, modelImg, timeline, bindTimeline };
+    return { layout, welcome, dashboard, bind, updateBalance, modelImg, timeline, bindTimeline, studio, gp, grid, arrow, more, chevron };
   };
 })(globalThis.F1);
