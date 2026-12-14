@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T10:46:07.456Z",
+ "updated": "2026-12-14T11:16:11.101Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T11:16:07.456Z",
+ "next": "2026-12-14T11:46:11.101Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 63
+   "n": 64
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_18m98ui",
+   "timestamp": "2026-12-14T11:01:02.000Z",
+   "category": "PADDOCK",
+   "title": "Vasseur a-t-il vraiment fait progresser Ferrari ?",
+   "summary": "Pendant presque quatre ans jour pour jour, Frédéric Vasseur a dirigé Ferrari en Formule 1. Le 13 décembre 2022, la Scuderia l'avait nommé au poste de directeur d'équipe, en remplacement de Mattia Binotto. Le 14 décembre 2026, elle a annoncé le départ du…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/statistiques-bilan-frederic-vasseur-ferrari/10882722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T11:16:11.101Z"
+  },
+  {
+   "id": "news_1m07729",
+   "timestamp": "2026-12-14T11:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Quiz – Avez-vous bien suivi la saison 2026 de F1 ?",
+   "summary": "La fin de saison est le moment idéal pour faire le bilan, et nous avons décidé de vous le proposer sous forme de quiz ! Donnez-nous votre score en commentaires ! Quiz · Formule 1 Avez-vous bien suivi la saison 2026 de F1 ? Records, performances, petites et…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/quiz-avez-vous-bien-suivi-la-saison-2026-de-f1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126023_2962-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T11:16:11.101Z"
+  },
+  {
+   "id": "news_1lp3xqe",
+   "timestamp": "2026-12-14T10:58:00.000Z",
+   "category": "PADDOCK",
+   "title": "De l'immense espoir à la lassitude : comment Vasseur en est arrivé à quitter Ferrari",
+   "summary": "Le départ soudain de Frédéric Vasseur de Ferrari constitue autant un bouleversement pour la Scuderia qu'un révélateur des difficultés persistantes de l'écurie italienne à construire un projet sportif sur le long terme. Après quatre années marquées par de réels…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/de-l-immense-espoir-a-la-lassitude-comment-vasseur-en-est-arrive-a-quitter,214368.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458437_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T11:16:11.101Z"
+  },
   {
    "id": "news_1oolo4k",
    "timestamp": "2026-12-14T10:15:00.000Z",
@@ -803,45 +842,6 @@
     "teamId": "mclaren"
    },
    "firstSeen": "2026-12-12T09:36:38.723Z"
-  },
-  {
-   "id": "news_oqi2hu",
-   "timestamp": "2026-12-12T09:04:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Officiel : McLaren F1 déboutée par la FIA, Red Bull conserve sa troisième place",
-   "summary": "McLaren F1 a définitivement perdu sa bataille pour la troisième place du championnat du monde des constructeurs 2026 après le rejet par la FIA de sa demande de droit de révision concernant la pénalité infligée à Lando Norris lors du Grand Prix d'Abu Dhabi. Si…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-mclaren-f1-deboutee-par-la-fia-red-bull-conserve-sa-troisieme-place,214327.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/norris-russell-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T09:36:38.723Z"
-  },
-  {
-   "id": "news_1pq6lbw",
-   "timestamp": "2026-12-12T08:48:00.000Z",
-   "category": "PADDOCK",
-   "title": "Marko a déjà hâte de voir l'amitié entre Verstappen et Antonelli mise à l'épreuve",
-   "summary": "Helmut Marko semble particulièrement bien s'accommoder de sa nouvelle vie loin des paddocks de Formule 1, un an après son départ de Red Bull Racing. Alors que les récentes critiques de Lewis Hamilton concernant sa manière de gérer les jeunes pilotes ont…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/marko-a-deja-hate-de-voir-l-amitie-entre-verstappen-et-antonelli-mise-a-l,214177.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_271_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T09:36:38.723Z"
-  },
-  {
-   "id": "news_n2a14k",
-   "timestamp": "2026-12-12T08:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Russell s'offre un somptueux cadeau et plaisante sur la réduction du budget de son mariage",
-   "summary": "George Russell s'est offert un cadeau de Noël avant l'heure en faisant l'acquisition de l'un des trois exemplaires de la Mercedes-AMG PureSpeed World Champions Edition, une série extrêmement limitée reprenant la livrée de la monoplace de Formule 1 championne…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-s-offre-un-somptueux-cadeau-et-plaisante-sur-la-reduction-du-budget-de,214315.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hynysjkwkaavkwg.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T08:36:31.134Z"
   }
  ]
 }
