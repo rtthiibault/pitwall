@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T15:47:06.199Z",
+ "updated": "2026-12-14T16:17:12.208Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T16:17:06.199Z",
+ "next": "2026-12-14T16:47:12.208Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1nsg2dl",
+   "timestamp": "2026-12-14T15:50:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "La F1, la FIA et les onze écuries vont unir leurs forces pour la bonne cause",
+   "summary": "La Formule 1, la FIA et les onze écuries du plateau vont unir leurs forces à l'occasion du marathon de Londres 2027 dans le cadre d'une initiative caritative baptisée 'Racing Rivals Running Together'. Plusieurs personnalités du paddock, parmi lesquelles Alan…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-la-fia-et-les-onze-ecuries-vont-unir-leurs-forces-pour-la-bonne-cause,214314.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/grand-prix-trust_racing-rivals-running-together3-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T16:17:12.208Z"
+  },
   {
    "id": "news_1iytlhr",
    "timestamp": "2026-12-14T15:03:00.000Z",
@@ -816,19 +829,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/abu-dhabi-2021_2_.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T12:37:15.404Z"
-  },
-  {
-   "id": "news_y970we",
-   "timestamp": "2026-12-12T11:50:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "LIVE VIDÉO – Suivez le gala de la FIA en direct",
-   "summary": "Tous les champions du monde 2026 de la FIA recevront leurs trophées ce samedi à partir de 13h à Shanghaï, à commencer bien sûr par Kimi Antonelli, devenu le plus jeune champion du monde de l’Histoire de la Formule 1. L’Italien pourra toucher pour la première…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/live-video-suivez-le-gala-de-la-fia-en-direct.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_07225071_4751-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T12:06:57.085Z"
   }
  ]
 }
