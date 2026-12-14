@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T11:46:14.282Z",
+ "updated": "2026-12-14T12:16:17.592Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T12:16:14.282Z",
+ "next": "2026-12-14T12:46:17.592Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_4fhtkm",
+   "timestamp": "2026-12-14T11:55:43.000Z",
+   "category": "PADDOCK",
+   "title": "Les 10 dates clés de Frédéric Vasseur chez Ferrari",
+   "summary": "13 novembre 2022 – L’arrivée de Frédéric Vasseur chez Ferrari est officielle Team Principal de l’écurie Alfa Romeo, Frédéric Vasseur change de dimension le 13 novembre 2022. Officialisé par la Scuderia Ferrari comme le nouveau Team Principal de l’équipe à…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/les-10-dates-cles-de-frederic-vasseur-chez-ferrari.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126010_1993.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T12:16:17.592Z"
+  },
+  {
+   "id": "news_xidc0i",
+   "timestamp": "2026-12-14T11:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "Russell peut encore 'oublier' sa mauvaise saison, mais le processus sera 'douloureux'",
+   "summary": "George Russell va devoir rebondir l'année prochaine, après avoir vécu une énorme déception en 2026, année du retour au sommet de son équipe, mais aussi de l'éclosion de son équipier Kimi Antonelli. Lorsque le pilote Mercedes F1 a remporté le Grand Prix…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-peut-encore-oublier-sa-mauvaise-saison-mais-le-processus-sera,214182.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457874_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T12:16:17.592Z"
+  },
   {
    "id": "news_18m98ui",
    "timestamp": "2026-12-14T11:01:02.000Z",
@@ -803,45 +829,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/51750308282_cac0f13527_4k.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T10:06:42.031Z"
-  },
-  {
-   "id": "news_74h84p",
-   "timestamp": "2026-12-12T09:21:31.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Le droit de révision de McLaren rejeté, Red Bull garde la troisième place du championnat Constructeurs",
-   "summary": "Suite à la pénalité infligée à Lando Norris à l’issue du Grand Prix d’Abou Dhabi, McLaren avait décidé d’exercer son droit de révision. Ce dernier implique que l’écurie de Woking fournisse de nouveaux éléments significatifs, afin que la pénalité infligée soit…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/le-droit-de-revision-de-mclaren-rejete-red-bull-garde-la-troisieme-place-du-championnat-constructeurs.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1460-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T09:36:38.723Z"
-  },
-  {
-   "id": "news_68n1ey",
-   "timestamp": "2026-12-12T09:06:35.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Pénalité de Norris à Abu Dhabi : la demande de McLaren rejetée",
-   "summary": "McLaren a échoué dans sa tentative de faire annuler la pénalité de cinq secondes infligée à Lando Norris au Grand Prix d'Abu Dhabi, ce qui permet à Red Bull de conserver la troisième place du championnat du monde des constructeurs de Formule 1 2026. L'écurie…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/penalite-norris-demande-mclaren-rejetee-abu-dhabi/10882393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgrxwY/s6/lando-norris-mclaren.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "norris"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "mclaren"
-   },
-   "firstSeen": "2026-12-12T09:36:38.723Z"
   }
  ]
 }
