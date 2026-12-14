@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T17:17:22.838Z",
+ "updated": "2026-12-14T17:47:27.821Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-14T17:47:22.838Z",
+ "next": "2026-12-14T18:17:27.821Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 60
+   "n": 61
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_q27oqe",
+   "timestamp": "2026-12-14T17:19:00.000Z",
+   "category": "PADDOCK",
+   "title": "Où se classe Vasseur parmi les plus grands directeurs de Ferrari en F1 ?",
+   "summary": "En quittant Ferrari après quatre années à la tête de la Scuderia, Frédéric Vasseur laisse derrière lui un bilan sportif respectable, mais insuffisant pour figurer parmi les directeurs les plus couronnés de succès de l'histoire de l'écurie italienne. Avec huit…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ou-se-classe-vasseur-parmi-les-plus-grands-directeurs-de-ferrari-en-f1,214372.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1233097_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-14T17:47:27.821Z"
+  },
   {
    "id": "news_1u3i6gf",
    "timestamp": "2026-12-14T16:31:00.000Z",
@@ -50,7 +63,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-14T17:17:22.838Z"
+   "firstSeen": "2026-12-14T17:47:27.821Z"
   },
   {
    "id": "news_13cd9de",
@@ -814,19 +827,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/malgre-son-excellente-saison-lawson-a-identifie-son-point-faible-face-a,214189.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_110_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T14:07:28.424Z"
-  },
-  {
-   "id": "news_1upxvnb",
-   "timestamp": "2026-12-12T13:31:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Vidéo - Revivez le gala de la FIA 2026 et le sacre d'Antonelli et Mercedes F1",
-   "summary": "",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/videos/video-revivez-le-gala-de-la-fia-2026-et-le-sacre-d-antonelli-et-mercedes-f1,214335.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_88_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T14:07:28.424Z"
   }
