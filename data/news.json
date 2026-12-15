@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T17:52:09.740Z",
+ "updated": "2026-12-15T18:22:14.122Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T18:22:09.740Z",
+ "next": "2026-12-15T18:52:14.122Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,58 @@
   }
  ],
  "items": [
+  {
+   "id": "news_g2bplw",
+   "timestamp": "2026-12-15T18:03:38.000Z",
+   "category": "PADDOCK",
+   "title": "Williams choisit le 50e anniversaire de l'équipe pour lancer sa saison 2027",
+   "summary": "Williams dévoilera la livrée de sa monoplace 2027 de Formule 1 lors d'un événement organisé à Londres le 8 février. L'équipe a choisi cette date, qui correspond au 50e anniversaire de la création officielle de Williams Grand Prix Engineering. L'écurie…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/williams-choisit-50e-anniversaire-equipe-lancer-saison-2027/10883039/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjN32/s6/carlos-sainz-williams.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T18:22:14.122Z"
+  },
+  {
+   "id": "news_15y69ug",
+   "timestamp": "2026-12-15T17:51:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan de la saison F1 2026 - McLaren : le prix de la gloire a été trop élevé",
+   "summary": "Double championne du monde des constructeurs en titre et détentrice de la couronne des pilotes avec Lando Norris, McLaren abordait la saison 2026 de Formule 1 avec l'ambition de prolonger une période de réussite exceptionnelle. Mais la révolution réglementaire…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-mclaren-le-prix-de-la-gloire-a-ete-trop-eleve,214376.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_137_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T18:22:14.122Z"
+  },
+  {
+   "id": "news_7i2wfj",
+   "timestamp": "2026-12-15T17:50:13.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren révèle la date de prise de fonction de Gianpiero Lambiase",
+   "summary": "Gianpiero Lambiase prendra ses fonctions de directeur des opérations en piste chez McLaren en Formule 1 le 1er juillet 2027, à l'issue de sa période de préavis chez Red Bull. Lambiase a disputé sa dernière course avec Red Bull lors de la finale de la saison…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mclaren-revele-date-prise-fonction-gianpiero-lambiase/10883040/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T18:22:14.122Z"
+  },
+  {
+   "id": "news_nuz5of",
+   "timestamp": "2026-12-15T17:42:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – La remontada : Red Bull",
+   "summary": "L’exercice 2026 a timidement débuté pour l’écurie basée à Milton Keynes. Pour permettre à Max Verstappen de se battre pour la couronne, elle a poussé le développement de la monoplace 2025 jusqu’au tout dernier Grand Prix, échouant de peu (2 points). Cela n’a…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-remontada-red-bull.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2504-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T18:22:14.122Z"
+  },
   {
    "id": "news_xen5rp",
    "timestamp": "2026-12-15T17:09:23.000Z",
@@ -456,19 +508,6 @@
    "firstSeen": "2026-12-14T17:17:22.838Z"
   },
   {
-   "id": "news_r2aow4",
-   "timestamp": "2026-12-14T16:29:00.000Z",
-   "category": "PADDOCK",
-   "title": "Zak Brown aborde 2027 avec une ambition claire : « Nous visons l’un des plus grands accomplissements du sport automobile »",
-   "summary": "Au terme d’une année 2026 que l’on pourrait qualifier de saison de transition, McLaren vise un retour en grande pompe en 2027. En cette fin d’année, Zak Brown, directeur exécutif de McLaren Racing, a d’abord dressé le bilan d’une saison prolifique certes, mais…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T17:52:09.740Z"
-  },
-  {
    "id": "news_13cd9de",
    "timestamp": "2026-12-14T16:15:46.000Z",
    "category": "PADDOCK",
@@ -779,45 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1440620_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T06:45:19.402Z"
-  },
-  {
-   "id": "news_wf3au0",
-   "timestamp": "2026-12-14T05:49:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Mercedes F1 annonce une bataille des moteurs relancée avec Red Bull Ford en 2027",
-   "summary": "La bataille entre Mercedes et Red Bull-Ford Powertrains sur le plan de la motorisation sera totalement relancée lors de la saison 2027 de Formule 1. Si le motoriste de Milton Keynes a été considéré par la FIA comme la référence du plateau en matière de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-annonce-une-bataille-des-moteurs-relancee-avec-red-bull-ford-en,214349.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_47_-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T06:15:15.169Z"
-  },
-  {
-   "id": "news_1tqe492",
-   "timestamp": "2026-12-13T19:43:40.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin rompt son partenariat controversé avec un fabricant de drones pour Israël",
-   "summary": "L'écurie de Formule 1 Aston Martin a mis fin à son partenariat controversé avec Ondas, entreprise américaine travaillant pour l'armée, après les réactions provoquées par la fourniture de drones militaires à Israël. Aston Martin avait annoncé discrètement cet…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/aston-martin-rompt-partenariat-controverse-ondas-drones-militaires-israel/10882655/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T20:13:10.460Z"
-  },
-  {
-   "id": "news_1mi6cty",
-   "timestamp": "2026-12-13T17:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 dans la tourmente à cause d'un nouveau sponsor, des employés quittent l'équipe !",
-   "summary": "Aston Martin F1 se retrouve au cœur d'une polémique à la suite de la signature d'un nouveau partenariat commercial et technologique avec Ondas, une entreprise notamment impliquée dans le développement de drones militaires pour l'armée israélienne. Selon les…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-dans-la-tourmente-a-cause-d-un-nouveau-sponsor-des-employes,214345.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_71_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T20:13:10.460Z"
   }
  ]
 }
