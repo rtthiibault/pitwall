@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T11:20:30.588Z",
+ "updated": "2026-12-15T11:50:34.504Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T11:50:30.588Z",
+ "next": "2026-12-15T12:20:34.504Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 63
+   "n": 62
   },
   {
    "name": "F1i",
@@ -232,7 +232,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-15T11:20:30.588Z"
+   "firstSeen": "2026-12-15T11:50:34.504Z"
   },
   {
    "id": "news_13cd9de",
