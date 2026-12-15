@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T07:19:56.230Z",
+ "updated": "2026-12-15T07:50:00.390Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T07:49:56.230Z",
+ "next": "2026-12-15T08:20:00.390Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 60
+   "n": 62
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_m6mwr6",
+   "timestamp": "2026-12-15T07:37:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton et Leclerc se sont 'débarrassés' de Vasseur : la nouvelle théorie folle d'Ecclestone",
+   "summary": "Bernie Ecclestone a affirmé que Lewis Hamilton et Charles Leclerc avaient poussé Fred Vasseur vers la sortie chez Ferrari. La Scuderia a fait l'annonce choc lundi du départ du dirigeant Français avec effet immédiat à l'issue de la saison 2026 de F1, alors que…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-et-leclerc-se-sont-debarrasses-de-vasseur-la-nouvelle-theorie-folle-d,214373.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_47_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T07:50:00.390Z"
+  },
   {
    "id": "news_1923z44",
    "timestamp": "2026-12-15T06:51:00.000Z",
@@ -115,7 +128,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-15T07:19:56.230Z"
+   "firstSeen": "2026-12-15T07:50:00.390Z"
   },
   {
    "id": "news_13cd9de",
@@ -804,19 +817,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1LX2/s6/lando-norris-mclaren.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T17:07:54.964Z"
-  },
-  {
-   "id": "news_sa38x3",
-   "timestamp": "2026-12-12T15:49:00.000Z",
-   "category": "PADDOCK",
-   "title": "Kubica compare les qualités de Verstappen et Antonelli en Formule 1",
-   "summary": "Robert Kubica s'est livré à une rare analyse de la Formule 1 actuelle, désignant Max Verstappen comme le pilote qui l'impressionne le plus par sa détermination et son insatiable désir de victoire. L'ancien pilote BMW Sauber et Renault F1 estime que le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/kubica-compare-les-qualites-de-verstappen-et-antonelli-en-formule-1,214289.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1442244_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T16:07:46.258Z"
   }
  ]
 }
