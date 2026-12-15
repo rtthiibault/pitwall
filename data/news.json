@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T10:20:22.269Z",
+ "updated": "2026-12-15T10:50:26.109Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T10:50:22.269Z",
+ "next": "2026-12-15T11:20:26.109Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 61
+   "n": 62
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_gss054",
+   "timestamp": "2026-12-15T10:26:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli se retrouve au cœur d'une polémique politique en Italie",
+   "summary": "Tout juste sacré champion du monde de Formule 1, Kimi Antonelli se retrouve malgré lui au cœur d'une polémique politique en Italie. Le jeune pilote Mercedes a enregistré un message vidéo destiné aux participants du festival Atreju, organisé à Rome par Fratelli…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-se-retrouve-au-coeur-d-une-polemique-politique-en-italie,214387.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_19_-12.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T10:50:26.109Z"
+  },
   {
    "id": "news_23l2g6",
    "timestamp": "2026-12-15T09:49:00.000Z",
@@ -206,7 +219,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-15T10:20:22.269Z"
+   "firstSeen": "2026-12-15T10:50:26.109Z"
   },
   {
    "id": "news_13cd9de",
@@ -804,19 +817,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_214_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-13T08:10:41.422Z"
-  },
-  {
-   "id": "news_bdqvlu",
-   "timestamp": "2026-12-13T06:48:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Voici ce que chaque pilote aurait dû payer pour sa Super Licence F1 en 2027",
-   "summary": "La conquête de son premier titre de champion du monde de Formule 1 aurait normalement dû s'accompagner d'une facture de plus de 1,1 million d'euros pour Kimi Antonelli au moment de renouveler sa Super Licence FIA. Mais le système de tarification de ce précieux…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/voici-ce-que-chaque-pilote-aurait-du-payer-pour-sa-super-licence-f1-en-2027,214231.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_38_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T07:10:34.608Z"
   }
  ]
 }
