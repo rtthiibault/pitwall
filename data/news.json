@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T15:21:30.015Z",
+ "updated": "2026-12-15T15:51:34.551Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T15:51:30.015Z",
+ "next": "2026-12-15T16:21:34.551Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 62
+   "n": 63
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ij6ahf",
+   "timestamp": "2026-12-15T15:35:00.000Z",
+   "category": "PADDOCK",
+   "title": "Entre bonheur familial, deuil et séparation, Verstappen a vécu une finale chargée en émotions",
+   "summary": "Jenson Button estime que l'émotion affichée par Max Verstappen à l'issue de sa victoire lors du Grand Prix d'Abu Dhabi était parfaitement compréhensible au regard des circonstances sportives et personnelles dans lesquelles le Néerlandais avait abordé cette…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/entre-bonheur-familial-deuil-et-separation-verstappen-a-vecu-une-finale-chargee,214394.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_290_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T15:51:34.551Z"
+  },
+  {
+   "id": "news_1c7azz9",
+   "timestamp": "2026-12-15T15:28:00.000Z",
+   "category": "PADDOCK",
+   "title": "L’Année Formule 1 2026 : Le bulletin de notes",
+   "summary": "1. Andrea Kimi Antonelli : 8,56 Moyenne AUTOhebdo : 8,04. Moyenne des lecteurs : 9,07 Que de chemin parcouru en un an par l’Italien ! En 2025, le rookie de Bologne n’occupait que la 8e place de ce classement (5,98), à la suite de plusieurs erreurs de pilotage…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/lannee-formule-1-2026-le-bulletin-de-notes.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/notes-f1-2026.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T15:51:34.551Z"
+  },
   {
    "id": "news_1wbgg43",
    "timestamp": "2026-12-15T15:03:00.000Z",
@@ -388,7 +414,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-15T15:21:30.015Z"
+   "firstSeen": "2026-12-15T15:51:34.551Z"
   },
   {
    "id": "news_13cd9de",
@@ -792,32 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_53_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-13T20:13:10.460Z"
-  },
-  {
-   "id": "news_136g4tp",
-   "timestamp": "2026-12-13T14:40:00.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli va bénéficier d'un nouveau soutien officiel chez Mercedes F1",
-   "summary": "Kimi Antonelli va bénéficier d'un renfort au sein de son entourage chez Mercedes F1 en 2027, avec l'officialisation du rôle de Matteo Bobbi auprès du nouveau champion du monde. Ancien pilote automobile et consultant pour Sky Sport Italia, l'Italien conseille…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-va-beneficier-d-un-nouveau-soutien-officiel-chez-mercedes-f1,214313.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_30_-5.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T14:41:50.259Z"
-  },
-  {
-   "id": "news_1u0gyon",
-   "timestamp": "2026-12-13T14:05:02.000Z",
-   "category": "TECHNIQUE",
-   "title": "L'aileron rotatif 2027 a convaincu Haas plus vite que prévu",
-   "summary": "La dixième place d'Oliver Bearman à Abu Dhabi a permis à Haas de terminer sa saison 2026 sur une note positive, tout en contenant Audi dans la lutte pour la septième place du championnat constructeurs. Un détail est toutefois passé plutôt inaperçu : Bearman a…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/aileron-rotatif-haas-2027-plus-vite-que-prevu/10882505/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T14:11:46.849Z"
   }
  ]
 }
