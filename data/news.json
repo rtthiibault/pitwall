@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T05:49:29.666Z",
+ "updated": "2026-12-15T06:19:33.611Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T06:19:29.666Z",
+ "next": "2026-12-15T06:49:33.611Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_nv6t8z",
+   "timestamp": "2026-12-15T06:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Rivola pour remplacer Vasseur : une piste séduisante mais risquée pour Ferrari",
+   "summary": "Alors que Ferrari s'est lancée à la recherche d'un successeur à Frédéric Vasseur, le nom de Massimo Rivola, actuel directeur général d'Aprilia Racing en MotoGP, revient avec insistance dans les médias italiens. Ancien directeur sportif de la Scuderia…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/rivola-pour-remplacer-vasseur-une-piste-seduisante-mais-risquee-pour-ferrari,214375.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_956126_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T06:19:33.611Z"
+  },
   {
    "id": "news_1nbp7ry",
    "timestamp": "2026-12-14T18:30:00.000Z",
@@ -89,7 +102,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-15T05:49:29.666Z"
+   "firstSeen": "2026-12-15T06:19:33.611Z"
   },
   {
    "id": "news_13cd9de",
@@ -804,19 +817,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/hzwjxz4xqaasmca.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T15:37:41.938Z"
-  },
-  {
-   "id": "news_1ywi3c0",
-   "timestamp": "2026-12-12T15:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Max Verstappen enterre sa Red Bull 2026 : « Je ne toucherai plus jamais à cette voiture »",
-   "summary": "On aurait pu croire qu’une victoire arrachée dans l’avant-dernier tour, au terme d’une remontée spectaculaire face à Oscar Piastri, adoucirait un peu son jugement. Il n’en a rien été. À Yas Marina, après son sixième succès sur le tracé émirati, Max Verstappen…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/max-verstappen-enterre-sa-red-bull-2026-je-ne-toucherai-plus-jamais-a-cette-voiture.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Max-Verstappen-conference-de-presse.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T15:07:37.122Z"
   }
  ]
 }
