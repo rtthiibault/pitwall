@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T08:20:05.291Z",
+ "updated": "2026-12-15T08:50:09.804Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T08:50:05.291Z",
+ "next": "2026-12-15T09:20:09.804Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1rvwaqu",
+   "timestamp": "2026-12-15T08:45:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "VIDÉO – Frédéric Vasseur se retire de chez Ferrari",
+   "summary": "Frédéric Vasseur a annoncé ce lundi 14 décembre sa démission de la Scuderia Ferrari, mettant fin à une aventure de quatre ans à Maranello. Pour quelles raisons le patron français se retire-t-il, et qui pour le remplacer ? The post VIDÉO – Frédéric Vasseur se…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/video-frederic-vasseur-se-retire-de-chez-ferrari.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/maxresdefault-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T08:50:09.804Z"
+  },
+  {
+   "id": "news_1r8l6xj",
+   "timestamp": "2026-12-15T08:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Départ de Vasseur : les tensions entre Hamilton et Leclerc au cœur des interrogations",
+   "summary": "Au lendemain de l'annonce de la démission de Frédéric Vasseur de son poste de directeur de la Scuderia Ferrari, les réactions se multiplient dans le monde de la Formule 1. Jacques Villeneuve et Romain Grosjean ont notamment pris la défense du Français…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/depart-de-vasseur-les-tensions-entre-hamilton-et-leclerc-au-coeur-des,214381.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1397206_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T08:50:09.804Z"
+  },
   {
    "id": "news_1q0gdfl",
    "timestamp": "2026-12-15T08:00:00.000Z",
@@ -141,7 +167,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-15T08:20:05.291Z"
+   "firstSeen": "2026-12-15T08:50:09.804Z"
   },
   {
    "id": "news_13cd9de",
@@ -791,32 +817,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2QedkEA2/s6/hzwqp2hw8aaau-t-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T18:08:18.553Z"
-  },
-  {
-   "id": "news_znnf7v",
-   "timestamp": "2026-12-12T17:44:55.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Wolff célèbre le sacre de Mercedes F1 et prévient déjà ses adversaires",
-   "summary": "Toto Wolff a tenu à saluer l'extraordinaire effort collectif qui a permis à Mercedes F1 de retrouver le sommet de la Formule 1 à l'occasion de la cérémonie de remise des prix de la FIA organisée ce samedi à Shanghai. Le directeur de l'écurie allemande a…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-celebre-le-sacre-de-mercedes-f1-et-previent-deja-ses-adversaires,214337.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/m663832.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T18:08:18.553Z"
-  },
-  {
-   "id": "news_t04mwl",
-   "timestamp": "2026-12-12T16:56:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hülkenberg regrette les occasions manquées qui ont coûté cher à Audi F1 cette année",
-   "summary": "Nico Hülkenberg estime qu'Audi F1 peut regretter plusieurs occasions manquées au cours de sa première saison dans la catégorie reine du sport automobile, après avoir échoué à seulement trois points de Haas au championnat du monde des constructeurs. Malgré une…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hulkenberg-regrette-les-occasions-manquees-qui-ont-coute-cher-a-audi-f1-cette,214278.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi_8_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T17:07:54.964Z"
   }
  ]
 }
