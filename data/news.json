@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T13:51:12.248Z",
+ "updated": "2026-12-15T14:21:16.690Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T14:21:12.248Z",
+ "next": "2026-12-15T14:51:16.690Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 62
+   "n": 61
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1u8x88w",
+   "timestamp": "2026-12-15T14:13:05.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes W17 : L’arme fatale",
+   "summary": "L’histoire est un éternel recommencement. En 2014, Mercedes avait pris de court ses adversaires avec un V6 turbo hybride dont l’architecture singulière – le compresseur et la turbine disposés de part et d’autre du bloc – permettait d’optimiser l’intégration…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mercedes-w17-larme-fatale.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/06/DPPI_00126010_960-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T14:21:16.690Z"
+  },
+  {
+   "id": "news_1n8hwri",
+   "timestamp": "2026-12-15T13:57:01.000Z",
+   "category": "PADDOCK",
+   "title": "Jacques Villeneuve : Hamilton a pris le pouvoir sur Leclerc chez Ferrari",
+   "summary": "Le champion du monde de Formule 1 1997, Jacques Villeneuve, estime que Lewis Hamilton a profité des dernières courses de la saison 2026 pour prendre le contrôle de Ferrari au détriment de Charles Leclerc. Le septuple champion du monde a terminé devant Leclerc…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-pris-pouvoir-charles-leclerc-ferrari/10882509/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjgQWY/s6/charles-leclerc-ferrari-lewis--3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T14:21:16.690Z"
+  },
   {
    "id": "news_16trjm",
    "timestamp": "2026-12-15T13:37:00.000Z",
@@ -297,7 +323,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-15T13:51:12.248Z"
+   "firstSeen": "2026-12-15T14:21:16.690Z"
   },
   {
    "id": "news_13cd9de",
@@ -804,32 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6n7baLg0/s6/nico-hulkenberg-audi-f1-team-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-13T11:11:26.802Z"
-  },
-  {
-   "id": "news_jlqbgk",
-   "timestamp": "2026-12-13T10:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton cherche-t-il à reproduire la méthode Schumacher chez Ferrari ?",
-   "summary": "Jenson Button estime que Ferrari doit se montrer beaucoup plus ferme dans la gestion de la rivalité entre Lewis Hamilton et Charles Leclerc si elle souhaite véritablement se battre pour les titres mondiaux en Formule 1. L'ancien équipier d'Hamilton chez…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-cherche-t-il-a-reproduire-la-methode-schumacher-chez-ferrari,214080.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458731_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T10:10:56.434Z"
-  },
-  {
-   "id": "news_i32v8l",
-   "timestamp": "2026-12-13T10:08:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren devient la première équipe de F1 à atteindre un milliard de dollars de revenus selon Zak Brown",
-   "summary": "Fin 2016, alors que McLaren avait connu deux saisons particulièrement délicates avec le moteur Honda, Zak Brown, gourou du marketing sportif aux États-Unis prenait les commandes de l’écurie de course, en lieu et place de Ron Dennis. Ce dernier avait placé…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-devient-la-premiere-equipe-de-f1-a-atteindre-un-milliard-de-dollars-de-revenus-selon-zak-brown.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_650-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T10:10:56.434Z"
   }
  ]
 }
