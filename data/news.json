@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T16:21:39.111Z",
+ "updated": "2026-12-15T16:51:44.112Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T16:51:39.111Z",
+ "next": "2026-12-15T17:21:44.112Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 62
+   "n": 63
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1g0rm57",
+   "timestamp": "2026-12-15T16:37:48.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : McLaren confirme l'arrivée de Lambiase dès le 1er juillet 2027",
+   "summary": "Dans la foulée de l'officialisation de la nouvelle organisation de Red Bull Racing pour la saison 2027 de Formule 1, McLaren a confirmé que Gianpiero Lambiase prendrait ses nouvelles fonctions de directeur des activités de course le 1er juillet prochain…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-mclaren-confirme-l-arrivee-de-lambiase-des-le-1er-juillet-2027,214404.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1423439_hires-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T16:51:44.112Z"
+  },
+  {
+   "id": "news_b6km1z",
+   "timestamp": "2026-12-15T16:35:59.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren annonce la date de l’arrivée de Gianpiero Lambiase",
+   "summary": "L’ingénieur britannique, qui a fait équipe avec Max Verstappen ces dix dernières années, deviendra directeur de la compétition au sein de l’écurie McLaren. L’écurie de Woking a confirmé que Lambiase débutera son aventure en papaye à partir du 1er juillet…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-annonce-la-date-de-larrivee-de-gianpiero-lambiase.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126020_2998-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T16:51:44.112Z"
+  },
+  {
+   "id": "news_ye6mwr",
+   "timestamp": "2026-12-15T16:14:00.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : Red Bull annonce un accord avec McLaren pour Lambiase et détaille sa nouvelle organisation",
+   "summary": "Red Bull Racing a officiellement confirmé la nouvelle organisation de son département course pour la saison 2027 de Formule 1, avec la prise de fonctions de Tom McCullough en tant que directeur des opérations de course et la promotion de Tom Hart au poste…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-red-bull-annonce-un-accord-avec-mclaren-pour-lambiase-et-detaille-sa,214403.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202612150611.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T16:51:44.112Z"
+  },
   {
    "id": "news_ij6ahf",
    "timestamp": "2026-12-15T15:35:00.000Z",
@@ -414,7 +453,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-15T16:21:39.111Z"
+   "firstSeen": "2026-12-15T16:51:44.112Z"
   },
   {
    "id": "news_13cd9de",
@@ -777,45 +816,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-est-encore-tres-tres-loin-de-pouvoir-exploiter-sa-nouvelle-soufflerie,214301.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/si201412179233.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T20:13:10.460Z"
-  },
-  {
-   "id": "news_fqngpl",
-   "timestamp": "2026-12-13T16:46:42.000Z",
-   "category": "PADDOCK",
-   "title": "Ce qui compte encore plus qu'un nouveau directeur d'équipe pour Aston Martin et Stroll",
-   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. Dans le paddock du Losail, j'ai repensé brièvement à ce qui…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/element-plus-important-que-directeur-equipe-aston-martin/10882375/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T17:12:30.581Z"
-  },
-  {
-   "id": "news_keut48",
-   "timestamp": "2026-12-13T16:20:00.000Z",
-   "category": "PADDOCK",
-   "title": "Déjà tourné vers 2027, Kimi Antonelli prévient : « Ça va être très serré »",
-   "summary": "Le titre était acquis depuis le Grand Prix de Mexico, mais c’est à Shanghai, samedi soir, que Kimi Antonelli a enfin pu soulever le trophée de champion du monde. Devenu à 20 ans le plus jeune titré de l’histoire de la Formule 1, l’Italien a reçu sa récompense…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/deja-tourne-vers-2027-kimi-antonelli-previent-ca-va-etre-tres-serre.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Antonelli-gala-FIA.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-13T16:42:26.755Z"
-  },
-  {
-   "id": "news_1o20h8y",
-   "timestamp": "2026-12-13T15:53:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Mercedes F1 doit-elle s'inquiéter d'avoir 'dilapidé' son avance du début d'année ?",
-   "summary": "Nico Rosberg a fait le bilan des pilotes qui ont été gagnants et perdants de la nouvelle réglementation de la Formule 1, alors que la hiérarchie a été légèrement bouleversée entre 2025 et 2026. Après la fin des monoplaces à effet de sol, le début de la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-doit-elle-s-inquieter-d-avoir-dilapide-son-avance-du-debut-d-annee,214254.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_53_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-13T20:13:10.460Z"
   }
