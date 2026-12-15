@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T06:49:52.200Z",
+ "updated": "2026-12-15T07:19:56.230Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-15T07:19:52.200Z",
+ "next": "2026-12-15T07:49:56.230Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1923z44",
+   "timestamp": "2026-12-15T06:51:00.000Z",
+   "category": "PADDOCK",
+   "title": "Brown raconte les 'courses frustrantes et victoires palpitantes' de McLaren F1 en 2026",
+   "summary": "Zak Brown a écrit sa traditionnelle lettre de fin d'année, publiée sur le site de McLaren Racing, qui aborde le bilan de la saison pour les divisions de la firme anglaise. La F1 est évidemment au centre de ses propos, même si l'IndyCar a aussi réservé quelques…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/brown-raconte-les-courses-frustrantes-et-victoires-palpitantes-de-mclaren-f1-en,214377.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1454379_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-15T07:19:56.230Z"
+  },
   {
    "id": "news_nv6t8z",
    "timestamp": "2026-12-15T06:02:00.000Z",
@@ -102,7 +115,7 @@
    "url": "https://www.autohebdo.fr/actualites/endurance/zak-brown-aborde-2027-avec-une-ambition-claire-nous-visons-lun-des-plus-grands-accomplissements-du-sport-automobile.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_653.jpg",
    "impact": null,
-   "firstSeen": "2026-12-15T06:49:52.200Z"
+   "firstSeen": "2026-12-15T07:19:56.230Z"
   },
   {
    "id": "news_13cd9de",
@@ -804,19 +817,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1442244_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-12T16:07:46.258Z"
-  },
-  {
-   "id": "news_15u5vgp",
-   "timestamp": "2026-12-12T15:07:39.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Antonelli et Mercedes F1 officiellement couronnés champions du monde de Formule 1 pour 2026",
-   "summary": "Kimi Antonelli et Mercedes F1 ont officiellement reçu leurs trophées de champions du monde de Formule 1 pour la saison 2026 à l'occasion de la traditionnelle cérémonie de remise des prix de la FIA, organisée ce samedi à Shanghai. En l'absence de Max…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-et-mercedes-f1-officiellement-couronnes-champions-du-monde-de-formule,214336.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hzwjxz4xqaasmca.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-12T15:37:41.938Z"
   }
  ]
 }
