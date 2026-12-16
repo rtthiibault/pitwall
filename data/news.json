@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T15:25:58.697Z",
+ "updated": "2026-12-16T15:56:20.219Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T15:55:58.697Z",
+ "next": "2026-12-16T16:26:20.219Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 76
+   "n": 77
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_j8glfy",
+   "timestamp": "2026-12-16T15:23:00.000Z",
+   "category": "PADDOCK",
+   "title": "Oubliez Horner et Rivola, Günther Steiner serait le candidat idéal pour Ferrari !",
+   "summary": "Alors que les spéculations se multiplient concernant l'identité du successeur de Frédéric Vasseur à la tête de Ferrari, David Coulthard a ajouté un nom pour le moins inattendu à la liste des candidats potentiels : celui de Günther Steiner ! L'ancien pilote de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/oubliez-horner-et-rivola-gunther-steiner-serait-le-candidat-ideal-pour-ferrari,214430.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1436025_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T15:56:20.219Z"
+  },
   {
    "id": "news_wxf2bc",
    "timestamp": "2026-12-16T15:21:00.000Z",
@@ -842,19 +855,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1433778_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T17:17:22.838Z"
-  },
-  {
-   "id": "news_13cd9de",
-   "timestamp": "2026-12-14T16:15:46.000Z",
-   "category": "PADDOCK",
-   "title": "Qui pour remplacer Vasseur à la tête de Ferrari ?",
-   "summary": "Ferrari est à la recherche d'un nouveau directeur d'écurie, après la démission de Frédéric Vasseur ce lundi. Selon le communiqué annonçant le départ du Français, Benedetto Vigna, directeur général de Ferrari, assurera l'intérim pendant le processus. La…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/qui-pour-remplacer-vasseur-chez-ferrari-candidats/10882777/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmdnP10/s6/frederic-vasseur-ferrari-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T16:47:17.757Z"
   }
  ]
 }
