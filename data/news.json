@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T15:56:20.219Z",
+ "updated": "2026-12-16T16:26:25.224Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T16:26:20.219Z",
+ "next": "2026-12-16T16:56:25.224Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_13e3gbk",
+   "timestamp": "2026-12-16T15:58:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lawson veut confirmer le meilleur résultat de l'histoire de Racing Bulls en 2027",
+   "summary": "Liam Lawson ne voit aucune raison pour laquelle Racing Bulls ne serait pas en mesure de confirmer ses excellentes performances de 2026 lors de la prochaine saison de Formule 1. Le Néo-Zélandais, dont le contrat a finalement été prolongé après plusieurs mois…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lawson-veut-confirmer-le-meilleur-resultat-de-l-histoire-de-racing-bulls-en,214346.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_47_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T16:26:25.224Z"
+  },
   {
    "id": "news_j8glfy",
    "timestamp": "2026-12-16T15:23:00.000Z",
@@ -154,6 +167,19 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi2_31_.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T13:25:38.422Z"
+  },
+  {
+   "id": "news_8ojcas",
+   "timestamp": "2026-12-16T12:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Essai Alpine A290 GTS – Vive l’école buissonnière !",
+   "summary": "Et si le plaisir automobile était finalement une question d’état d’esprit plutôt que de motorisation ? Il est des voitures dont on prend les clés avec un programme d’essai bien établi et que l’on restitue après avoir quelque peu malmené son emploi du temps…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/autres-courses/essai-alpine-a290-gts-vive-lecole-buissonniere.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/ALPINE-290-8.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T16:26:25.224Z"
   },
   {
    "id": "news_1xz8lhp",
@@ -829,32 +855,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/1200x800-2592.png",
    "impact": null,
    "firstSeen": "2026-12-14T18:17:32.752Z"
-  },
-  {
-   "id": "news_q27oqe",
-   "timestamp": "2026-12-14T17:19:00.000Z",
-   "category": "PADDOCK",
-   "title": "Où se classe Vasseur parmi les plus grands directeurs de Ferrari en F1 ?",
-   "summary": "En quittant Ferrari après quatre années à la tête de la Scuderia, Frédéric Vasseur laisse derrière lui un bilan sportif respectable, mais insuffisant pour figurer parmi les directeurs les plus couronnés de succès de l'histoire de l'écurie italienne. Avec huit…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ou-se-classe-vasseur-parmi-les-plus-grands-directeurs-de-ferrari-en-f1,214372.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1233097_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T17:47:27.821Z"
-  },
-  {
-   "id": "news_1u3i6gf",
-   "timestamp": "2026-12-14T16:31:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bilan de la saison F1 2026 - Pierre Gasly : le poleman qui méritait mieux",
-   "summary": "Après le chemin de croix de 2025 - une anonyme 18e place au championnat et 22 petits points, le pire bilan de sa carrière en F1 - Pierre Gasly avait toutes les raisons de croire au renouveau. La révolution réglementaire de 2026 et l'arrivée tant attendue du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-pierre-gasly-le-poleman-qui-meritait-mieux,214285.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1433778_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T17:17:22.838Z"
   }
  ]
 }
