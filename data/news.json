@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T07:54:29.644Z",
+ "updated": "2026-12-16T08:24:33.569Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T08:24:29.644Z",
+ "next": "2026-12-16T08:54:33.569Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 63
+   "n": 67
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_7orv13",
+   "timestamp": "2026-12-16T08:00:19.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi le retour de la F1 en Afrique est encore loin de se concrétiser",
+   "summary": "Depuis que la présence mondiale de la Formule 1 a pris une ampleur considérable, ses principaux dirigeants sont confrontés à une question presque existentielle : peut-on vraiment parler d'un championnat du monde sans organiser de course sur chaque continent ?…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pourquoi-retour-f1-afrique-encore-loin-concretiser/10882508/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKqV1Y/s6/rwanda-f1-track-for-african-gp-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T08:24:33.569Z"
+  },
+  {
+   "id": "news_bwvh2y",
+   "timestamp": "2026-12-16T07:32:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar se livre comme rarement sur les sacrifices qui l'ont conduit en F1",
+   "summary": "Alors que la pression inhérente au statut d'équipier de Max Verstappen chez Red Bull Racing a contribué à fragiliser la carrière de nombreux pilotes de Formule 1, Isack Hadjar considère paradoxalement son arrivée dans la discipline comme une véritable…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-se-livre-comme-rarement-sur-les-sacrifices-qui-l-ont-conduit-en-f1,214363.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_269_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T08:24:33.569Z"
+  },
   {
    "id": "news_12tby2g",
    "timestamp": "2026-12-16T07:02:05.000Z",
@@ -804,32 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Philipp-Eng-portrait-Vantage-foreground.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T09:15:56.313Z"
-  },
-  {
-   "id": "news_u4fzqk",
-   "timestamp": "2026-12-14T08:14:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hadjar a convaincu Red Bull mais doit encore franchir un cap face à Verstappen",
-   "summary": "Laurent Mekies estime qu'Isack Hadjar a largement dépassé les attentes de Red Bull Racing pour sa première saison au sein de l'écurie de Milton Keynes, malgré des résultats qui ne reflètent pas toujours le véritable niveau de performance affiché par le jeune…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-a-convaincu-red-bull-mais-doit-encore-franchir-un-cap-face-a-verstappen,214343.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1421453_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T08:45:52.288Z"
-  },
-  {
-   "id": "news_4dvttr",
-   "timestamp": "2026-12-14T08:00:03.000Z",
-   "category": "PADDOCK",
-   "title": "Connaissez-vous l'histoire du trophée de champion du monde de F1 ?",
-   "summary": "Remporter un titre de champion du monde de Formule 1, c'est entrer dans l'histoire. Recevoir le trophée du championnat du monde, c'est tenir cette histoire entre ses mains. Plus qu'un symbole de l'accomplissement ultime, il relie les générations de champions…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/histoire-trophee-champion-du-monde-pilotes-constructeurs-f1/10882671/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T08:15:32.296Z"
   }
  ]
 }
