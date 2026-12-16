@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T08:54:38.004Z",
+ "updated": "2026-12-16T09:24:42.972Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T09:24:38.004Z",
+ "next": "2026-12-16T09:54:42.972Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 68
+   "n": 70
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_vdj5ii",
+   "timestamp": "2026-12-16T08:48:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "La FIA publie des offres d'emplois pour devenir commissaire permanent en F1",
+   "summary": "La FIA a officiellement lancé son processus de recrutement de commissaires sportifs professionnels et permanents, dans le cadre de la profonde réforme du système d'arbitrage de la Formule 1 qui doit progressivement entrer en vigueur à partir de la saison 2027…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-fia-publie-des-offres-d-emplois-pour-devenir-commissaire-permanent-en-f1,214414.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/fia_3_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T09:24:42.972Z"
+  },
   {
    "id": "news_18xxd2y",
    "timestamp": "2026-12-16T08:42:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1254588_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T10:46:07.456Z"
-  },
-  {
-   "id": "news_po25rv",
-   "timestamp": "2026-12-14T09:29:14.000Z",
-   "category": "PADDOCK",
-   "title": "Frédéric Vasseur démissionne de son poste de Team Principal de Ferrari",
-   "summary": "D’un lundi matin tranquille, ce 14 décembre est devenu le théâtre d’un véritable séisme pour le paddock de la Formule 1. À l’issue d’une saison quelque peu délicate pour Ferrari dans la catégorie reine, Frédéric Vasseur a pris la décision de remettre sa…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/frederic-vasseur-demissionne-de-son-poste-de-team-principal-de-ferrari.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/07/DPPI_00126012_472.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T09:46:00.297Z"
   }
  ]
 }
