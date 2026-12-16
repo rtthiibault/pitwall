@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T16:26:25.224Z",
+ "updated": "2026-12-16T16:56:29.457Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T16:56:25.224Z",
+ "next": "2026-12-16T17:26:29.457Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 77
+   "n": 78
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_blj2y9",
+   "timestamp": "2026-12-16T16:54:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Lewis Hamilton et Charles Leclerc, les meilleurs ennemis",
+   "summary": "Grand Prix d’Italie (6 septembre) : C’est chaque année le rendez-vous tant attendu par les dizaines de milliers de tifosi. Hélas, Ferrari ruine ses chances dès le coup d’envoi, Charles Leclerc expédiant Lewis Hamilton dans les graviers à la première chicane…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-lewis-hamilton-et-charles-leclerc-les-meilleurs-ennemis.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/leclerc-hamilton-meilleurs-ennemis.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T16:56:29.457Z"
+  },
+  {
+   "id": "news_gpjbn5",
+   "timestamp": "2026-12-16T16:35:37.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton se sent \"deux ans et demi plus jeune\" dans sa quête d'un titre",
+   "summary": "Lewis Hamilton a expliqué pourquoi il se sent \"deux ans et demi plus jeune\", alors que le risque de burnout augmente à mesure que les saisons de Formule 1 deviennent toujours plus exigeantes. Le championnat dispute actuellement les saisons les plus longues de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-se-sent-deux-ans-et-demi-plus-jeune-quete-titre/10882577/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T16:56:29.457Z"
+  },
+  {
+   "id": "news_brrlmd",
+   "timestamp": "2026-12-16T16:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Doohan discute encore avec Haas F1 mais veut un avenir de titulaire",
+   "summary": "Jack Doohan a déclaré qu'il s'attend à rester pilote de réserve de Haas F1 pour la saison 2027 de F1, bien qu'un accord n'ait pas encore été finalisé. L'Australien admet qu'il cherche surtout à rester dans la sphère de la Formule 1 à condition qu'il puisse…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/doohan-discute-encore-avec-haas-f1-mais-veut-un-avenir-de-titulaire,214429.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1454174_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T16:56:29.457Z"
+  },
   {
    "id": "news_13e3gbk",
    "timestamp": "2026-12-16T15:58:00.000Z",
@@ -816,45 +855,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1454379_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T07:19:56.230Z"
-  },
-  {
-   "id": "news_nv6t8z",
-   "timestamp": "2026-12-15T06:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rivola pour remplacer Vasseur : une piste séduisante mais risquée pour Ferrari",
-   "summary": "Alors que Ferrari s'est lancée à la recherche d'un successeur à Frédéric Vasseur, le nom de Massimo Rivola, actuel directeur général d'Aprilia Racing en MotoGP, revient avec insistance dans les médias italiens. Ancien directeur sportif de la Scuderia…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/rivola-pour-remplacer-vasseur-une-piste-seduisante-mais-risquee-pour-ferrari,214375.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_956126_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T06:19:33.611Z"
-  },
-  {
-   "id": "news_1nbp7ry",
-   "timestamp": "2026-12-14T18:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "Colton Herta, un retour timide porteur d’espoir ?",
-   "summary": "Dire que la saison de Colton Herta en Formule 2 cette année n’a pas été optimale serait un sacré euphémisme. Le Californien a tenté sa chance dans l’antichambre de la Formule 1 après sept saisons passées en IndyCar, où il est devenu le plus jeune pilote à…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/monoplace/indycar/colton-herta-un-retour-timide-porteur-despoir.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_03326010_059-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T18:47:37.276Z"
-  },
-  {
-   "id": "news_h7cgw",
-   "timestamp": "2026-12-14T18:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "L’année Formule 1 2026 à la Une du N°2592 d’AUTOhebdo",
-   "summary": "À la Une d’AUTOhebdo cette semaine : Notre grand bilan de la saison 2026 de Formule 1 Frédéric Vasseur quitte la Scuderia Ferrari Le covoiturage de Jacques Samalens Notre décryptage de la saison de Formule 2 Hommage à Clay Regazzoni, le pilote du peuple !…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/magazine/lannee-formule-1-2026-a-la-une-du-n2592-dautohebdo.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/1200x800-2592.png",
-   "impact": null,
-   "firstSeen": "2026-12-14T18:17:32.752Z"
   }
  ]
 }
