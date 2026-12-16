@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T17:26:33.885Z",
+ "updated": "2026-12-16T17:56:38.342Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T17:56:33.885Z",
+ "next": "2026-12-16T18:26:38.342Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 77
+   "n": 79
   },
   {
    "name": "F1i",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_1ejbbea",
+   "timestamp": "2026-12-16T17:34:19.000Z",
+   "category": "PADDOCK",
+   "title": "Le PDG de Ferrari explique le départ de Fred Vasseur",
+   "summary": "Il y a encore deux jours, Fred Vasseur devait participer mercredi au traditionnel déjeuner de Noël de Ferrari avec les médias, dans son rôle habituel de directeur de l'équipe de Formule 1. Sa démission lundi, suivie du communiqué officiel de l'écurie, a…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/ferrari-pdg-explique-depart-fred-vasseur/10883333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMdw4Mg2/s6/frederic-vasseur-team-principa-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T17:56:38.342Z"
+  },
+  {
+   "id": "news_x7ki7r",
+   "timestamp": "2026-12-16T17:18:47.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari confirme le nom et la date de présentation de sa F1 2027",
+   "summary": "Ferrari a officiellement confirmé que sa monoplace pour la saison 2027 de Formule 1 serait baptisée SF-27 et présentée le mercredi 17 février à Maranello, à la veille du grand événement organisé par la discipline à Milan. La nouvelle création des ingénieurs…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-confirme-le-nom-et-la-date-de-presentation-de-sa-f1-2027,214439.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_21_-7.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T17:56:38.342Z"
+  },
+  {
    "id": "news_tjoi8f",
    "timestamp": "2026-12-16T17:12:49.000Z",
    "category": "PADDOCK",
@@ -38,6 +64,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T17:26:33.885Z"
+  },
+  {
+   "id": "news_3tgbcp",
+   "timestamp": "2026-12-16T17:05:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan de la saison F1 2026 - Max Verstappen : une nouvelle remontée fantastique",
+   "summary": "La saison 2026 de Max Verstappen n'a pas échappé aux complications provoquées par l'arrivée du nouveau règlement. À bord d'une Red Bull RB22 propulsée pour la toute première fois par un moteur maison conçu avec Ford, le quadruple champion du monde a dû…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-max-verstappen-une-nouvelle-remontee-fantastique,214398.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1442313_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T17:56:38.342Z"
   },
   {
    "id": "news_l0lg0t",
@@ -816,45 +855,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_8_-5.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T09:20:13.817Z"
-  },
-  {
-   "id": "news_1rvwaqu",
-   "timestamp": "2026-12-15T08:45:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "VIDÉO – Frédéric Vasseur se retire de chez Ferrari",
-   "summary": "Frédéric Vasseur a annoncé ce lundi 14 décembre sa démission de la Scuderia Ferrari, mettant fin à une aventure de quatre ans à Maranello. Pour quelles raisons le patron français se retire-t-il, et qui pour le remplacer ? The post VIDÉO – Frédéric Vasseur se…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/video-frederic-vasseur-se-retire-de-chez-ferrari.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/maxresdefault-1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T08:50:09.804Z"
-  },
-  {
-   "id": "news_1r8l6xj",
-   "timestamp": "2026-12-15T08:24:00.000Z",
-   "category": "PADDOCK",
-   "title": "Départ de Vasseur : les tensions entre Hamilton et Leclerc au cœur des interrogations",
-   "summary": "Au lendemain de l'annonce de la démission de Frédéric Vasseur de son poste de directeur de la Scuderia Ferrari, les réactions se multiplient dans le monde de la Formule 1. Jacques Villeneuve et Romain Grosjean ont notamment pris la défense du Français…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/depart-de-vasseur-les-tensions-entre-hamilton-et-leclerc-au-coeur-des,214381.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1397206_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T08:50:09.804Z"
-  },
-  {
-   "id": "news_1q0gdfl",
-   "timestamp": "2026-12-15T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Frédéric Vasseur, démissionnaire de guerre lasse",
-   "summary": "C’est un de ces séismes dont la Formule 1 est coutumière, sauf que l’onde de choc est cette fois très haute sur l’échelle des émotions. Si ce départ était prévisible à terme, on l’imaginait plutôt après les premiers mois de l’exercice 2027 au cas où la…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/frederic-vasseur-demissionnaire-de-guerre-lasse.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2611.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T08:20:05.291Z"
   }
  ]
 }
