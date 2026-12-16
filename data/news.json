@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T10:55:14.867Z",
+ "updated": "2026-12-16T11:25:19.480Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T11:25:14.867Z",
+ "next": "2026-12-16T11:55:19.480Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 71
+   "n": 72
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ysv4dh",
+   "timestamp": "2026-12-16T11:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lambiase dévoile les coulisses de sa relation parfois explosive avec Verstappen",
+   "summary": "Alors que le départ de Gianpiero Lambiase de Red Bull Racing met officiellement un terme à près de onze saisons de collaboration avec Max Verstappen, les deux hommes sont revenus sur certains des moments les plus marquants de leur histoire commune. L'ingénieur…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lambiase-devoile-les-coulisses-de-sa-relation-parfois-explosive-avec-verstappen,214417.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1385146_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T11:25:19.480Z"
+  },
   {
    "id": "news_1phumiz",
    "timestamp": "2026-12-16T10:37:00.000Z",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/les-10-dates-cles-de-frederic-vasseur-chez-ferrari.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126010_1993.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T12:16:17.592Z"
-  },
-  {
-   "id": "news_xidc0i",
-   "timestamp": "2026-12-14T11:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "Russell peut encore 'oublier' sa mauvaise saison, mais le processus sera 'douloureux'",
-   "summary": "George Russell va devoir rebondir l'année prochaine, après avoir vécu une énorme déception en 2026, année du retour au sommet de son équipe, mais aussi de l'éclosion de son équipier Kimi Antonelli. Lorsque le pilote Mercedes F1 a remporté le Grand Prix…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-peut-encore-oublier-sa-mauvaise-saison-mais-le-processus-sera,214182.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457874_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T12:16:17.592Z"
   }
