@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T08:24:33.569Z",
+ "updated": "2026-12-16T08:54:38.004Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T08:54:33.569Z",
+ "next": "2026-12-16T09:24:38.004Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 67
+   "n": 68
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_18xxd2y",
+   "timestamp": "2026-12-16T08:42:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Le champion émérite : Lando Norris",
+   "summary": "Mêmes causes, mêmes conséquences ! Comme pour Red Bull Racing, les difficultés rencontrées par McLaren en 2026 sont en lien direct avec des choix effectués pour remporter les deux championnats du monde en 2025. Woking avait prolongé le développement de sa…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-champion-emerite-lando-norris.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126023_3135-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T08:54:38.004Z"
+  },
+  {
+   "id": "news_15lzier",
+   "timestamp": "2026-12-16T08:30:30.000Z",
+   "category": "PADDOCK",
+   "title": "Le remaniement de Cadillac se poursuit avec les départs de Marc Hynes et Pat Symonds",
+   "summary": "Les dirigeants de Cadillac en F1 Marc Hynes et Pat Symonds ont tous deux quitté l'écurie américaine, alors que le directeur d'équipe Marcin Budkowski poursuit son remaniement de la structure. Ancien bras droit de Lewis Hamilton et associé de longue date de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/remaniement-cadillac-poursuit-departs-marc-hynes-pat-symonds/10883120/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T08:54:38.004Z"
+  },
+  {
+   "id": "news_1hrdmvt",
+   "timestamp": "2026-12-16T08:11:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton pousserait pour l'arrivée de Horner aux commandes de Ferrari",
+   "summary": "Lewis Hamilton souhaiterait voir Christian Horner prendre les commandes de Ferrari à la suite de la démission de Frédéric Vasseur, selon les dernières spéculations. Le septuple champion du monde serait entré en contact avec l'ancien directeur de Red Bull…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-pousserait-pour-l-arrivee-de-horner-aux-commandes-de-ferrari,214413.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1448302_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T08:54:38.004Z"
+  },
   {
    "id": "news_7orv13",
    "timestamp": "2026-12-16T08:00:19.000Z",
@@ -791,45 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/07/DPPI_00126012_472.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T09:46:00.297Z"
-  },
-  {
-   "id": "news_1o0ynz9",
-   "timestamp": "2026-12-14T09:26:00.000Z",
-   "category": "PADDOCK",
-   "title": "Officiel : Frédéric Vasseur démissionne de son poste de directeur de Ferrari",
-   "summary": "Coup de théâtre chez Ferrari à l'intersaison ! Frédéric Vasseur a présenté sa démission de ses fonctions de directeur d'écurie et de directeur général de la Scuderia, une décision acceptée avec effet immédiat par le constructeur italien. Le Français, qui…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-frederic-vasseur-demissionne-de-son-poste-de-directeur-de-ferrari,214364.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1459787_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T09:46:00.297Z"
-  },
-  {
-   "id": "news_1j2qx5k",
-   "timestamp": "2026-12-14T09:25:34.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari annonce la démission de Frédéric Vasseur",
-   "summary": "... Continuez de lire",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/ferrari-annonce-demission-frederic-vasseur/10882694/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6Vy7vynY/s6/frederic-vasseur-ferrari-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T09:46:00.297Z"
-  },
-  {
-   "id": "news_e47nz1",
-   "timestamp": "2026-12-14T09:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Philipp Eng rejoint Aston Martin Racing comme pilote officiel",
-   "summary": "Aston Martin a annoncé depuis son siège de Gaydon, en Angleterre, l’arrivée de Philipp Eng parmi ses pilotes officiels à partir de la saison prochaine. À 36 ans, le pilote originaire de Salzbourg (Autriche) défendra les couleurs de la marque au volant de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/gt-tourisme/philipp-eng-rejoint-aston-martin-racing-comme-pilote-officiel.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Philipp-Eng-portrait-Vantage-foreground.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T09:15:56.313Z"
   }
  ]
 }
