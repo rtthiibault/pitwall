@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T13:25:38.422Z",
+ "updated": "2026-12-16T13:55:43.062Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T13:55:38.422Z",
+ "next": "2026-12-16T14:25:43.062Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1et4tde",
+   "timestamp": "2026-12-16T13:49:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Isack Hadjar, l’ascension",
+   "summary": "L’opportunité était aussi belle que vertigineuse. Se mesurer à Max Verstappen, c’est l’occasion de prouver sa valeur et sa vitesse, mais aussi le risque d’être concassé par la machine Max, qui a éparpillé Pierre Gasly, Alex Albon, Sergio Pérez, Liam Lawson…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-isack-hadjar-lascension.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/isack-hadjar-podium-2026.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T13:55:43.062Z"
+  },
+  {
+   "id": "news_177rsuh",
+   "timestamp": "2026-12-16T13:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Wolff a cru au potentiel d'Antonelli pour devenir champion de F1 'dès 2018'",
+   "summary": "Kimi Antonelli était un pilote de karting de 11 ans lorsqu'il a été enrôlé par Mercedes F1, et Toto Wolff, le directeur de l'équipe, assure qu'il croyait déjà que le jeune pilote avait les moyens de devenir champion du monde de Formule 1. Et dès le karting, le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-a-cru-au-potentiel-d-antonelli-pour-devenir-champion-de-f1-des-2018,214406.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1415250_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T13:55:43.062Z"
+  },
   {
    "id": "news_1ozqd0s",
    "timestamp": "2026-12-16T13:08:42.000Z",
@@ -829,32 +855,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_314_.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T14:46:55.826Z"
-  },
-  {
-   "id": "news_183jo58",
-   "timestamp": "2026-12-14T13:24:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le départ de Lambiase a fait capoter un recrutement chez Williams F1",
-   "summary": "Williams F1 devra encore patienter jusqu'au début de l'année prochaine pour officialiser l'identité du nouvel ingénieur de course d'Alex Albon, après avoir échoué à recruter son premier choix, Tom Hart. L'ingénieur britannique a finalement décidé de rester…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-depart-de-lambiase-a-fait-capoter-un-recrutement-chez-williams-f1,214183.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1446705_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T13:46:29.509Z"
-  },
-  {
-   "id": "news_ftbyg0",
-   "timestamp": "2026-12-14T12:59:57.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi le départ de Vasseur ne suffira pas à changer le destin de Ferrari",
-   "summary": "Frédéric Vasseur a quitté son poste de directeur d'équipe chez Ferrari. Mais la question de l'après ne se limite pas au profil de son successeur. À force de changer les hommes, comme l'a souvent fait le président de Ferrari John Elkann, une idée finit par…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-depart-vasseur-suffira-pas-changer-destin-ferrari/10882758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyVQ0/s6/lewis-hamilton-ferrari-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T13:16:25.155Z"
   }
  ]
 }
