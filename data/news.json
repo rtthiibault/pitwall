@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T09:54:47.052Z",
+ "updated": "2026-12-16T10:25:09.806Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T10:24:47.052Z",
+ "next": "2026-12-16T10:55:09.806Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 69
+   "n": 70
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_q8xluu",
+   "timestamp": "2026-12-16T10:21:31.000Z",
+   "category": "PADDOCK",
+   "title": "Wolff : 2027 devrait être \"beaucoup plus facile\" pour Russell maintenant qu'Antonelli est champion",
+   "summary": "Le patron de Mercedes, Toto Wolff, a apporté son soutien sans réserve à George Russell pour surmonter une saison 2026 de Formule 1 éprouvante, estimant que ce sera \"beaucoup plus facile\" maintenant que Kimi Antonelli est champion. À 20 ans, l'Italien est…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/toto-wolff-f1-2027-devrait-beaucoup-plus-facile-george-russell-maintenant-kimi-antonelli-champion/10883134/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7vzV46/s6/george-russell-mercedes-andrea.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T10:25:09.806Z"
+  },
+  {
+   "id": "news_1cafp76",
+   "timestamp": "2026-12-16T09:29:00.000Z",
+   "category": "PADDOCK",
+   "title": "Sainz Sr rappelle Ferrari à ses bons souvenirs après le départ de Vasseur",
+   "summary": "Le départ soudain de Frédéric Vasseur de Ferrari a relancé les interrogations concernant la décision de la Scuderia de remplacer Carlos Sainz par Lewis Hamilton à l'issue de la saison 2024. Invité à s'exprimer sur le sujet, Carlos Sainz Senior s'est gardé de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-sr-rappelle-ferrari-a-ses-bons-souvenirs-apres-le-depart-de-vasseur,214392.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1260507_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T10:25:09.806Z"
+  },
   {
    "id": "news_vdj5ii",
    "timestamp": "2026-12-16T08:48:00.000Z",
@@ -804,32 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126023_2962-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T11:16:11.101Z"
-  },
-  {
-   "id": "news_1lp3xqe",
-   "timestamp": "2026-12-14T10:58:00.000Z",
-   "category": "PADDOCK",
-   "title": "De l'immense espoir à la lassitude : comment Vasseur en est arrivé à quitter Ferrari",
-   "summary": "Le départ soudain de Frédéric Vasseur de Ferrari constitue autant un bouleversement pour la Scuderia qu'un révélateur des difficultés persistantes de l'écurie italienne à construire un projet sportif sur le long terme. Après quatre années marquées par de réels…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/de-l-immense-espoir-a-la-lassitude-comment-vasseur-en-est-arrive-a-quitter,214368.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458437_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T11:16:11.101Z"
-  },
-  {
-   "id": "news_1oolo4k",
-   "timestamp": "2026-12-14T10:15:00.000Z",
-   "category": "PADDOCK",
-   "title": "La F1 risque de perdre ses diffuseurs historiques en Allemagne",
-   "summary": "La diffusion de la Formule 1 à la télévision allemande pourrait connaître un bouleversement majeur à partir de la saison 2028. Selon les informations du quotidien Bild, RTL et Sky auraient décidé de se retirer de la course à l'acquisition des prochains droits…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-risque-de-perdre-ses-diffuseurs-historiques-en-allemagne,214360.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1254588_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T10:46:07.456Z"
   }
  ]
 }
