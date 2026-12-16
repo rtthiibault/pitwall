@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T06:54:21.858Z",
+ "updated": "2026-12-16T07:24:25.749Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T07:24:21.858Z",
+ "next": "2026-12-16T07:54:25.749Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 62
+   "n": 63
   },
   {
    "name": "F1i",
@@ -26,6 +26,44 @@
   }
  ],
  "items": [
+  {
+   "id": "news_12tby2g",
+   "timestamp": "2026-12-16T07:02:05.000Z",
+   "category": "PADDOCK",
+   "title": "Charles Leclerc salue un « véritable mentor » en Frédéric Vasseur",
+   "summary": "Les deux hommes ont passé une partie importante de leurs carrières en F1 ensemble, Frédéric Vasseur étant à la tête de l’écurie Sauber lorsque Charles Leclerc y a fait ses débuts en Formule 1, en 2018. Ils se sont ensuite retrouvés fin 2022, lorsque le…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/charles-leclerc-salue-un-veritable-mentor-en-frederic-vasseur.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00124015_495-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T07:24:25.749Z"
+  },
+  {
+   "id": "news_1q5ma96",
+   "timestamp": "2026-12-16T06:53:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Honda F1 en accord avec le retour des V8 mais pense d'abord à corriger son V6",
+   "summary": "Honda reste déterminé à redresser la situation après son retour particulièrement difficile en Formule 1 avec Aston Martin, alors même que la FIA prépare l'abandon de la réglementation moteur qui a causé tant de problèmes au constructeur japonais. Si Koji…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/honda-f1-en-accord-avec-le-retour-des-v8-mais-pense-d-abord-a-corriger-son-v6,214390.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_58_-2.jpg",
+   "impact": {
+    "targetType": "engine",
+    "targetIds": [
+     "aston_martin"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-12-16T07:24:25.749Z"
+  },
   {
    "id": "news_1ey5zdq",
    "timestamp": "2026-12-16T06:07:00.000Z",
@@ -792,32 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T08:15:32.296Z"
-  },
-  {
-   "id": "news_18r4iuc",
-   "timestamp": "2026-12-14T07:23:00.000Z",
-   "category": "PADDOCK",
-   "title": "La fin de saison de Verstappen devrait effrayer ses rivaux selon Villeneuve",
-   "summary": "Jacques Villeneuve estime que la spectaculaire fin de saison 2026 de Max Verstappen devrait constituer une véritable source d'inquiétude pour ses adversaires à l'approche du prochain championnat du monde de Formule 1. Le champion du monde 1997 considère que…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-fin-de-saison-de-verstappen-devrait-effrayer-ses-rivaux-selon-villeneuve,214344.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_140_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T07:45:28.304Z"
-  },
-  {
-   "id": "news_hd7j9t",
-   "timestamp": "2026-12-14T07:00:03.000Z",
-   "category": "TECHNIQUE",
-   "title": "Hamilton veut plus de puissance en 2027... mais Ferrari doit progresser partout",
-   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. Existe-t-il en Formule 1 une écurie plus prisonnière du…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/hamilton-veut-plus-puissance-2027-mais-ferrari-doit-progresser-partout/10882374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0qgP8OwY/s6/charles-leclerc-ferrari-lewis--2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T07:15:23.000Z"
   }
  ]
 }
