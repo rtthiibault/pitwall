@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T16:56:29.457Z",
+ "updated": "2026-12-16T17:26:33.885Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T17:26:29.457Z",
+ "next": "2026-12-16T17:56:33.885Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 78
+   "n": 77
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_tjoi8f",
+   "timestamp": "2026-12-16T17:12:49.000Z",
+   "category": "PADDOCK",
+   "title": "Ce que Ferrari attend de son prochain directeur d'équipe : \"Nous avons besoin de leadership, pas de grands noms\"",
+   "summary": "Benedetto Vigna n'est peut-être que le patron par intérim de l'écurie Ferrari en Formule 1, mais il semblait parfaitement à l'aise dans le fauteuil occupé par Fred Vasseur jusqu'à lundi dernier. Lors du traditionnel déjeuner de Noël avec les médias à…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/ferrari-attend-prochain-directeur-equipe/10883326/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T17:26:33.885Z"
+  },
+  {
+   "id": "news_l0lg0t",
+   "timestamp": "2026-12-16T17:01:32.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari dévoile le nom et la date de présentation de sa F1 2027",
+   "summary": "Ferrari a baptisé sa monoplace de Formule 1 pour 2027 SF-27, dans la continuité de la nomenclature adoptée cette année, et prévoit de la présenter le 17 février à Maranello. Le PDG de la marque italienne, Benedetto Vigna, a révélé le nom et la date de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/ferrari-devoile-nom-date-presentation-f1-2027/10883319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis--2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T17:26:33.885Z"
+  },
   {
    "id": "news_blj2y9",
    "timestamp": "2026-12-16T16:54:00.000Z",
@@ -829,32 +855,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2611.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T08:20:05.291Z"
-  },
-  {
-   "id": "news_m6mwr6",
-   "timestamp": "2026-12-15T07:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton et Leclerc se sont 'débarrassés' de Vasseur : la nouvelle théorie folle d'Ecclestone",
-   "summary": "Bernie Ecclestone a affirmé que Lewis Hamilton et Charles Leclerc avaient poussé Fred Vasseur vers la sortie chez Ferrari. La Scuderia a fait l'annonce choc lundi du départ du dirigeant Français avec effet immédiat à l'issue de la saison 2026 de F1, alors que…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-et-leclerc-se-sont-debarrasses-de-vasseur-la-nouvelle-theorie-folle-d,214373.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_47_-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T07:50:00.390Z"
-  },
-  {
-   "id": "news_1923z44",
-   "timestamp": "2026-12-15T06:51:00.000Z",
-   "category": "PADDOCK",
-   "title": "Brown raconte les 'courses frustrantes et victoires palpitantes' de McLaren F1 en 2026",
-   "summary": "Zak Brown a écrit sa traditionnelle lettre de fin d'année, publiée sur le site de McLaren Racing, qui aborde le bilan de la saison pour les divisions de la firme anglaise. La F1 est évidemment au centre de ses propos, même si l'IndyCar a aussi réservé quelques…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/brown-raconte-les-courses-frustrantes-et-victoires-palpitantes-de-mclaren-f1-en,214377.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1454379_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T07:19:56.230Z"
   }
  ]
 }
