@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T14:55:53.203Z",
+ "updated": "2026-12-16T15:25:58.697Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T15:25:53.203Z",
+ "next": "2026-12-16T15:55:58.697Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 74
+   "n": 76
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_wxf2bc",
+   "timestamp": "2026-12-16T15:21:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Yuki Tsunoda, Ryō Hirakawa, Rafael Câmara : Le bilan des pigistes",
+   "summary": "Piloter une Formule 1 dans des conditions de course est une tâche si complexe qu’un temps d’acclimatation est nécessaire, y compris pour des habitués. Yuki Tsunoda en a fait l’expérience en ratant l’emplacement prévu pour sa Racing Bulls sur la grille du Grand…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-yuki-tsunoda-ryo-hirakawa-rafael-camara-le-bilan-des-pigistes.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/pigistes-F1-2026.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T15:25:58.697Z"
+  },
+  {
+   "id": "news_ac600x",
+   "timestamp": "2026-12-16T14:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "RTL sacrifie brutalement ses commentateurs historiques pour sa dernière saison de F1",
+   "summary": "Heiko Wasser n'a pas caché sa colère et son immense déception après avoir appris dans les médias que sa carrière de commentateur de Formule 1 pour la chaîne allemande RTL allait brutalement prendre fin après plus de 34 années de service. Alors que le diffuseur…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/rtl-sacrifie-brutalement-ses-commentateurs-historiques-pour-sa-derniere-saison,214424.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_25554_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T15:25:58.697Z"
+  },
   {
    "id": "news_128o8wg",
    "timestamp": "2026-12-16T14:35:00.000Z",
@@ -829,32 +855,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6lmdnP10/s6/frederic-vasseur-ferrari-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T16:47:17.757Z"
-  },
-  {
-   "id": "news_1nsg2dl",
-   "timestamp": "2026-12-14T15:50:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La F1, la FIA et les onze écuries vont unir leurs forces pour la bonne cause",
-   "summary": "La Formule 1, la FIA et les onze écuries du plateau vont unir leurs forces à l'occasion du marathon de Londres 2027 dans le cadre d'une initiative caritative baptisée 'Racing Rivals Running Together'. Plusieurs personnalités du paddock, parmi lesquelles Alan…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-la-fia-et-les-onze-ecuries-vont-unir-leurs-forces-pour-la-bonne-cause,214314.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/grand-prix-trust_racing-rivals-running-together3-1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T16:17:12.208Z"
-  },
-  {
-   "id": "news_1iytlhr",
-   "timestamp": "2026-12-14T15:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Dunne a reçu des promesses de F1, mais elles n'étaient pas fondées",
-   "summary": "Alex Dunne a passé deux années à espérer décrocher un volant en Formule 1, en tant que pilote des académies McLaren et Alpine F1, mais cette porte semble s'être refermée définitivement. Paradoxalement, cela arrive au moment où le pilote irlandais a remporté le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/dunne-a-recu-des-promesses-de-f1-mais-elles-n-etaient-pas-fondees,214362.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460341_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T15:17:00.702Z"
   }
  ]
 }
