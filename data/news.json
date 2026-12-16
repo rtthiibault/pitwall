@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T11:55:24.203Z",
+ "updated": "2026-12-16T12:25:28.795Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T12:25:24.203Z",
+ "next": "2026-12-16T12:55:28.795Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 71
+   "n": 72
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1xz8lhp",
+   "timestamp": "2026-12-16T11:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Oliver Bearman : un leader solide dans une équipe fragile",
+   "summary": "La saison 2026 marquera certainement un tournant dans la carrière d'Oliver Bearman, qui a changé de dimension pour sa deuxième année en Formule 1. Au-delà de sa solidité et de plusieurs coups d'éclat au cœur du peloton, le pilote Haas F1 a pris l'ascendant sur…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-oliver-bearman-un-leader-solide-dans-une-equipe,214396.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas1_16_-9.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "bearman"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "haas"
+   },
+   "firstSeen": "2026-12-16T12:25:28.795Z"
+  },
   {
    "id": "news_1ysv4dh",
    "timestamp": "2026-12-16T11:02:00.000Z",
@@ -817,19 +843,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YXR3bgP0/s6/isack-hadjar-rb-f1-team-vcarb--3.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T12:46:21.531Z"
-  },
-  {
-   "id": "news_4fhtkm",
-   "timestamp": "2026-12-14T11:55:43.000Z",
-   "category": "PADDOCK",
-   "title": "Les 10 dates clés de Frédéric Vasseur chez Ferrari",
-   "summary": "13 novembre 2022 – L’arrivée de Frédéric Vasseur chez Ferrari est officielle Team Principal de l’écurie Alfa Romeo, Frédéric Vasseur change de dimension le 13 novembre 2022. Officialisé par la Scuderia Ferrari comme le nouveau Team Principal de l’équipe à…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/les-10-dates-cles-de-frederic-vasseur-chez-ferrari.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126010_1993.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T12:16:17.592Z"
   }
  ]
 }
