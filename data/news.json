@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T12:55:33.648Z",
+ "updated": "2026-12-16T13:25:38.422Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T13:25:33.648Z",
+ "next": "2026-12-16T13:55:38.422Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 71
+   "n": 73
   },
   {
    "name": "F1i",
@@ -26,6 +26,44 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ozqd0s",
+   "timestamp": "2026-12-16T13:08:42.000Z",
+   "category": "TECHNIQUE",
+   "title": "Pourquoi le déficit de Ferrari en F1 ne se résume pas à la puissance",
+   "summary": "Selon Lewis Hamilton, Ferrari aurait pu terminer la saison 2026 de Formule 1 avec un titre mondial si son groupe propulseur avait été plus performant, un avis partagé par plusieurs de ses rivales. L'été dernier, Lando Norris était même allé jusqu'à suggérer…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pourquoi-deficit-ferrari-resume-pas-puissance/10883160/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNyVQ0/s6/lewis-hamilton-ferrari-2.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "ferrari"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-12-16T13:25:38.422Z"
+  },
+  {
+   "id": "news_14fevx8",
+   "timestamp": "2026-12-16T12:36:00.000Z",
+   "category": "PADDOCK",
+   "title": "Binotto a-t-il vendu la mèche concernant l'avenir de Hülkenberg chez Audi F1 ?",
+   "summary": "Nico Hülkenberg aurait-il déjà prolongé son contrat avec Audi au-delà de la saison 2027 de Formule 1 ? Mattia Binotto a laissé planer le doute concernant l'avenir du pilote allemand, qui fêtera ses 40 ans au mois d'août prochain, en suggérant qu'une nouvelle…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/binotto-a-t-il-vendu-la-meche-concernant-l-avenir-de-hulkenberg-chez-audi-f1,214420.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi2_31_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T13:25:38.422Z"
+  },
   {
    "id": "news_1xz8lhp",
    "timestamp": "2026-12-16T11:47:00.000Z",
@@ -817,32 +855,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/01QNyVQ0/s6/lewis-hamilton-ferrari-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T13:16:25.155Z"
-  },
-  {
-   "id": "news_1s9j1zt",
-   "timestamp": "2026-12-14T12:35:00.000Z",
-   "category": "PADDOCK",
-   "title": "Qui pour succéder à Vasseur chez Ferrari ? Quatre candidats se détachent",
-   "summary": "L'annonce de la démission de Frédéric Vasseur de son poste de directeur de la Scuderia Ferrari ouvre une nouvelle période d'incertitude à Maranello, où la direction du constructeur italien souhaite avoir trouvé son successeur avant le début de la saison 2027…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/qui-pour-succeder-a-vasseur-chez-ferrari-quatre-candidats-se-detachent,214369.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1344560_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T12:46:21.531Z"
-  },
-  {
-   "id": "news_1lj2f43",
-   "timestamp": "2026-12-14T12:19:50.000Z",
-   "category": "PADDOCK",
-   "title": "Isack Hadjar regrette ses échanges radio tendus avec son ex-ingénieur",
-   "summary": "Isack Hadjar n'a jamais vraiment cherché à masquer ses émotions dans un cockpit de Formule 1. Mais la fin de sa première saison chez Red Bull a donné au pilote de 22 ans l'occasion de revenir sur les moments où son tempérament avait pris le dessus. Invité du…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/isack-hadjar-regrette-echanges-tendus-ex-ingenieur/10882536/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXR3bgP0/s6/isack-hadjar-rb-f1-team-vcarb--3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T12:46:21.531Z"
   }
  ]
 }
