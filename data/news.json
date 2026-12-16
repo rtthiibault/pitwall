@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T10:25:09.806Z",
+ "updated": "2026-12-16T10:55:14.867Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-16T10:55:09.806Z",
+ "next": "2026-12-16T11:25:14.867Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 70
+   "n": 71
   },
   {
    "name": "F1i",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_1phumiz",
+   "timestamp": "2026-12-16T10:37:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Racing Bulls, la confirmation",
+   "summary": "Même si elle reste à bien des égards l’écurie chargée de façonner les futurs pilotes stars de Red Bull Racing, l’écurie basée à Faenza – née Minardi avant de se décliner sous les noms Toro Rosso, Alpha Tauri et maintenant Racing Bulls depuis son entrée dans la…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-racing-bulls-la-confirmation.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/racing-bulls-confirmation.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T10:55:14.867Z"
+  },
+  {
    "id": "news_q8xluu",
    "timestamp": "2026-12-16T10:21:31.000Z",
    "category": "PADDOCK",
@@ -38,6 +51,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YN7vzV46/s6/george-russell-mercedes-andrea.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T10:25:09.806Z"
+  },
+  {
+   "id": "news_1axpfew",
+   "timestamp": "2026-12-16T10:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Face aux interrogations sur l'avenir de la F1, Domenicali fait une promesse aux fans",
+   "summary": "A l'approche des fêtes de fin d'année, Stefano Domenicali a adressé une longue lettre ouverte aux passionnés de Formule 1, dans laquelle le président et directeur général de la discipline revient sur les émotions suscitées par la saison 2026, notamment le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/face-aux-interrogations-sur-l-avenir-de-la-f1-domenicali-fait-une-promesse-aux,214418.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458530_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-16T10:55:14.867Z"
   },
   {
    "id": "news_1cafp76",
@@ -804,32 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457874_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-14T12:16:17.592Z"
-  },
-  {
-   "id": "news_18m98ui",
-   "timestamp": "2026-12-14T11:01:02.000Z",
-   "category": "PADDOCK",
-   "title": "Vasseur a-t-il vraiment fait progresser Ferrari ?",
-   "summary": "Pendant presque quatre ans jour pour jour, Frédéric Vasseur a dirigé Ferrari en Formule 1. Le 13 décembre 2022, la Scuderia l'avait nommé au poste de directeur d'équipe, en remplacement de Mattia Binotto. Le 14 décembre 2026, elle a annoncé le départ du…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/statistiques-bilan-frederic-vasseur-ferrari/10882722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T11:16:11.101Z"
-  },
-  {
-   "id": "news_1m07729",
-   "timestamp": "2026-12-14T11:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Quiz – Avez-vous bien suivi la saison 2026 de F1 ?",
-   "summary": "La fin de saison est le moment idéal pour faire le bilan, et nous avons décidé de vous le proposer sous forme de quiz ! Donnez-nous votre score en commentaires ! Quiz · Formule 1 Avez-vous bien suivi la saison 2026 de F1 ? Records, performances, petites et…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/quiz-avez-vous-bien-suivi-la-saison-2026-de-f1.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126023_2962-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-14T11:16:11.101Z"
   }
  ]
 }
