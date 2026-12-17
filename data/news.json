@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T11:00:12.162Z",
+ "updated": "2026-12-17T11:30:16.737Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T11:30:12.162Z",
+ "next": "2026-12-17T12:00:16.737Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 77
+   "n": 78
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_b4pw29",
+   "timestamp": "2026-12-17T11:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Audi : l'apprentissage a coûté cher mais les bases sont solides",
+   "summary": "Pour sa première saison en Formule 1 en tant que constructeur à part entière, Audi a terminé au huitième rang du championnat du monde avec 29 points, échouant à seulement trois unités de Haas F1. Derrière ce résultat relativement modeste se cache toutefois une…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-audi-l-apprentissage-a-coute-cher-mais-les-bases,214436.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi3_38_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T11:30:16.737Z"
+  },
   {
    "id": "news_17lekjg",
    "timestamp": "2026-12-17T10:41:00.000Z",
@@ -829,19 +842,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/notes-f1-2026.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T15:51:34.551Z"
-  },
-  {
-   "id": "news_1wbgg43",
-   "timestamp": "2026-12-15T15:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Williams F1 présentera sa livrée 2027 le jour exact de son 50e anniversaire",
-   "summary": "Williams F1 donnera le coup d'envoi des célébrations de son 50e anniversaire en février, en organisant à Londres son événement de lancement de saison et la présentation de sa nouvelle livrée. Une date hautement symbolique, puisqu'elle correspondra exactement…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-presentera-sa-livree-2027-le-jour-exact-de-son-50e-anniversaire,214401.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/atlassianwilliamsf1team_seasonlaunch.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T15:21:30.015Z"
   }
  ]
 }
