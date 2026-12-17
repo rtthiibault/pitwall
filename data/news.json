@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T10:00:02.961Z",
+ "updated": "2026-12-17T10:30:07.558Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T10:30:02.961Z",
+ "next": "2026-12-17T11:00:07.558Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 77
+   "n": 75
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_qbw3sg",
+   "timestamp": "2026-12-17T10:00:03.000Z",
+   "category": "PADDOCK",
+   "title": "Vasseur était impuissant face aux tensions Hamilton-Leclerc selon Villeneuve",
+   "summary": "Jacques Villeneuve ne fait pas de Frédéric Vasseur le seul responsable des difficultés de Ferrari. Invité de Sky Sports News après la démission du Français de son poste de directeur d'équipe, pour des \"raisons personnelles\", le champion du monde 1997 a surtout…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/vasseur-impuissant-tensions-hamilton-leclerc-chez-ferrari-selon-villeneuve/10883391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP7rnK82/s6/charles-leclerc-ferrari-lewis--3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T10:30:07.558Z"
+  },
   {
    "id": "news_rhpdie",
    "timestamp": "2026-12-17T09:34:00.000Z",
@@ -827,19 +840,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-reagit-depart-fred-vasseur-direction-ferrari/10882988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T14:51:24.262Z"
-  },
-  {
-   "id": "news_17pqr7g",
-   "timestamp": "2026-12-15T14:26:23.000Z",
-   "category": "PADDOCK",
-   "title": "Comment Rafael Nadal a aidé Hadjar à comprendre son état d'esprit en F1",
-   "summary": "Demandez à la plupart des pilotes de Formule 1 ce qui les pousse à revenir sur la grille de départ, et leur réponse tournera généralement autour de la vitesse pure ou des trophées. Pour Isack Hadjar, chez Red Bull, la motivation va plus loin. Le Français…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/comment-rafael-nadal-aide-hadjar-comprendre-etat-esprit-f1/10882811/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyaRa6/s6/isack-hadjar-red-bull-racing-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T14:51:24.262Z"
   }
