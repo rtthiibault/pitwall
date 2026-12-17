@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T18:01:39.713Z",
+ "updated": "2026-12-17T18:31:44.588Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T18:31:39.713Z",
+ "next": "2026-12-17T19:01:44.588Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1yca1xj",
+   "timestamp": "2026-12-17T18:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Le meilleur rookie : Arvid Lindblad",
+   "summary": "Seulement septième de Formule 2 en 2025, Arvid Lindblad constituait le vrai point d’interrogation d’une grille 2026 où il était le seul nouveau visage. Ce jeune homme, qui courait encore en F3 dix-huit mois plus tôt, saurait-il s’adapter rapidement à la…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-meilleur-rookie-arvid-lindblad.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Arvid-Lindblad.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T18:31:44.588Z"
+  },
   {
    "id": "news_i53eny",
    "timestamp": "2026-12-17T17:46:46.000Z",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-champion-emerite-lando-norris.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126023_3135-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T08:54:38.004Z"
-  },
-  {
-   "id": "news_15lzier",
-   "timestamp": "2026-12-16T08:30:30.000Z",
-   "category": "PADDOCK",
-   "title": "Le remaniement de Cadillac se poursuit avec les départs de Marc Hynes et Pat Symonds",
-   "summary": "Les dirigeants de Cadillac en F1 Marc Hynes et Pat Symonds ont tous deux quitté l'écurie américaine, alors que le directeur d'équipe Marcin Budkowski poursuit son remaniement de la structure. Ancien bras droit de Lewis Hamilton et associé de longue date de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/remaniement-cadillac-poursuit-departs-marc-hynes-pat-symonds/10883120/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T08:54:38.004Z"
   }
