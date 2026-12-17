@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T14:31:08.337Z",
+ "updated": "2026-12-17T15:01:11.976Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T15:01:08.337Z",
+ "next": "2026-12-17T15:31:11.976Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 79
+   "n": 80
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_olap32",
+   "timestamp": "2026-12-17T14:38:52.000Z",
+   "category": "PADDOCK",
+   "title": "Luke Browning reste pilote de réserve de Williams en 2027 et disputera les 24 Heures de Daytona",
+   "summary": "Williams ne change rien à son organigramme. Après les prolongations d’Alex Albon et de Carlos Sainz plus tôt dans l’année, l’écurie britannique a confirmé que Luke Browning serait de nouveau son pilote de réserve en 2027, une saison symbolique puisqu’elle…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/luke-browning-reste-pilote-de-reserve-de-williams-en-2027-et-disputera-les-24-heures-de-daytona.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Luke-Browning.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T15:01:11.976Z"
+  },
+  {
+   "id": "news_3i07wo",
+   "timestamp": "2026-12-17T14:36:00.000Z",
+   "category": "PADDOCK",
+   "title": "Cadillac F1 veut miser sur une nouvelle génération de pilotes américains",
+   "summary": "L'échec du projet visant à faire accéder Colton Herta à la Formule 1 avec Cadillac soulève une importante question concernant la stratégie à long terme de l'écurie américaine, qui n'a jamais caché son ambition de titulariser un pilote de son pays. Si Marcin…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-veut-miser-sur-une-nouvelle-generation-de-pilotes-americains,214454.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_5_-16.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T15:01:11.976Z"
+  },
   {
    "id": "news_3zr8n",
    "timestamp": "2026-12-17T13:53:00.000Z",
@@ -816,32 +842,6 @@
     "impactLabel": "Moteur -2 pts | Cotes +8%"
    },
    "firstSeen": "2026-12-16T07:24:25.749Z"
-  },
-  {
-   "id": "news_1ey5zdq",
-   "timestamp": "2026-12-16T06:07:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari avait placé Vasseur dans une situation pratiquement ingérable selon Villeneuve",
-   "summary": "Jacques Villeneuve estime que les tensions entre Lewis Hamilton et Charles Leclerc durant la deuxième moitié de la saison 2026 ont été particulièrement préjudiciables à Ferrari, aussi bien sur le plan sportif que pour l'image et le moral de la Scuderia. Le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-avait-place-vasseur-dans-une-situation-pratiquement-ingerable-selon,214402.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1401554_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T06:24:17.836Z"
-  },
-  {
-   "id": "news_g2bplw",
-   "timestamp": "2026-12-15T18:03:38.000Z",
-   "category": "PADDOCK",
-   "title": "Williams choisit le 50e anniversaire de l'équipe pour lancer sa saison 2027",
-   "summary": "Williams dévoilera la livrée de sa monoplace 2027 de Formule 1 lors d'un événement organisé à Londres le 8 février. L'équipe a choisi cette date, qui correspond au 50e anniversaire de la création officielle de Williams Grand Prix Engineering. L'écurie…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/williams-choisit-50e-anniversaire-equipe-lancer-saison-2027/10883039/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjN32/s6/carlos-sainz-williams.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T18:22:14.122Z"
   }
  ]
 }
