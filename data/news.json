@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T06:59:18.760Z",
+ "updated": "2026-12-17T07:29:23.294Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T07:29:18.760Z",
+ "next": "2026-12-17T07:59:23.294Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_138di37",
+   "timestamp": "2026-12-17T07:15:33.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Les actionnaires de Cadillac F1 écartés d'une enquête pénale aux États-Unis",
+   "summary": "Actionnaire de Cadillac en Formule 1, Mark Walter ne fait plus l'objet d'une enquête pour une possible fraude impliquant ses compagnies d'assurance. L'Américain de 66 ans était visé par une action collective déposée en septembre devant le tribunal fédéral du…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/actionnaires-cadillac-fin-enquete-penale-etats-unis/10883330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s6/sergio-perez-cadillac-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T07:29:23.294Z"
+  },
+  {
+   "id": "news_zkzcoj",
+   "timestamp": "2026-12-17T07:12:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Une 12e équipe de F1 exclusivement réservée aux jeunes pilotes ?",
+   "summary": "Voici une proposition pour le moins radicale afin de résoudre le problème grandissant de l'accession des jeunes talents à la Formule 1. Alors que le président de la FIA, Mohammed Ben Sulayem, souhaite attirer un constructeur chinois dans la discipline…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-12e-equipe-de-f1-exclusivement-reservee-aux-jeunes-pilotes,214422.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1402120_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T07:29:23.294Z"
+  },
   {
    "id": "news_d58yqw",
    "timestamp": "2026-12-17T06:23:00.000Z",
@@ -829,32 +855,6 @@
     "teamId": "williams"
    },
    "firstSeen": "2026-12-15T12:20:57.614Z"
-  },
-  {
-   "id": "news_u9fz7s",
-   "timestamp": "2026-12-15T11:49:00.000Z",
-   "category": "PADDOCK",
-   "title": "L’effet Verstappen ? Daytona rajoute des billets pour les 24 Heures",
-   "summary": "Pas de doute, un champion du monde de Formule 1 de la trempe de Max Verstappen, cela fait vendre ! Depuis l’annonce de la participation du pilote néerlandais aux 24 Heures de Daytona, le circuit et l’IMSA sont inondés de demandes de billets, ayant reçu jusqu’à…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/endurance/leffet-verstappen-daytona-rajoute-des-billets-pour-les-24-heures.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Badraoui-IMSA-DISTest-12-10-26-510741.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T12:20:57.614Z"
-  },
-  {
-   "id": "news_jiwesb",
-   "timestamp": "2026-12-15T11:05:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari aurait fixé la date de présentation de sa F1 de 2027",
-   "summary": "Ferrari aurait déjà retenu sa date pour présenter sa monoplace de la saison 2027 de Formule 1. Cette présentation interviendrait à la veille du grand événement organisé par la F1 à Milan, qui réunira l'ensemble des pilotes et des directeurs d'écurie du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-aurait-fixe-la-date-de-presentation-de-sa-f1-de-2027,214388.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_8_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T11:20:30.588Z"
   }
  ]
 }
