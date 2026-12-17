@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T15:31:16.151Z",
+ "updated": "2026-12-17T16:01:20.151Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T16:01:16.151Z",
+ "next": "2026-12-17T16:31:20.151Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_18mchcb",
+   "timestamp": "2026-12-17T15:29:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi le titre de Mercedes F1 en 2026 est si différent selon Wolff",
+   "summary": "Toto Wolff a révélé avoir été particulièrement surpris de découvrir à quel point les effectifs de Mercedes F1 avaient été renouvelés depuis les dernières heures de gloire de l'écurie allemande. A l'occasion d'une réunion interne organisée après la conquête des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-le-titre-de-mercedes-f1-en-2026-est-si-different-selon-wolff,214432.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_22_-5.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T16:01:20.151Z"
+  },
   {
    "id": "news_olap32",
    "timestamp": "2026-12-17T14:38:52.000Z",
@@ -816,31 +829,6 @@
    "url": "https://www.autohebdo.fr/actualites/f1/charles-leclerc-salue-un-veritable-mentor-en-frederic-vasseur.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00124015_495-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-16T07:24:25.749Z"
-  },
-  {
-   "id": "news_1q5ma96",
-   "timestamp": "2026-12-16T06:53:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Honda F1 en accord avec le retour des V8 mais pense d'abord à corriger son V6",
-   "summary": "Honda reste déterminé à redresser la situation après son retour particulièrement difficile en Formule 1 avec Aston Martin, alors même que la FIA prépare l'abandon de la réglementation moteur qui a causé tant de problèmes au constructeur japonais. Si Koji…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/honda-f1-en-accord-avec-le-retour-des-v8-mais-pense-d-abord-a-corriger-son-v6,214390.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_58_-2.jpg",
-   "impact": {
-    "targetType": "engine",
-    "targetIds": [
-     "aston_martin"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
-   },
    "firstSeen": "2026-12-16T07:24:25.749Z"
   }
  ]
