@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T17:01:30.016Z",
+ "updated": "2026-12-17T17:31:35.606Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T17:31:30.016Z",
+ "next": "2026-12-17T18:01:35.606Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_13o4bt3",
+   "timestamp": "2026-12-17T17:08:00.000Z",
+   "category": "PADDOCK",
+   "title": "Vowles 'n'était pas dupe' sur la situation de Williams F1 mais vient de vivre sa 'pire saison en carrière'",
+   "summary": "James Vowles est revenu sur la saison 2026 extrêmement éprouvante pour Williams F1, admettant que cette saison avait été la plus difficile de sa carrière, mais il a aussi expliqué que c'est la suite des difficultés qu'il a perçues avant même son recrutement en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vowles-n-etait-pas-dupe-sur-la-situation-de-williams-f1-mais-vient-de-vivre-sa,214416.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_46_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T17:31:35.606Z"
+  },
   {
    "id": "news_xnd60c",
    "timestamp": "2026-12-17T17:00:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1448302_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T08:54:38.004Z"
-  },
-  {
-   "id": "news_7orv13",
-   "timestamp": "2026-12-16T08:00:19.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi le retour de la F1 en Afrique est encore loin de se concrétiser",
-   "summary": "Depuis que la présence mondiale de la Formule 1 a pris une ampleur considérable, ses principaux dirigeants sont confrontés à une question presque existentielle : peut-on vraiment parler d'un championnat du monde sans organiser de course sur chaque continent ?…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-retour-f1-afrique-encore-loin-concretiser/10882508/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKqV1Y/s6/rwanda-f1-track-for-african-gp-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T08:24:33.569Z"
   }
  ]
 }
