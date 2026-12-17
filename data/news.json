@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T17:31:35.606Z",
+ "updated": "2026-12-17T18:01:39.713Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T18:01:35.606Z",
+ "next": "2026-12-17T18:31:39.713Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_i53eny",
+   "timestamp": "2026-12-17T17:46:46.000Z",
+   "category": "PADDOCK",
+   "title": "Le procès d'Adrian Sutil s'est ouvert en Allemagne",
+   "summary": "Le procès de l'ancien pilote de Formule 1 Adrian Sutil s'est ouvert mercredi devant le tribunal régional de Stuttgart. L'Allemand de 43 ans avait été arrêté en 2025. Le parquet lui reproche des faits d'escroquerie aggravée et d'abus de confiance, qui auraient…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/proces-adrian-sutil-ouvert-allemagne/10883549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/27vzZB30/s6/adrian-sutil.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T18:01:39.713Z"
+  },
   {
    "id": "news_13o4bt3",
    "timestamp": "2026-12-17T17:08:00.000Z",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/remaniement-cadillac-poursuit-departs-marc-hynes-pat-symonds/10883120/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T08:54:38.004Z"
-  },
-  {
-   "id": "news_1hrdmvt",
-   "timestamp": "2026-12-16T08:11:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton pousserait pour l'arrivée de Horner aux commandes de Ferrari",
-   "summary": "Lewis Hamilton souhaiterait voir Christian Horner prendre les commandes de Ferrari à la suite de la démission de Frédéric Vasseur, selon les dernières spéculations. Le septuple champion du monde serait entré en contact avec l'ancien directeur de Red Bull…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-pousserait-pour-l-arrivee-de-horner-aux-commandes-de-ferrari,214413.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1448302_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T08:54:38.004Z"
   }
