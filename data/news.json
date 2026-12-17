@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T16:01:20.151Z",
+ "updated": "2026-12-17T16:31:24.643Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T16:31:20.151Z",
+ "next": "2026-12-17T17:01:24.643Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 79
+   "n": 80
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_150598m",
+   "timestamp": "2026-12-17T16:21:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Franco Colapinto : il a sauvé sa tête, pas encore son avenir",
+   "summary": "Franco Colapinto a abordé la saison 2026 avec une épée de Damoclès au-dessus du casque. Sans avoir totalement convaincu fin 2025, et surtout sans avoir été confirmé durablement dans le deuxième baquet d'Alpine, l'Argentin s'est élancé dans un climat anxiogène…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-franco-colapinto-il-a-sauve-sa-tete-pas-encore-son,214290.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_14_-7.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T16:31:24.643Z"
+  },
   {
    "id": "news_18mchcb",
    "timestamp": "2026-12-17T15:29:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_269_.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T08:24:33.569Z"
-  },
-  {
-   "id": "news_12tby2g",
-   "timestamp": "2026-12-16T07:02:05.000Z",
-   "category": "PADDOCK",
-   "title": "Charles Leclerc salue un « véritable mentor » en Frédéric Vasseur",
-   "summary": "Les deux hommes ont passé une partie importante de leurs carrières en F1 ensemble, Frédéric Vasseur étant à la tête de l’écurie Sauber lorsque Charles Leclerc y a fait ses débuts en Formule 1, en 2018. Ils se sont ensuite retrouvés fin 2022, lorsque le…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/charles-leclerc-salue-un-veritable-mentor-en-frederic-vasseur.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00124015_495-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T07:24:25.749Z"
   }
  ]
 }
