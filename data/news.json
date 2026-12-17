@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T05:28:55.533Z",
+ "updated": "2026-12-17T05:58:59.782Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T05:58:55.533Z",
+ "next": "2026-12-17T06:28:59.782Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,12 +12,12 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 79
+   "n": 78
   },
   {
    "name": "F1i",
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "err": "fetch failed"
   },
   {
    "name": "AutoHebdo",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_14cnj5s",
+   "timestamp": "2026-12-17T05:37:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "La clôture d'une enquête américaine va-t-elle changer l'avenir de Cadillac F1 ?",
+   "summary": "Le ministère américain de la Justice a mis un terme à son enquête visant plusieurs compagnies d'assurance liées à Mark Walter, l'homme d'affaires qui contrôle indirectement la participation majoritaire de TWG Global au sein de Cadillac F1. Cette décision…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-cloture-d-une-enquete-americaine-va-t-elle-changer-l-avenir-de-cadillac-f1,214441.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_39_-5.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T05:58:59.782Z"
+  },
   {
    "id": "news_1gczisk",
    "timestamp": "2026-12-16T18:03:00.000Z",
@@ -842,19 +855,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_19_-12.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T10:50:26.109Z"
-  },
-  {
-   "id": "news_23l2g6",
-   "timestamp": "2026-12-15T09:49:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Une équipe chinoise en F1 : les discussions se poursuivent, du mouvement chez Alpine",
-   "summary": "La grille de départ de la Formule 1 pourrait-elle prochainement accueillir une douzième écurie, cette fois sous pavillon chinois ? Mohammed Ben Sulayem, président de la FIA, a confirmé l'existence de discussions concernant l'arrivée d'un constructeur…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-equipe-chinoise-en-f1-les-discussions-se-poursuivent-du-mouvement-chez,214389.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_12_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T10:20:22.269Z"
   }
  ]
 }
