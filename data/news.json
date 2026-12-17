@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T07:59:27.785Z",
+ "updated": "2026-12-17T08:29:47.971Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T08:29:27.785Z",
+ "next": "2026-12-17T08:59:47.971Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 75
+   "n": 74
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1seudvt",
+   "timestamp": "2026-12-17T08:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "Vasseur a-t-il été traité injustement par Ferrari ? Coulthard s'interroge",
+   "summary": "David Coulthard s'interroge sur le traitement réservé à Frédéric Vasseur chez Ferrari, après la démission du Français de ses fonctions de directeur de la Scuderia à l'issue de la saison 2026 de Formule 1. L'ancien pilote écossais estime qu'il serait injuste de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-a-t-il-ete-traite-injustement-par-ferrari-coulthard-s-interroge,214435.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1420200_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T08:29:47.971Z"
+  },
+  {
+   "id": "news_ua1nkd",
+   "timestamp": "2026-12-17T08:00:05.000Z",
+   "category": "PADDOCK",
+   "title": "Wolff n'aime pas les consignes d'équipe : \"Ça jette une ombre sur un titre\"",
+   "summary": "\"Ça suffit, la bagarre.\" C'est par ces mots que Toto Wolff, directeur de Mercedes, a mis fin au duel entre les deux Flèches d'Argent dans les premiers tours du Grand Prix du Qatar. George Russell et Kimi Antonelli avaient monopolisé la première ligne à Losail…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/toto-wolff-aime-pas-consignes-equipe-jette-ombre-titre/10883214/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EKkwY/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T08:29:47.971Z"
+  },
+  {
+   "id": "news_1eb9f51",
+   "timestamp": "2026-12-17T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lewis Hamilton adresse un message chargé d’émotion à Frédéric Vasseur : « Mon histoire dans ce sport ne serait pas la même sans lui »",
+   "summary": "Nulle ne connaît les raisons personnelles pour lesquelles Frédéric Vasseur a pris la décision de quitter la Scuderia Ferrari, mais le fait est que l’intéressé disposait du soutien de ses pilotes dans la tempête. Quelques heures avant Charles Leclerc, c’est…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/lewis-hamilton-adresse-un-message-charge-demotion-a-frederic-vasseur-mon-histoire-dans-ce-sport-ne-serait-pas-la-meme-sans-lui.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126010_1943.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T08:29:47.971Z"
+  },
   {
    "id": "news_138di37",
    "timestamp": "2026-12-17T07:15:33.000Z",
@@ -803,58 +842,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjgQWY/s6/charles-leclerc-ferrari-lewis--3.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T14:21:16.690Z"
-  },
-  {
-   "id": "news_16trjm",
-   "timestamp": "2026-12-15T13:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ondas défend ses activités après avoir été lâchée par Aston Martin F1",
-   "summary": "Aston Martin F1 a décidé de mettre un terme avec effet immédiat à son partenariat controversé avec Ondas, moins d'un mois après avoir officialisé sa collaboration avec cette entreprise américaine spécialisée notamment dans le développement de drones…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ondas-defend-ses-activites-apres-avoir-ete-lachee-par-aston-martin-f1,214391.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_66_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T13:51:12.248Z"
-  },
-  {
-   "id": "news_j5spak",
-   "timestamp": "2026-12-15T12:45:39.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff : c'est en 2018 que j'ai commencé à croire que Kimi Antonelli pouvait devenir champion du monde",
-   "summary": "En 2018, Kimi Antonelli était un pilote de karting âgé de 11 ans, mais Toto Wolff, directeur de l'écurie Mercedes, affirme qu'il croyait déjà que le jeune Italien pourrait devenir champion du monde de Formule 1. Recruté par la marque allemande à cette époque –…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/toto-wolff-2018-commence-croire-kimi-antonelli-champion-monde/10882950/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEDrJ90/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T12:51:03.922Z"
-  },
-  {
-   "id": "news_1jva2z",
-   "timestamp": "2026-12-15T11:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Carlos Sainz : difficile de faire mieux avec la FW48",
-   "summary": "Le bilan de la saison 2026 de Carlos Sainz est frustrant, surtout parce qu'il repose sur un contraste entre ses performances et le niveau de compétitivité de son écurie. Sur le plan personnel, l'Espagnol a fait preuve de régularité, prenant l'ascendant sur son…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-carlos-sainz-difficile-de-faire-mieux-avec-la-fw48,214374.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_32_-3.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "sainz"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.06,
-    "impactLabel": "Cotes +6%",
-    "teamId": "williams"
-   },
-   "firstSeen": "2026-12-15T12:20:57.614Z"
   }
  ]
 }
