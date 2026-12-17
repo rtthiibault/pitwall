@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T11:30:16.737Z",
+ "updated": "2026-12-17T12:00:20.969Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T12:00:16.737Z",
+ "next": "2026-12-17T12:30:20.969Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 78
+   "n": 77
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1dxwomx",
+   "timestamp": "2026-12-17T11:41:41.000Z",
+   "category": "PADDOCK",
+   "title": "Norris : Mercedes restera l'équipe à battre en 2027",
+   "summary": "Lando Norris estime que Mercedes est bien placée pour prolonger sa dynamique victorieuse lors de la saison 2027, mais il garde \"une très grande confiance\" dans la capacité de McLaren à se battre avec l'écurie d'usine. Après un début de saison dominateur…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/lando-norris-mercedes-restera-equipe-a-battre-2027/10883397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKzlMY/s6/lando-norris-mclaren-george-ru-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T12:00:20.969Z"
+  },
   {
    "id": "news_b4pw29",
    "timestamp": "2026-12-17T11:16:00.000Z",
@@ -827,19 +840,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/entre-bonheur-familial-deuil-et-separation-verstappen-a-vecu-une-finale-chargee,214394.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_290_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T15:51:34.551Z"
-  },
-  {
-   "id": "news_1c7azz9",
-   "timestamp": "2026-12-15T15:28:00.000Z",
-   "category": "PADDOCK",
-   "title": "L’Année Formule 1 2026 : Le bulletin de notes",
-   "summary": "1. Andrea Kimi Antonelli : 8,56 Moyenne AUTOhebdo : 8,04. Moyenne des lecteurs : 9,07 Que de chemin parcouru en un an par l’Italien ! En 2025, le rookie de Bologne n’occupait que la 8e place de ce classement (5,98), à la suite de plusieurs erreurs de pilotage…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/lannee-formule-1-2026-le-bulletin-de-notes.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/notes-f1-2026.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T15:51:34.551Z"
   }
