@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T18:31:44.588Z",
+ "updated": "2026-12-17T19:01:48.725Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T19:01:44.588Z",
+ "next": "2026-12-17T19:31:48.725Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_8i2ydj",
+   "timestamp": "2026-12-17T19:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Le revers : Oscar Piastri",
+   "summary": "Alerte enlèvement ! Si vous croisez un flegmatique Australien vêtu de papaye, n’intervenez pas seul et prévenez immédiatement Zak Brown et Andrea Stella. Car les patrons de McLaren ont passé l’année à se demander où était passé Oscar Piastri. Flamboyant sur…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-revers-oscar-piastri.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Oscar-Piastri-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T19:01:48.725Z"
+  },
   {
    "id": "news_1yca1xj",
    "timestamp": "2026-12-17T18:00:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/fia_3_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T09:24:42.972Z"
-  },
-  {
-   "id": "news_18xxd2y",
-   "timestamp": "2026-12-16T08:42:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Le champion émérite : Lando Norris",
-   "summary": "Mêmes causes, mêmes conséquences ! Comme pour Red Bull Racing, les difficultés rencontrées par McLaren en 2026 sont en lien direct avec des choix effectués pour remporter les deux championnats du monde en 2025. Woking avait prolongé le développement de sa…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-champion-emerite-lando-norris.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126023_3135-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T08:54:38.004Z"
   }
  ]
 }
