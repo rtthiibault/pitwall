@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T13:00:32.674Z",
+ "updated": "2026-12-17T13:30:37.278Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T13:30:32.674Z",
+ "next": "2026-12-17T14:00:37.278Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 78
+   "n": 79
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_rnldw9",
+   "timestamp": "2026-12-17T13:17:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Honda n'a pas encore validé son avenir à long terme en F1",
+   "summary": "Si Honda a affiché son soutien à la future réglementation des moteurs V8 prévue pour 2030 en Formule 1, le constructeur japonais n'a pas encore officiellement validé la poursuite de son engagement dans la discipline à cette échéance. Une précision apportée par…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/honda-n-a-pas-encore-valide-son-avenir-a-long-terme-en-f1,214426.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_21_-9.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T13:30:37.278Z"
+  },
+  {
+   "id": "news_cs8hzl",
+   "timestamp": "2026-12-17T13:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le PDG de Ferrari réagit au départ de Fred Vasseur : « Vous ne posez pas de questions, parce que ce sont des raisons personnelles »",
+   "summary": "À deux jours de son déjeuner annuel de fin de saison, Ferrari a dû composer avec la démission de son team principal, Frédéric Vasseur, annoncée par voie de communiqué ce lundi 14 décembre. Une déflagration après une année qui n’a pas été des plus faciles à…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/le-pdg-de-ferrari-reagit-au-depart-de-fred-vasseur-vous-ne-posez-pas-de-questions-parce-que-ce-sont-des-raisons-personnelles.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126016_1655.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T13:30:37.278Z"
+  },
   {
    "id": "news_10kttsr",
    "timestamp": "2026-12-17T12:50:01.000Z",
@@ -814,32 +840,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-mclaren-le-prix-de-la-gloire-a-ete-trop-eleve,214376.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_137_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T18:22:14.122Z"
-  },
-  {
-   "id": "news_7i2wfj",
-   "timestamp": "2026-12-15T17:50:13.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren révèle la date de prise de fonction de Gianpiero Lambiase",
-   "summary": "Gianpiero Lambiase prendra ses fonctions de directeur des opérations en piste chez McLaren en Formule 1 le 1er juillet 2027, à l'issue de sa période de préavis chez Red Bull. Lambiase a disputé sa dernière course avec Red Bull lors de la finale de la saison…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mclaren-revele-date-prise-fonction-gianpiero-lambiase/10883040/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T18:22:14.122Z"
-  },
-  {
-   "id": "news_nuz5of",
-   "timestamp": "2026-12-15T17:42:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – La remontada : Red Bull",
-   "summary": "L’exercice 2026 a timidement débuté pour l’écurie basée à Milton Keynes. Pour permettre à Max Verstappen de se battre pour la couronne, elle a poussé le développement de la monoplace 2025 jusqu’au tout dernier Grand Prix, échouant de peu (2 points). Cela n’a…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-remontada-red-bull.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_2504-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T18:22:14.122Z"
   }
