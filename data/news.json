@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T08:29:47.971Z",
+ "updated": "2026-12-17T08:59:53.987Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T08:59:47.971Z",
+ "next": "2026-12-17T09:29:53.987Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 74
+   "n": 79
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1uafkpl",
+   "timestamp": "2026-12-17T08:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "'On arrête de se battre' : Wolff raconte pourquoi il a brisé le 'protocole' au Qatar",
+   "summary": "Mercedes F1 a laissé ses pilotes se battre historiquement depuis la création de l'équipe en 2010, et la saison 2026 n'a pas fait exception... si ce n'est lors d'une course où l'on a entendu Toto Wolff intervenir en direct à la radio, ce qui n'arrive…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/on-arrete-de-se-battre-wolff-raconte-pourquoi-il-a-brise-le-protocole-au-qatar,214428.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457419_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T08:59:53.987Z"
+  },
+  {
+   "id": "news_1ukuyji",
+   "timestamp": "2026-12-17T08:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "À quoi ressemble la grille de la saison 2027 de F1 Academy ?",
+   "summary": "Cet article est mis à jour après chaque annonce. Au terme d’une saison 2026 dominée et remportée par Alisha Palmowski, la Britannique qui s’envole vers un nouveau défi en FREC laisse le soin aux pilotes de la F1 Academy de se batailler la couronne. Favorite…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/monoplace/f1-academy/a-quoi-ressemble-la-grille-de-la-saison-2027-de-f1-academy.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/10/DPPI_04326005_085.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T08:59:53.987Z"
+  },
   {
    "id": "news_1seudvt",
    "timestamp": "2026-12-17T08:05:00.000Z",
@@ -816,32 +842,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1415405_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T14:51:24.262Z"
-  },
-  {
-   "id": "news_1u8x88w",
-   "timestamp": "2026-12-15T14:13:05.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes W17 : L’arme fatale",
-   "summary": "L’histoire est un éternel recommencement. En 2014, Mercedes avait pris de court ses adversaires avec un V6 turbo hybride dont l’architecture singulière – le compresseur et la turbine disposés de part et d’autre du bloc – permettait d’optimiser l’intégration…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/mercedes-w17-larme-fatale.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/06/DPPI_00126010_960-1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T14:21:16.690Z"
-  },
-  {
-   "id": "news_1n8hwri",
-   "timestamp": "2026-12-15T13:57:01.000Z",
-   "category": "PADDOCK",
-   "title": "Jacques Villeneuve : Hamilton a pris le pouvoir sur Leclerc chez Ferrari",
-   "summary": "Le champion du monde de Formule 1 1997, Jacques Villeneuve, estime que Lewis Hamilton a profité des dernières courses de la saison 2026 pour prendre le contrôle de Ferrari au détriment de Charles Leclerc. Le septuple champion du monde a terminé devant Leclerc…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-pris-pouvoir-charles-leclerc-ferrari/10882509/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjgQWY/s6/charles-leclerc-ferrari-lewis--3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T14:21:16.690Z"
   }
  ]
 }
