@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T10:30:07.558Z",
+ "updated": "2026-12-17T11:00:12.162Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-17T11:00:07.558Z",
+ "next": "2026-12-17T11:30:12.162Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 75
+   "n": 77
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_17lekjg",
+   "timestamp": "2026-12-17T10:41:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan F1 2026 – Le taulier : Max Verstappen",
+   "summary": "Il y aura finalement pris goût, Max, à cette partie de Mario Kart grandeur nature. Pourtant, l’année n’avait pas débuté de la meilleure des manières pour le quadruple champion du monde, maussade et virulent dans ses critiques envers un règlement technique qui…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-taulier-max-verstappen.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Max-Verstappen-taulier.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T11:00:12.162Z"
+  },
+  {
+   "id": "news_meivz6",
+   "timestamp": "2026-12-17T10:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pas de repos mais du fun pour Verstappen et Alonso, déjà de retour au volant",
+   "summary": "Max Verstappen n'aura pas attendu bien longtemps avant de retrouver le volant d'une voiture de course durant la trêve hivernale de la Formule 1. Un peu plus d'une semaine après sa victoire lors du Grand Prix d'Abu Dhabi, le quadruple champion du monde a pris…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pas-de-repos-mais-du-fun-pour-verstappen-et-alonso-deja-de-retour-au-volant,214447.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_496599_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-17T11:00:12.162Z"
+  },
   {
    "id": "news_qbw3sg",
    "timestamp": "2026-12-17T10:00:03.000Z",
@@ -816,32 +842,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/atlassianwilliamsf1team_seasonlaunch.jpg",
    "impact": null,
    "firstSeen": "2026-12-15T15:21:30.015Z"
-  },
-  {
-   "id": "news_w6lbti",
-   "timestamp": "2026-12-15T14:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 poursuit sa restructuration : Pat Symonds et Marc Hynes priés de partir",
-   "summary": "La restructuration de Cadillac F1 se poursuit à l'issue de sa première saison en Formule 1, avec les départs de deux personnalités importantes de son organisation, Pat Symonds et Marc Hynes. Ces changements s'inscrivent dans le cadre de la réorganisation…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-poursuit-sa-restructuration-pat-symonds-et-marc-hynes-pries-de,214399.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1453389_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T15:21:30.015Z"
-  },
-  {
-   "id": "news_19fh44o",
-   "timestamp": "2026-12-15T14:44:45.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton réagit au départ de Vasseur de la direction de Ferrari",
-   "summary": "Lewis Hamilton a publié un message après la démission de Fred Vasseur de son poste de directeur de l'écurie Ferrari en Formule 1. Hamilton a tenu à remercier Vasseur, qui a joué un rôle déterminant dans son arrivée chez Ferrari, mais aussi dans son ascension…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-reagit-depart-fred-vasseur-direction-ferrari/10882988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-15T14:51:24.262Z"
   }
  ]
 }
