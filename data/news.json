@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T12:35:26.384Z",
+ "updated": "2026-12-18T13:05:30.624Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T13:05:26.384Z",
+ "next": "2026-12-18T13:35:30.624Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1fu90md",
+   "timestamp": "2026-12-18T12:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Fred n'est pas un politicien' : Wolff soutient 'le bon choix' de Vasseur après sa démission",
+   "summary": "Toto Wolff a réagi à la nouvelle du départ de Fred Vasseur de Ferrari, estimant que les aspects épuisant liés au poste de directeur d'équipe en Formule 1 l'avaient mis en grande difficulté. Son homologue chez Mercedes F1 a commenté le départ du Français, qui a…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/fred-n-est-pas-un-politicien-wolff-soutient-le-bon-choix-de-vasseur-apres-sa,214479.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hzgbfllwgaaxg6m.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T13:05:30.624Z"
+  },
   {
    "id": "news_tqpn6i",
    "timestamp": "2026-12-18T12:00:00.000Z",
@@ -803,19 +816,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-lewis-hamilton-et-charles-leclerc-les-meilleurs-ennemis.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/leclerc-hamilton-meilleurs-ennemis.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T16:56:29.457Z"
-  },
-  {
-   "id": "news_gpjbn5",
-   "timestamp": "2026-12-16T16:35:37.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton se sent \"deux ans et demi plus jeune\" dans sa quête d'un titre",
-   "summary": "Lewis Hamilton a expliqué pourquoi il se sent \"deux ans et demi plus jeune\", alors que le risque de burnout augmente à mesure que les saisons de Formule 1 deviennent toujours plus exigeantes. Le championnat dispute actuellement les saisons les plus longues de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-se-sent-deux-ans-et-demi-plus-jeune-quete-titre/10882577/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T16:56:29.457Z"
   }
