@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T17:36:47.995Z",
+ "updated": "2026-12-18T18:06:51.885Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T18:06:47.995Z",
+ "next": "2026-12-18T18:36:51.885Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1g63xlj",
+   "timestamp": "2026-12-18T18:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le Top 50 AUTOhebdo des pilotes 2026 – 50e à 46e : de Fernando Alonso à Nikola Tsolov",
+   "summary": "Méthode de notation : Les journalistes de la rédaction d’AUTOhebdo ont chacun donné leur top 50 à partir d’une liste prédéfinie de 110 noms. Le pilote placé en première position inscrit 50 points jusqu’au cinquantième, qui marque un point. La moyenne des…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/actu-auto/top-50-autohebdo/le-top-50-autohebdo-des-pilotes-2026-50e-a-46e-de-fernando-alonso-a-nikola-tsolov.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Top-50-Article-scaled.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T18:06:51.885Z"
+  },
   {
    "id": "news_1y98w46",
    "timestamp": "2026-12-18T16:11:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_39_-5.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T05:58:59.782Z"
-  },
-  {
-   "id": "news_1gczisk",
-   "timestamp": "2026-12-16T18:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Graeme Lowdon, le sacrifié",
-   "summary": "Expéditif ! Entre la diffusion du communiqué signifiant le limogeage de Graeme Lowdon et l’intronisation de son successeur Marcin Budkowski, il allait s’écouler quatre-vingt-dix minutes en ce mercredi 12 août. C’était court, et brutal. Recruté en 2024 alors…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-graeme-lowdon-le-sacrifie.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/graeme-lowdon-cadillac.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T18:26:42.002Z"
   }
  ]
 }
