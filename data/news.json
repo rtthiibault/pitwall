@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T12:05:22.338Z",
+ "updated": "2026-12-18T12:35:26.384Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T12:35:22.338Z",
+ "next": "2026-12-18T13:05:26.384Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -38,6 +38,32 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Fernando-Alonso.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T12:05:22.338Z"
+  },
+  {
+   "id": "news_qdrka9",
+   "timestamp": "2026-12-18T11:50:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan de la saison F1 2026 - Lewis Hamilton : une belle victoire qui ne cache pas la frustration",
+   "summary": "La saison 2026 de Lewis Hamilton n'a pas été un long fleuve tranquille dans cette première année marquée par le bouleversement réglementaire. Pour sa deuxième campagne en rouge au volant de la Ferrari SF-26, le septuple champion du monde a dû faire preuve…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-lewis-hamilton-une-belle-victoire-qui-ne-cache-pas,214466.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_8_-15.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hamilton"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "ferrari"
+   },
+   "firstSeen": "2026-12-18T12:35:26.384Z"
   },
   {
    "id": "news_uwkl97",
@@ -790,19 +816,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-se-sent-deux-ans-et-demi-plus-jeune-quete-titre/10882577/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T16:56:29.457Z"
-  },
-  {
-   "id": "news_brrlmd",
-   "timestamp": "2026-12-16T16:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Doohan discute encore avec Haas F1 mais veut un avenir de titulaire",
-   "summary": "Jack Doohan a déclaré qu'il s'attend à rester pilote de réserve de Haas F1 pour la saison 2027 de F1, bien qu'un accord n'ait pas encore été finalisé. L'Australien admet qu'il cherche surtout à rester dans la sphère de la Formule 1 à condition qu'il puisse…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/doohan-discute-encore-avec-haas-f1-mais-veut-un-avenir-de-titulaire,214429.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1454174_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T16:56:29.457Z"
   }
