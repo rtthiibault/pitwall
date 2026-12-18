@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T15:05:48.999Z",
+ "updated": "2026-12-18T15:35:53.001Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T15:35:48.999Z",
+ "next": "2026-12-18T16:05:53.001Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 76
+   "n": 77
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_af1426",
+   "timestamp": "2026-12-18T15:22:33.000Z",
+   "category": "TECHNIQUE",
+   "title": "Ferrari juge sa dernière évolution inutile et peut-être coûteuse pour 2027",
+   "summary": "Ferrari a introduit cinq évolutions majeures au cours de la saison 2026 de Formule 1 : quatre sur le châssis, auxquelles s'ajoute le package de Monza, qui ne se limitait pas à une configuration à faible traînée puisqu'il concernait surtout le turbo et l'unité…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/ferrari-derniere-evolution-inutile-peut-etre-couteuse-pour-2027/10883610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/01QNyv50/s6/lewis-hamilton-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T15:35:53.001Z"
+  },
+  {
+   "id": "news_1lfh93w",
+   "timestamp": "2026-12-18T15:17:00.000Z",
+   "category": "PADDOCK",
+   "title": "Une affaire judiciaire refait surface pour la famille Antonelli",
+   "summary": "Alors que Kimi Antonelli s'apprête à célébrer son premier titre de champion du monde de Formule 1 avec ses supporters italiens à Imola, son père Marco se retrouve rattrapé par une affaire judiciaire remontant au Grand Prix d'Émilie-Romagne de 2025. L'homme…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-affaire-judiciaire-refait-surface-pour-la-famille-antonelli,214473.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460719_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T15:35:53.001Z"
+  },
   {
    "id": "news_r00ti2",
    "timestamp": "2026-12-18T14:29:00.000Z",
@@ -792,32 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_9_-28.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T18:26:42.002Z"
-  },
-  {
-   "id": "news_1ejbbea",
-   "timestamp": "2026-12-16T17:34:19.000Z",
-   "category": "PADDOCK",
-   "title": "Le PDG de Ferrari explique le départ de Fred Vasseur",
-   "summary": "Il y a encore deux jours, Fred Vasseur devait participer mercredi au traditionnel déjeuner de Noël de Ferrari avec les médias, dans son rôle habituel de directeur de l'équipe de Formule 1. Sa démission lundi, suivie du communiqué officiel de l'écurie, a…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/ferrari-pdg-explique-depart-fred-vasseur/10883333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMdw4Mg2/s6/frederic-vasseur-team-principa-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T17:56:38.342Z"
-  },
-  {
-   "id": "news_x7ki7r",
-   "timestamp": "2026-12-16T17:18:47.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari confirme le nom et la date de présentation de sa F1 2027",
-   "summary": "Ferrari a officiellement confirmé que sa monoplace pour la saison 2027 de Formule 1 serait baptisée SF-27 et présentée le mercredi 17 février à Maranello, à la veille du grand événement organisé par la discipline à Milan. La nouvelle création des ingénieurs…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-confirme-le-nom-et-la-date-de-presentation-de-sa-f1-2027,214439.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_21_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T17:56:38.342Z"
   }
  ]
 }
