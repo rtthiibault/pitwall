@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T06:34:22.151Z",
+ "updated": "2026-12-18T07:04:25.423Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T07:04:22.151Z",
+ "next": "2026-12-18T07:34:25.423Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 79
+   "n": 80
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_3fqndu",
+   "timestamp": "2026-12-18T06:44:00.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : Browning garde son poste chez Williams F1 en 2027",
+   "summary": "Williams F1 a confirmé que Luke Browning resterait pilote de réserve pour la saison 2027. Parallèlement à ce rôle, le Britannique fera ses débuts aux 24 Heures de Daytona avec Action Express Racing. Promu pilote de réserve en 2026, il a accumulé un kilométrage…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-browning-garde-son-poste-chez-williams-f1-en-2027,214463.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/luke_browning_to_continue_as_atlassian_williams_f1_team_reserve_driver_for_2027_alongside_24_hours_of_daytona.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T07:04:25.423Z"
+  },
+  {
+   "id": "news_1xar6j4",
+   "timestamp": "2026-12-18T06:43:46.000Z",
+   "category": "PADDOCK",
+   "title": "Jack Doohan décroche un baquet d'usine Toyota en Super GT",
+   "summary": "L'ancien pilote de Formule 1 Jack Doohan disputera une saison complète avec Toyota dans le championnat japonais de Super GT. L'Australien pilotera une Toyota Supra du Team SARD dans la catégorie reine, le GT500. Il partagera la voiture n°39 avec le champion…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/supergt/news/jack-doohan-baquet-super-gt-2027-contrat-usine-toyota/10883598/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T07:04:25.423Z"
+  },
   {
    "id": "news_1vr9k5g",
    "timestamp": "2026-12-18T06:00:03.000Z",
@@ -802,32 +828,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-racing-bulls-la-confirmation.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/racing-bulls-confirmation.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T10:55:14.867Z"
-  },
-  {
-   "id": "news_q8xluu",
-   "timestamp": "2026-12-16T10:21:31.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff : 2027 devrait être \"beaucoup plus facile\" pour Russell maintenant qu'Antonelli est champion",
-   "summary": "Le patron de Mercedes, Toto Wolff, a apporté son soutien sans réserve à George Russell pour surmonter une saison 2026 de Formule 1 éprouvante, estimant que ce sera \"beaucoup plus facile\" maintenant que Kimi Antonelli est champion. À 20 ans, l'Italien est…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/toto-wolff-f1-2027-devrait-beaucoup-plus-facile-george-russell-maintenant-kimi-antonelli-champion/10883134/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7vzV46/s6/george-russell-mercedes-andrea.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T10:25:09.806Z"
-  },
-  {
-   "id": "news_1axpfew",
-   "timestamp": "2026-12-16T10:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Face aux interrogations sur l'avenir de la F1, Domenicali fait une promesse aux fans",
-   "summary": "A l'approche des fêtes de fin d'année, Stefano Domenicali a adressé une longue lettre ouverte aux passionnés de Formule 1, dans laquelle le président et directeur général de la discipline revient sur les émotions suscitées par la saison 2026, notamment le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/face-aux-interrogations-sur-l-avenir-de-la-f1-domenicali-fait-une-promesse-aux,214418.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458530_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T10:55:14.867Z"
   }
