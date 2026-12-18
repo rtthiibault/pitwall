@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T13:35:36.255Z",
+ "updated": "2026-12-18T14:05:40.490Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T14:05:36.255Z",
+ "next": "2026-12-18T14:35:40.490Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1c2ocgb",
+   "timestamp": "2026-12-18T14:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – L’imbroglio : Le podium de Monaco",
+   "summary": "Qui a dit que l’on était promis à un ennui mortel devant le Grand Prix de Monaco, et que la course n’était qu’une procession découlant de l’ordre de départ, fixé par la qualification la plus attendue de l’année ? Alors que la F1 avait tenté de dynamiser…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-limbroglio-le-podium-de-monaco.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Podium-Monaco.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T14:05:40.490Z"
+  },
+  {
+   "id": "news_u2cu68",
+   "timestamp": "2026-12-18T13:49:54.000Z",
+   "category": "PADDOCK",
+   "title": "On en sait plus sur le roulage de Max Verstappen à Portimão",
+   "summary": "Le test de Max Verstappen dans une Mercedes Class 1 aux couleurs de Verstappen Racing a beaucoup fait parler. Selon les informations de Motorsport-Total.com, il s'agit bien d'une voiture engagée lors de la saison 2018 du DTM, qui se trouvait dernièrement dans…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/dtm/news/max-verstappen-roulage-portimao-dtm-f3-explications/10883750/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EkApY/s6/max-verstappen-dans-une-merced.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T14:05:40.490Z"
+  },
+  {
+   "id": "news_1d8q8i2",
+   "timestamp": "2026-12-18T13:36:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Coulthard reproche à la F1 d'avoir laissé se produire ce que tout le monde avait prédit",
+   "summary": "David Coulthard regrette l'entêtement dont ont fait preuve les dirigeants de la Formule 1 et de la FIA au moment de l'introduction de la nouvelle réglementation technique de 2026. L'ancien pilote écossais estime que les difficultés rencontrées en début de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/coulthard-reproche-a-la-f1-d-avoir-laisse-se-produire-ce-que-tout-le-monde,214341.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1399852_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T14:05:40.490Z"
+  },
   {
    "id": "news_1fu90md",
    "timestamp": "2026-12-18T12:41:00.000Z",
@@ -779,45 +818,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T17:26:33.885Z"
-  },
-  {
-   "id": "news_3tgbcp",
-   "timestamp": "2026-12-16T17:05:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bilan de la saison F1 2026 - Max Verstappen : une nouvelle remontée fantastique",
-   "summary": "La saison 2026 de Max Verstappen n'a pas échappé aux complications provoquées par l'arrivée du nouveau règlement. À bord d'une Red Bull RB22 propulsée pour la toute première fois par un moteur maison conçu avec Ford, le quadruple champion du monde a dû…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-max-verstappen-une-nouvelle-remontee-fantastique,214398.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1442313_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T17:56:38.342Z"
-  },
-  {
-   "id": "news_l0lg0t",
-   "timestamp": "2026-12-16T17:01:32.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari dévoile le nom et la date de présentation de sa F1 2027",
-   "summary": "Ferrari a baptisé sa monoplace de Formule 1 pour 2027 SF-27, dans la continuité de la nomenclature adoptée cette année, et prévoit de la présenter le 17 février à Maranello. Le PDG de la marque italienne, Benedetto Vigna, a révélé le nom et la date de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/ferrari-devoile-nom-date-presentation-f1-2027/10883319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis--2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T17:26:33.885Z"
-  },
-  {
-   "id": "news_blj2y9",
-   "timestamp": "2026-12-16T16:54:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Lewis Hamilton et Charles Leclerc, les meilleurs ennemis",
-   "summary": "Grand Prix d’Italie (6 septembre) : C’est chaque année le rendez-vous tant attendu par les dizaines de milliers de tifosi. Hélas, Ferrari ruine ses chances dès le coup d’envoi, Charles Leclerc expédiant Lewis Hamilton dans les graviers à la première chicane…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-lewis-hamilton-et-charles-leclerc-les-meilleurs-ennemis.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/leclerc-hamilton-meilleurs-ennemis.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T16:56:29.457Z"
   }
  ]
 }
