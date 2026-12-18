@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T11:35:04.141Z",
+ "updated": "2026-12-18T12:05:22.338Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T12:05:04.141Z",
+ "next": "2026-12-18T12:35:22.338Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_tqpn6i",
+   "timestamp": "2026-12-18T12:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – L’inaltérable : Fernando Alonso",
+   "summary": "C’était en 2015, la saison s’était achevée sur un constat à ce point terrible qu’il était illusoire d’espérer un retour rapide au premier plan de l’écurie McLaren et de son pilote vedette Fernando Alonso. Le groupe propulseur Honda accusait un lourd handicap…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-linalterable-fernando-alonso.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Fernando-Alonso.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T12:05:22.338Z"
+  },
   {
    "id": "news_uwkl97",
    "timestamp": "2026-12-18T11:07:00.000Z",
@@ -792,19 +805,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1454174_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T16:56:29.457Z"
-  },
-  {
-   "id": "news_13e3gbk",
-   "timestamp": "2026-12-16T15:58:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lawson veut confirmer le meilleur résultat de l'histoire de Racing Bulls en 2027",
-   "summary": "Liam Lawson ne voit aucune raison pour laquelle Racing Bulls ne serait pas en mesure de confirmer ses excellentes performances de 2026 lors de la prochaine saison de Formule 1. Le Néo-Zélandais, dont le contrat a finalement été prolongé après plusieurs mois…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lawson-veut-confirmer-le-meilleur-resultat-de-l-histoire-de-racing-bulls-en,214346.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_47_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T16:26:25.224Z"
   }
  ]
 }
