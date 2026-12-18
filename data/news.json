@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T09:34:47.258Z",
+ "updated": "2026-12-18T10:04:52.933Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T10:04:47.258Z",
+ "next": "2026-12-18T10:34:52.933Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ioxkhx",
+   "timestamp": "2026-12-18T09:37:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari annonce un nouveau départ après celui de Frédéric Vasseur",
+   "summary": "Ce vendredi 18 décembre, Ferrari a publié un communiqué concis pour annoncer que Matteo Togninalli avait « mis fin à sa collaboration » avec la Scuderia. L’écurie italienne y remercie l’ingénieur pour sa contribution au fil des années et lui souhaite le…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/ferrari-annonce-un-nouveau-depart-apres-celui-de-frederic-vasseur.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Ferrari-F1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T10:04:52.933Z"
+  },
   {
    "id": "news_1ipt1uc",
    "timestamp": "2026-12-18T09:22:00.000Z",
@@ -792,19 +805,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126020_3321.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T14:55:53.203Z"
-  },
-  {
-   "id": "news_1h7emar",
-   "timestamp": "2026-12-16T14:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Piastri a retrouvé des couleurs mais n'attend 'rien de magique' pour 2027",
-   "summary": "Oscar Piastri ne se fait aucune illusion quant à l'ampleur du travail qu'il devra encore accomplir pour retrouver son meilleur niveau de performance en Formule 1 en 2027, malgré une fin de saison 2026 particulièrement encourageante. Auteur de trois podiums…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-a-retrouve-des-couleurs-mais-n-attend-rien-de-magique-pour-2027,214342.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_225_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T14:25:47.845Z"
   }
  ]
 }
