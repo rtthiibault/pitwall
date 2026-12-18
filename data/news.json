@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T08:34:37.304Z",
+ "updated": "2026-12-18T09:04:42.291Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T09:04:37.304Z",
+ "next": "2026-12-18T09:34:42.291Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1snzqzq",
+   "timestamp": "2026-12-18T08:56:53.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – La progression : McLaren",
+   "summary": "Deux voitures évacuées de la grille de départ à Shanghai, minées par deux problèmes distincts : le Grand Prix de Chine de McLaren était fini avant même d’avoir commencé. Une image rare en Formule 1, a fortiori chez les doubles champions du monde des…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-progression-mclaren.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/McLaren-Zandvoort.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T09:04:42.291Z"
+  },
+  {
+   "id": "news_1inkj0t",
+   "timestamp": "2026-12-18T08:33:06.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari confirme le départ de son responsable de l'ingénierie en piste",
+   "summary": "La réorganisation de la Scuderia Ferrari se poursuit à l'approche de la saison 2027 de Formule 1. Quelques jours seulement après la démission de Frédéric Vasseur, l'écurie italienne a officialisé ce vendredi le départ de Matteo Togninalli, son responsable de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-confirme-le-depart-de-son-responsable-de-l-ingenierie-en-piste,214475.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/togninalli_1_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T09:04:42.291Z"
+  },
   {
    "id": "news_qsk55l",
    "timestamp": "2026-12-18T08:10:00.000Z",
@@ -779,44 +805,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1415250_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T13:55:43.062Z"
-  },
-  {
-   "id": "news_1ozqd0s",
-   "timestamp": "2026-12-16T13:08:42.000Z",
-   "category": "TECHNIQUE",
-   "title": "Pourquoi le déficit de Ferrari en F1 ne se résume pas à la puissance",
-   "summary": "Selon Lewis Hamilton, Ferrari aurait pu terminer la saison 2026 de Formule 1 avec un titre mondial si son groupe propulseur avait été plus performant, un avis partagé par plusieurs de ses rivales. L'été dernier, Lando Norris était même allé jusqu'à suggérer…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-deficit-ferrari-resume-pas-puissance/10883160/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyVQ0/s6/lewis-hamilton-ferrari-2.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "ferrari"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
-   },
-   "firstSeen": "2026-12-16T13:25:38.422Z"
-  },
-  {
-   "id": "news_14fevx8",
-   "timestamp": "2026-12-16T12:36:00.000Z",
-   "category": "PADDOCK",
-   "title": "Binotto a-t-il vendu la mèche concernant l'avenir de Hülkenberg chez Audi F1 ?",
-   "summary": "Nico Hülkenberg aurait-il déjà prolongé son contrat avec Audi au-delà de la saison 2027 de Formule 1 ? Mattia Binotto a laissé planer le doute concernant l'avenir du pilote allemand, qui fêtera ses 40 ans au mois d'août prochain, en suggérant qu'une nouvelle…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/binotto-a-t-il-vendu-la-meche-concernant-l-avenir-de-hulkenberg-chez-audi-f1,214420.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi2_31_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T13:25:38.422Z"
   }
  ]
 }
