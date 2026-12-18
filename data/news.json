@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T08:04:32.054Z",
+ "updated": "2026-12-18T08:34:37.304Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T08:34:32.054Z",
+ "next": "2026-12-18T09:04:37.304Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 78
+   "n": 79
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_qsk55l",
+   "timestamp": "2026-12-18T08:10:00.000Z",
+   "category": "PADDOCK",
+   "title": "Steiner répond à Coulthard : il refuserait de prendre les commandes de Ferrari !",
+   "summary": "Günther Steiner ne sera pas le prochain directeur de Ferrari en Formule 1. Alors que David Coulthard avait suggéré que l'ancien patron de Haas F1 pourrait constituer le parfait antidote aux jeux politiques internes de la Scuderia, l'Italien a catégoriquement…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/steiner-repond-a-coulthard-il-refuserait-de-prendre-les-commandes-de-ferrari,214460.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1423767_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T08:34:37.304Z"
+  },
   {
    "id": "news_1fqcgt6",
    "timestamp": "2026-12-18T08:00:04.000Z",
@@ -804,19 +817,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi2_31_.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T13:25:38.422Z"
-  },
-  {
-   "id": "news_8ojcas",
-   "timestamp": "2026-12-16T12:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Essai Alpine A290 GTS – Vive l’école buissonnière !",
-   "summary": "Et si le plaisir automobile était finalement une question d’état d’esprit plutôt que de motorisation ? Il est des voitures dont on prend les clés avec un programme d’essai bien établi et que l’on restitue après avoir quelque peu malmené son emploi du temps…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/autres-courses/essai-alpine-a290-gts-vive-lecole-buissonniere.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/ALPINE-290-8.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T16:26:25.224Z"
   }
  ]
 }
