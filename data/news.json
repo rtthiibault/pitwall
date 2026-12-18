@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T10:34:56.885Z",
+ "updated": "2026-12-18T11:05:00.527Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T11:04:56.885Z",
+ "next": "2026-12-18T11:35:00.527Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_rkkkzb",
+   "timestamp": "2026-12-18T11:00:49.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Mercedes avait ciblé 2026 comme \"son année\" en pleine galère de l'effet de sol",
+   "summary": "Toto Wolff a révélé que Mercedes avait désigné la saison 2026 de Formule 1 comme \"son année\" durant sa période sans titre sous la réglementation à effet de sol. Les Flèches d'Argent ont largement dominé cette saison, décrochant un neuvième titre constructeurs…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mercedes-avait-cible-2026-son-annee/10883501/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T11:05:00.527Z"
+  },
   {
    "id": "news_vvqyr",
    "timestamp": "2026-12-18T10:28:00.000Z",
@@ -792,19 +805,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1436025_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T15:56:20.219Z"
-  },
-  {
-   "id": "news_wxf2bc",
-   "timestamp": "2026-12-16T15:21:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Yuki Tsunoda, Ryō Hirakawa, Rafael Câmara : Le bilan des pigistes",
-   "summary": "Piloter une Formule 1 dans des conditions de course est une tâche si complexe qu’un temps d’acclimatation est nécessaire, y compris pour des habitués. Yuki Tsunoda en a fait l’expérience en ratant l’emplacement prévu pour sa Racing Bulls sur la grille du Grand…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-yuki-tsunoda-ryo-hirakawa-rafael-camara-le-bilan-des-pigistes.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/pigistes-F1-2026.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T15:25:58.697Z"
   }
  ]
 }
