@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T07:34:28.677Z",
+ "updated": "2026-12-18T08:04:32.054Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T08:04:28.677Z",
+ "next": "2026-12-18T08:34:32.054Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1fqcgt6",
+   "timestamp": "2026-12-18T08:00:04.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar : \"Tout ce qu'il y a eu avant la F1, je n'y ai pris aucun plaisir\"",
+   "summary": "La plupart des pilotes de Formule 1 gardent une certaine nostalgie de leurs années de karting et de formules de promotion. Mais pour Isack Hadjar, pas vraiment. Dans le podcast #ABtalks d'Anas Bukhash, le pilote Red Bull, âgé de 22 ans, a porté un regard très…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/isack-hadjar-aucun-plaisir-parcours-avant-f1/10882535/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK13DAO0/s6/isack-hadjar-red-bull-racing-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T08:04:32.054Z"
+  },
+  {
+   "id": "news_wegsl9",
+   "timestamp": "2026-12-18T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Russell, le pétard mouillé",
+   "summary": "Le coup de pied au fond de la piscine devra être sacrément puissant durant l’hiver pour que George Russell revoie la surface sous laquelle Kimi Antonelli, marchant sur l’eau, lui maintient la tête depuis de longs mois. Asphyxié, le n°63 doit puiser dans ses…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-russell-le-petard-mouille.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/09/DPPI_00126018_2876.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T08:04:32.054Z"
+  },
+  {
+   "id": "news_1isk9co",
+   "timestamp": "2026-12-18T07:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen conseille à Lambiase de rappeler à Norris et Piastri qui est le meilleur pilote",
+   "summary": "Entre plaisanteries, souvenirs marquants et moments d'émotion, Max Verstappen et Gianpiero Lambiase ont retracé leur exceptionnelle aventure commune chez Red Bull Racing à l'occasion d'un dernier entretien réunissant les deux hommes. Alors que l'ingénieur de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-conseille-a-lambiase-de-rappeler-a-norris-et-piastri-qui-est-le,214457.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202512070140_hires_jpeg_24bit_rgb.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T08:04:32.054Z"
+  },
   {
    "id": "news_3fqndu",
    "timestamp": "2026-12-18T06:44:00.000Z",
@@ -778,58 +817,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/ALPINE-290-8.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T16:26:25.224Z"
-  },
-  {
-   "id": "news_1xz8lhp",
-   "timestamp": "2026-12-16T11:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Oliver Bearman : un leader solide dans une équipe fragile",
-   "summary": "La saison 2026 marquera certainement un tournant dans la carrière d'Oliver Bearman, qui a changé de dimension pour sa deuxième année en Formule 1. Au-delà de sa solidité et de plusieurs coups d'éclat au cœur du peloton, le pilote Haas F1 a pris l'ascendant sur…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-oliver-bearman-un-leader-solide-dans-une-equipe,214396.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas1_16_-9.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "bearman"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "haas"
-   },
-   "firstSeen": "2026-12-16T12:25:28.795Z"
-  },
-  {
-   "id": "news_1ysv4dh",
-   "timestamp": "2026-12-16T11:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lambiase dévoile les coulisses de sa relation parfois explosive avec Verstappen",
-   "summary": "Alors que le départ de Gianpiero Lambiase de Red Bull Racing met officiellement un terme à près de onze saisons de collaboration avec Max Verstappen, les deux hommes sont revenus sur certains des moments les plus marquants de leur histoire commune. L'ingénieur…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lambiase-devoile-les-coulisses-de-sa-relation-parfois-explosive-avec-verstappen,214417.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1385146_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T11:25:19.480Z"
-  },
-  {
-   "id": "news_1phumiz",
-   "timestamp": "2026-12-16T10:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Racing Bulls, la confirmation",
-   "summary": "Même si elle reste à bien des égards l’écurie chargée de façonner les futurs pilotes stars de Red Bull Racing, l’écurie basée à Faenza – née Minardi avant de se décliner sous les noms Toro Rosso, Alpha Tauri et maintenant Racing Bulls depuis son entrée dans la…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-racing-bulls-la-confirmation.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/racing-bulls-confirmation.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T10:55:14.867Z"
   }
  ]
 }
