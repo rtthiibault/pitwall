@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T16:05:57.038Z",
+ "updated": "2026-12-18T16:36:01.256Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T16:35:57.038Z",
+ "next": "2026-12-18T17:06:01.256Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1y98w46",
+   "timestamp": "2026-12-18T16:11:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Cadillac : derrière le zéro pointé, un chantier immense",
+   "summary": "Pour sa première saison en Formule 1, Cadillac n'a pas réussi à inscrire le moindre point au championnat du monde des constructeurs. L'écurie américaine a néanmoins relevé un défi considérable en construisant pratiquement de toutes pièces une organisation…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-cadillac-derriere-le-zero-pointe-un-chantier-immense,214438.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_62_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T16:36:01.256Z"
+  },
   {
    "id": "news_af1426",
    "timestamp": "2026-12-18T15:22:33.000Z",
@@ -803,19 +816,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-graeme-lowdon-le-sacrifie.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/graeme-lowdon-cadillac.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T18:26:42.002Z"
-  },
-  {
-   "id": "news_1ph3sfz",
-   "timestamp": "2026-12-16T17:43:11.000Z",
-   "category": "PADDOCK",
-   "title": "Autonomie, leadership, gestion des pilotes : Vigna fixe le cap pour le prochain directeur de Ferrari",
-   "summary": "Benedetto Vigna a longuement évoqué la situation de Ferrari à l'occasion du traditionnel déjeuner de Noël de la Scuderia avec les médias à Maranello. Le directeur général du constructeur italien, qui assure désormais l'intérim à la tête de l'écurie de Formule…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/autonomie-leadership-gestion-des-pilotes-vigna-fixe-le-cap-pour-le-prochain,214440.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_9_-28.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T18:26:42.002Z"
   }
