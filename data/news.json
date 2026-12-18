@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T10:04:52.933Z",
+ "updated": "2026-12-18T10:34:56.885Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-18T10:34:52.933Z",
+ "next": "2026-12-18T11:04:56.885Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 80
+   "n": 78
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_vvqyr",
+   "timestamp": "2026-12-18T10:28:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Le recalé : Esteban Ocon",
+   "summary": "« Si l’on regarde uniquement le résultat sportif, sans entrer dans les détails, clairement, personne n’est satisfait des résultats sportifs d’Esteban l’an dernier. » Avant même le début de la saison 2026, le Team principal de Haas Ayao Komatsu lâchait un…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-recale-esteban-ocon.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Esteban-Ocon.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T10:34:56.885Z"
+  },
+  {
+   "id": "news_10r278q",
+   "timestamp": "2026-12-18T10:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton pris pour cible par Clarkson sur son discours sur la répartition des richesses",
+   "summary": "Après Elon Musk, c'est au tour de Jeremy Clarkson de s'en prendre publiquement à Lewis Hamilton au sujet de ses prises de position sur les inégalités de richesse dans le monde. L'ancien présentateur de Top Gear a consacré une partie de sa chronique dans le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-pris-pour-cible-par-clarkson-sur-son-discours-sur-la-repartition-des,214472.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458512_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-18T10:34:56.885Z"
+  },
   {
    "id": "news_ioxkhx",
    "timestamp": "2026-12-18T09:37:00.000Z",
@@ -779,32 +805,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/pigistes-F1-2026.jpg",
    "impact": null,
    "firstSeen": "2026-12-16T15:25:58.697Z"
-  },
-  {
-   "id": "news_ac600x",
-   "timestamp": "2026-12-16T14:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "RTL sacrifie brutalement ses commentateurs historiques pour sa dernière saison de F1",
-   "summary": "Heiko Wasser n'a pas caché sa colère et son immense déception après avoir appris dans les médias que sa carrière de commentateur de Formule 1 pour la chaîne allemande RTL allait brutalement prendre fin après plus de 34 années de service. Alors que le diffuseur…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/rtl-sacrifie-brutalement-ses-commentateurs-historiques-pour-sa-derniere-saison,214424.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_25554_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T15:25:58.697Z"
-  },
-  {
-   "id": "news_128o8wg",
-   "timestamp": "2026-12-16T14:35:00.000Z",
-   "category": "MÉTÉO",
-   "title": "Stefano Domenicali sur l’avenir de la F1 : « Je ferai toujours tout ce qui est en mon pouvoir pour protéger ce sport »",
-   "summary": "C’est une sacrée année qui se termine pour la Formule 1 ! Entre un vent de fraîcheur apporté par un nouveau champion du monde qui a tout juste 20 ans, Kimi Antonelli, et une révolution réglementaire qui a livré un bilan mitigé, 2026 fera date. « Cette année a…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/stefano-domenicali-sur-lavenir-de-la-f1-je-ferai-toujours-tout-ce-qui-est-en-mon-pouvoir-pour-proteger-ce-sport.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126020_3321.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-16T14:55:53.203Z"
   }
  ]
 }
