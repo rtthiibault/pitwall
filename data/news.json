@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T14:40:35.600Z",
+ "updated": "2026-12-19T15:10:39.137Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T15:10:35.600Z",
+ "next": "2026-12-19T15:40:39.137Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 61
+   "n": 59
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1vwqjbb",
+   "timestamp": "2026-12-19T14:51:00.000Z",
+   "category": "PADDOCK",
+   "title": "De l'échec chez Red Bull à une des révélations de 2026 : Lawson explique sa métamorphose",
+   "summary": "Liam Lawson a expliqué comment il était parvenu à exploiter pleinement son potentiel en Formule 1 cette année, au terme d'une remarquable saison 2026 qui l'a vu s'imposer comme le meilleur représentant des écuries de milieu de grille. Le Néo-Zélandais attribue…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/de-l-echec-chez-red-bull-a-une-des-revelations-de-2026-lawson-explique-sa,214427.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_76_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T15:10:39.137Z"
+  },
   {
    "id": "news_p1vga1",
    "timestamp": "2026-12-19T13:45:00.000Z",
@@ -803,19 +816,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/audi-saison-2027-sera-t-elle-sacrifiee/10883469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T13:00:32.674Z"
-  },
-  {
-   "id": "news_1fa1lc",
-   "timestamp": "2026-12-17T12:42:00.000Z",
-   "category": "PADDOCK",
-   "title": "Vasseur brise le silence après son départ de Ferrari",
-   "summary": "Frédéric Vasseur s'est exprimé pour la première fois depuis l'annonce de son départ de Ferrari, en publiant un message d'adieu à destination des différents membres de la Scuderia. Après quatre années passées à la tête de l'écurie italienne, le Français a tenu…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-brise-le-silence-apres-son-depart-de-ferrari,214456.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1385944_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T13:00:32.674Z"
   }
