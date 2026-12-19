@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T09:09:36.984Z",
+ "updated": "2026-12-19T09:39:41.591Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T09:39:36.984Z",
+ "next": "2026-12-19T10:09:41.591Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 65
+   "n": 64
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_h4xtth",
+   "timestamp": "2026-12-19T09:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton et Leclerc ont déjà coûté cher à Ferrari : comment éviter le pire en 2027 ?",
+   "summary": "La saison 2026 de Formule 1 n'a pas permis de dégager une véritable hiérarchie entre Lewis Hamilton et Charles Leclerc chez Ferrari, malgré le spectaculaire retour en forme du septuple champion du monde. Si le Britannique a pris l'avantage au championnat, le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-et-leclerc-ont-deja-coute-cher-a-ferrari-comment-eviter-le-pire-en,214338.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1401506_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T09:39:41.591Z"
+  },
   {
    "id": "news_1lz3wpm",
    "timestamp": "2026-12-19T09:01:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YP7rnK82/s6/charles-leclerc-ferrari-lewis--3.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T10:30:07.558Z"
-  },
-  {
-   "id": "news_rhpdie",
-   "timestamp": "2026-12-17T09:34:00.000Z",
-   "category": "PADDOCK",
-   "title": "De la F1 aux Ferrari, Bugatti ou Pagani : un ancien pilote risque quatre à six ans de prison",
-   "summary": "L'ancien pilote de Formule 1 Adrian Sutil pourrait être condamné à une peine de quatre à six ans de prison, alors que son procès s'est ouvert ce mercredi devant le tribunal régional de Stuttgart, en Allemagne. Agé de 43 ans, l'ancien représentant de Force…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/de-la-f1-aux-ferrari-bugatti-ou-pagani-un-ancien-pilote-risque-quatre-a-six-ans,214450.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/maxresdefault-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T10:00:02.961Z"
   }
  ]
 }
