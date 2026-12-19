@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T10:10:02.448Z",
+ "updated": "2026-12-19T10:40:06.112Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T10:40:02.448Z",
+ "next": "2026-12-19T11:10:06.112Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 64
+   "n": 63
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ojste7",
+   "timestamp": "2026-12-19T10:30:02.000Z",
+   "category": "PADDOCK",
+   "title": "Quand McLaren cachait un stéthoscope pour gagner du temps au stand !",
+   "summary": "La Formule 1 consiste à aller chercher des gains infimes partout où c'est possible. À une autre époque, McLaren en avait donné un bon exemple en trouvant le moyen de gagner du temps lors des ravitaillements, sans toucher au matériel imposé à toutes les…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/mclaren-astuce-stethoscope-ravitaillements-annees-2000/10883867/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBeAnyn2/s6/david-coulthard-mclaren-mp4-17-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T10:40:06.112Z"
+  },
   {
    "id": "news_1swxylz",
    "timestamp": "2026-12-19T10:00:00.000Z",
@@ -803,19 +816,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-taulier-max-verstappen.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Max-Verstappen-taulier.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T11:00:12.162Z"
-  },
-  {
-   "id": "news_meivz6",
-   "timestamp": "2026-12-17T10:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pas de repos mais du fun pour Verstappen et Alonso, déjà de retour au volant",
-   "summary": "Max Verstappen n'aura pas attendu bien longtemps avant de retrouver le volant d'une voiture de course durant la trêve hivernale de la Formule 1. Un peu plus d'une semaine après sa victoire lors du Grand Prix d'Abu Dhabi, le quadruple champion du monde a pris…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pas-de-repos-mais-du-fun-pour-verstappen-et-alonso-deja-de-retour-au-volant,214447.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_496599_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T11:00:12.162Z"
   }
