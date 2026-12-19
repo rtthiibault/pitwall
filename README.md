@@ -2,6 +2,16 @@
 
 Pitwall est un site francophone pour suivre les Grands Prix et jouer entre amis. Il fonctionne en HTML, CSS et JavaScript sans compilation. Les services sociaux utilisent la configuration Supabase existante.
 
+## Jouer et suivre sa progression
+
+- **Mon paddock** regroupe les pilotes et écuries suivis, trois succès épinglés et la reprise des parties. Retrouvez les sujets suivis dans Paddock Wire. Dans Notifications, sélectionnez les catégories qui comptent dans la pastille et marquez les alertes du jour comme lues. L’analyse des paris comptabilise chaque ticket une seule fois.
+- **En course**, ouvrez le bouton de stratégie dans la barre des vitesses pour suspendre la simulation, choisir un rival et comparer deux fenêtres d’arrêt. La projection suppose des écarts qui évoluent selon les trois derniers tours, sans nouvel incident. Après la course, parcourez huit courbes, les arrêts et les décisions. Les rapports restent dans les trente dernières courses de chaque mode. Une ancienne course conserve son résumé.
+- **Bureau de l’écurie** donne accès aux finances et aux débriefings. Les outils des onglets R&D et Bureau aéro simulent deux configurations sur trois courses chacune. Planifier des pièces et faire des essais est gratuit. Appliquer les curseurs ne fabrique aucune pièce. Huit réglages peuvent être conservés par circuit. Dans Muret, une séance coûte 25 PC et ajoute un dixième de niveau au membre du personnel, dans la limite de cinq séances.
+- **Carrière** permet de négocier une prime de résultat au début de la saison. Une promesse publique se joue sur trois courses du même Grand Prix. Une réussite rapporte deux points de popularité, quatre pour le top 5. Un échec en coûte un. Le dossier rassemble les entretiens, les engagements et les résultats.
+- **Communauté** propose des duels de stratégie et des quiz asynchrones. Le lien contient les choix du joueur. Partagez-le uniquement après avoir joué si vous souhaitez éviter de révéler vos réponses. Les scores sont recalculés dans le navigateur, sans récompense officielle. Le championnat parallèle applique une période et un barème aux grilles disponibles dans une ligue. Les droits d’accès existants restent en vigueur.
+
+Les préférences et historiques amicaux restent dans le navigateur sous `pitwall:activity:v1`. Les données de gestion et de course font partie des sauvegardes distinctes de Manager et Carrière. Aucune migration Supabase n’est requise.
+
 ## Découvrir le site
 
 - **Accueil** — prochain Grand Prix, compte à rebours, dernières actualités et classements pilotes et constructeurs. La loupe du bandeau Flash info et la touche `/` ouvrent la recherche. Les menus d’origine restent accessibles en haut de page et dans la barre mobile.
@@ -244,6 +254,7 @@ Pour exécuter les tests facultatifs, ouvrez un deuxième terminal à la racine 
 npm install --no-save --package-lock=false playwright
 npx playwright install chromium
 node scripts/test-hub.cjs
+node scripts/test-activity.cjs
 node scripts/test-tracks.cjs
 node scripts/test-lighting.cjs
 node scripts/test-arcade.cjs

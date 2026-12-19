@@ -265,6 +265,8 @@
     if (mch) document.body.style.setProperty('--mgr', F1.teamColor(mch.id));
     F1.arcade.decorate(r,parts[1]);
     centerTabs();
+    F1.activity.mount({S,parts,ctx:mgrCtx,season:y=>hub.season(y,true),items:hub.articles,tags:pwTags,name:pwName,
+      filter:pwApply,avatarBadge,resaleD,resaleM,refresh:route,notify:t=>toast('🏁',esc(t)),resaleC,rdSelect,crAllowed});
     afterRender(r, parts);
     if (S.series === 'wec' && r !== 'manager') wecText(app);
     F1.visuals.hydrate(app);
@@ -443,10 +445,10 @@
   function pwRow(x) {
     const [cc, cl] = PW_CAT[x.category] || PW_CAT.PADDOCK, ts = Date.parse(x.timestamp), t = pwTags(x);
     const q = `${x.title} ${x.summary || ''} ${x.source} ${t.drivers.map((id) => (drv(id) || {}).family || '').join(' ')} ${t.teams.map(pwName).join(' ')}`.toLowerCase();
-    return `<article class="pwr ${x.impact ? 'has-imp' : ''} ${pwIsNew(x) ? 'new' : ''}" data-cat="${cc}" data-teams="${esc(t.teams.join(' '))}" data-q="${esc(q)}" style="--tc:${pwTeamCol(x)}">
+    return `<article class="pwr ${x.impact ? 'has-imp' : ''} ${pwIsNew(x) ? 'new' : ''}" data-cat="${cc}" data-watch="${esc([...t.drivers,...t.teams].join(' '))}" data-teams="${esc(t.teams.join(' '))}" data-q="${esc(q)}" style="--tc:${pwTeamCol(x)}">
       <div class="pwr-time"><b>${new Date(ts).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</b><small>${pwAgo(ts)}</small></div><i class="pwr-dot"></i>
       <div class="pwr-card"><div class="pwr-main"><header class="pdw-meta"><span class="pdw-cat ${cc}">${cl}</span><span>${esc(x.source)}</span>${pwIsNew(x) ? '<span class="pw-new">Nouveau</span>' : ''}</header>
-        <h3>${esc(x.title)}</h3>${x.summary ? `<p>${esc(x.summary)}</p>` : ''}<div class="pw-tags">${pwTagChips(x)}</div>${pwImpact(x)}
+        <h3>${esc(x.title)}</h3>${x.summary ? `<p>${esc(x.summary)}</p>` : ''}<div class="pw-tags">${pwTagChips(x)}</div>${pwImpact(x)}${F1.activity.newsLinks(x,t)}
         <a class="pdw-src" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Lire sur ${esc(x.source)} ↗</a>${hub.bookmark(x)}</div>
         ${x.image ? `<div class="pwr-vis">${pwVisual(x)}</div>` : ''}</div></article>`;
   }
@@ -455,7 +457,7 @@
     const q = (($('#pwQ') || {}).value || '').trim().toLowerCase(), f = S.pwFilter || 'all', tm = S.pwTeam || '';
     let n = 0;
     $$('.pwr').forEach((el) => {
-      const ok = (f === 'all' || (f === 'imp' ? el.classList.contains('has-imp') : f === 'new' ? el.classList.contains('new') : el.dataset.cat === f)) && (!tm || el.dataset.teams.split(' ').includes(tm)) && (!q || el.dataset.q.includes(q));
+      const ok = (!document.querySelector('[data-pwx=only][aria-pressed=true]') || F1.activity.watched((el.dataset.watch||'').split(' '))) && (f === 'all' || (f === 'imp' ? el.classList.contains('has-imp') : f === 'new' ? el.classList.contains('new') : el.dataset.cat === f)) && (!tm || el.dataset.teams.split(' ').includes(tm)) && (!q || el.dataset.q.includes(q));
       el.hidden = !ok; if (ok) n++;
     });
     $$('.pw-day').forEach((g) => { g.hidden = ![...g.querySelectorAll('.pwr')].some((el) => !el.hidden); });
@@ -1465,7 +1467,7 @@
           ${sel.code ? `<div class="lg-code"><small>Code d'invitation</small><b>${esc(sel.code)}</b><button class="btn sm ghost" data-action="lg-copy" data-code="${esc(sel.code)}" data-link="${esc(link)}">Copier l'invitation</button></div>` : ''}</div>
         ${grMissing ? '<div class="notice" style="font-size:13px;margin-bottom:10px">Les grilles partagées ne sont pas encore activées : le propriétaire du site doit exécuter <code>supabase/migration-grille.sql</code> dans Supabase. Ta grille est gardée sur cet appareil.</div>' : ''}
         <div class="table-wrap"><table class="tbl lg-tbl"><thead><tr><th>#</th><th>Joueur</th><th class="r">Saison</th><th class="r">Dernier GP</th><th class="r">Bonnes réponses</th></tr></thead><tbody>${shown.map(tr).join('')}${sel.official && mi >= 100 ? `<tr class="gap"><td colspan="5">…</td></tr>${tr(rows[mi], mi)}` : ''}</tbody></table></div></div>
-      ${cmpHtml}
+      ${F1.activity.league(sel,rows,f1)}${cmpHtml}
       <div class="card" style="margin-top:12px">${bareme()}${sel.official ? '' : `<div class="row" style="justify-content:flex-end;margin-top:10px"><button class="btn sm ghost" data-action="lg-leave" data-id="${sel.id}">Quitter la ligue</button></div>`}</div>`;
   }
   // Page de classement d'une ligue (pleine page)
@@ -2783,7 +2785,7 @@
     $('#modal').innerHTML = `<div class="modal race-modal race-full"><div class="modal-box race-box">
       <div class="race-h"><div><div class="muted upper" style="font-size:11px;font-weight:700">${leagueBadge(leagueBefore)} · ${esc(ctx.race.nameFr)}</div><div class="race-lap">Tour <b id="lapN">0</b> / ${LAPS}</div></div>
         <div class="wx-now" id="wxNow"></div>
-        <div class="race-ctl">
+        <div class="race-ctl"><button class="btn sm ghost" id="xEngineer">Stratégie</button>
           <div class="seg" role="group" aria-label="Vitesse de la course">${[1, 2, 4, 8].map((v) => `<button class="${v === 1 ? 'on' : ''}" data-action="race-speed" data-v="${v}">×${v}</button>`).join('')}</div>
           ${mapOptions()}
           <button class="btn sm ghost low-btn ${lowMode() ? 'on' : ''}" data-action="low-mode" title="Désactive les effets visuels lourds et limite la carte à 24 images par seconde">Config basse${lowMode() ? ' ✓' : ''}</button>
@@ -2899,7 +2901,10 @@
     };
     // Muret des stands : pneus du joueur, rythme, prochain composé, appel au stand
     const canRedo = () => !paused && !done && !meX.out && res.lap === lap + 1 && T - lap < 0.9;
+    const analyst=F1.activity.engineer(res,ctx,()=>lap);
+    $('#xEngineer').onclick=()=>{if(!paused&&!done)analyst.open();else if(paused)toast('📻','Termine la décision en cours');};
     function renderWall(L) {
+      analyst.tick(L);
       const el = $('#pitwall'); if (!el) return;
       if (done || (meX.out && L >= meX.out.lap)) { el.innerHTML = ''; return; }
       const current = carAt(L);
@@ -2992,6 +2997,7 @@
         if (pending) c.skip = res.lap;
         c.box = false; AUTO.pits = false;
       } else if (k === 'plan') c.plan = !c.plan;
+      analyst.log(lap,k==='box'?'Arrêt annulé':k==='plan'?'Plan '+(c.plan?'activé':'désactivé'):k==='tyre'?'Prochain train · '+c.tyre:'Rythme · '+MG().MODES[c.mode].name);
       refreshConsole();
     });
     // Crevaison sur débris : la course se fige, le joueur choisit les pneus montés au prochain passage
@@ -3022,7 +3028,7 @@
         const t = e.target.closest('[data-tc]'), x = e.target.closest('[data-tc-cancel]');
         if (!t && !x) return;
         box.classList.remove('on', 'mw-choice'); box.innerHTML = ''; box.onclick = null; paused = false;
-        if (t) { AUTO.pits = false; res.ctl.tyre = t.dataset.tc; res.ctl.box = true; if (res.ctl.skip === res.lap) res.ctl.skip = 0; if (wasRedo && res.lap === lap + 1) MG().redoLap(res); }
+        if (t) { analyst.log(lap,'Box demandé · '+t.dataset.tc); AUTO.pits = false; res.ctl.tyre = t.dataset.tc; res.ctl.box = true; if (res.ctl.skip === res.lap) res.ctl.skip = 0; if (wasRedo && res.lap === lap + 1) MG().redoLap(res); }
         renderWall(lap); renderTele();
         $('[data-pw="box"]')?.focus({ preventScroll: true });
       };
@@ -3068,6 +3074,7 @@
         if (auto && box.dataset.pick != null && box.dataset.pick !== '') { idx = +box.dataset.pick; } // temps écoulé pendant le choix des pneus : l'option choisie s'applique avec le composé prévu
         delete box.dataset.pick;
         const r = MG().applyChoice(res, dil, +idx, tyre);
+        analyst.log(lap,(auto?'Auto · ':'')+r.choice+' · '+r.msg);
         const tone = r.out ? 'bad' : r.dt < -0.05 ? 'good' : r.dt > 0.05 ? 'bad' : 'flat';
         const chip = r.out ? 'Abandon' : tone === 'good' ? `${String(Math.abs(r.dt).toFixed(1)).replace('.', ',')} s gagnées` : tone === 'bad' ? `${String(Math.abs(r.dt).toFixed(1)).replace('.', ',')} s perdues` : 'Sans effet sur le chrono';
         const ico = tone === 'good' ? '<path d="M5 12.5l4.5 4.5L19 7.5"/>' : tone === 'bad' ? '<path d="M7 7l10 10M17 7L7 17"/>' : '<path d="M6 12h12"/>';
@@ -3144,7 +3151,7 @@
       const maxEng = Math.max(...res.tele.filter(Boolean).map((t) => t.tEng || 0));
       const cls = res.final.map((r) => { const x = byI.get(r.i); return { id: x.c.me ? 'me' : (x.driver && x.driver.id) || 'ai' + r.i, n: x.c.me ? 'Vous' : (x.driver && (x.driver.name || x.driver.family)) || '', t: x.c.chassisId || (x.driver && (x.driver.seatTeam || x.driver.teamId)) || '', pos: r.pos, out: !!r.out }; });
       F1.store.addCircXp(ctx.race.circuitId);
-      F1.store.recordRace({ cls, nGP: (S.f1 || S.season).races.length, mate: mateRes, maxEng, pos: me.pos, dnf: me.out, grid: meX.grid, fastest: res.fastest.who === meX.i, rain: res.weather.some((x) => x.rain > 0.25), lp: rw.lp, pc: rw.pc, gp: ctx.race.nameFr.replace('Grand Prix', 'GP'), league: leagueBefore.name, driver: ctx.drvM.family, chassis: ctx.ch.name });
+      F1.store.recordRace({ analysis:analyst.finish(), cls, nGP: (S.f1 || S.season).races.length, mate: mateRes, maxEng, pos: me.pos, dnf: me.out, grid: meX.grid, fastest: res.fastest.who === meX.i, rain: res.weather.some((x) => x.rain > 0.25), lp: rw.lp, pc: rw.pc, gp: ctx.race.nameFr.replace('Grand Prix', 'GP'), league: leagueBefore.name, driver: ctx.drvM.family, chassis: ctx.ch.name });
       F1.social.sync(true);
       if (isCareer()) { try { crNewsRace(F1.store.mgr().races[0] || {}); } catch (e) { /* presse facultative */ } }
       if (silent || !$('#raceEnd')) { showAchievements(); return; }
@@ -3187,7 +3194,7 @@
             ${rec.passXp ? passChip(rec.passXp) : ''}
             ${spRows ? `<div class="db-sps"><small class="muted">Objectifs sponsors</small>${spRows}</div>` : '<div class="muted" style="font-size:12px">Aucun sponsor sous contrat : signez-en un dans l\'onglet Sponsors.</div>'}</section>
         </div>
-        <div class="db-actions"><button class="btn" data-action="m-qg">${isCareer() ? 'Retour au week-end' : 'Retourner au QG'}</button></div></div>`;
+        <div class="db-actions">${F1.activity.btn('report', 'Analyser la course', 0)}<button class="btn" data-action="m-qg">${isCareer() ? 'Retour au week-end' : 'Retourner au QG'}</button></div></div>`;
       $('.race-ctl').classList.add('done');
       // barre d'XP animée
       if (xpAfter) requestAnimationFrame(() => { const el = $('#dbXp'); if (!el) return; const to = frac(xpAfter) * 100; if (rec.grew && !xpAfter.maxed) { el.style.width = '100%'; setTimeout(() => { el.style.transition = 'none'; el.style.width = '0%'; requestAnimationFrame(() => { el.style.transition = ''; el.style.width = to + '%'; }); }, 900); } else setTimeout(() => { el.style.width = to + '%'; }, 120); });
@@ -3344,6 +3351,7 @@
       if (seg) {
         const key = seg.parentElement.dataset.tl;
         res.ctl[key] = seg.dataset.v; AUTO[key] = false;
+        analyst.log(lap,(key==='mix'?'Carburant':'ERS')+' · '+seg.textContent.trim());
       }
       if (a) {
         const k = a.dataset.act;
@@ -3354,6 +3362,7 @@
           else res.ctl.act = { k, lap: forLap };
         }
       }
+      if(a)analyst.log(lap,a.dataset.act==='cool'?'Refroidissement '+(res.ctl.cool?'activé':'désactivé'):res.ctl.act?a.textContent.trim():'Consigne annulée');
       // l'ordre s'applique au tour en cours tant que la voiture n'a pas atteint le point de freinage : le tour est recalculé
       refreshConsole();
     });
@@ -3477,7 +3486,7 @@
       // temps réel écoulé (et non nombre de ticks) : la course garde son rythme même sur un appareil lent
       const nowT = performance.now(), el = Math.min(500, nowT - lastTick); lastTick = nowT;
       if (flagT && nowT > flagT) { flagEl.classList.remove('on'); flagT = 0; }
-      if (paused) { if (nowT - hfT >= 250) { hfT = nowT; SFX('engineSet', null, 0.3); } return; }
+      if (paused || (F1.activity.dialog?.open && F1.activity.dialog.dataset.live)) { if (nowT - hfT >= 250) { hfT = nowT; SFX('engineSet', null, 0.3); } return; }
       T = Math.min(lap + 1, LAPS, T + (el / LAP_MS) * (T < 0 ? 1 : S.raceSpeed || 1)); // ne dépasse jamais le dernier tour calculé
       // procédure de départ : les 5 feux rouges s'allument un à un (un bip chacun), puis s'éteignent
       if (T < 0) { const li = Math.floor(((T + 0.5) / 0.5) * 6); if (li > litN && li <= 5) { litN = li; SFX('light'); } }
@@ -3863,7 +3872,7 @@
     }
     return out;
   }
-  const notifCount = () => notifItems().length;
+  const notifCount = () => notifItems().filter(x=>F1.activity.unread(x)).length;
   // Notifications et messages
   function avatarBadge() {
     const av = $('#avatar'); if (!av) return;
@@ -3929,7 +3938,7 @@
   function pageNotifs() {
     const list = notifItems();
     return `<section class="ntf"><div class="market-head"><div><h1>Notifications</h1><div class="muted" style="margin-top:6px">Tout ce qui t'attend sur PITWALL, au même endroit.</div></div></div>
-      ${list.length ? `<div class="ntf-list">${list.map((x) => `<div class="ntf-i">${x.href ? `<a class="ntf-a" href="${x.href}"></a>` : ''}<span class="ntf-ic">${x.ic}</span><div class="ntf-b"><b>${x.t}</b>${x.sub ? `<small>${x.sub}</small>` : ''}</div>${x.act ? `<div class="ntf-act">${x.act}</div>` : x.href ? '<span class="ntf-go">Voir</span>' : ''}</div>`).join('')}</div>`
+      ${list.length ? `<div class="ntf-list">${list.map((x) => `<div class="ntf-i" data-notif="${F1.activity.noticeId(x)}" data-kind="${F1.activity.noticeKind(x)}">${x.href ? `<a class="ntf-a" href="${x.href}"></a>` : ''}<span class="ntf-ic">${x.ic}</span><div class="ntf-b"><b>${x.t}</b>${x.sub ? `<small>${x.sub}</small>` : ''}</div>${x.act ? `<div class="ntf-act">${x.act}</div>` : x.href ? '<span class="ntf-go">Voir</span>' : ''}</div>`).join('')}</div>`
         : '<div class="card lg-empty"><b>Rien de neuf pour l\'instant</b><span class="muted">Les demandes d\'amis, les messages, les succès et les récompenses du F1 Manager s\'afficheront ici.</span></div>'}</section>`;
   }
 
@@ -3962,7 +3971,7 @@
         const atEnd = first || t.scrollHeight - t.scrollTop - t.clientHeight < 40;
         let lastDay = '';
         t.innerHTML = th.length ? th.map((mm) => { const d = new Date(mm.created_at), day = d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }); const sep = day !== lastDay ? `<div class="msg-day">${esc(day)}</div>` : ''; lastDay = day;
-          return `${sep}<div class="msg-b ${mm.from_id === me ? 'me' : ''}"><p>${esc(mm.body)}</p><time>${d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}${mm.from_id === me && mm.read_at ? ' · lu' : ''}</time></div>`; }).join('') : '<div class="msg-empty">Aucun message. Écris le premier !</div>';
+          return `${sep}<div class="msg-b ${mm.from_id === me ? 'me' : ''}"><p>${F1.activity.message(mm.body)}</p><time>${d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}${mm.from_id === me && mm.read_at ? ' · lu' : ''}</time></div>`; }).join('') : '<div class="msg-empty">Aucun message. Écris le premier !</div>';
         if (atEnd) t.scrollTop = t.scrollHeight;
         if (ib.unread[sel]) { await F1.social.markRead(sel); avatarBadge(); }
       } catch (e) {
@@ -4379,7 +4388,7 @@
   });
   document.addEventListener('keydown', (e) => {
     if ($('.pw-atlas[open]')) return;
-    if (e.key === 'Escape') { if ($('#modal').innerHTML && F1.store.get().name) closeModal(); else if (S.slipOpen) { S.slipOpen = false; renderSlip(); } }
+    if (e.key === 'Escape') { if (F1.activity.dialog?.open)return; if ($('#modal').innerHTML && F1.store.get().name) closeModal(); else if (S.slipOpen) { S.slipOpen = false; renderSlip(); } }
     if (e.key === 'Enter' && !e.shiftKey && e.target.id === 'msgIn') { e.preventDefault(); sendMsg(); return; }
     if (e.key === 'Enter' && e.target.id === 'nameIn') $('[data-action="rename"]')?.click();
     if (e.key === 'Enter' && e.target.id === 'claimName' && $('[data-action="f-claim"]')) $('[data-action="f-claim"]').click();
