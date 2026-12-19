@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T12:40:21.581Z",
+ "updated": "2026-12-19T13:10:25.184Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T13:10:21.581Z",
+ "next": "2026-12-19T13:40:25.184Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 63
+   "n": 62
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1huzmqj",
+   "timestamp": "2026-12-19T12:38:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari : Vigna salue l'audace technique de l'équipe mais reconnait un manque d'harmonie",
+   "summary": "Benedetto Vigna refuse de réduire le bilan de la saison 2026 de Ferrari à sa deuxième place au championnat du monde des constructeurs. S'il reconnaît que les résultats sportifs de la Scuderia restent insuffisants au regard de ses ambitions, le directeur…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-vigna-salue-l-audace-technique-de-l-equipe-mais-reconnait-un-manque-d,214493.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_2_-29.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T13:10:25.184Z"
+  },
   {
    "id": "news_1ak1n0c",
    "timestamp": "2026-12-19T12:00:00.000Z",
@@ -803,19 +816,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-a-la-maitrise-de-son-avenir-chez-ferrari-independamment-de-ses,214453.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/hamilton_17_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T12:30:28.165Z"
-  },
-  {
-   "id": "news_j1cqf6",
-   "timestamp": "2026-12-17T12:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – La meilleure paire : Antonelli/Bonnington",
-   "summary": "L’homme qui murmure à l’oreille des champions. Chez Mercedes, Peter Bonnington a eu la chance de travailler avec les deux pilotes aux plus grands palmarès de la Formule 1 : Michael Schumacher, dont il était l’ingénieur à la fin de sa carrière avec la firme…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-meilleure-paire-antonelli-bonnington.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bonnington-Antonelli.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T12:30:28.165Z"
   }
