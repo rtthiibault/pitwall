@@ -660,7 +660,7 @@
         game.score = points;
         return `${progress}<h2 tabindex="-1">${points} / 5 bonnes réponses</h2>${questions.map((v) =>
           `<a class="pit-brief" href="${gpUrl(v.r)}"><span>${esc(v.r.nameFr)}<small>${v.prompt}</small></span><b>${name(v.answer)}</b>${icon('out')}</a>`
-        ).join('')}${action('share', 'Partager mon score', 'share')}`;
+        ).join('')}${action('share', 'Partager mon score', 'share')}${F1.activity.quiz(game)}`;
       }
       const picked = answers[index];
       return `${progress}${F1.atlas.ribbon(q.r.circuitId)}<div class="pit-over">Question ${index + 1} / 5 · ${esc(q.r.nameFr)} ${s.year}</div>

@@ -293,7 +293,7 @@
   function careerMedia(answers) {
     const c = career().cal, pop = answers.reduce((a, x) => a + (x.pop || 0), 0), form = answers.reduce((a, x) => a + (x.form || 0), 0);
     c.pop = Math.max(0, Math.min(100, (c.pop || 40) + pop)); c.form = Math.max(-3, Math.min(3, form)); c.mediaGp = c.gp;
-    c.media.unshift({ season: c.season, gp: c.gp, pop, form }); if (c.media.length > 30) c.media.pop();
+    c.media.unshift({ answers:answers.map(a=>({q:a.q,t:a.t})), season: c.season, gp: c.gp, pop, form }); if (c.media.length > 30) c.media.pop();
     addPassXp(F1.manager ? F1.manager.PASS_XP_CAREER_ACT : 0);
     save(); return { pop, form, total: c.pop };
   }
@@ -321,6 +321,7 @@
     if (!gpRec) { gpRec = { season: c.season, gp: c.gp, name: r.gp, res: [] }; c.gps.push(gpRec); if (c.gps.length > 80) c.gps.shift(); }
     gpRec.res.push({ pos: r.pos, dnf: !!r.dnf, pts: r.dnf ? 0 : P[r.pos - 1] || 0, q: c.quali ? c.quali.myPos : null, mate: r.mate ? (r.mate.dnf ? 'AB' : r.mate.pos) : null });
     if (r.mate) { const mine = r.dnf ? 99 : r.pos, his = r.mate.dnf ? 99 : r.mate.pos; if (mine !== his) { if (mine < his) c.duel.r[0]++; else c.duel.r[1]++; } }
+    F1.activity?.careerResult(m,r);
     c.quali = null;
     c.run++;
     let ev = null;
@@ -337,6 +338,7 @@
   function careerNewSeason() {
     const m = career(), c = m.cal;
     if (c.over) { c.champs.unshift(c.over); if (c.champs.length > 20) c.champs.pop(); }
+    delete c.deal; delete c.promise;
     c.season++; c.gp = 0; c.run = 0; c.pts = {}; c.names = {}; c.over = null; c.lastEv = null; c.form = 0; c.mediaGp = -1; c.quali = null; c.duel = { q: [0, 0], r: [0, 0] };
     save();
   }
@@ -350,6 +352,10 @@
     if (mgr().pc + 1e-9 < n) throw new Error('PitCoins insuffisants');
     addPC(-n, reason);
   }
+  function transfer(m, role, before, after, cost) {
+    (m.transfers ??= []).unshift({ t:Date.now(), role, from:before?.name, to:after?.name, cost, season:m.cal?.season });
+    if(m.transfers.length>120)m.transfers.pop();
+  }
   function buyDriver(d, resale) {
     const m = mgr();
     mercato();
@@ -359,6 +365,7 @@
     if (m.pc + 1e-9 < net) throw new Error(`Il vous manque ${Math.ceil(net - m.pc)} PitCoins`);
     if (resale) addPC(resale, `Transfert : vente de ${m.driver.name}`);
     spendPC(d.price, `Recrutement : ${d.name}`);
+    transfer(m,'Titulaire',m.driver,d,net);
     m.driver = { id: d.id, name: d.name, price: d.price, at: Date.now() };
     if (m.chassis) unlock('mgr_team');
     save();
@@ -376,6 +383,7 @@
     if (m.pc + 1e-9 < net) throw new Error(`Il vous manque ${Math.ceil(net - m.pc)} PitCoins`);
     if (resale) addPC(resale, `Transfert : départ de ${m.mate.name}`);
     spendPC(price, `Recrutement du coéquipier : ${d.name}`);
+    transfer(m,'Coéquipier',m.mate,d,net);
     m.mate = { id: d.id, name: d.name, price, at: Date.now() };
     m.mateDay = dayKey();
     unlock('mate1');
@@ -388,6 +396,7 @@
     const name = m.mate.name;
     m.mateDay = dayKey();
     if (resale) addPC(resale, `Transfert : départ de ${name}`);
+    transfer(m,'Coéquipier',m.mate,null,-(resale||0));
     m.mate = null; save();
     return resale || 0;
   }
@@ -400,6 +409,8 @@
     if (m.pc + 1e-9 < net) throw new Error(`Il vous manque ${Math.ceil(net - m.pc)} PitCoins`);
     if (resale) addPC(resale, `Revente du châssis ${m.chassis.name}`);
     spendPC(c.price, `Achat du châssis ${c.name}`);
+    transfer(m,'Écurie',m.chassis,c,net);
+    if(m.cal)delete m.cal.deal;
     m.chassis = { id: c.id, name: c.name, price: c.price, at: Date.now() };
     // la R&D suit le manager à 50 % : chaque pièce garde la moitié de ses niveaux (arrondi inférieur)
     const half = {}; for (const k in m.parts) { const l = Math.floor(m.parts[k] / 2); if (l > 0) half[k] = l; }

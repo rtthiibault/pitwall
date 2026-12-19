@@ -106,7 +106,15 @@ async function check() {
     await p.click('[data-action=ae-go]');
     await p.click('[data-fl-go]');
     await p.waitForFunction(()=>F1.state.raceMap?.tele()?.u>0);
+    await p.click('#xEngineer');
+    await p.waitForSelector('.pwX-modal[open]');
+    await p.click('[data-pwx=close]');
     await p.click('[data-action=m-skip]');
+    await p.click('.debrief [data-pwx=report]');
+    await p.selectOption('[data-pwx=Courbe]','6');
+    await p.locator('#pwX-graph input').press('End');
+    assert.match(await $('#pwX-graph output').innerText(),/Usure/);
+    await p.click('[data-pwx=close]');
     await p.click('.debrief [data-action=m-qg]');
     await p.waitForSelector('.fm-launch[data-action=cr-quali]');
     assert.equal(await $('.jc-run.active b').innerText(),'Course 2');

@@ -499,7 +499,7 @@
   function teamBonus(m) {
     const b = { speed: 0, df: 0, rel: 0, launch: 0, tyre: 0, push: 0, pit: 0, sc: 0, drv: 0, wx: 0, pc: 0, rd: 0, tunnel: 0, races: 0 };
     if (!m) return b;
-    STAFF_ROLES.forEach((r) => { const x = staffOf(m, r.id); if (x) for (const k in r.fx) b[k] += r.fx[k] * x.tier; });
+    STAFF_ROLES.forEach((r) => { const x = staffOf(m, r.id); if (x) for (const k in r.fx) b[k] += r.fx[k] * (x.tier + Math.min(5, m.training?.[x.id] || 0) / 10); });
     GARAGE.forEach((g) => { const l = garageLevel(m, g.id); if (!l) return; const f = gCum(l); for (const k in g.fx) b[k] += g.fx[k] * f; });
     b.rd = Math.min(0.4, b.rd);
     return b;
