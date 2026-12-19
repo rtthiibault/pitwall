@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T11:40:12.480Z",
+ "updated": "2026-12-19T12:10:16.386Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T12:10:12.480Z",
+ "next": "2026-12-19T12:40:16.386Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ak1n0c",
+   "timestamp": "2026-12-19T12:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Le persévérant : Liam Lawson",
+   "summary": "Il avait fini par douter, et même se demander si Red Bull voulait vraiment de lui. Le Néo-Zélandais se posait plein de questions sur les raisons pouvant pousser le management de la firme de boisson énergisante à reporter, et reporter encore, la prolongation de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-perseverant-liam-lawson.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Liam-Lawson.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T12:10:16.386Z"
+  },
+  {
+   "id": "news_7t29jx",
+   "timestamp": "2026-12-19T11:42:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan de la saison F1 2026 - Arvid Lindblad : des débuts réussis mais à confirmer",
+   "summary": "Pour sa première campagne en Formule 1 sous les couleurs de Racing Bulls, Arvid Lindblad a vécu une saison 2026 encourageante, à l'image d'un débutant propulsé au cœur d'un championnat profondément transformé par les nouveaux règlements. S'il a su répondre…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-arvid-lindblad-des-debuts-reussis-mais-a-confirmer,214487.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls1_46_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T12:10:16.386Z"
+  },
   {
    "id": "news_1nyhbh5",
    "timestamp": "2026-12-19T10:58:00.000Z",
@@ -792,32 +818,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Bonnington-Antonelli.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T12:30:28.165Z"
-  },
-  {
-   "id": "news_1dxwomx",
-   "timestamp": "2026-12-17T11:41:41.000Z",
-   "category": "PADDOCK",
-   "title": "Norris : Mercedes restera l'équipe à battre en 2027",
-   "summary": "Lando Norris estime que Mercedes est bien placée pour prolonger sa dynamique victorieuse lors de la saison 2027, mais il garde \"une très grande confiance\" dans la capacité de McLaren à se battre avec l'écurie d'usine. Après un début de saison dominateur…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/lando-norris-mercedes-restera-equipe-a-battre-2027/10883397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKzlMY/s6/lando-norris-mclaren-george-ru-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T12:00:20.969Z"
-  },
-  {
-   "id": "news_b4pw29",
-   "timestamp": "2026-12-17T11:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Audi : l'apprentissage a coûté cher mais les bases sont solides",
-   "summary": "Pour sa première saison en Formule 1 en tant que constructeur à part entière, Audi a terminé au huitième rang du championnat du monde avec 29 points, échouant à seulement trois unités de Haas F1. Derrière ce résultat relativement modeste se cache toutefois une…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-audi-l-apprentissage-a-coute-cher-mais-les-bases,214436.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi3_38_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T11:30:16.737Z"
   }
  ]
 }
