@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T07:39:22.144Z",
+ "updated": "2026-12-19T08:09:26.780Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T08:09:22.144Z",
+ "next": "2026-12-19T08:39:26.780Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 69
+   "n": 68
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_e2rovm",
+   "timestamp": "2026-12-19T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Exclusif – Emanuele Olivieri, nouveau pilote de l’académie Audi F1 : « J’ai toujours été l’outsider »",
+   "summary": "Félicitations Emanuele, vous rejoignez ART Grand Prix en Formule 3 pour la saison 2027 en plus de rejoindre le programme Audi. Que peut-on vous souhaiter ? Je suis extrêmement reconnaissant envers ART de m’offrir l’opportunité de courir avec eux en F3 l’an…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/monoplace/formule-3/exclusif-emanuele-olivieri-nouveau-pilote-de-lacademie-audi-f1-jai-toujours-ete-loutsider.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/4e992fc2-bfe0-450f-ab56-1c41ca7d7a47.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T08:09:26.780Z"
+  },
   {
    "id": "news_wxo57u",
    "timestamp": "2026-12-19T07:31:56.000Z",
@@ -803,19 +816,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-a-t-il-ete-traite-injustement-par-ferrari-coulthard-s-interroge,214435.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1420200_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T08:29:47.971Z"
-  },
-  {
-   "id": "news_ua1nkd",
-   "timestamp": "2026-12-17T08:00:05.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff n'aime pas les consignes d'équipe : \"Ça jette une ombre sur un titre\"",
-   "summary": "\"Ça suffit, la bagarre.\" C'est par ces mots que Toto Wolff, directeur de Mercedes, a mis fin au duel entre les deux Flèches d'Argent dans les premiers tours du Grand Prix du Qatar. George Russell et Kimi Antonelli avaient monopolisé la première ligne à Losail…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/toto-wolff-aime-pas-consignes-equipe-jette-ombre-titre/10883214/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EKkwY/s6/andrea-kimi-antonelli-mercedes.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T08:29:47.971Z"
   }
