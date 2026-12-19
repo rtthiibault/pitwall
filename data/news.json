@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T15:41:01.649Z",
+ "updated": "2026-12-19T16:11:05.856Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T16:11:01.649Z",
+ "next": "2026-12-19T16:41:05.856Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_173bk69",
+   "timestamp": "2026-12-19T16:04:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Bilan de la saison F1 2026 - Gabriel Bortoleto : une belle progression gâchée par la fiabilité",
+   "summary": "La saison 2026 de Gabriel Bortoleto a été celle de la confirmation et de l'apprentissage dans un contexte de profonde mutation technique et de changements dans l'équipe. Pour sa deuxième année en Formule 1, il s'est intégré au projet Audi F1 après la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-gabriel-bortoleto-une-belle-progression-gachee-par,214488.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi1_41_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T16:11:05.856Z"
+  },
+  {
+   "id": "news_1ooe99i",
+   "timestamp": "2026-12-19T16:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Le résilient : Pierre Gasly",
+   "summary": "200e Grand Prix, l’année de ses 30 ans : Pierre Gasly est un homme qui aime les comptes ronds ! Mais il n’appréciait guère la rondeur du zéro qui s’affichait à son compteur de poles depuis son entrée en F1 courant 2017. Alors, il s’est empressé d’y remédier à…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-resilient-pierre-gasly.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T16:11:05.856Z"
+  },
   {
    "id": "news_1vwqjbb",
    "timestamp": "2026-12-19T14:51:00.000Z",
@@ -792,32 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_21_-9.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T13:30:37.278Z"
-  },
-  {
-   "id": "news_cs8hzl",
-   "timestamp": "2026-12-17T13:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le PDG de Ferrari réagit au départ de Fred Vasseur : « Vous ne posez pas de questions, parce que ce sont des raisons personnelles »",
-   "summary": "À deux jours de son déjeuner annuel de fin de saison, Ferrari a dû composer avec la démission de son team principal, Frédéric Vasseur, annoncée par voie de communiqué ce lundi 14 décembre. Une déflagration après une année qui n’a pas été des plus faciles à…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/le-pdg-de-ferrari-reagit-au-depart-de-fred-vasseur-vous-ne-posez-pas-de-questions-parce-que-ce-sont-des-raisons-personnelles.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126016_1655.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T13:30:37.278Z"
-  },
-  {
-   "id": "news_10kttsr",
-   "timestamp": "2026-12-17T12:50:01.000Z",
-   "category": "PADDOCK",
-   "title": "La saison 2027 d'Audi sera-t-elle vraiment sacrifiée ?",
-   "summary": "La saison 2026 de Formule 1 a marqué l'arrivée, pour la première fois depuis 24 ans, de nouveaux motoristes. Ils étaient même deux à faire leurs débuts en même temps : Red Bull Ford et Audi. Les débuts n'ont pas été simples pour le constructeur allemand, qui…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/audi-saison-2027-sera-t-elle-sacrifiee/10883469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T13:00:32.674Z"
   }
  ]
 }
