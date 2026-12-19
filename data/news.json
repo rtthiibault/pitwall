@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T10:40:06.112Z",
+ "updated": "2026-12-19T11:10:09.202Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T11:10:06.112Z",
+ "next": "2026-12-19T11:40:09.202Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1nyhbh5",
+   "timestamp": "2026-12-19T10:58:00.000Z",
+   "category": "PADDOCK",
+   "title": "Avant Lance Stroll en 2026, quels pilotes avaient le plus abandonné sur une saison de F1 ?",
+   "summary": "Avant le Canadien, seuls six pilotes dans toute l’histoire de la discipline avaient abandonné au moins 14 fois au cours d’un même championnat, pour un total de sept occurrences. Le record absolu reste détenu par l’Italien Andrea de Cesaris. En 1987, au volant…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/avant-lance-stroll-en-2026-quels-pilotes-avaient-le-plus-abandonne-sur-une-saison-de-f1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/04/lance-stroll-dppi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T11:10:09.202Z"
+  },
   {
    "id": "news_1ojste7",
    "timestamp": "2026-12-19T10:30:02.000Z",
@@ -805,19 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi3_38_.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T11:30:16.737Z"
-  },
-  {
-   "id": "news_17lekjg",
-   "timestamp": "2026-12-17T10:41:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bilan F1 2026 – Le taulier : Max Verstappen",
-   "summary": "Il y aura finalement pris goût, Max, à cette partie de Mario Kart grandeur nature. Pourtant, l’année n’avait pas débuté de la meilleure des manières pour le quadruple champion du monde, maussade et virulent dans ses critiques envers un règlement technique qui…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-taulier-max-verstappen.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Max-Verstappen-taulier.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T11:00:12.162Z"
   }
  ]
 }
