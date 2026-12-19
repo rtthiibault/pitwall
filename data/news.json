@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T07:09:17.230Z",
+ "updated": "2026-12-19T07:39:22.144Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T07:39:17.230Z",
+ "next": "2026-12-19T08:09:22.144Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 70
+   "n": 69
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_wxo57u",
+   "timestamp": "2026-12-19T07:31:56.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull recrute un nouveau talent néerlandais pour son programme junior",
+   "summary": "Sacré champion d'Espagne de Formule 4, Kasper Schormans est le dernier pilote en date à rejoindre le programme de développement de Red Bull, qui vise à accompagner de jeunes talents vers la Formule 1. Il est le deuxième Néerlandais à intégrer le Red Bull…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/red-bull-recrute-nouveau-talent-neerlandais-programme-junior/10883855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7Bkgr2/s6/kasper-schormans-red-bull-juni.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T07:39:22.144Z"
+  },
+  {
+   "id": "news_36iij2",
+   "timestamp": "2026-12-19T07:17:44.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Cadillac ouvre son usine moteur pour les V8 F1 de 2030",
+   "summary": "General Motors a officiellement ouvert GM Performance Power Units (GMPPU), coentreprise créée avec TWG, actionnaire majoritaire de son écurie de Formule 1. Elle produira ses moteurs d'usine pour le règlement 2030. Installé à Concord, en Caroline du Nord, à…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/cadillac-ouvre-usine-moteur-v8-2030/10883850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/l-usine-moteur-de-general-moto-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T07:39:22.144Z"
+  },
+  {
+   "id": "news_x6i8e6",
+   "timestamp": "2026-12-19T07:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "Des attaques 'absurdes' contre Antonelli : Wolff assure que Kimi ne fait pas de politique",
+   "summary": "Toto Wolff a pris la défense de Kimi Antonelli après la polémique suscitée en Italie par un message vidéo adressé à la Première ministre Giorgia Meloni et aux participants d'un festival organisé par son parti politique. Le directeur de Mercedes F1 juge…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/des-attaques-absurdes-contre-antonelli-wolff-assure-que-kimi-ne-fait-pas-de,214491.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1394654_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T07:39:22.144Z"
+  },
   {
    "id": "news_1dbgi3k",
    "timestamp": "2026-12-19T06:04:00.000Z",
@@ -779,45 +818,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9EKkwY/s6/andrea-kimi-antonelli-mercedes.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T08:29:47.971Z"
-  },
-  {
-   "id": "news_1eb9f51",
-   "timestamp": "2026-12-17T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lewis Hamilton adresse un message chargé d’émotion à Frédéric Vasseur : « Mon histoire dans ce sport ne serait pas la même sans lui »",
-   "summary": "Nulle ne connaît les raisons personnelles pour lesquelles Frédéric Vasseur a pris la décision de quitter la Scuderia Ferrari, mais le fait est que l’intéressé disposait du soutien de ses pilotes dans la tempête. Quelques heures avant Charles Leclerc, c’est…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/lewis-hamilton-adresse-un-message-charge-demotion-a-frederic-vasseur-mon-histoire-dans-ce-sport-ne-serait-pas-la-meme-sans-lui.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126010_1943.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T08:29:47.971Z"
-  },
-  {
-   "id": "news_138di37",
-   "timestamp": "2026-12-17T07:15:33.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Les actionnaires de Cadillac F1 écartés d'une enquête pénale aux États-Unis",
-   "summary": "Actionnaire de Cadillac en Formule 1, Mark Walter ne fait plus l'objet d'une enquête pour une possible fraude impliquant ses compagnies d'assurance. L'Américain de 66 ans était visé par une action collective déposée en septembre devant le tribunal fédéral du…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/actionnaires-cadillac-fin-enquete-penale-etats-unis/10883330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s6/sergio-perez-cadillac-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T07:29:23.294Z"
-  },
-  {
-   "id": "news_zkzcoj",
-   "timestamp": "2026-12-17T07:12:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Une 12e équipe de F1 exclusivement réservée aux jeunes pilotes ?",
-   "summary": "Voici une proposition pour le moins radicale afin de résoudre le problème grandissant de l'accession des jeunes talents à la Formule 1. Alors que le président de la FIA, Mohammed Ben Sulayem, souhaite attirer un constructeur chinois dans la discipline…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-12e-equipe-de-f1-exclusivement-reservee-aux-jeunes-pilotes,214422.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1402120_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T07:29:23.294Z"
   }
  ]
 }
