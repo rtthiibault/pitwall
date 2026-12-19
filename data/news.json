@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T17:41:17.897Z",
+ "updated": "2026-12-19T18:11:20.940Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T18:11:17.897Z",
+ "next": "2026-12-19T18:41:20.940Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_gczgjg",
+   "timestamp": "2026-12-19T18:03:26.000Z",
+   "category": "PADDOCK",
+   "title": "Photos - Antonelli célèbre son titre F1 à Imola devant ses fans",
+   "summary": "",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/photos/photos-antonelli-celebre-son-titre-f1-a-imola-devant-ses-fans,214509.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/antonelli-titre_24_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T18:11:20.940Z"
+  },
   {
    "id": "news_1ovtuw5",
    "timestamp": "2026-12-19T17:10:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_14_-7.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T16:31:24.643Z"
-  },
-  {
-   "id": "news_18mchcb",
-   "timestamp": "2026-12-17T15:29:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi le titre de Mercedes F1 en 2026 est si différent selon Wolff",
-   "summary": "Toto Wolff a révélé avoir été particulièrement surpris de découvrir à quel point les effectifs de Mercedes F1 avaient été renouvelés depuis les dernières heures de gloire de l'écurie allemande. A l'occasion d'une réunion interne organisée après la conquête des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-le-titre-de-mercedes-f1-en-2026-est-si-different-selon-wolff,214432.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_22_-5.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T16:01:20.151Z"
   }
  ]
 }
