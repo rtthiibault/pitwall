@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T08:39:31.225Z",
+ "updated": "2026-12-19T09:09:36.984Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T09:09:31.225Z",
+ "next": "2026-12-19T09:39:36.984Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 67
+   "n": 65
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1lz3wpm",
+   "timestamp": "2026-12-19T09:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Où en est le Red Bull Junior Team en 2027 ?",
+   "summary": "Depuis l’arrivée de Laurent Mekies à la tête de l’écurie Red Bull, et depuis le départ d’Helmut Marko du giron, la politique de la formation autrichienne a quelque peu changé. Il serait galvaudé de parler d’assouplissement, mais le fait est que la stabilité…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/monoplace/formule-2/ou-en-est-le-red-bull-junior-team-en-2027.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/theophile-nael-red-bull.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T09:09:36.984Z"
+  },
+  {
+   "id": "news_11cqfgm",
+   "timestamp": "2026-12-19T09:00:04.000Z",
+   "category": "PADDOCK",
+   "title": "Horner, Rivola, Stella : la seule question que Ferrari doit se poser",
+   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. Dans les jours qui ont suivi l'annonce du départ de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/horner-rivola-stella-seule-question-que-ferrari-doit-se-poser/10883667/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEop7wY/s6/le-logo-ferrari-sur-la-livree--3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T09:09:36.984Z"
+  },
   {
    "id": "news_u7b3ip",
    "timestamp": "2026-12-19T08:17:00.000Z",
@@ -792,32 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/maxresdefault-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T10:00:02.961Z"
-  },
-  {
-   "id": "news_1uafkpl",
-   "timestamp": "2026-12-17T08:48:00.000Z",
-   "category": "PADDOCK",
-   "title": "'On arrête de se battre' : Wolff raconte pourquoi il a brisé le 'protocole' au Qatar",
-   "summary": "Mercedes F1 a laissé ses pilotes se battre historiquement depuis la création de l'équipe en 2010, et la saison 2026 n'a pas fait exception... si ce n'est lors d'une course où l'on a entendu Toto Wolff intervenir en direct à la radio, ce qui n'arrive…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/on-arrete-de-se-battre-wolff-raconte-pourquoi-il-a-brise-le-protocole-au-qatar,214428.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457419_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T08:59:53.987Z"
-  },
-  {
-   "id": "news_1ukuyji",
-   "timestamp": "2026-12-17T08:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "À quoi ressemble la grille de la saison 2027 de F1 Academy ?",
-   "summary": "Cet article est mis à jour après chaque annonce. Au terme d’une saison 2026 dominée et remportée par Alisha Palmowski, la Britannique qui s’envole vers un nouveau défi en FREC laisse le soin aux pilotes de la F1 Academy de se batailler la couronne. Favorite…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/monoplace/f1-academy/a-quoi-ressemble-la-grille-de-la-saison-2027-de-f1-academy.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/10/DPPI_04326005_085.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T08:59:53.987Z"
   }
  ]
 }
