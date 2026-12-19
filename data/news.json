@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T18:41:24.464Z",
+ "updated": "2026-12-19T19:11:27.585Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T19:11:24.464Z",
+ "next": "2026-12-19T19:41:27.585Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,31 @@
   }
  ],
  "items": [
+  {
+   "id": "news_nrid5w",
+   "timestamp": "2026-12-19T19:00:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Bilan F1 2026 – La surprise : Red Bull Ford Powertrains",
+   "summary": "À bien y regarder, avec Kimi Antonelli, il est sans doute « LA » grande révélation de cette saison 2026. Autant dire que pour son retour en F1, Ford ne pouvait guère espérer mieux que ce V6 turbo hybride qui s’est hissé en tête, selon les analyses de la FIA…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-surprise-red-bull-ford-powertrains.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Red-Bull-Las-Vegas.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "red_bull"
+    ],
+    "managerModifiers": {
+     "powerUnit": 2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.92,
+    "impactLabel": "Moteur +2 pts | Cotes -8%"
+   },
+   "firstSeen": "2026-12-19T19:11:27.585Z"
+  },
   {
    "id": "news_gczgjg",
    "timestamp": "2026-12-19T18:03:26.000Z",
@@ -805,19 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Charles-Leclerc-Lewis-Hamilton.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T17:01:30.016Z"
-  },
-  {
-   "id": "news_150598m",
-   "timestamp": "2026-12-17T16:21:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Franco Colapinto : il a sauvé sa tête, pas encore son avenir",
-   "summary": "Franco Colapinto a abordé la saison 2026 avec une épée de Damoclès au-dessus du casque. Sans avoir totalement convaincu fin 2025, et surtout sans avoir été confirmé durablement dans le deuxième baquet d'Alpine, l'Argentin s'est élancé dans un climat anxiogène…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-franco-colapinto-il-a-sauve-sa-tete-pas-encore-son,214290.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_14_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T16:31:24.643Z"
   }
  ]
 }
