@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T05:39:03.694Z",
+ "updated": "2026-12-19T06:09:07.856Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T06:09:03.694Z",
+ "next": "2026-12-19T06:39:07.856Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1dbgi3k",
+   "timestamp": "2026-12-19T06:04:00.000Z",
+   "category": "PADDOCK",
+   "title": "Cadillac F1 inaugure une immense usine pour développer son V8 de 2030",
+   "summary": "General Motors vient de franchir une étape majeure dans le développement de son programme de Formule 1 avec l'inauguration du nouveau siège de GM Performance Power Units à Concord, en Caroline du Nord. Avec près de 29 000 mètres carrés d'installations…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-inaugure-une-immense-usine-pour-developper-son-v8-de-2030,214490.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/tgbla-sg.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T06:09:07.856Z"
+  },
   {
    "id": "news_1g63xlj",
    "timestamp": "2026-12-18T18:00:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1402120_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T07:29:23.294Z"
-  },
-  {
-   "id": "news_d58yqw",
-   "timestamp": "2026-12-17T06:23:00.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli explique le déclic qui l'a propulsé vers le titre mondial en F1",
-   "summary": "Kimi Antonelli estime que sa première victoire en Formule 1, décrochée au Grand Prix de Chine au mois de mars, lui a permis de franchir un véritable cap psychologique dans sa progression vers le titre mondial. Le jeune pilote Mercedes compare ce premier succès…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-explique-le-declic-qui-l-a-propulse-vers-le-titre-mondial-en-f1,214437.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/gala-fia_3_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T06:29:13.881Z"
   }
  ]
 }
