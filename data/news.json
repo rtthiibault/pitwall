@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T09:39:41.591Z",
+ "updated": "2026-12-19T10:10:02.448Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T10:09:41.591Z",
+ "next": "2026-12-19T10:40:02.448Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1swxylz",
+   "timestamp": "2026-12-19T10:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Le faux départ : Cadillac",
+   "summary": "C’était là un bel exemple du rêve américain. Haas avait frappé très fort à ses débuts en Formule 1 en 2016, grâce à Romain Grosjean, surprenant sixième en Australie. Un début en fanfare que Cadillac savait très difficile à imiter. L’arrivée des Américains sur…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-faux-depart-cadillac.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Cadillac-Abou-Dhabi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T10:10:02.448Z"
+  },
   {
    "id": "news_h4xtth",
    "timestamp": "2026-12-19T09:24:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_496599_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T11:00:12.162Z"
-  },
-  {
-   "id": "news_qbw3sg",
-   "timestamp": "2026-12-17T10:00:03.000Z",
-   "category": "PADDOCK",
-   "title": "Vasseur était impuissant face aux tensions Hamilton-Leclerc selon Villeneuve",
-   "summary": "Jacques Villeneuve ne fait pas de Frédéric Vasseur le seul responsable des difficultés de Ferrari. Invité de Sky Sports News après la démission du Français de son poste de directeur d'équipe, pour des \"raisons personnelles\", le champion du monde 1997 a surtout…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/vasseur-impuissant-tensions-hamilton-leclerc-chez-ferrari-selon-villeneuve/10883391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP7rnK82/s6/charles-leclerc-ferrari-lewis--3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T10:30:07.558Z"
   }
  ]
 }
