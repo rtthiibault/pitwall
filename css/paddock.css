@@ -413,3 +413,4 @@ body.on-mgr:not([data-submenu=""],[data-submenu="weekend"],[data-submenu="ecurie
   #app .hq .cr-run{padding:10px 6px}
   #app .hq .cr-gp:has(.cr-res) .cr-gp-r{grid-column:3/5}
 }
+.pw-racing .pw-incident{position:absolute;z-index:5;pointer-events:none;max-width:min(280px,96%);padding:8px 11px;background:#0b0f19f5;border:1px solid #ffffff36;border-left:3px solid #ffcc43;border-radius:6px;color:white;font:650 12px/1.4 Archivo,sans-serif;box-shadow:0 3px 14px #0006}

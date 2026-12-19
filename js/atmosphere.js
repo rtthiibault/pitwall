@@ -91,20 +91,20 @@ function lightField(lamps) {
 const common = `
   uniform sampler2D pwNoise;
   uniform vec2 pwDrift;
-  uniform float pwRain, pwWet, pwCloud, pwTime, pwFocusDepth, pwLights;
+  uniform float pwRain, pwWet, pwCloud, pwTime, pwFocusDepth, pwLights, pwRubber;
   uniform bool pwNight;
 `;
 function materialForTrack(mesh, uniforms) {
   mesh.material.onBeforeCompile = (shader) => {
     Object.assign(shader.uniforms, uniforms);
-    const vars = 'varying vec3 pwWorld; varying float pwKind;\n';
+    const vars = 'varying vec2 pwTread; varying vec3 pwWorld; varying float pwKind;\n';
     shader.vertexShader =
       vars +
-      'attribute float pwSurface;\n' +
+      'attribute vec2 pwLine; attribute float pwSurface;\n' +
       shader.vertexShader.replace(
         '#include <begin_vertex>',
         `#include <begin_vertex>
-      pwWorld=position;
+      pwTread=pwLine; pwWorld=position;
       pwKind=pwSurface;`
       );
     shader.fragmentShader =
@@ -158,7 +158,23 @@ function materialForTrack(mesh, uniforms) {
         outgoingLight+=vec3(.98,.741,.38)*sunlit*(.018+.046*smoothstep(.3,1.24,stripe))*(.2+albedo);
         outgoingLight=mix(outgoingLight,vec3(dot(outgoingLight,vec3(.21,.72,.07)))*vec3(.76,.92,1.12),.41*pwRain+.23*pwCloud);
       }
-      if(pwKind>6.5) outgoingLight=pwKind-6.<=pwLights?vec3(1.,.008,.005):vec3(.055,.007,.013);
+      if(pwKind>12.5){
+        vec2 weave=vec2(p.x+p.y*.63+pwWorld.y,p.y-p.x*.63-pwWorld.y)*4.;
+        vec2 dist=abs(fract(weave)-.5);
+        if(min(dist.x,dist.y)>.046 || fwidth(weave.x)>.68)discard;
+      }
+      if(road||pwKind==12.){
+        vec2 cell=floor(p*(road?19.:8.));
+        float grit=fract(52.982*fract(dot(cell,vec2(.06711,.005837))));
+        outgoingLight*=1.+(grit-.5)*(road?.23:.49)*(1.-smoothstep(.05,.4,length(fwidth(p))));
+        if(road && pwTread.x>0.){
+          float across=abs(pwTread.x-.502);
+          float tracks=1.-smoothstep(.012,.036,abs(across-.094));
+          float rubber=(1.-smoothstep(.07,.18,across))*.16+tracks*(.08+.31*pwTread.y);
+          outgoingLight*=1.-rubber*(.7+pwRubber*.6)*(1.-.52*pwWet);
+        }
+      }
+      if(pwKind>6.5 && pwKind<11.5) outgoingLight=pwKind-6.<=pwLights?vec3(1.,.008,.005):vec3(.055,.007,.013);
       // Mouillage progressif : asphalte sombre et reflets discontinus le long de la trajectoire.
       if((road && pwWet>.002)||sea){
         vec2 uv=vec2(p.x*.029,p.y*.217);
@@ -172,6 +188,10 @@ function materialForTrack(mesh, uniforms) {
           :vec3(.49,.65,.83)*(.098+glint*.61);
         if(sea && pwNight)reflection+=vec3(.31,.14,.53)*pow(glint,3.)*.55;
         outgoingLight=outgoingLight*(1.-damp*(sea?.08:.51))+damp*shine*reflection;
+      }
+      if(!lamp && pwKind<6.5){
+        float haze=smoothstep(208.,278.,vViewPosition.z);
+        outgoingLight=mix(outgoingLight,pwNight?vec3(.028,.046,.09):vec3(.53,.66,.8),haze*(.055+.064*pwCloud));
       }
       if(pwRain>.0 && !lamp){
         float depth=smoothstep(145.,280.,vViewPosition.z);
@@ -499,6 +519,7 @@ export function atmosphere(scene, model, {low, poster}) {
     pwCloud: unit(0),
     pwTime: unit(0),
     pwFocusDepth: unit(0),
+    pwRubber: unit(0),
     pwLights: unit(0),
     pwSize: unit(new T.Vector2()),
     pwDrift: unit(new T.Vector2()),
@@ -519,6 +540,7 @@ export function atmosphere(scene, model, {low, poster}) {
     u.pwSize.value.set(width, height);
     u.pwHeight.value = height * dpr;
     u.pwFocusDepth.value = focusDepth;
+    u.pwRubber.value = weather.rubber ?? 0;
     u.pwLights.value = weather.lights ?? 0;
     u.pwRain.value = amount;
     u.pwWet.value = wet;
@@ -542,7 +564,15 @@ export function atmosphere(scene, model, {low, poster}) {
     if (trail.visible) trail.userData.move(cars, u.pwTime.value);
   }
   function illuminateCar(car) {
-    if (!night) return;
+    if(!night){
+      car.material.onBeforeCompile=shader=>{
+        shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>',`
+          float sheen=pow(max(0.,dot(normal,normalize(vec3(-.32,.48,.83)))),18.);
+          outgoingLight+=vec3(.21,.23,.26)*sheen;
+          #include <opaque_fragment>`);
+      };
+      return;
+    }
     // Lire la même carte que le bitume sous chaque monoplace, y compris dans les stands.
     car.material.onBeforeCompile = (shader) => {
       shader.uniforms.pwLamps = u.pwLamps;
@@ -553,7 +583,11 @@ export function atmosphere(scene, model, {low, poster}) {
           '#include <begin_vertex>',
           `#include <begin_vertex>
         pwVehicle=position;
-        pwFloor=(modelMatrix*vec4(position,1.)).xz/128.+.5;`
+        vec4 carPos=vec4(position,1.);
+        #ifdef USE_INSTANCING
+          carPos=instanceMatrix*carPos;
+        #endif
+        pwFloor=(modelMatrix*carPos).xz/128.+.5;`
         );
       shader.fragmentShader =
         vars +
