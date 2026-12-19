@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T08:09:26.780Z",
+ "updated": "2026-12-19T08:39:31.225Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-19T08:39:26.780Z",
+ "next": "2026-12-19T09:09:31.225Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 68
+   "n": 67
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_u7b3ip",
+   "timestamp": "2026-12-19T08:17:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Audi F1 va s'inspirer de l'astuce moteur controversée de Mercedes et Red Bull",
+   "summary": "Audi entend profiter des modifications apportées à la réglementation technique de la Formule 1 en matière de taux de compression pour améliorer les performances de son moteur en 2027, en exploitant une marge de développement dont Mercedes et Red Bull avaient…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-va-s-inspirer-de-l-astuce-moteur-controversee-de-mercedes-et-red-bull,214477.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi1_110_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-19T08:39:31.225Z"
+  },
   {
    "id": "news_e2rovm",
    "timestamp": "2026-12-19T08:00:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/10/DPPI_04326005_085.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T08:59:53.987Z"
-  },
-  {
-   "id": "news_1seudvt",
-   "timestamp": "2026-12-17T08:05:00.000Z",
-   "category": "PADDOCK",
-   "title": "Vasseur a-t-il été traité injustement par Ferrari ? Coulthard s'interroge",
-   "summary": "David Coulthard s'interroge sur le traitement réservé à Frédéric Vasseur chez Ferrari, après la démission du Français de ses fonctions de directeur de la Scuderia à l'issue de la saison 2026 de Formule 1. L'ancien pilote écossais estime qu'il serait injuste de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vasseur-a-t-il-ete-traite-injustement-par-ferrari-coulthard-s-interroge,214435.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1420200_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T08:29:47.971Z"
   }
  ]
 }
