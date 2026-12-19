@@ -152,8 +152,12 @@
       if (x.out && k >= x.out.lap - 1) {
         // abandon : la voiture roule encore une partie du tour, puis s'arrête sur le bord de la piste
         const avg = n > 0 && x.out.lap > 1 ? (a[x.out.lap - 1] - a[0]) / (x.out.lap - 1) : LT;
-        const f = Math.min(c.k, (tau - a[x.out.lap - 1]) / avg);
-        return { u: x.out.lap - 1 + f, lane: 0, stopped: f >= c.k };
+        const f = (tau - a[x.out.lap - 1]) / Math.max(1,avg);
+        // Le freinage ne modifie que la projection 3D, jamais l'horloge de la simulation.
+        const span=x.out.why==='Accident'?.012:.035;
+        const pull=clamp((f-c.k+span)/(2*span),0,1);
+        const travel=pull>0?c.k-span*(1-pull)**2:f;
+        return { u:x.out.lap-1+(viewer?travel:Math.min(f,c.k)), lane:0, pull, stopped:viewer?pull>=1:f>=c.k };
       }
       if (k >= n) return { u: n, lane: 0 };
       const D = a[k + 1] - a[k], lapNo = k + 1, f = (tau - a[k]) / D;
@@ -281,15 +285,18 @@
       const tau = clock(T);
       let lead = -1e9; const dots = [];
       for (const c of cars) {
-        const pl = place(c.x, tau, c);
+        const pl = viewer && T>=LAPS && c.x.out
+          ? {u:c.x.out.lap-1+c.k,lane:0,pull:1,stopped:true}
+          : place(c.x, tau, c);
         let off = ((c.x.i * 7) % 5 - 2) * 1.3 * (1 - pl.lane) + PIT * pl.lane, state = pl.lane > 0.5 ? 'pit' : 'run', fade = 1;
+        if (!c.x.out) {c.told=false;c.stopAt=0;}
         if (pl.stopped) {
           if (!c.stopAt) c.stopAt = now;
           if (!c.told) { c.told = true; if (onIncident) onIncident(c.x, { lap: c.x.out.lap, why: c.x.out.why, crash: c.x.out.why === 'Accident' }); }
           const sec = (now - c.stopAt) / 1000, crash = c.x.out.why === 'Accident';
-          off = (crash ? -inSide : inSide) * Math.min(13, sec * 9); state = crash ? 'crash' : 'mech'; fade = clamp(1.6 - sec / 9, 0, 1);
+          off = (crash ? -inSide : inSide) * Math.min(13, sec * 9); state = crash ? 'crash' : 'mech'; fade = viewer?1:clamp(1.6 - sec / 9, 0, 1);
         } else if (pl.u > lead) lead = pl.u;
-        if (fade > 0) dots.push({ c, p: at(pl.u, off), state, fade, lane: pl.lane, prog: pl.u, box: pl.box });
+        if (fade > 0) dots.push({ c, p: at(pl.u, off), state, fade, pull:pl.pull||0, lane: pl.lane, prog: pl.u, box: pl.box });
       }
       dots.sort((a, b) => (a.c.me ? 1 : 0) - (b.c.me ? 1 : 0));
       // télémétrie de ma voiture : vitesse tirée du profil du tracé, rapport, régime, accélérateur / frein
@@ -299,6 +306,7 @@
         const ctl = res.ctl || {}, tl = (res.tele && res.tele[Math.min(L + 1, res.tele.length - 1)]) || {};
         const bonus = (tl.ers === 'ot' ? 8 : tl.ers === 'hotlap' ? 13 : tl.ers === 'rech' ? -6 : 0) + (tl.mix === 'rich' ? 4 : tl.mix === 'eco' ? -5 : 0) + (tl.cool ? -7 : 0);
         let v = lerp(VP[j], VP[j2], fr) * (1 - 0.2 * wet) + bonus * (VP[j] > 280 ? 1 : 0.3);
+        if(viewer&&md.pull)v*=1-md.pull;
         const ahead = VP[(j + 8) % N], before = VP[(j - 3 + N) % N];
         if (md.state === 'pit') v = md.box ? 0 : 80; else if (md.state !== 'run' || rawT < 0) v = 0;
         tele.v = v; tele.out = md.state === 'crash' || md.state === 'mech'; tele.pit = md.state === 'pit'; tele.u = u;
@@ -312,7 +320,12 @@
         tele.straight = VP[j] > 300 && VP[(j + 20) % N] > 280;
       }
       const first = dots.filter((d) => d.state === 'run' || d.state === 'pit').sort((a, b) => b.prog - a.prog)[0];
-      const scOn = res.scLap > 0 && T > res.scLap - 0.75 && T < res.scLap + (res.scLen || 2) - 0.15;
+      const neutral=res.neutral?.find(n=>L+1>=n.lap&&L+1<n.lap+n.len);
+      const flag=res.flags?.[L+1]?.k;
+      const signal=T<0?'green':T>=LAPS?'flag':neutral?.kind||(['sc','vsc','yellow'].includes(flag)?flag:'green');
+      const scOn=signal==='sc';
+      weather.signal=signal;
+      weather.rubber=clamp(T/LAPS,0,1);
       if(viewer) {
         viewer.frame(dots, first, scOn && lead > -1e8 ? lead + .014 : null, ctx, rawT, weather, windA, dt);
       } else {

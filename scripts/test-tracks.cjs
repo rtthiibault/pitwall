@@ -42,7 +42,8 @@ async function check(gl,day=false) {
           const {build}=await import('./js/diorama.js');
           const nights=[];
           for(const id of Object.keys(F1.atlas.venues)){
-            const {mesh,lamps,night}=build(id);
+            const {mesh,lamps,night,boards,pads}=build(id);
+            if(!pads.length||boards.length<4||boards.length%4||boards.some((b,i)=>b.slot!==i%4))throw Error('Signalisation '+id);
             for(const [name,attr] of Object.entries(mesh.geometry.attributes)){
               if(!attr.array.every(Number.isFinite))throw Error(id+' / '+name);
             }

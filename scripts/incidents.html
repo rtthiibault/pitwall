@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PITWALL · Essais des incidents</title>
+<link rel="stylesheet" href="../css/paddock.css">
+<style>
+body{background:#0b0f18;color:white;font:16px system-ui;margin:2vw}h1{font:italic 900 24px system-ui}
+main{width:100%;height:65vh;overflow:hidden;position:relative;border-radius:12px}
+.race-map-cv{position:absolute;inset:0;width:100%;height:100%}
+nav,label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{margin:18px auto}button,select{background:#212c40;color:white;border:1px solid #42506b;border-radius:8px;font:inherit;padding:8px}
+#replay{background:#ffcb6b;color:#131623;font-weight:bold}
+</style>
+<script type="importmap">{"imports":{"three":"../assets/vendor/three.module.min.js"}}</script>
+<h1>PITWALL / Essais des incidents</h1>
+<p>Course de démonstration sans sauvegarde. Survole ou touche la monoplace immobilisée pour lire le rapport.</p>
+<nav>
+<label>Circuit <select id="track"></select></label>
+<label>Abandon <select id="reason">
+<option>Moteur (surchauffe)</option><option>Moteur</option><option>Freins</option><option>Accident</option>
+<option>Crevaison</option><option>Suspension</option><option>Hydraulique</option><option>Électronique</option><option>Panne sèche</option>
+</select></label>
+<label>Signal <select id="signal"><option value="yellow">Jaune</option><option value="sc">SC</option><option value="vsc">VSC</option><option value="green">Vert</option></select></label>
+<label><input id="wet" type="checkbox"> Pluie</label>
+<button id="replay">Rejouer l’arrêt</button>
+</nav>
+<main class="race-map"></main>
+<script src="../js/circuits.js"></script>
+<script src="../js/racemap.js"></script>
+<script src="../js/atlas.js"></script>
+<script>
+const el=document.querySelector('main'),by=id=>document.getElementById(id);
+for(const [id,[city]] of Object.entries(F1.atlas.venues))by('track').add(new Option(city,id));
+let viewer,started,fixture,base=1,watcher;
+function run(replay){
+  watcher?.disconnect();viewer?.dispose();
+  const why=by('reason').value,k=by('signal').value,rain=by('wet').checked?.71:0;
+  const res=fixture={lap:3,LAPS:3,w:{},field:[
+    {i:0,c:{me:true,chassisId:'Pitwall Racing'},name:'Essai 01',out:{lap:1,why}},
+    {i:1,c:{},name:'Essai 02'}
+  ],tArr:[[0,0,0,0],[0,90,180,270]],weather:Array(4).fill({rain,wet:rain,cloud:rain}),
+    flags:Array(4).fill({k}),neutral:['sc','vsc'].includes(k)?[{lap:1,len:3,kind:k}]:[]};
+  started=performance.now();
+  base=replay?0:1;
+  const time=()=>base+(performance.now()-started)/9500;
+  viewer=F1.racemap.mount(el,{res,seedStr:by('track').value,style:'3d',low:new URLSearchParams(location.search).has('low'),colorOf:x=>x.i?'#58d4ff':'#fa2626',getT:()=>time()<1?time():1+(time()-1)%1});
+  const focus=()=>{
+    if(!el.querySelector('.pw-gl'))return;
+    observer.disconnect();
+    for(const key of ['follow','in','in'])el.querySelector('[data-view='+key+']').click();
+    started=performance.now();
+  };
+  const observer=watcher=new MutationObserver(focus);observer.observe(el,{childList:true});
+}
+document.querySelector('nav').onchange=e=>{
+  if(e.target.id==='track')return run(false);
+  const k=by('signal').value,rain=by('wet').checked?.71:0;
+  fixture.field[0].out.why=by('reason').value;
+  fixture.flags.fill({k});
+  fixture.neutral=['sc','vsc'].includes(k)?[{lap:1,len:3,kind:k}]:[];
+  fixture.weather.fill({rain,wet:rain,cloud:rain});
+  base=1;started=performance.now();
+};
+by('replay').onclick=()=>{base=0;started=performance.now();};
+run(false);
+</script>
+</html>

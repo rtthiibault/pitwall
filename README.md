@@ -256,11 +256,24 @@ npx playwright install chromium
 node scripts/test-hub.cjs
 node scripts/test-activity.cjs
 node scripts/test-tracks.cjs
+node scripts/test-incidents.cjs
 node scripts/test-lighting.cjs
 node scripts/test-arcade.cjs
 node scripts/test-manager.cjs
 node scripts/test-career.cjs
 ```
+
+### Vérifier les abandons en 3D
+
+Ouvrez [la scène d’essai](scripts/incidents.html) depuis le serveur local. Choisissez un circuit et un motif, puis **Rejouer l’arrêt**. L’essai utilise deux voitures fictives et la même carte 3D que la course. La maquette ne lit ni ne modifie les sauvegardes. Les réglages de météo et de signalisation y sont indépendants pour reproduire des cas précis.
+
+- **Moteur** produit de la fumée au capot. **Moteur (surchauffe)** ajoute une lueur orange.
+- **Freins** allume les disques et produit de la fumée aux roues. Le motif générique « Surchauffe » utilise cette même représentation.
+- **Accident** fait pivoter la monoplace, détache l’aileron avant et laisse des débris.
+- **Crevaison** et **Suspension** inclinent la roue avant. Les crevaisons réparables du jeu continuent à déclencher un passage aux stands. Ces deux motifs d’abandon sont disponibles dans l’essai.
+- **Hydraulique**, **Électronique** et **Panne sèche** activent le clignotant arrière. En mouvement réduit, le signal reste fixe.
+
+Touchez ou survolez le repère AB pour vérifier le pilote, l’écurie, le tour et le motif. Essayez les panneaux jaunes, verts, SC et VSC. En course, seuls les événements de la simulation commandent les neutralisations. La position de l’arrêt est interpolée car le moteur fournit le tour et la cause, sans coordonnées exactes. Les voitures restent en place jusqu’à la fermeture de la vue. Les panneaux 150, 100 et 50 matérialisent des distances approximatives sur les miniatures.
 
 Le test des circuits lance une course à Sakhir et une à Spa, puis essaie le muret sans WebGL. Pour tester uniquement les commandes, lancez `PITWALL_CONTROLS_ONLY=1 node scripts/test-tracks.cjs`. Le test d’éclairage compare les pixels des 28 maquettes pendant les transitions entre temps clair, nuages, asphalte mouillé et pluie. Il vérifie aussi l’allumage progressif des cinq paires de feux.
 

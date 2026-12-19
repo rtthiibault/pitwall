@@ -1,13 +1,48 @@
 import * as T from 'three';
 const moduleUrl=name=>new URL(name+new URL(import.meta.url).search,import.meta.url).href;
-const [{build,car},{atmosphere}]=await Promise.all([import(moduleUrl('diorama.js')),import(moduleUrl('atmosphere.js'))]);
+const [{incidents,approach},{trackside},{build,car},{atmosphere}]=await Promise.all([import(moduleUrl('incidents.js')),import(moduleUrl('trackside.js')),import(moduleUrl('diorama.js')),import(moduleUrl('atmosphere.js'))]);
+
+// Châssis commun, couleur par instance. Seules les pièces déformées nécessitent une copie.
+function grid(scene,illuminate,low) {
+  const base=car('#ff00ff',low);
+  illuminate(base);
+  const batch=new T.InstancedMesh(base.geometry,base.material,32);
+  batch.instanceMatrix.setUsage(T.DynamicDrawUsage);
+  batch.frustumCulled=false;batch.count=0;scene.add(batch);
+  const lighting=base.material.onBeforeCompile;
+  base.material.onBeforeCompile=shader=>{
+    lighting(shader);
+    // Le magenta identifie uniquement les surfaces peintes, sans teinter pneus et casque.
+    shader.vertexShader=shader.vertexShader.replace('#include <color_vertex>',`
+      vColor=vec3(1.);
+      vColor.rgb=(color.r>.99 && color.b>.99 && color.g<.01)?instanceColor:color;`);
+  };
+  return {
+    update(cars){
+      batch.count=0;
+      for(const m of cars){
+        if(!m.visible)continue;
+        if(m.userData.damage||batch.count>=32){m.layers.enable(0);continue;}
+        m.layers.disable(0);
+        m.updateMatrix();
+        batch.setMatrixAt(batch.count,m.matrix);
+        batch.setColorAt(batch.count++,m.userData.paint);
+      }
+      batch.visible=batch.count>0;
+      if(batch.visible){batch.instanceMatrix.needsUpdate=true;batch.instanceColor.needsUpdate=true;}
+    },
+    dispose(){batch.dispose();}
+  };
+}
 
 export function world(id, {low=false, poster=false}={}) {
   if (window.F1.car3d?.supported === false && !document.createElement('canvas').getContext('webgl')) throw Error('WebGL indisponible');
   const renderer=new T.WebGLRenderer({alpha:true,antialias:!low,preserveDrawingBuffer:poster,powerPreference:'low-power'});
-  const model=build(id), {mesh,night,X,Z}=model;
+  const model=build(id,low), {mesh,night,X,Z}=model;
   const scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.1,600);
   scene.add(mesh);
+  const panels=trackside(scene,model);
+  let fleet;
   const effects=atmosphere(scene,model,{low,poster});
   const sun=new T.DirectionalLight(night?0x759cff:0xffebc9,night?.31:3.42);
   sun.position.set(-63,50,43);
@@ -45,7 +80,10 @@ export function world(id, {low=false, poster=false}={}) {
       ambient.intensity=1.28+cloud*.64;
       rim.intensity=.65-cloud*.48;
     }
+    if(cars.length>1&&!fleet)fleet=grid(scene,effects.illuminateCar,low);
+    fleet?.update(cars);
     effects.update(weather,dt,az,cars,w,h,renderer.getPixelRatio(),state.following?distance:0);
+    panels.update(weather.signal);
     renderer.render(scene,camera);
   }
   const screen=new T.Vector3();
@@ -54,7 +92,7 @@ export function world(id, {low=false, poster=false}={}) {
     return [(screen.x+1)*w/2,(1-screen.y)*h/2];
   }
   function dispose() {
-    effects.dispose();
+    fleet?.dispose();panels.dispose();effects.dispose();
     scene.traverse(m=>{if(m.isMesh||m.isPoints){m.geometry.dispose();m.material.dispose();}});
     sun.shadow.dispose(); renderer.dispose();renderer.forceContextLoss();renderer.domElement.remove();
   }
@@ -79,11 +117,12 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
   el.append(canvas,ui);
   let alive=true, raf,prev=0,progress=.03,playing=false,follow=false,dirty=true;
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const dnfs=race?incidents(el,canvas,scene,project,low,reduced):null;
   let weather={};
   const pool=new Map(), pointers=new Map();
   function move(key,color,u,o,scale=1) {
     if(!pool.has(key)){
-      const m=car(color);view.illuminateCar(m);pool.set(key,m);scene.add(m);
+      const m=car(color,low);view.illuminateCar(m);pool.set(key,m);scene.add(m);
     }
     const p=model.sample(u,o), m=pool.get(key);
     m.position.set(p.x,p.y+.077,p.z);m.rotation.set(0,-p.angle,p.slope,'YXZ');
@@ -178,7 +217,7 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
   canvas.addEventListener('webglcontextlost',()=>{if(alive)fail?.();});
   let previousTime, labels=[];
   function frame(dots,first,sc,ctx,rawT,wx,windA,dt) {
-    if (!dirty && rawT === previousTime && !dots.some(d=>d.state==='crash'||d.state==='mech')) {
+    if (!dirty && rawT === previousTime) {
       // Même à l'arrêt, les étiquettes sont redessinées sur la surcouche 2D.
       labels2D(ctx,rawT);
       return;
@@ -187,32 +226,42 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
     previousTime=rawT;dirty=false;
     for(const m of pool.values())m.visible=false;
     labels=[];
+    dnfs.begin(dt);
     let target;
     for(const d of dots) {
-      const o=d.state==='crash'||d.state==='mech' ? Math.sign(model.lane)*(d.state==='crash'?-1:1)*1.61 :
-        model.lane*d.lane+((d.c.x.i*7)%5-2)*.23*(1-d.lane);
+      const o=approach(model,d,model.lane*d.lane+((d.c.x.i*7)%5-2)*.23*(1-d.lane));
       const m=move(d.c,d.c.col,d.prog,o,.78*d.fade);
+      dnfs.place(m,d,o);
       m.userData.running=d.state==='run'&&rawT>0;
       if(d.c.me||d===first&&!target)target=m;
-      const text=d.state==='pit'?(d.box?'ARRÊT':'STANDS'):d.state!=='run'?'×':d.c.me?'VOUS':d===first?'P1':'';
-      labels.push([m,text,d.c.col,d.c.me]);
+      const text=d.state==='pit'?(d.box?'ARRÊT':'STANDS'):d.state!=='run'?'AB':d.c.me?'VOUS':d===first?'P1':'';
+      const caution=text==='AB'&&rawT<d.c.x.out.lap+.25;
+      labels.push([m,text,d.c.col,d.c.me,caution]);
     }
     if(sc!==null)labels.push([move('sc','#ff9e14',sc,0),'SC','#ffc034']);
     const lights=rawT<0?T.MathUtils.clamp(Math.floor((rawT+.5)*12),0,5):0;
-    aim(target);draw({...wx,windA,lights},moving&&!reduced.matches?dt:0,pool.values());
-    labels2D(ctx,rawT);
+    dnfs.finish();
+    aim(target);draw({...wx,windA,lights},moving&&!reduced.matches?dt:0,Array.from(pool.values()));
+    dnfs.popup();labels2D(ctx,rawT);
   }
   function labels2D(ctx,rawT){
-    for(const [m,text,col,me] of labels){
+    for(const [m,text,col,me,caution] of labels){
       const [x,y]=project(m.position);
-      if(state.zoom<2.1||me) {
+      if(state.zoom<2.1||(me&&text!=='AB')) {
         ctx.beginPath();ctx.arc(x,y,me?6:3.4,0,Math.PI*2);ctx.strokeStyle=me?'#fff':'#101327';ctx.lineWidth=me?2:1;
         ctx.fillStyle=col;if(state.zoom<2.1)ctx.fill();ctx.stroke();
       }
       if(text){
         ctx.font='800 10px Archivo,sans-serif';ctx.textAlign='center';
         const w=ctx.measureText(text).width+11;
-        ctx.fillStyle='#0a0c19e8';ctx.fillRect(x-w/2,y-26,w,15);ctx.fillStyle=me?'#fff':'#ffdd9c';ctx.fillText(text,x,y-15);
+        const badgeY=text==='AB'&&state.zoom>=2.1?y+22:y-15;
+        ctx.fillStyle='#0a0c19e8';ctx.fillRect(x-w/2,badgeY-11,w,15);
+        if(caution){
+          ctx.fillStyle='#ffcd34';ctx.fillRect(x-w/2-3,badgeY-11,4,15);
+          ctx.beginPath();ctx.moveTo(x-w/2-3,badgeY-11);ctx.lineTo(x-w/2-14,badgeY-7);
+          ctx.lineTo(x-w/2-3,badgeY-3);ctx.fill();
+        }
+        ctx.fillStyle=text==='AB'?'#ffcd54':me?'#fff':'#ffdd9c';ctx.fillText(text,x,badgeY);
       }
     }
     if(rawT<0)for(let i=0;i<5;i++){
@@ -224,5 +273,5 @@ export function mount(el,id,{race=false,low=false,fail}={}) {
   return {frame,command,preview(wx){
     weather=wx;update();
   },play(on){playing=on;prev=performance.now();update();},
-    dispose(){alive=false;cancelAnimationFrame(raf);ro.disconnect();ui.remove();view.dispose();}};
+    dispose(){alive=false;cancelAnimationFrame(raf);ro.disconnect();dnfs?.dispose();ui.remove();view.dispose();}};
 }

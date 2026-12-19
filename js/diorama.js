@@ -4,7 +4,7 @@ import * as T from 'three';
 const {sin, cos, PI, hypot, max, min, abs, atan2} = Math;
 const TAU = 2 * PI, white = '#fff7de', navy = '#20314e', red = '#ff342d', gold = '#ffba28', cyan = '#53fcff';
 const colorCache = new Map(), primitive = new Map();
-function brush() {
+function brush(low=false) {
   const pos = [], colors = [], surfaces = [], indices = [], transforms = [];
   let mat = new T.Matrix4();
   const v = new T.Vector3(), quat = new T.Quaternion(), temp = new T.Matrix4();
@@ -47,18 +47,27 @@ function brush() {
     else for(let j=0;j<a.length/3;j++) indices.push(i0+j);
   }
   const box=(x,y,z,w,h,d,c,...r)=>stamp('box',()=>new T.BoxGeometry(),x,y,z,w,h,d,c,...r);
-  const cyl=(x,y,z,r,h,c,k=1,n=12,...rot)=>stamp('cy'+k+'-'+n,()=>new T.CylinderGeometry(k,1,1,n),x,y,z,r,h,r,c,...rot);
+  const cyl=(x,y,z,r,h,c,k=1,n=12,...rot)=>{
+    if(low&&n>6)n=Math.max(6,Math.round(n*.67));
+    stamp('cy'+k+'-'+n,()=>new T.CylinderGeometry(k,1,1,n),x,y,z,r,h,r,c,...rot);
+  };
   const ball=(x,y,z,r,c,h=r,d=r,detail=0)=>stamp('ball'+detail,()=>new T.IcosahedronGeometry(1,detail),x,y,z,r,h,d,c);
   const ring=(x,y,z,r,t,c,rx=0,ry=0)=>stamp('ring'+t/r,()=>new T.TorusGeometry(1,t/r,5,40),x,y,z,r,r,r,c,rx,ry);
   function bar(x,y,z,X,Y,Z,t,c) {
     const dx=X-x,dy=Y-y,dz=Z-z;
     box((x+X)/2,(y+Y)/2,(z+Z)/2,hypot(dx,dy,dz),t,t,c,0,-atan2(dz,dx),atan2(dy,hypot(dx,dz)));
   }
+  const tread=[];
   function mesh() {
     const g=new T.BufferGeometry();
     g.setAttribute('position',new T.Float32BufferAttribute(pos,3));
     g.setAttribute('color',new T.Float32BufferAttribute(colors,3)); g.setIndex(indices);
     g.setAttribute('pwSurface',new T.Uint8BufferAttribute(surfaces,1));
+    if(tread.length){
+      const road=new Uint8Array(pos.length/3*2);
+      for(const [index,across,brake] of tread)road.set([across,brake],2*index);
+      g.setAttribute('pwLine',new T.Uint8BufferAttribute(road,2,true));
+    }
     g.computeVertexNormals();
     const m=new T.Mesh(g,new T.MeshLambertMaterial({vertexColors:true,flatShading:true,side:T.DoubleSide}));
     m.castShadow=m.receiveShadow=true;
@@ -69,7 +78,7 @@ function brush() {
     for(let i=start;i<pos.length;i+=3) b.expandByPoint(v.fromArray(pos,i));
     return b;
   }
-  return {paint,box,cyl,ball,ring,bar,face,local,mesh,bounds,offset:()=>pos.length};
+  return {tread,paint,box,cyl,ball,ring,bar,face,local,mesh,bounds,offset:()=>pos.length};
 }
 
 // Rotation rigide uniquement : les proportions du tracé et le sens des tours sont conservés.
@@ -105,8 +114,8 @@ function layout(id) {
   return {points,N,X,Z,tangents,speed,dir,bridge};
 }
 
-export function build(id) {
-  const {paint,box,cyl,ball,ring,bar,face,local,mesh,bounds,offset}=brush();
+export function build(id,low=false) {
+  const {tread,paint,box,cyl,ball,ring,bar,face,local,mesh,bounds,offset}=brush(low);
   const {points,N,X,Z,tangents,speed,dir,bridge}=layout(id);
   const [,,,zone,hue,accent]=window.F1.atlas.venues[id];
   let seed=[...id].reduce((a,c)=>Math.imul(a,31)+c.charCodeAt(0),47);
@@ -176,12 +185,21 @@ export function build(id) {
       face(A,B,C,D,col,.9+rand()*.09); A=D;B=C;
     }
   }
+  // Déplacement du point de corde et intensité du freinage le long des 900 échantillons.
+  const line=tangents.map((a,i)=>{
+    const bend=j=>sin(tangents[mod(j+6)]-tangents[mod(j-6)]);
+    return [Math.round(128+Math.max(-46,Math.min(46,55*bend(i)-29*bend(i+22)-22*bend(i-21)))),
+      Math.round(255*min(1,max(0,(speed[mod(i-5)]-speed[mod(i+5)])/55)))];
+  });
+  const pads=[],boards=[];
   // Bandes jointives et vibreurs alternés. Pont de Suzuka à deux niveaux.
   const ribbon=(i,l,r,y,col)=>face(pt(i,l,y),pt(i+1,l,y),pt(i+1,r,y),pt(i,r,y),col);
   for(let i=0;i<N;i++) {
     const turning=speed[i]<225;
     if(!raised(i)) {
+      if(turning&&!urban)paint(12);
       ribbon(i,-2.16,2.16,-.16,turning?sandColor:urban?'#91a7bc':sand?'#ffc87a':'#76b458');
+      paint(0);
       if(id==='americas'&&turning)for(const side of [-1,1]) {
         ribbon(i,1.58*side,2.1*side,-.13,white);ribbon(i,1.74*side,1.98*side,-.12,'#2755c3');
       }
@@ -196,6 +214,11 @@ export function build(id) {
     }
     ribbon(i,-1.36,1.36,-.055,night?'#0c1937':'#243045');
     paint(1);
+    const first=offset()/3;
+    for(let k=0;k<4;k++){
+      const [apex,brake]=line[mod(i+(k===1||k===2?1:0))];
+      tread.push([first+k,apex+(k<2?-76:76),brake]);
+    }
     ribbon(i,-1.16,1.16,0,night?'#434e65':'#404962');
     paint(2);
     for(const s of [-1,1]){
@@ -749,7 +772,16 @@ export function build(id) {
       const f=side-s*.14;
       face(A(.45),B(.45),pt(i+6,f,.45),pt(i,f,.45),white);
       face(pt(i,f,.15),pt(i+6,f,.15),pt(i+6,f,.28),pt(i,f,.28),urban?accent:'#43536a');
+      // Modules de protection amortissants à l'extérieur des virages.
+      if(speed[i]<205&&s*sin(tangents[mod(i+5)]-tangents[mod(i-5)])<0){
+        const d=hypot(u-x,v-z);
+        if(d>.32)for(let k=0;k<3;k++){
+          const q=(k+.5)/3,angle=atan2(v-z,u-x);
+          pads.push({x:x+(u-x)*q,y:A(.25)[1]*(1-q)+B(.25)[1]*q,z:z+(v-z)*q,angle,width:d*.32,color:k===1?white:red});
+        }
+      }
       if(urban||speed[i]>250){
+        if(!low){paint(13);face(A(.45),B(.45),B(1.26),A(1.26),'#7a8ea4');paint(0);}
         const p=A(.45);
         box(p[0],p[1]+.46,p[2],.062,.95,.062,'#718191');
         face(A(1.26),B(1.26),B(1.32),A(1.32),'#8f9daa');
@@ -856,29 +888,44 @@ export function build(id) {
     block(x,z,1.05*k);
   }
   // Repères de freinage et drapeaux à damier sur le muret des stands.
-  for(let i=32;i<N;i+=34) {
-    if(speed[i]>285||raised(i))continue;
-    const sign=i%4?1:-1;
-    const [x,,z]=pt(i,sign*2.35);
-    if(!free(x,z,.35))continue;
-    trackside(i,sign*2.35,()=>{
-      box(0,.27,0,1.08,.68,.22,white);box(0,.28,.13,.69,.19,.05,navy);
-    });
+  // Les distances sont approximatives sur ces tracés simplifiés.
+  const metres={bahrain:5412,jeddah:6174,albert_park:5278,suzuka:5807,shanghai:5451,miami:5412,villeneuve:4361,monaco:3337,portimao:4653,silverstone:5891,red_bull_ring:4318,spa:7004,hungaroring:4381,monza:5793,madring:5474,baku:6003,istanbul:5338,marina_bay:4940,americas:5513,rodriguez:4304,interlagos:4309,vegas:6201,losail:5419,yas_marina:5281,catalunya:4657,zandvoort:4259,sepang:5543,imola:4909};
+  const turns=[];
+  for(const i of speed.map((_,i)=>i).sort((a,b)=>speed[a]-speed[b])){
+    if(i<52||i>N-55||speed[i]>185||turns.some(j=>abs(j-i)<76))continue;
+    const side=sin(tangents[mod(i+6)]-tangents[mod(i-6)])>0?-1:1;
+    const indices=[150,100,50,0].map(d=>i-Math.round(d*N/metres[id]));
+    for(const s of [side,-side]){
+      const group=indices.map(j=>pt(j,s*2.49));
+      if(!group.every(([x,,z],k)=>!raised(indices[k])&&dist(x,z)>1.95&&indices[k]>45))continue;
+      group.forEach(([x,y,z],k)=>{
+        const angle=tangents[indices[k]];
+        boards.push({x,y:y+1.6,z,angle,slot:k});
+        box(x,y+.58,z,.08,1.65,.08,navy);
+      });
+      turns.push(i);break;
+    }
+    if(turns.length===5)break;
   }
   for(const s of [-1,1])trackside(s*14,-dir*3.1,()=>{
     cyl(0,2.23,0,.082,4.71,white);
     for(let i=0;i<5;i++)for(let j=0;j<3;j++)
       box(i*.38+.17,4.49-j*.39,0,.38,.39,.09,(i+j)%2?white:navy);
   });
-  return {mesh:mesh(),night,lamps,pitCenter,pitAz,main,sample,lane,X,Z,accent,baseDepth};
+  return {mesh:mesh(),boards,pads,night,lamps,pitCenter,pitAz,main,sample,lane,X,Z,accent,baseDepth};
 }
 
-export function car(col) {
-  const {box,cyl,ball,bar,mesh}=brush();
+export function car(col,low=false) {
+  const {box,cyl,ball,bar,mesh,offset}=brush(low);
+  // Plages de sommets pour les dommages, sans maillage supplémentaire par voiture.
+  const parts={wing:[],wheel:[]};
+  const mark=(key,start)=>parts[key].push([start,offset()]);
   // Aileron avant à deux plans, dérives, suspension, halo et bandes de livrée.
   for(const s of [-1,1]){
+    const start=offset();
     box(1.1,.21,.587*s,.28,.21,.065,'#171c2a');
     box(1.03,.22,.38*s,.18,.063,.4,white,0,0,-.17);
+    mark('wing',start);
     box(-.99,.69,.508*s,.28,.33,.057,navy);
     box(-.23,.47,.396*s,.93,.091,.052,white);
     bar(.38,.47,.17*s,.76,.26,.54*s,.055,navy);
@@ -893,13 +940,17 @@ export function car(col) {
   box(.31,.33,0,1.95,.25,.32,col);
   box(-.23,.35,0,1.1,.33,.79,col);
   box(-.46,.57,0,.63,.24,.31,col);
+  const wing=offset();
   box(1.12,.17,0,.23,.12,1.08,col);
+  mark('wing',wing);
   box(-1.01,.49,0,.14,.56,.22,navy);box(-1,.74,0,.27,.12,1,col);
   box(-1.1,.46,0,.12,.17,.22,red);
-  ball(.13,.56,0,.21,gold,.24,.21,1);box(.27,.59,0,.11,.08,.33,navy);
+  ball(.13,.56,0,.21,gold,.24,.21,low?0:1);box(.27,.59,0,.11,.08,.33,navy);
   for(const s of [-1,1])for(const x of [-.74,.79]){
+    const start=offset();
     cyl(x,.251,s*.52,.255,.28,'#101425',1,12,PI/2);
     cyl(x,.251,s*.665,.14,.03,white,1,10,PI/2);
+    if(s===1&&x>0)mark('wheel',start);
   }
-  const m=mesh(); m.castShadow=false;return m;
+  const m=mesh();m.userData.parts=parts;m.userData.paint=new T.Color(col); m.castShadow=false;return m;
 }
