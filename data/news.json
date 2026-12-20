@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T14:15:45.103Z",
+ "updated": "2026-12-20T14:45:50.433Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T14:45:45.103Z",
+ "next": "2026-12-20T15:15:50.433Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_7p60o1",
+   "timestamp": "2026-12-20T14:29:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "James Vowles (Williams) revient sur « la saison la plus difficile » de sa carrière",
+   "summary": "Lorsqu’il a rejoint l’écurie Williams pour en devenir le team principal en 2023, James Vowles avait un horizon clair. Celui de la saison 2026, qui allait marquer une révolution règlementaire, permettant ainsi aux équipes du milieu et du fond de grille de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/james-vowles-williams-revient-sur-la-saison-la-plus-difficile-de-sa-carriere.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/701f92ec1712086b1efee680e0395485a998c630-3632x5446-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T14:45:50.433Z"
+  },
+  {
+   "id": "news_qiw581",
+   "timestamp": "2026-12-20T14:18:00.000Z",
+   "category": "PADDOCK",
+   "title": "Russell pourrait devoir quitter Mercedes F1 pour retrouver un statut de leader",
+   "summary": "Günther Steiner estime que George Russell a perdu son statut de leader chez Mercedes F1 à la suite du premier titre mondial décroché par Kimi Antonelli cette année. L'ancien directeur de Haas considère même que le Britannique pourrait être contraint de changer…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-pourrait-devoir-quitter-mercedes-f1-pour-retrouver-un-statut-de-leader,214361.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_9_-5.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "russell"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "mercedes"
+   },
+   "firstSeen": "2026-12-20T14:45:50.433Z"
+  },
   {
    "id": "news_9dfm5g",
    "timestamp": "2026-12-20T13:00:00.000Z",
@@ -804,32 +843,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_62_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T09:34:47.258Z"
-  },
-  {
-   "id": "news_1ta0ghj",
-   "timestamp": "2026-12-18T09:19:55.000Z",
-   "category": "PADDOCK",
-   "title": "Après Vasseur, un autre départ de poids chez Ferrari",
-   "summary": "Matteo Togninalli, responsable de longue date de l'ingénierie piste chez Ferrari, a quitté l'écurie. C'est le deuxième départ important en quelques jours, après celui du directeur d'équipe Frédéric Vasseur en début de semaine. Matteo Togninalli était une…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/nouveau-depart-ferrari-apres-vasseur-togninalli/10883644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n9ONlOY/s6/matteo-togninalli-sur-le-podiu-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T09:34:47.258Z"
-  },
-  {
-   "id": "news_1snzqzq",
-   "timestamp": "2026-12-18T08:56:53.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – La progression : McLaren",
-   "summary": "Deux voitures évacuées de la grille de départ à Shanghai, minées par deux problèmes distincts : le Grand Prix de Chine de McLaren était fini avant même d’avoir commencé. Une image rare en Formule 1, a fortiori chez les doubles champions du monde des…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-progression-mclaren.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/McLaren-Zandvoort.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T09:04:42.291Z"
   }
  ]
 }
