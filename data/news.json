@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T12:15:06.770Z",
+ "updated": "2026-12-20T12:45:10.937Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T12:45:06.770Z",
+ "next": "2026-12-20T13:15:10.937Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_dqzmsi",
+   "timestamp": "2026-12-20T12:30:02.000Z",
+   "category": "PADDOCK",
+   "title": "Mécontent de la fin de saison 2026, Vigna appelle Ferrari à l'harmonie",
+   "summary": "La deuxième place au championnat des constructeurs n'est qu'une des lectures possibles de la saison 2026 de Ferrari en Formule 1. La Scuderia a affiché un réel potentiel au cœur de la campagne, mais elle a terminé l'année en dessous des attentes. Ses…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/vigna-mecontent-fin-saison-2026-ferrari-appelle-harmonie/10883892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T12:45:10.937Z"
+  },
   {
    "id": "news_grgiup",
    "timestamp": "2026-12-20T12:00:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1423767_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T08:34:37.304Z"
-  },
-  {
-   "id": "news_1fqcgt6",
-   "timestamp": "2026-12-18T08:00:04.000Z",
-   "category": "PADDOCK",
-   "title": "Hadjar : \"Tout ce qu'il y a eu avant la F1, je n'y ai pris aucun plaisir\"",
-   "summary": "La plupart des pilotes de Formule 1 gardent une certaine nostalgie de leurs années de karting et de formules de promotion. Mais pour Isack Hadjar, pas vraiment. Dans le podcast #ABtalks d'Anas Bukhash, le pilote Red Bull, âgé de 22 ans, a porté un regard très…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/isack-hadjar-aucun-plaisir-parcours-avant-f1/10882535/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK13DAO0/s6/isack-hadjar-red-bull-racing-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T08:04:32.054Z"
   }
  ]
 }
