@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T14:45:50.433Z",
+ "updated": "2026-12-20T15:15:54.862Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T15:15:50.433Z",
+ "next": "2026-12-20T15:45:54.862Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -64,6 +64,19 @@
     "teamId": "mercedes"
    },
    "firstSeen": "2026-12-20T14:45:50.433Z"
+  },
+  {
+   "id": "news_1rb4a36",
+   "timestamp": "2026-12-20T14:00:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Bilan F1 2026 – Le pschitt : Honda",
+   "summary": "Sans doute la firme nippone pensait ne jamais revivre le triste épisode 2015 ! Elle qui, à l’époque, avait espéré faire bégayer l’histoire en redonnant vie au couple McLaren-Honda dominateur dans les années quatre-vingt, avait subi un terrible revers. En toute…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-pschitt-honda.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Aston-Martin-Honda.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T15:15:54.862Z"
   },
   {
    "id": "news_9dfm5g",
@@ -830,19 +843,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Ferrari-F1.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T10:04:52.933Z"
-  },
-  {
-   "id": "news_1ipt1uc",
-   "timestamp": "2026-12-18T09:22:00.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff relativise l'ampleur de la défaite de Russell face à Antonelli",
-   "summary": "Si Andrea Kimi Antonelli a incontestablement pris l'ascendant sur George Russell cette année chez Mercedes F1, Toto Wolff estime que l'écart séparant ses deux pilotes au championnat du monde ne reflète pas totalement leur différence de niveau. Le directeur de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-relativise-l-ampleur-de-la-defaite-de-russell-face-a-antonelli,214468.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_62_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T09:34:47.258Z"
   }
  ]
 }
