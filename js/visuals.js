@@ -167,7 +167,8 @@
     savePortraits();
     return portraits;
   }
-  const portrait = (id) => portraits[id] || null;
+  const grid=new Set('norris piastri leclerc hamilton max_verstappen hadjar antonelli russell alonso stroll gasly colapinto bearman rafael_camara albon sainz hulkenberg bortoleto lawson arvid_lindblad bottas perez ocon tsunoda ryo_hirakawa'.split(' '));
+  const portrait = id => grid.has(id)?{img:'assets/grid/'+id+'.webp',model:true}:portraits[id]||null;
   const allPortraits = () => portraits;
 
   /* Monoplace : emplacement remplacé par le rendu 3D (Three.js) dès qu'il est prêt, dessin vectoriel sinon.

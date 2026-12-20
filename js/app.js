@@ -268,6 +268,8 @@
     F1.activity.mount({S,parts,ctx:mgrCtx,season:y=>hub.season(y,true),items:hub.articles,tags:pwTags,name:pwName,
       filter:pwApply,avatarBadge,resaleD,resaleM,refresh:route,notify:t=>toast('🏁',esc(t)),resaleC,rdSelect,crAllowed});
     afterRender(r, parts);
+    F1.studio.mount(app,lowMode());
+    F1.partners.update();
     if (S.series === 'wec' && r !== 'manager') wecText(app);
     F1.visuals.hydrate(app);
     tick();
@@ -1578,25 +1580,26 @@
     const slot = (k, label, where) => {
       const c = sp[k], s = c && MG().SPONSOR_BY_ID.get(c.id), t = s && MG().sponsorTerms(s, k);
       return `<div class="sp-slot ${c ? 'on' : ''}"><div class="sp-slot-h"><b>${label}</b><small>${where}</small></div>
-        ${c ? `${spBadge(s, 'lg')}<div class="sp-goal">${esc(MG().goalText(s.goal))}</div>${spProgress(c, s)}<div class="sp-terms"><span class="up">Réussi : +${fmtPC(t.reward)}</span><span class="down">Raté : −${fmtPC(t.penalty)}</span></div>`
+        ${c ? `${F1.partners.signature(s,true)}<div class="sp-goal">${esc(MG().goalText(s.goal))}</div>${spProgress(c, s)}<div class="sp-terms"><span class="up">Réussi : +${fmtPC(t.reward)}</span><span class="down">Raté : −${fmtPC(t.penalty)}</span></div>`
         : '<div class="muted" style="font-size:13px">Emplacement libre : signez un contrat ci-dessous.</div>'}</div>`;
     };
     const TIERS = [[1, 'Partenaires locaux', 'dès la ligue Bronze · objectifs accessibles'], [2, 'Partenaires internationaux', 'dès la ligue Argent · objectifs de milieu de grille'], [3, 'Partenaires de prestige', 'dès la ligue Or · podiums et victoires']];
     const card = (s) => {
       const locked = Li < s.league, mine = [sp.main, sp.sub].some((c) => c && c.id === s.id), wait = mine ? 0 : F1.store.sponsorCooldown(s.id);
       const tm = MG().sponsorTerms(s, 'main'), ts = MG().sponsorTerms(s, 'sub');
-      const btn = (k, lbl) => `<button class="btn sm ${k === 'sub' ? 'ghost' : ''}" data-action="sp-sign" data-id="${s.id}" data-slot="${k}" ${locked || mine || wait || sp[k] ? 'disabled' : ''}>${lbl}</button>`;
+      const btn = (k, lbl) => `<button class="btn sm ${k === 'sub' ? 'ghost' : ''}" data-action="sp-sign" data-terms="${k}" data-id="${s.id}" data-slot="${k}" ${locked || mine || wait || sp[k] ? 'disabled' : ''}>${lbl}</button>`;
       return `<div class="sp-card ${locked ? 'locked' : ''} ${mine ? 'mine' : ''} ${wait ? 'cool' : ''}" style="--sc:${s.color}">
-        <div class="row" style="justify-content:space-between;flex-wrap:nowrap;gap:10px">${spBadge(s)}<small class="muted">${esc(s.kind)}</small></div>
+        ${F1.partners.signature(s)}<small class="partner-kind">${esc(s.kind)}</small>
         <div class="sp-goal">${esc(MG().goalText(s.goal))}</div>
-        <div class="sp-terms"><span>Signature +${fmtPC(tm.sign)}</span><span class="up">Objectif +${fmtPC(tm.reward)}</span><span class="down">Échec −${fmtPC(tm.penalty)}</span></div>
-        ${locked ? `<div class="muted" style="font-size:12px">🔒 Disponible dès la ligue ${MG().LEAGUES[s.league].icon} ${MG().LEAGUES[s.league].name}</div>` : mine ? '<div class="chip green">Sous contrat</div>' : wait ? `<div class="sp-cool"><span>⏳ Re-signature possible dans <b>${wait} course${wait > 1 ? 's' : ''}</b></span><div class="bar"><i style="width:${((MG().SPONSOR_COOLDOWN - wait) / MG().SPONSOR_COOLDOWN) * 100}%"></i></div></div>` : `<div class="row" style="gap:6px">${btn('main', 'Signer en principal')}${btn('sub', `Secondaire (+${fmtPC(ts.reward)} / −${fmtPC(ts.penalty)})`)}</div>`}</div>`;
+        ${[['main',tm],['sub',ts]].map(([k,t])=>`<div class="partner-terms" data-terms="${k}"><span>Signature<b>+${fmtPC(t.sign)}</b></span><span>Objectif<b class="up">+${fmtPC(t.reward)}</b></span><span>Échec<b class="down">−${fmtPC(t.penalty)}</b></span></div>`).join('')}
+        ${locked ? `<div class="muted" style="font-size:12px">🔒 Disponible dès la ligue ${MG().LEAGUES[s.league].icon} ${MG().LEAGUES[s.league].name}</div>` : mine ? '<div class="chip green">Sous contrat</div>' : wait ? `<div class="sp-cool"><span>⏳ Re-signature possible dans <b>${wait} course${wait > 1 ? 's' : ''}</b></span><div class="bar"><i style="width:${((MG().SPONSOR_COOLDOWN - wait) / MG().SPONSOR_COOLDOWN) * 100}%"></i></div></div>` : `<div class="row" style="gap:6px">${btn('main', 'Signer en principal')}${btn('sub', 'Signer en secondaire')}</div>`}</div>`;
     };
     const log = (sp.log || []).slice(0, 6).map((x) => { const s = MG().SPONSOR_BY_ID.get(x.id); return s ? `<div class="sp-log ${x.status}">${spBadge(s)}<span>${x.status === 'win' ? 'Objectif atteint' : 'Objectif manqué'}</span><b class="${x.amount >= 0 ? 'up' : 'down'}">${x.amount >= 0 ? '+' : '−'}${fmtPC(Math.abs(x.amount))}</b></div>` : ''; }).join('');
     return `<div class="sp-top">
         <div class="sp-car">${ch ? F1.visuals.car(ch.id, { view: 'side', shadow: false, sponsor: livery(m) }) : '<div class="muted">Choisissez une équipe pour afficher votre livrée.</div>'}<small class="muted">Les sponsors sous contrat apparaissent sur votre monoplace : principal sur les pontons et le nez, secondaire sur l'aileron arrière.</small></div>
         <div class="sp-slots">${slot('main', 'Sponsor principal', 'pontons et nez')}${slot('sub', 'Sponsor secondaire', 'aileron arrière · prime et pénalité ×0,6')}</div></div>
       ${howto('Comment fonctionne un contrat', `Un contrat se juge course après course. Le contrat court toujours jusqu'à son échéance, même si l'objectif est rempli plus tôt : la prime est versée à la fin du contrat. Échéance sans objectif atteint : pénalité en PitCoins. Un contrat terminé (réussi ou non) bloque ce sponsor pendant ${MG().SPONSOR_COOLDOWN} courses, en principal comme en secondaire.`)}
+      ${F1.partners.toolbar(sp)}
       ${TIERS.map(([t, name, sub]) => `<div class="sp-tier"><div class="mg-sec"><h2>${name}</h2><span>${sub}</span></div><div class="sp-grid">${MG().SPONSORS.filter((s) => s.tier === t).map(card).join('')}</div></div>`).join('')}
       ${log ? `<div class="sp-tier"><div class="mg-sec"><h2>Contrats terminés</h2></div><div class="sp-logs">${log}</div></div>` : ''}`;
   }
@@ -2450,31 +2453,6 @@
   /* ---------- Muret des stands : personnel ---------- */
   const stars = (n) => `<span class="stars">${'★'.repeat(n)}<i>${'★'.repeat(5 - n)}</i></span>`;
   const teamFx = (fx, mult = 1) => Object.entries(fx).map(([k, v]) => `<span class="chip green" data-tip="${esc(fxTip(k, v * mult))}">${FX_LBL[k]} ${fxVal(k, v * mult)}</span>`).join('');
-  // écran du muret : contenu animé selon le poste
-  function wallScreen(role, x, y, w, h, on) {
-    const g = (c) => `<g transform="translate(${x} ${y})">${c}</g>`;
-    const frame = `<rect width="${w}" height="${h}" rx="5" fill="#05070b" stroke="#3a3f4a" stroke-width="2"/>`;
-    if (!on) return g(frame + `<text x="${w / 2}" y="${h / 2 + 4}" text-anchor="middle" font-size="11" fill="#444b57">HORS LIGNE</text>`);
-    let c = '';
-    if (role === 'tp') for (let i = 0; i < 6; i++) c += `<rect x="6" y="${7 + i * 9}" width="${10}" height="5" fill="${['#e10600', '#27f4d2', '#ff8000', '#3671c6', '#fff', '#229971'][i]}"/><rect class="scr-bar" style="animation-delay:${i * 0.3}s" x="20" y="${7 + i * 9}" width="${w - 50 - (i * 7) % 20}" height="5" fill="#8b93a1"/><rect x="${w - 24}" y="${7 + i * 9}" width="18" height="5" fill="${i < 2 ? '#a259ff' : '#2ee59d'}"/>`;
-    else if (role === 'td') c = `<path d="M8 ${h - 14} C${w * 0.3} ${h - 40} ${w * 0.6} ${h - 46} ${w - 8} ${h - 20}" fill="none" stroke="#27b4f4" stroke-width="2"/><path class="scr-line" d="M8 ${h - 22} C${w * 0.3} ${h - 52} ${w * 0.6} ${h - 30} ${w - 8} ${h - 44}" fill="none" stroke="#ff4fa3" stroke-width="1.5"/>${[0, 1, 2, 3, 4].map((i) => `<path class="scr-flow" style="animation-delay:${i * 0.25}s" d="M4 ${12 + i * 7} h${w - 8}" stroke="#7fe3d6" stroke-width="1" stroke-dasharray="6 9" opacity=".7"/>`).join('')}`;
-    else if (role === 're') c = ['#2ee59d', '#e10600', '#ffd400'].map((col, i) => `<polyline class="scr-line" style="animation-delay:${i * 0.4}s" fill="none" stroke="${col}" stroke-width="1.6" points="${Array.from({ length: 14 }, (_, k) => `${6 + k * (w - 12) / 13},${14 + i * 17 + Math.sin(k * (1.1 + i * 0.4) + i) * 6}`).join(' ')}"/>`).join('');
-    else if (role === 'st') c = [0, 1, 2, 3].map((i) => `<rect x="6" y="${8 + i * 13}" width="${(w - 12) * (0.35 + (i * 0.17) % 0.3)}" height="8" rx="2" fill="${['#e10600', '#ffd400', '#f2f2f2', '#2ee59d'][i]}"/><rect class="scr-bar" style="animation-delay:${i * 0.5}s" x="${6 + (w - 12) * (0.37 + (i * 0.17) % 0.3)}" y="${8 + i * 13}" width="${(w - 12) * 0.3}" height="8" rx="2" fill="${['#ffd400', '#f2f2f2', '#27b4f4', '#ffd400'][i]}"/>`).join('') + `<path d="M${w * 0.55} 4 V${h - 4}" stroke="#fff" stroke-dasharray="2 3"/>`;
-    else c = `<text x="${w / 2}" y="${h / 2 + 8}" text-anchor="middle" font-size="24" font-weight="900" font-style="italic" fill="#2ee59d" class="scr-blink">2.1 s</text>${[[10, 10], [w - 22, 10], [10, h - 20], [w - 22, h - 20]].map(([a, b], i) => `<rect class="scr-blink" style="animation-delay:${i * 0.2}s" x="${a}" y="${b}" width="12" height="10" rx="2" fill="#2ee59d"/>`).join('')}`;
-    return g(frame + `<g class="scr-on">${c}</g>`);
-  }
-  // bureau du muret : plan de travail, clavier, et l'ingénieur assis de dos avec son casque (chaise vide si le poste est vacant)
-  function wallDesk(on, col, role) {
-    const dk = F1.scenes.shade(col, -0.5);
-    let s = `<path d="M96 62 V70 M104 62 V70" stroke="#3a3f4a" stroke-width="3"/><rect x="0" y="70" width="200" height="9" rx="1" fill="#2a2f38"/><rect x="0" y="70" width="200" height="2" fill="#4a505b"/>
-      <rect x="70" y="73" width="38" height="4" rx="1" fill="#14171c"/><rect x="118" y="73" width="10" height="4" rx="2" fill="#14171c"/>`;
-    // chaise
-    s += `<path d="M78 118 V104 C78 92 84 86 100 86 C116 86 122 92 122 104 V118" fill="#15181d" stroke="#2c313a" stroke-width="1.5"/>`;
-    if (on) s += `<g><path d="M80 118 C80 102 88 94 100 94 C112 94 120 102 120 118 Z" fill="${col}"/><path d="M84 106 C90 101 110 101 116 106" stroke="${dk}" stroke-width="3" fill="none"/>
-        <rect x="96" y="88" width="8" height="8" fill="${dk}"/><circle cx="100" cy="82" r="10" fill="#2a1e17"/><path d="M89 80 A11 11 0 0 1 111 80" fill="none" stroke="#111" stroke-width="3"/>
-        <rect x="86" y="78" width="5" height="9" rx="2" fill="#111"/><rect x="109" y="78" width="5" height="9" rx="2" fill="#111"/>${role === 're' ? '<path d="M88 86 C86 92 92 96 96 96" stroke="#111" stroke-width="1.5" fill="none"/>' : ''}</g>`;
-    return s;
-  }
   function mgrStaff(ctx) {
     const { m, ch, tb } = ctx;
     const col = ch ? F1.teamColor(ch.id) : '#e10600';
@@ -2491,14 +2469,10 @@
     const ico = (id) => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">${ROLE_ICO[id] || ROLE_ICO.tp}</svg>`;
     const bays = roles.map((r) => {
       const cur = MG().staffOf(m, r.id), on = !!cur;
-      return `<button class="wbay ${r.id === role.id ? 'sel' : ''} ${on ? 'on' : 'off'}" data-action="staff-sel" data-r="${r.id}">
-        <svg class="wbay-scr" viewBox="0 0 200 118" aria-hidden="true">${wallScreen(r.id, 0, 0, 96, 62, on)}${wallScreen(r.id === 'tp' ? 're' : r.id === 'cm' ? 'st' : 'tp', 104, 0, 96, 62, on)}${wallDesk(on, col, r.id)}</svg>
+      return `<button class="wbay ${r.id === role.id ? 'sel' : ''} ${on ? 'on' : 'off'}" data-action="staff-sel" aria-pressed="${r.id===role.id}" data-r="${r.id}">
         <span class="wbay-desk"><span class="wbay-ico">${ico(r.id)}</span><span class="wbay-txt"><b>${esc(r.name)}</b><small>${on ? esc(cur.name) : 'Poste vacant'}</small>${on ? stars(cur.tier) : '<span class="wbay-plus">+ Recruter</span>'}</span></span></button>`;
     }).join('');
-    const scene = `<div class="wall2" style="--tc:${col}">
-      <div class="wall2-gantry"><i class="wall2-roof"></i><b>PIT WALL</b><span>${ch ? esc(ch.name) : 'Votre écurie'}</span></div>
-      <div class="wall2-bays">${bays}</div>
-      <div class="wall2-track">${F1.scenes.wallTrack(col)}${ch ? `<div class="wall2-car">${F1.visuals.car(ch.id, { view: 'side', numTeam: ch.id, number: ctx.m.number ? ctx.m.number : ctx.drvM ? ctx.drvM.number : '', sponsor: livery(m) })}</div>` : ''}</div></div>`;
+    const scene = F1.studio.wall(ctx,role.id,col,bays);
     const cur = MG().staffOf(m, role.id);
     const cards = MG().STAFF[role.id].map((x) => {
       const own = cur && cur.id === x.id, refund = cur ? Math.round(cur.price * 0.5) : 0, net = x.price - refund;

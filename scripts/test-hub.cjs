@@ -69,7 +69,7 @@ async function check(browser, width) {
     assert.deepEqual(await sizes('.top-right .mgr-btn svg'), [[40, 14], [16, 16], [18, 18]]);
   }
   await page.locator('.pit-scene').evaluate((img) => img.decode());
-  await click('.pit-credit');
+  await click('#footer [data-action=credits]');
   await page.waitForSelector('#modal .pit-attributions');
   const sources = await page.locator('.pit-attributions a').evaluateAll((items) => items.map((item) => item.href));
   const photos = (await fs.readdir('assets/photos')).filter((name) => name.endsWith('.jpg'));
@@ -139,7 +139,7 @@ async function check(browser, width) {
   const portraits = await page.locator('.pit-entrant .pit-face img').evaluateAll((images) => Promise.all(images.map(async img => {
     img.loading = 'eager';
     await img.decode();
-    return img.getAttribute('src').startsWith('assets/portraits/') && getComputedStyle(img).content === 'normal';
+    return img.getAttribute('src').startsWith('assets/grid/') && getComputedStyle(img).content === 'normal';
   })));
   assert.ok(portraits.length && portraits.every(Boolean));
   const numbers = await page.locator('.pit-entrant').evaluateAll((items) => items.map((item) => {
