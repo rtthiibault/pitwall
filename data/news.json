@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T15:15:54.862Z",
+ "updated": "2026-12-20T15:45:58.889Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T15:45:54.862Z",
+ "next": "2026-12-20T16:15:58.889Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_vbu0s6",
+   "timestamp": "2026-12-20T15:37:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan de la saison F1 2026 - Fernando Alonso : un leader excédé par le fiasco de son équipe",
+   "summary": "La saison 2026 de Fernando Alonso n'aura pas été une simple campagne de transition sur fond de nouveau règlement, mais bien un véritable chemin de croix qui a fini par user la légendaire résilience du pilote Aston Martin F1. Pour cette première année marquée…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-fernando-alonso-un-leader-excede-par-le-fiasco-de,214489.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_42_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T15:45:58.889Z"
+  },
   {
    "id": "news_7p60o1",
    "timestamp": "2026-12-20T14:29:00.000Z",
@@ -830,19 +843,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1458512_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T10:34:56.885Z"
-  },
-  {
-   "id": "news_ioxkhx",
-   "timestamp": "2026-12-18T09:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari annonce un nouveau départ après celui de Frédéric Vasseur",
-   "summary": "Ce vendredi 18 décembre, Ferrari a publié un communiqué concis pour annoncer que Matteo Togninalli avait « mis fin à sa collaboration » avec la Scuderia. L’écurie italienne y remercie l’ingénieur pour sa contribution au fil des années et lui souhaite le…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/ferrari-annonce-un-nouveau-depart-apres-celui-de-frederic-vasseur.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Ferrari-F1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T10:04:52.933Z"
   }
  ]
 }
