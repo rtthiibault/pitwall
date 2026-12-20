@@ -268,6 +268,7 @@
     F1.activity.mount({S,parts,ctx:mgrCtx,season:y=>hub.season(y,true),items:hub.articles,tags:pwTags,name:pwName,
       filter:pwApply,avatarBadge,resaleD,resaleM,refresh:route,notify:t=>toast('🏁',esc(t)),resaleC,rdSelect,crAllowed});
     afterRender(r, parts);
+    F1.atelier.bind(app);
     F1.studio.mount(app,lowMode());
     F1.partners.update();
     if (S.series === 'wec' && r !== 'manager') wecText(app);
@@ -1561,7 +1562,7 @@
   /* ---------- Sponsors ---------- */
   // Livrée de la voiture du joueur : sponsors sous contrat (principal et secondaire)
   function livery(m) {
-    const sp = (m && m.sponsors) || {}, one = (c) => { const s = c && MG().SPONSOR_BY_ID.get(c.id); return s ? { name: s.name, color: s.color, ink: s.ink } : null; };
+    const sp = (m && m.sponsors) || {}, one = (c) => { const s = c && MG().SPONSOR_BY_ID.get(c.id); return s ? { id:s.id, name: s.name, color: s.color, ink: s.ink } : null; };
     const skin = F1.store.pass().skin || null;
     const o = { main: one(sp.main), sub: one(sp.sub), skin };
     return o.main || o.sub || o.skin ? o : null;
@@ -2396,7 +2397,7 @@
       <div class="lv-grid">${opts.map((o) => {
         const own = !o.id || P.liveries.includes(o.id), on = cur === o.id;
         return `<button class="lv-opt ${on ? 'on' : ''} ${own ? '' : 'locked'}" ${own && !on ? `data-action="lv-set" data-id="${o.id || ''}"` : 'disabled'}>
-          <div class="lv-car">${F1.visuals.car(ch.id, { view: 'side', shadow: false, sponsor: { main: sp.main || null, sub: sp.sub || null, skin: o.id } })}</div>
+          <div class="lv-car">${F1.visuals.car(ch.id, { lazy:true, view: 'side', shadow: false, sponsor: { main: sp.main || null, sub: sp.sub || null, skin: o.id } })}</div>
           <b>${esc(o.name)}</b><small>${on ? '✓ Équipée' : own ? esc(o.desc || '') : `🔒 Palier ${o.tier} du ${esc(P.name || 'Pass')}`}</small></button>`;
       }).join('')}</div>${prestigeShop(ctx, ids)}</section>`;
   }
@@ -2409,7 +2410,7 @@
     if (!all.length) return '<div class="lv-pres lock"><b>👑 Boutique Légende</b><span class="muted">Collection complète : toutes les livrées pays sont dans votre garage.</span></div>';
     return `<div class="lv-pres"><div class="lv-h"><div><h3>👑 Boutique Légende</h3><small class="muted">Réservée à la ligue Légende : chaque livrée pays, et son édition carbone, contre des PitCoins du F1 Manager. ${all.length} à collectionner.</small></div></div>
       <div class="lv-grid">${all.map((id) => { const o = MG().liveryInfo(id), cost = MG().prestigePrice(id);
-        return `<button class="lv-opt" data-action="lv-buy" data-id="${id}" ${base.pc < cost ? 'disabled' : ''}><div class="lv-car">${F1.visuals.car(ctx.ch.id, { view: 'side', shadow: false, sponsor: { main: sp.main || null, sub: sp.sub || null, skin: id } })}</div><b>${esc(o.name)}</b><small>${fmtPC(cost)}</small></button>`; }).join('')}</div></div>`;
+        return `<button class="lv-opt" data-action="lv-buy" data-id="${id}" ${base.pc < cost ? 'disabled' : ''}><div class="lv-car">${F1.visuals.car(ctx.ch.id, { lazy:true, view: 'side', shadow: false, sponsor: { main: sp.main || null, sub: sp.sub || null, skin: id } })}</div><b>${esc(o.name)}</b><small>${fmtPC(cost)}</small></button>`; }).join('')}</div></div>`;
   }
   const passChip = (xp) => { const P = F1.store.pass(), pg = MG().passProgress(P.xp), t = pg.tier, XT = pg.need, inT = pg.cur; return `<a class="db-pass" href="#/pass"><span>🎟️ Pass de saison <b>+${xp} XP</b></span><div class="bar"><i style="width:${(inT / XT) * 100}%"></i></div><small class="muted">Palier ${t} / ${MG().PASS_TIERS}${t < MG().PASS_TIERS ? ` · ${inT}/${XT} XP vers le palier ${t + 1}` : ''}</small></a>`; };
 
@@ -2499,19 +2500,11 @@
     const zones = MG().GARAGE_ZONES;
     const zone = zones.find((z) => z.id === S.garageZone) || zones[0];
     const tot = MG().GARAGE.reduce((a, g) => a + L(g.id), 0), max = MG().GARAGE.length * MG().MAX_LV;
-    const o = (id) => (L(id) ? 1 : 0.22);
-    const badge = (id, x, y) => (L(id) ? `<g transform="translate(${x} ${y})"><rect x="-17" y="-10" width="34" height="18" rx="9" fill="#0b0c10" stroke="${col}"/><text y="4" text-anchor="middle" font-size="11" font-weight="900" fill="#fff">N${L(id)}</text></g>` : '');
-    const nMech = 2 + L('crew') * 2;
-    const spots = [[250, 286, 0.95, 0], [948, 286, 0.95, 1], [356, 300, 1, 1], [842, 300, 1, 0], [150, 280, 0.9, 0], [1046, 280, 0.9, 0], [452, 262, 0.82, 0], [748, 262, 0.82, 1], [60, 300, 1, 0], [1140, 300, 1, 0], [560, 256, 0.78, 0], [640, 256, 0.78, 0]];
-    const scene = `<div class="garage-scene" style="--tc:${col}"><div class="scene-in"><svg viewBox="0 0 1200 460" role="img" aria-label="Garage de l'écurie : ${nMech} mécaniciens, équipement ${tot} niveaux sur ${max}">
-      ${F1.scenes.garage({ L, col, nMech, team: esc(ch ? (F1.ref.TEAM_SHORT[ch.id] || ch.name) : 'Votre écurie').toUpperCase() })}
-      </svg><div class="garage-car2">${ch ? F1.visuals.car(ch.id, { view: 'side', shadow: false, sponsor: livery(m) }) : ''}</div>
-      <div class="arc-zones">${zones.map((z,i)=>{
+    const scene=F1.atelier.garage(ctx,livery(m),col,2+L('crew')*2,tot,max,zones.map((z,i)=>{
         const equipment=MG().GARAGE.filter(g=>g.zone===z.id);
         const installed=equipment.reduce((a,g)=>a+L(g.id),0);
         return `<button data-action="garage-zone" data-z="${z.id}" aria-pressed="${z===zone}"><i>0${i+1}</i><span>${esc(z.name)}<small>${installed} / ${equipment.length*MG().MAX_LV} niveaux</small></span></button>`;
-      }).join('')}</div>
-      <div class="garage-cap"><b>${nMech} mécaniciens</b> · équipement ${tot}/${max} niveaux</div></div></div>`;
+      }).join(''));
     const tabs = zones.map((z) => { const it = MG().GARAGE.filter((g) => g.zone === z.id); return `<button class="rd-tab ${z.id === zone.id ? 'on' : ''}" data-action="garage-zone" data-z="${z.id}" style="--cc:${col}"><span>${z.icon}</span>${esc(z.name)}<small>${it.reduce((a, g) => a + L(g.id), 0)}/${it.length * MG().MAX_LV}</small></button>`; }).join('');
     const cards = MG().GARAGE.filter((g) => g.zone === zone.id).map((g) => {
       const l = L(g.id), maxed = l >= MG().MAX_LV, cost = maxed ? 0 : MG().garageCost(g, l + 1);
@@ -2521,7 +2514,7 @@
         <div class="row" style="justify-content:space-between;margin-top:14px">${maxed ? '<span class="chip green">Niveau maximal</span>' : `<b style="font-size:18px">${fmtPC(cost)}</b><button class="btn sm" data-action="garage-up" data-id="${g.id}" ${cost > m.pc + 1e-9 ? 'disabled' : ''}>${l ? `Niveau ${l + 1}` : 'Installer'}</button>`}</div></div>`;
     }).join('');
     const sum = Object.entries(tb).filter(([k, v]) => v > 0.001 && FX_LBL[k]).map(([k, v]) => `<span class="chip" data-tip="${esc(fxTip(k, v))}">${FX_LBL[k]} ${fxVal(k, v)}</span>`).join('');
-    return `${scene}${liveryPicker(ctx)}${sum ? `<div class="mg-bonus"><span>Bonus actuels (personnel + garage)</span>${sum}</div>` : ''}${howto('Équipements et mécaniciens', 'Chaque équipement a 5 niveaux. Les éléments installés apparaissent dans le garage, et chaque niveau de « Mécaniciens » ajoute deux personnes à l\'équipe.')}
+    return `${scene}${ch?`<details class="paint-drawer"><summary>Livrées et boutique <b>${esc(F1.store.pass().skin?MG().liveryInfo(F1.store.pass().skin).name:'Livrée d’équipe')} ▾</b></summary>${liveryPicker(ctx)}</details>`:''}${sum ? `<div class="mg-bonus"><span>Bonus actuels (personnel + garage)</span>${sum}</div>` : ''}${howto('Équipements et mécaniciens', 'Chaque équipement a 5 niveaux. Les éléments installés apparaissent dans le garage, et chaque niveau de « Mécaniciens » ajoute deux personnes à l\'équipe.')}
       <div class="rd-tabs" style="margin-bottom:16px">${tabs}</div><div class="mgrid">${cards}</div>`;
   }
 
@@ -2714,8 +2707,9 @@
     const rn = (cid) => { const r = (S.f1 || S.season).races.find((x) => x.circuitId === cid); return r ? `${flag(r.iso, 'sm')} ${esc(r.nameFr.replace('Grand Prix', 'GP'))}` : esc(cid); };
     const xp = `<div class="ae-xps">${race ? `<div class="ae-xp"><span>Prochain circuit : ${rn(race.circuitId)}</span><b class="num">${Math.min(n, 10)} / 10 courses</b><i><b style="width:${Math.min(n, 10) * 10}%"></b></i></div>` : ''}
       ${xpList.filter(([c]) => !race || c !== race.circuitId).map(([c, k]) => `<div class="ae-xp sm"><span>${rn(c)}</span><b class="num">${Math.min(k, 10)} / 10</b><i><b style="width:${Math.min(k, 10) * 10}%"></b></i></div>`).join('')}</div>`;
-    return `<div class="mg-tip">Chaque circuit a un réglage idéal caché pour ces 5 éléments. Un ingénieur vous montre une fenêtre qui le contient : plus il a d'étoiles, plus elle est étroite. Chaque course sur un circuit la resserre encore un peu (jusqu'à 10 courses). Un mauvais réglage coûte jusqu'à 6 % de performance.</div>
+    return `${F1.atelier.tunnel(ctx,livery(m),col,sel,n)}
       <div class="aes-row">${slots}</div>
+      <details class="flow-help"><summary>Comment lire la fenêtre de réglage ?</summary>La bande verte contient le réglage idéal. Chaque étoile de l’ingénieur et les dix premières courses sur ce circuit réduisent l’incertitude. Des réglages inadaptés peuvent coûter jusqu’à 6 % de performance.</details>
       <div class="section-h" style="margin-top:8px"><h2>${esc(sel.name)}</h2><span class="muted" style="font-size:13px;max-width:560px">${esc(sel.desc)}</span></div>${body}
       <div class="section-h" style="margin-top:22px"><h2>Expérience des circuits</h2><span class="muted" style="font-size:13px">Courses disputées sur chaque tracé, toutes épreuves confondues</span></div>${xp}
       ${race ? '<div class="row" style="margin-top:14px"><button class="btn" data-action="ae-open">Régler la voiture pour le prochain Grand Prix</button></div>' : ''}`;

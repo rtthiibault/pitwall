@@ -759,9 +759,13 @@ function buildCar(teamId, { xray = false, skin = null } = {}) {
 
 /* ---------- Scène ---------- */
 /* ---------- Livrée sponsor : logos projetés sur la carrosserie (décalcomanies) ----------
-   sponsor = { main: { name, color, ink }, sub: { … } } : principal sur les pontons + bande sur le nez, secondaire sur l'aileron arrière.
+   sponsor = { main: { name, color, ink }, sub: { … } } : principal sur les pontons + emblème sur le nez, secondaire sur l'aileron arrière.
    Un rayon cherche la surface de la voiture à l'endroit voulu, puis la décalcomanie épouse cette surface. */
 function sponsorCanvas(sp, kind) {
+  const badge=F1.partners.decal(sp,kind==='crest');
+  if(badge){
+    const t=new THREE.CanvasTexture(badge);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t;
+  }
   const cv = document.createElement('canvas'); cv.width = 1024; cv.height = kind === 'stripe' ? 128 : 320;
   const c = cv.getContext('2d'), W = cv.width, H = cv.height;
   if (kind === 'stripe') {
@@ -776,32 +780,52 @@ function sponsorCanvas(sp, kind) {
   const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
   return t;
 }
+// Une découpe par châssis et emplacement. Les textures changent indépendamment des triangles.
+const decalShapes=new Map();
 function applySponsor(car, sponsor) {
   if (!sponsor || (!sponsor.main && !sponsor.sub)) return;
   car.updateMatrixWorld(true);
   const meshes = car.children.filter((o) => o.isMesh);
   const ray = new THREE.Raycaster(), helper = new THREE.Object3D();
   const stick = (from, dir, size, tex, up) => {
+    const key=meshes.map(o=>o.geometry.id).join(',')+'|'+from.join(',');
+    const mat=new THREE.MeshBasicMaterial({map:tex,transparent:true,toneMapped:false,
+      polygonOffset:true,polygonOffsetFactor:-3,polygonOffsetUnits:-2,depthWrite:false});
+    function attach(g){
+      const d=new THREE.Mesh(g,mat);d.renderOrder=2;d.userData.decal=true;car.add(d);
+    }
+    const cached=decalShapes.get(key);
+    if(cached){cached.forEach(attach);return;}
     ray.set(new THREE.Vector3(...from), new THREE.Vector3(...dir).normalize());
     const hit = ray.intersectObjects(meshes, false)[0];
     if (!hit || !hit.face) return;
     const n = hit.face.normal.clone().transformDirection(hit.object.matrixWorld);
+    // Projection latérale orthogonale pour préserver le cercle et la lecture sur les surfaces inclinées.
+    if(dir[2])n.set(0,0,-dir[2]);
     helper.position.copy(hit.point); helper.up.set(...up); helper.lookAt(hit.point.clone().add(n));
-    try {
-      const g = new DecalGeometry(hit.object, hit.point, helper.rotation.clone(), new THREE.Vector3(size[0], size[1], 0.5));
-      const mat = new THREE.MeshStandardMaterial({ map: tex, transparent: true, roughness: 0.35, metalness: 0.1, polygonOffset: true, polygonOffsetFactor: -4, depthWrite: false });
-      const d = new THREE.Mesh(g, mat); d.renderOrder = 2; d.userData.decal = true; car.add(d);
-    } catch (e) { /* surface trop complexe : on laisse la carrosserie vierge */ }
+    // Les livrées GLB séparent les pièces par matériau. Projeter sur chaque morceau
+    // de peau dans la boîte du motif évite une coupure au changement de peinture.
+    const dims=new THREE.Vector3(size[0],size[1],size[0]>.6?.7:.32);
+    const volume=new THREE.Box3().setFromCenterAndSize(hit.point,dims);
+    const shapes=[];
+    for(const obj of dir[2]?meshes:[hit.object]){
+      if(!obj.geometry.boundingBox)obj.geometry.computeBoundingBox();
+      if(dir[2]&&!volume.intersectsBox(obj.geometry.boundingBox))continue;
+      const g=new DecalGeometry(obj,hit.point,helper.rotation.clone(),dims);
+      if(!g.attributes.position.count){g.dispose();continue;}
+      shapes.push(g);attach(g);
+    }
+    decalShapes.set(key,shapes);
   };
   if (sponsor.main) {
-    const logo = sponsorCanvas(sponsor.main, 'logo'), stripe = sponsorCanvas(sponsor.main, 'stripe');
-    for (const z of [1, -1]) stick([-0.15, 0.5, 3 * z], [0, 0, -z], [0.95, 0.3], logo, [0, 1, 0]);   // pontons
-    stick([1.45, 3, 0], [0, -1, 0], [1.25, 0.16], stripe, [0, 0, -1]);                             // bande sur le nez
+    const logo = sponsorCanvas(sponsor.main, 'logo'), stripe = sponsorCanvas(sponsor.main, 'crest');
+    for (const z of [1, -1]) stick([-0.61, 0.63, 3 * z], [0, 0, -z], [.76,.246], logo, [0, 1, 0]);   // pontons
+    stick([1.45, 3, 0], [0, -1, 0], [.205,.205], stripe, [0, 0, -1]);                             // emblème sur le nez
   }
   if (sponsor.sub) {
-    const logo = sponsorCanvas(sponsor.sub, 'logo');
+    const logo = sponsorCanvas(sponsor.sub, 'logo'), crest=sponsorCanvas(sponsor.sub,'crest');
     stick([-2.55, 3, 0], [0, -1, 0], [0.9, 0.28], logo, [1, 0, 0]);                                // dessus de l'aileron arrière
-    for (const z of [1, -1]) stick([-2.5, 0.78, 3 * z], [0, 0, -z], [0.34, 0.12], logo, [0, 1, 0]); // dérives de l'aileron arrière
+    for (const z of [1, -1]) stick([-2.46, 0.84, 3 * z], [0, 0, -z], [.21,.21], crest, [0, 1, 0]); // dérives de l'aileron arrière
   }
 }
 function makeScene(renderer, teamId, { ground = true, xray = false, sponsor = null } = {}) {
@@ -864,7 +888,7 @@ function snapshot(teamId, { view = '34', w = 960, h = 520, sponsor = null } = {}
   const url = snapR.domElement.toDataURL('image/png');
   cache.set(key, url);
   scene.traverse((o) => { if (o.material && o.material.dispose) o.material.dispose(); });
-  void car;
+  car.traverse(o=>{if(o.userData.decal)o.material.map.dispose();});
   return url;
 }
 
@@ -1233,7 +1257,7 @@ function supported() {
   try { const c = document.createElement('canvas'); return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl'))); } catch (e) { return false; }
 }
 
-F1.car3d = { snapshot, mount, mountPU, PU_OF, mountTrack, disposeAll, supported: supported(), ready: false,
+F1.car3d = { dedicated:id=>!!f1Key(id), makeScene, snapshot, mount, mountPU, PU_OF, mountTrack, disposeAll, supported: supported(), ready: false,
   // prototypes WEC : has() = modèle déjà chargé, ensure() = le charge si besoin
   // monoplaces dédiées : même principe
   has: (teamId) => (isWec(teamId) ? WEC_PARTS.has(wecKey(teamId)) : !f1Key(teamId) || F1_SETS.has(f1Key(teamId))),
