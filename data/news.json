@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T07:43:57.909Z",
+ "updated": "2026-12-20T08:14:33.342Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T08:13:57.909Z",
+ "next": "2026-12-20T08:44:33.342Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -11,13 +11,13 @@
   },
   {
    "name": "Nextgen-Auto",
-   "ok": false,
-   "err": "HTTP 415"
+   "ok": true,
+   "n": 50
   },
   {
    "name": "F1i",
-   "ok": false,
-   "err": "fetch failed"
+   "ok": true,
+   "n": 30
   },
   {
    "name": "AutoHebdo",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1nppn8c",
+   "timestamp": "2026-12-20T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 – Le Sacrifié : Graeme Lowdon",
+   "summary": "Expéditif ! Entre la diffusion du communiqué signifiant le limogeage de Graeme Lowdon et l’intronisation de son successeur Marcin Budkowski, il allait s’écouler quatre-vingt-dix minutes en ce mercredi 12 août. C’était court, et brutal. Recruté en 2024 alors…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-sacrifie-graeme-lowdon.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Graeme-Lowdon.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T08:14:33.342Z"
+  },
   {
    "id": "news_9uj7f0",
    "timestamp": "2026-12-20T07:27:03.000Z",
@@ -38,6 +51,32 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6x7ZQZ5Y/s6/lando-norris-mclaren.jpg",
    "impact": null,
    "firstSeen": "2026-12-20T07:43:57.909Z"
+  },
+  {
+   "id": "news_7r1ve8",
+   "timestamp": "2026-12-20T07:08:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton aurait dû imposer un contrat de n°1 chez Ferrari comme Schumacher",
+   "summary": "Ralf Schumacher estime que les tensions entre Lewis Hamilton et Charles Leclerc auraient pu être évitées en 2026 si le septuple champion du monde avait négocié un statut de pilote numéro un dans son contrat avec Ferrari. L'ancien pilote de Formule 1 affirme…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-aurait-du-imposer-un-contrat-de-no1-chez-ferrari-comme-schumacher,214494.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_2_-17.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T08:14:33.342Z"
+  },
+  {
+   "id": "news_ot3ia4",
+   "timestamp": "2026-12-20T06:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari étudie un tout nouveau scénario pour remplacer Vasseur",
+   "summary": "Ferrari pourrait choisir de ne pas remplacer Frédéric Vasseur par un seul homme à la tête de la Scuderia. Selon les dernières indiscrétions venues d'Italie, les dirigeants de Maranello étudient aussi la possibilité de confier la gestion de leur écurie de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-etudie-un-tout-nouveau-scenario-pour-remplacer-vasseur,214504.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_12_-18.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T08:14:33.342Z"
   },
   {
    "id": "news_nrid5w",
@@ -791,45 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Oscar-Piastri-1.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T19:01:48.725Z"
-  },
-  {
-   "id": "news_1yca1xj",
-   "timestamp": "2026-12-17T18:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Le meilleur rookie : Arvid Lindblad",
-   "summary": "Seulement septième de Formule 2 en 2025, Arvid Lindblad constituait le vrai point d’interrogation d’une grille 2026 où il était le seul nouveau visage. Ce jeune homme, qui courait encore en F3 dix-huit mois plus tôt, saurait-il s’adapter rapidement à la…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-meilleur-rookie-arvid-lindblad.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Arvid-Lindblad.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T18:31:44.588Z"
-  },
-  {
-   "id": "news_i53eny",
-   "timestamp": "2026-12-17T17:46:46.000Z",
-   "category": "PADDOCK",
-   "title": "Le procès d'Adrian Sutil s'est ouvert en Allemagne",
-   "summary": "Le procès de l'ancien pilote de Formule 1 Adrian Sutil s'est ouvert mercredi devant le tribunal régional de Stuttgart. L'Allemand de 43 ans avait été arrêté en 2025. Le parquet lui reproche des faits d'escroquerie aggravée et d'abus de confiance, qui auraient…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/proces-adrian-sutil-ouvert-allemagne/10883549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/27vzZB30/s6/adrian-sutil.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T18:01:39.713Z"
-  },
-  {
-   "id": "news_13o4bt3",
-   "timestamp": "2026-12-17T17:08:00.000Z",
-   "category": "PADDOCK",
-   "title": "Vowles 'n'était pas dupe' sur la situation de Williams F1 mais vient de vivre sa 'pire saison en carrière'",
-   "summary": "James Vowles est revenu sur la saison 2026 extrêmement éprouvante pour Williams F1, admettant que cette saison avait été la plus difficile de sa carrière, mais il a aussi expliqué que c'est la suite des difficultés qu'il a perçues avant même son recrutement en…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vowles-n-etait-pas-dupe-sur-la-situation-de-williams-f1-mais-vient-de-vivre-sa,214416.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_46_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T17:31:35.606Z"
   }
  ]
 }
