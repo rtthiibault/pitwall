@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T10:44:54.734Z",
+ "updated": "2026-12-20T11:14:58.688Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T11:14:54.734Z",
+ "next": "2026-12-20T11:44:58.688Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 47
+   "n": 46
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_dduqfj",
+   "timestamp": "2026-12-20T11:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le nouveau bâtiment des stands de Melbourne prend forme",
+   "summary": "Présent depuis l’arrivée de la Formule 1 sur l’Albert Park de Melbourne en 1996, l’ancien bâtiment des stands, seule structure permanente du circuit australien, a été démoli dès la fin du premier week-end de Grand Prix de la saison, qui a vu George Russell…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/le-nouveau-batiment-des-stands-de-melbourne-prend-forme.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/WVAJ5063-copy-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T11:14:58.688Z"
+  },
   {
    "id": "news_cfeoo4",
    "timestamp": "2026-12-20T10:30:04.000Z",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-russell-le-petard-mouille.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/09/DPPI_00126018_2876.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T08:04:32.054Z"
-  },
-  {
-   "id": "news_1isk9co",
-   "timestamp": "2026-12-18T07:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen conseille à Lambiase de rappeler à Norris et Piastri qui est le meilleur pilote",
-   "summary": "Entre plaisanteries, souvenirs marquants et moments d'émotion, Max Verstappen et Gianpiero Lambiase ont retracé leur exceptionnelle aventure commune chez Red Bull Racing à l'occasion d'un dernier entretien réunissant les deux hommes. Alors que l'ingénieur de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-conseille-a-lambiase-de-rappeler-a-norris-et-piastri-qui-est-le,214457.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202512070140_hires_jpeg_24bit_rgb.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T08:04:32.054Z"
   }
