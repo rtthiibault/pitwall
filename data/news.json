@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T07:13:53.727Z",
+ "updated": "2026-12-20T07:43:57.909Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T07:43:53.727Z",
+ "next": "2026-12-20T08:13:57.909Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -16,8 +16,8 @@
   },
   {
    "name": "F1i",
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "err": "fetch failed"
   },
   {
    "name": "AutoHebdo",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_9uj7f0",
+   "timestamp": "2026-12-20T07:27:03.000Z",
+   "category": "PADDOCK",
+   "title": "Norris repense à son titre : \"Je sais que c'était peut-être ma seule chance\"",
+   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. On dit que le temps passe vite quand on prend du plaisir…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/norris-repense-titre-mondial-2025-peut-etre-seule-chance/10883041/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7ZQZ5Y/s6/lando-norris-mclaren.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T07:43:57.909Z"
+  },
   {
    "id": "news_nrid5w",
    "timestamp": "2026-12-19T19:00:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_46_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-17T17:31:35.606Z"
-  },
-  {
-   "id": "news_xnd60c",
-   "timestamp": "2026-12-17T17:00:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bilan F1 2026 – La meilleure des autres : Ferrari",
-   "summary": "Après une année 2025 sans victoire, Ferrari misait sur 2026 et son bouleversement réglementaire, mêlant aérodynamique repensée et moteur électrique représentant 50 % de la puissance totale du groupe propulseur, pour revenir sur la plus haute marche du podium…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-meilleure-des-autres-ferrari.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Charles-Leclerc-Lewis-Hamilton.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T17:01:30.016Z"
   }
  ]
 }
