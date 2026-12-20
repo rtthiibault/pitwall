@@ -152,11 +152,15 @@ Les sources vectorielles se trouvent dans `scripts/brand.mjs`. Pour régénérer
 
 À l’ouverture du site, cinq colonnes de feux s’allument puis s’éteignent ensemble. Un clic ou la touche Échap passe l’introduction. Elle est raccourcie au rechargement du même onglet et reste statique avec l’option de réduction des animations. La navigation interne garde la page ouverte. Le calcul des cotes au démarrage utilise un Web Worker pour laisser l’animation fluide. Si le navigateur le bloque, le moteur effectue les mêmes calculs localement sur le fil principal.
 
-## Photos et raccourcis
+## Scènes 3D et raccourcis
 
-La page d’accueil affiche par défaut Charles Leclerc à Spielberg en 2023. Les flèches permettent de passer à Singapour, Zandvoort et Monza. Un clic sur la légende ouvre les crédits. Les portraits et les photos de course sont affichés sans filtre. Les actualités reprennent les images des éditeurs lorsqu’elles sont disponibles.
+La bannière reprend le circuit du Grand Prix affiché. La caméra alterne entre les tribunes, un monument local et le suivi de la première monoplace. Les 22 voitures utilisent le profil de vitesse du tracé. Cette animation de présentation ne lance aucune course. Le bouton de pause et la préférence système de réduction des animations s’appliquent aussi au muret. Une image fixe prend le relais sans WebGL.
 
-Le bouton **Raccourcis** ou **Alt + K** ouvre les cinq rubriques du site. Une étoile ajoute un accès direct sur l’accueil, dans la limite de cinq. Le navigateur mémorise la photo choisie, les raccourcis et l’état du bilan de l’équipe. La police [Silkscreen](assets/hub/Silkscreen-OFL.txt) accompagne les libellés de l’atelier et du garage.
+Le muret affiche cinq postes. Les tenues grises désignent les postes vacants, celles aux couleurs de l’écurie les postes occupés. Les écrans reprennent les données du dernier débriefing disponible ou le plan du circuit. Les filtres de la page Sponsors affichent les conditions du contrat principal ou secondaire et peuvent limiter la liste aux offres signables.
+
+Les actualités conservent les photos des éditeurs et les crédits restent accessibles en pied de page.
+
+Le bouton **Raccourcis** ou **Alt + K** ouvre les cinq rubriques du site. Une étoile ajoute un accès direct sur l’accueil, dans la limite de cinq. Le navigateur mémorise les raccourcis et l’état du bilan de l’équipe. La police [Silkscreen](assets/hub/Silkscreen-OFL.txt) accompagne les libellés de l’atelier et du garage.
 
 ## Comparer les pièces de R&D
 
@@ -184,7 +188,7 @@ La galerie `#/circuits` réunit les 24 manches du calendrier Pitwall 2027. Barce
 - Le moteur [Three.js 0.160.0](assets/vendor/three.LICENSE) et ses modules sont servis depuis `assets/vendor/`. Le chargeur GLB inclut [Meshoptimizer](assets/vendor/meshoptimizer.LICENSE). Les monoplaces du garage gardent leurs modèles dédiés. Des versions miniatures légères sont utilisées pour afficher le peloton.
 
 ## Pilotes et monoplaces
-- Les portraits proviennent de Wikimedia Commons. Les crédits et les licences figurent en pied de page, dans `data/portraits.json` et, pour les copies locales, dans [assets/portraits/credits.json](assets/portraits/credits.json).
+- Les 25 portraits de `assets/grid/` sont des rendus de bustes stylisés. Depuis la racine avec le serveur local lancé, `node scripts/render-drivers.cjs` les reconstruit à partir de `scripts/driver-models.js`. Les photos d’archives proviennent de Wikimedia Commons. Les crédits et les licences figurent en pied de page, dans `data/portraits.json` et, pour les copies locales, dans [assets/portraits/credits.json](assets/portraits/credits.json).
 - Les photos de course de `assets/photos/` proviennent de Wikimedia Commons et sont sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr). Les miniatures de Lukas Raich, Liauzh, Gzzz, Steffen Prößdorf et Jason Puddephatt sont recadrées à l’affichage. Les liens vers chaque original sont dans `js/hub.js` et dans « Crédits et licences » en pied de page.
 - La police Archivo est hébergée localement sous [licence OFL](assets/hub/Archivo-OFL.txt). Les drapeaux proviennent de [flag-icons](https://github.com/lipis/flag-icons) sous [licence MIT](assets/flags/LICENSE).
 - **Monoplaces 3D** : il s'agit du modèle « F1 2026 concept polygon model » (`assets/f1-2026.glb`), affiché avec Three.js.
@@ -279,7 +283,7 @@ Le test des circuits lance une course à Sakhir et une à Spa, puis essaie le mu
 
 Avec Node.js 22.15 ou plus récent, `node scripts/test-parts.mjs` vérifie les 390 géométries sans navigateur. Il contrôle les coordonnées, les indices des triangles, la différence de forme entre niveaux et le retour en position après une vue éclatée.
 
-Le test Arcade vérifie les raccourcis, le garage, la galerie photo et le changement de niveau sur des profils locaux avec et sans WebGL. Pour régénérer les six vues de chaque pièce avec Playwright, lancez `node scripts/render-parts.cjs`. La commande accepte aussi des identifiants tels que `node scripts/render-parts.cjs fw_main turbo`.
+Le test `node scripts/test-studio.cjs` couvre les caméras, le muret et les contrats sur un profil temporaire. Le test Arcade vérifie les raccourcis, le garage, le circuit d’accueil et le changement de niveau sur des profils locaux avec et sans WebGL. Pour régénérer les six vues de chaque pièce avec Playwright, lancez `node scripts/render-parts.cjs`. La commande accepte aussi des identifiants tels que `node scripts/render-parts.cjs fw_main turbo`.
 
 Le test des circuits vérifie les 24 cartes du calendrier, les 28 géométries, les projecteurs et le sélecteur météo. Deux courses locales à Sakhir et à Spa passent du sec à la pluie puis à la piste humide. Un essai sans WebGL vérifie le retour à la vue 2D. Pour mettre à jour les aperçus après une modification de la géométrie ou de l’éclairage, exécutez `node scripts/render-tracks.cjs` avec le serveur en marche. Ajoutez un ou plusieurs identifiants pour limiter le travail, par exemple `node scripts/render-tracks.cjs spa monaco`.
 

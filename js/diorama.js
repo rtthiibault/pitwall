@@ -4,7 +4,7 @@ import * as T from 'three';
 const {sin, cos, PI, hypot, max, min, abs, atan2} = Math;
 const TAU = 2 * PI, white = '#fff7de', navy = '#20314e', red = '#ff342d', gold = '#ffba28', cyan = '#53fcff';
 const colorCache = new Map(), primitive = new Map();
-function brush(low=false) {
+export function brush(low=false) {
   const pos = [], colors = [], surfaces = [], indices = [], transforms = [];
   let mat = new T.Matrix4();
   const v = new T.Vector3(), quat = new T.Quaternion(), temp = new T.Matrix4();

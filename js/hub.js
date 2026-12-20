@@ -181,13 +181,9 @@
       singapour: { title: 'Lewis Hamilton à Singapour en 2026', by: 'Liauzh', source: 'https://commons.wikimedia.org/wiki/File:2026_Singapore_GP_-_Ferrari_-_Lewis_Hamilton_-_Sprint_Race.jpg' }
     };
     const art = (key) => `<img class="pit-art" loading="lazy" src="assets/photos/${key}.jpg" title="${photos[key].title} · © ${photos[key].by}" alt="">`;
-    const driverPhoto = { max_verstappen: 'verstappen', piastri: 'piastri', hamilton: 'singapour',
-      leclerc: 'spielberg', antonelli: 'antonelli', norris: 'silverstone', russell: 'silverstone' };
     const teamPhoto = { mclaren: 'piastri', ferrari: 'sakhir', mercedes: 'antonelli', red_bull: 'verstappen' };
     function storyArt(team, tags, i) {
       // Si la photo de l’éditeur est indisponible, privilégier les pilotes cités.
-      const photo = tags.drivers.length === 1 && driverPhoto[tags.drivers[0]];
-      if (photo) return art(photo);
       const people = tags.drivers.map(driver).filter((d) => d && F1.visuals.portrait(d.id)).slice(0, 2);
       if (people.length) return `<div class="pit-press">${people.map(face).join('')}</div>`;
       return art(teamPhoto[team] || (i % 2 ? 'silverstone' : 'zandvoort'));
@@ -223,30 +219,7 @@
       const start = first.getMonth() === r.date.getMonth() ? first.getDate() : day(first);
       return (first.toDateString() === r.date.toDateString() ? '' : start + ' – ') + time(r.date, { day: 'numeric', month: 'long', year: 'numeric' });
     }
-    const gallery = [
-      ['spielberg', 'Spielberg 2023'], ['singapour', 'Singapour 2026'],
-      ['zandvoort', 'Zandvoort 2026'], ['monza', 'Monza 2026']
-    ];
-    let photoIndex = 0;
-    try {
-      const key = localStorage.getItem('pitwall:photo');
-      photoIndex = Math.max(0, gallery.findIndex(([id]) => id === key));
-    } catch { /* navigation privée */ }
-    function photoCredit() {
-      const [key, label] = gallery[photoIndex];
-      return `${icon('camera')}${label}<span> · © ${photos[key].by}</span>`;
-    }
-    function changePhoto(step) {
-      photoIndex = (photoIndex + step + gallery.length) % gallery.length;
-      const [key] = gallery[photoIndex];
-      const img = $('.pit-scene');
-      img.alt = photos[key].title;
-      img.src = `assets/photos/${key}.jpg`;
-      $('.pit-credit').innerHTML = photoCredit();
-      try { localStorage.setItem('pitwall:photo', key); } catch { /* navigation privée */ }
-    }
     function hero(s) {
-      const [key] = gallery[photoIndex];
       const r = s.pending || s.next || s.lastDone;
       if (!r) return empty('Le prochain calendrier sera publié ici.');
       const next = r === s.next;
@@ -255,14 +228,7 @@
       return `<section class="pit-hero"><div class="pit-wrap">
         <div class="pit-kicker"><span>${phase}</span><i></i>Manche ${pad(r.round)} / ${s.races.length}</div>
         <h1 class="${place.length > 13 ? 'long' : ''}">Grand Prix<br>${esc(place)} ${flag(r)}</h1>
-        <div class="pit-photo">
-          <img class="pit-scene" fetchpriority="high" src="assets/photos/${key}.jpg" alt="${photos[key].title}">
-          <div class="pit-gallery">
-            <button type="button" data-pit="photo-prev" aria-label="Photo précédente">${icon('prev')}</button>
-            <button type="button" class="pit-credit" data-action="credits" title="Voir les crédits photos" aria-live="polite">${photoCredit()}</button>
-            <button type="button" data-pit="photo-next" aria-label="Photo suivante">${icon('next')}</button>
-          </div>
-        </div>
+        ${F1.studio.hero(r.circuitId)}
         <div class="pit-when"><span>${icon('calendar')}${dateRange(r)}</span><i></i>${F1.atlas.has(r.circuitId)?`<button class="pw-hero-pin" data-atlas="${r.circuitId}">${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)} <b>3D</b></button>`:`<span>${icon('pin')}${esc(r.locality)}, ${esc(r.countryFr)}</span>`}</div>
         ${next ? `<div class="pit-count" data-cd="${r.date.getTime()}" aria-label="Compte à rebours avant le départ${estimate(s) ? ' estimé' : ''}" title="Départ${estimate(s) ? ' estimé' : ''} à ${time(r.date)}">
           ${['Jours', 'Heures', 'Minutes', 'Secondes'].map((u, i) => `<div><b data-u="${i}">00</b><small>${u}</small></div>`).join('')}</div>` : ''}
@@ -273,7 +239,7 @@
     function face(d) {
       const image = F1.visuals.portrait(d.id);
       return `<span class="pit-face" style="--team:${F1.teamColor(d.teamId)}">${esc(d.code)}
-        ${image ? `<img loading="lazy" src="${/^assets\/portraits\/[a-z_0-9]+\.jpg$/.test(image.img) ? esc(image.img) : url(image.img)}" alt="" onerror="this.remove()">` : ''}</span>`;
+        ${image ? `<img loading="lazy" src="${image.model||/^assets\/portraits\/[a-z_0-9]+\.jpg$/.test(image.img) ? esc(image.img) : url(image.img)}" alt="" onerror="this.remove()">` : ''}</span>`;
     }
     const sorted = (s, teams) => [...(teams ? s.teams : s.drivers).values()].sort((a, b) => b.points - a.points || a.position - b.position);
     const person = (s, d, teams = false) => {
@@ -730,8 +696,7 @@
       if (!el) return;
       switch (el.dataset.pit) {
         case 'search': search(); break;
-        case 'photo-prev': changePhoto(-1); break;
-        case 'photo-next': changePhoto(1); break;
+
         case 'team-prev': changeTeam(-1); break;
         case 'team-next': changeTeam(1); break;
         case 'close': $('#finder').close(); break;

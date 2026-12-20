@@ -39,17 +39,12 @@ async function check(gl) {
     });
     await p.goto(root.href,{waitUntil:'domcontentloaded'});
     await wait();
-    const checkPhoto=async(key,author)=>{
-      assert.equal(await p.getAttribute('.pit-scene','src'),'assets/photos/'+key+'.jpg');
+    const checkCircuit=async()=>{
+      assert.equal(await p.getAttribute('.pit-scene','src'),'assets/circuits/'+await p.getAttribute('.studio-home','data-home-track')+'.webp');
       await p.locator('.pit-scene').evaluate(img=>img.decode());
-      assert.ok((await p.textContent('.pit-credit')).includes(author));
     };
-    await checkPhoto('spielberg','Lukas Raich');
-    await shot('photo-home');
-    for(const [key,author] of [['singapour','Liauzh'],['zandvoort','Steffen Prößdorf'],['monza','Gzzz'],['spielberg','Lukas Raich'],['singapour','Liauzh']]){
-      await p.click('[data-pit=photo-next]');
-      await checkPhoto(key,author);
-    }
+    await checkCircuit();
+    await shot('circuit-home');
     await p.click('.pit-flash .arc-open');
     for(let i=0;i<5;i++){
       await p.click('[data-arc=group][data-group="'+i+'"]');
@@ -64,7 +59,7 @@ async function check(gl) {
     await p.waitForTimeout(250);await shot('arc-launcher');
     await p.keyboard.press('Escape');
     await p.reload({waitUntil:'domcontentloaded'});await wait();
-    await checkPhoto('singapour','Liauzh');
+    await checkCircuit();
     await p.click('.arc-pins a[href="#/manager/rd"]');
     await lab();
     assert.equal(await p.locator('[data-action=rd-buy]').count(),0);
@@ -237,8 +232,7 @@ async function check(gl) {
     await p.keyboard.press('Escape');
     await p.evaluate(()=>{location.hash='#/';});
     await p.waitForSelector('.pit-hero');
-    await p.click('[data-pit=photo-prev]');
-    await checkPhoto('spielberg','Lukas Raich');
+    await checkCircuit();
     await p.waitForTimeout(350);
     await shot('arc-phone');
     for (const selector of ['.pw-model','.pw-poster img']) {
