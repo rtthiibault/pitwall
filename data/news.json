@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T17:46:16.167Z",
+ "updated": "2026-12-20T18:16:20.348Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T18:16:16.167Z",
+ "next": "2026-12-20T18:46:20.348Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_16rep3i",
+   "timestamp": "2026-12-20T18:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le Top 50 AUTOhebdo des pilotes 2026 – 40e à 36e : de Earl Bamber à Rafael Câmara",
+   "summary": "Méthode de notation : Les journalistes de la rédaction d’AUTOhebdo ont chacun donné leur top 50 à partir d’une liste prédéfinie de 110 noms. Le pilote placé en première position inscrit 50 points jusqu’au cinquantième, qui marque un point. La moyenne des…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/actu-auto/top-50-autohebdo/le-top-50-autohebdo-des-pilotes-2026-40e-a-36e-de-earl-bamber-a-rafael-camara.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Top-50-Article-2-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T18:16:20.348Z"
+  },
   {
    "id": "news_mfk869",
    "timestamp": "2026-12-20T17:04:00.000Z",
@@ -830,19 +843,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_61_.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T11:35:04.141Z"
-  },
-  {
-   "id": "news_rkkkzb",
-   "timestamp": "2026-12-18T11:00:49.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Mercedes avait ciblé 2026 comme \"son année\" en pleine galère de l'effet de sol",
-   "summary": "Toto Wolff a révélé que Mercedes avait désigné la saison 2026 de Formule 1 comme \"son année\" durant sa période sans titre sous la réglementation à effet de sol. Les Flèches d'Argent ont largement dominé cette saison, décrochant un neuvième titre constructeurs…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mercedes-avait-cible-2026-son-annee/10883501/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T11:05:00.527Z"
   }
  ]
 }
