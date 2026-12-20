@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T08:14:33.342Z",
+ "updated": "2026-12-20T08:44:37.516Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T08:44:33.342Z",
+ "next": "2026-12-20T09:14:37.516Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 50
+   "n": 51
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1porttt",
+   "timestamp": "2026-12-20T08:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "Wolff a finalement tiré son épingle du jeu après avoir manqué Verstappen",
+   "summary": "David Coulthard estime que Toto Wolff a finalement bénéficié d'un concours de circonstances particulièrement favorable malgré son incapacité à recruter Max Verstappen pour Mercedes en 2014. L'ancien pilote de Formule 1 souligne que cet échec avait permis au…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-a-finalement-tire-son-epingle-du-jeu-apres-avoir-manque-verstappen,214367.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/wolff_9_-11.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T08:44:37.516Z"
+  },
   {
    "id": "news_1nppn8c",
    "timestamp": "2026-12-20T08:00:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_6_-31.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T06:34:22.151Z"
-  },
-  {
-   "id": "news_8i2ydj",
-   "timestamp": "2026-12-17T19:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Le revers : Oscar Piastri",
-   "summary": "Alerte enlèvement ! Si vous croisez un flegmatique Australien vêtu de papaye, n’intervenez pas seul et prévenez immédiatement Zak Brown et Andrea Stella. Car les patrons de McLaren ont passé l’année à se demander où était passé Oscar Piastri. Flamboyant sur…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-revers-oscar-piastri.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Oscar-Piastri-1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-17T19:01:48.725Z"
   }
  ]
 }
