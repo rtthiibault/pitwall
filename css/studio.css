@@ -90,3 +90,55 @@
 .mark-neural:before{background:radial-gradient(ellipse at 90% 120%,#6147fe,transparent 65%),radial-gradient(ellipse at -5% -20%,#2f87a4,transparent 55%)}
 .mark-neural strong{font-weight:400}.mark-neural span{font-size:.64em;vertical-align:top;margin-left:4px;color:#fff}
 @media(max-width:500px){.partners-nav button{font-size:12px;padding:10px 5px}.partners-nav>div{gap:4px}.brand-sign svg{width:40px}}
+
+/* Atelier de l’écurie */
+#app .fm .atelier{--line:#ffffff20;overflow:hidden;border:1px solid var(--line)!important;border-radius:14px!important;background:#101721!important;margin:0 0 16px}
+.atelier header,.flow-panel{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 20px}
+.atelier header{background:linear-gradient(112deg,color-mix(in srgb,var(--paint) 19%,#101722),#101722 70%);border-bottom:1px solid var(--line)}
+.atelier header b{font:900 italic 19px Archivo,sans-serif}
+.atelier header em{margin-left:10px;color:var(--paint);text-transform:uppercase;font-size:15px}
+.atelier small{font-size:13px;color:#c1cedc}
+.atelier-view{position:relative;width:100%;min-width:0;aspect-ratio:2.68;min-height:188px;overflow:hidden;background:repeating-linear-gradient(90deg,transparent 0 60px,#fff1 61px),radial-gradient(ellipse at bottom,#34475e,#090f1a)}
+.atelier-wait{position:absolute;inset:0;display:grid;place-items:center}
+.atelier-wait svg.car{width:74%;height:auto}
+.studio-ready .atelier-wait{visibility:hidden}
+.atelier-view .studio-controls{right:10px;bottom:9px}
+.flow-panel{border-top:1px solid var(--line);gap:24px}
+.flow-panel strong{display:block;font-size:17px;margin-top:3px}
+.flow-panel output{font-variant-numeric:tabular-nums;color:#ffca66;margin-left:6px}
+.flow-adjust{flex:1;min-width:110px}
+.flow-adjust div{position:relative;padding:0 9px;background:#060b12;border-radius:9px;margin:6px 0}
+.flow-adjust i{position:absolute;top:0;bottom:0;background:#2afdaa77;box-shadow:0 0 12px #00db8350;border-radius:7px;pointer-events:none}
+.flow-adjust input{position:relative;width:calc(100% + 18px);height:26px;margin:0 -9px;vertical-align:middle;accent-color:#ffc857;cursor:pointer;background:transparent}
+.flow-adjust small{display:flex;justify-content:space-between}
+.flow-panel button{display:block;color:white;background:#ffffff0b;border:1px solid #fff3;border-radius:6px;font-size:13px;font-weight:650;padding:7px 10px;margin-top:5px}
+.flow-panel button:hover{background:#ffffff20}
+.flow-help{color:#bac6d5;font-size:13px;margin:12px 0 24px;line-height:1.55}.flow-help summary{cursor:pointer}
+#app .fm .atelier .arc-zones{pointer-events:auto;position:static;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:10px}
+#app .fm .atelier .arc-zones button{width:100%;min-width:0;align-items:center;white-space:normal;overflow-wrap:anywhere;border-radius:8px!important;background:#1a222f!important}
+#app .fm .atelier .arc-zones button[aria-pressed=true]{background:color-mix(in srgb,var(--paint) 16%,#101721)!important;border-color:var(--paint)!important;transform:none}
+#app .fm .atelier .arc-zones button[aria-pressed=true] i{background:var(--paint)}
+#app .fm .atelier .arc-zones button span{font-size:14px}
+#app .fm .aes-row .aes{border-radius:10px!important;transition:background .16s}
+#app .fm .aes-row .aes.sel{background:color-mix(in srgb,var(--tc) 14%,#101721)!important}
+@media(max-width:1020px){
+ #app .fm .atelier .arc-zones{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .flow-panel{flex-wrap:wrap;gap:10px}.flow-adjust{flex-basis:100%;order:3}
+}
+@media(max-width:620px){
+ .atelier header,.flow-panel{padding:10px 12px;gap:6px;flex-wrap:wrap}
+ .atelier header b,.flow-panel strong{font-size:15px}
+ .atelier header em,.atelier small{font-size:11px}
+ .atelier-view .studio-controls{bottom:2px;right:4px;padding:1px}
+ .atelier-view .studio-controls button{min-height:30px}
+ #app .fm .atelier .arc-zones button span{font-size:12px}
+ #app .fm .atelier .arc-zones button{gap:4px;padding:6px!important}
+ #app .fm .atelier .arc-zones{padding:5px;gap:4px}
+ .flow-panel>div:last-child{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;order:4;flex-wrap:wrap}
+ .flow-panel button{font-size:12px}
+}
+.paint-drawer{margin:12px 0;border:1px solid #fff2;background:#101721;border-radius:10px}
+.paint-drawer summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;padding:15px;font-weight:650;font-size:15px}
+.paint-drawer summary b{color:#bed0e6;font-size:13px;font-weight:500;text-align:right}
+.paint-drawer[open] summary{border-bottom:1px solid #ffffff20}
+.atelier.garage-scene .studio-controls button svg{width:16px;height:16px}

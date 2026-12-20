@@ -29,17 +29,29 @@
   async function mount(app,low){
     const token=++epoch;
     stop?.();stop=null;
-    const host=app.querySelector('[data-home-track],[data-wall]');
+    const host=app.querySelector('[data-home-track],[data-wall],[data-atelier]');
     if(!host||F.car3d?.supported===false)return;
     try{
-      const {create}=await import('./studio-view.js'+search);
+      const factory=host.dataset.atelier;
+      const {create}=await import((factory?'./atelier-view.js':'./studio-view.js')+search);
+      if(factory){
+        const {team,livery}=JSON.parse(decodeURIComponent(factory));
+        if(!F.car3d)await import('./car3d.js'+search);
+        if(!F.car3d?.supported)return;
+        if((livery?.skin||!F.car3d.dedicated(team))&&!F.car3d.ready)await new Promise((ok,fail)=>{
+          const done=()=>{clearTimeout(timer);ok();};
+          const timer=setTimeout(()=>{window.removeEventListener('car3d-ready',done);fail(Error('Chargement du châssis'));},30000);
+          window.addEventListener('car3d-ready',done,{once:true});F.car3d.prepare();
+        });
+        await F.car3d.ensure(team);
+      }
       if(token!==epoch||!host.isConnected)return;
       const surface=host.querySelector('.studio-surface'),controls=host.querySelector('.studio-controls');
       const view=create(host,surface,low);
       let frame,last=0,visible=true,paused=reduced.matches,closed=false;
       const pause=controls.querySelector('[data-studio=pause]');
       function label(){
-        pause.textContent=paused?'▶︎':'Ⅱ';
+        pause.innerHTML=`<svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="${paused?'M4 2L14 8 4 14Z':'M3 2h3v12H3zM10 2h3v12h-3z'}"/></svg>`;
         pause.setAttribute('aria-label',paused?'Animer la scène':'Suspendre l’animation');
       }
       function paint(dt){
@@ -66,6 +78,7 @@
         if(cmd==='camera'){controls.querySelector('span').textContent=view.next();paint(0);}
         if(cmd==='pause'){paused=!paused;label();resume();}
       };
+      if(factory)host.addEventListener('flow',e=>{if(!closed){view.adjust(e.detail);paint(0);}});
       stop=close;
       view.canvas.addEventListener('webglcontextlost',()=>{if(!closed)close();});
       document.addEventListener('visibilitychange',resume);reduced.addEventListener('change',motion);

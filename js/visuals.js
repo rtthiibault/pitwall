@@ -124,6 +124,8 @@
       <path d="M562 118 C571 118 579 123 579 129 L579 148 L562 148 Z" fill="${L.body}"/>
       <path d="M562 118 C571 118 579 123 579 129 L579 148 L562 148 Z" fill="url(#${id}b)"/>
 
+      ${opts.sponsor?.main?`<image href="${F1.partners.decal(opts.sponsor.main)?.toDataURL()}" x="201" y="85" width="93" height="31"/>`:''}
+      ${opts.sponsor?.sub?`<image href="${F1.partners.decal(opts.sponsor.sub,true)?.toDataURL()}" x="41" y="53" width="27" height="27"/>`:''}
       ${wheel(130, 116, opts.spin, id, opts.compound || '#E10600')}
       ${wheel(455, 116, opts.spin, id, opts.compound || '#E10600')}
     </svg>`;
