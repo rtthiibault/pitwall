@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T10:14:50.521Z",
+ "updated": "2026-12-20T10:44:54.734Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T10:44:50.521Z",
+ "next": "2026-12-20T11:14:54.734Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 48
+   "n": 47
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_cfeoo4",
+   "timestamp": "2026-12-20T10:30:04.000Z",
+   "category": "PADDOCK",
+   "title": "La longue histoire de la Mercedes DTM de Max Verstappen",
+   "summary": "Max Verstappen possède désormais, comme Fernando Alonso, une voiture catégorisée Class 1. L'équipe Motopark a acheté pour le Néerlandais une Mercedes C63 DTM de la saison 2018, l'a préparée, l'a décorée aux couleurs de Verstappen Racing et a effectué un…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/dtm/news/la-longue-histoire-de-la-mercedes-dtm-de-max-verstappen/10883963/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwKDY/s6/max-verstappen-au-volant-d-une-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T10:44:54.734Z"
+  },
+  {
+   "id": "news_1t2o7yj",
+   "timestamp": "2026-12-20T10:29:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan de la saison F1 2026 - Williams : le poids des erreurs, une année perdue",
+   "summary": "Cinquième du championnat du monde des constructeurs en 2025 avec 137 points et deux podiums, Williams F1 abordait la révolution réglementaire de 2026 avec de grandes ambitions. Mais l'écurie britannique a finalement vécu une véritable désillusion, terminant…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-williams-le-poids-des-erreurs-une-annee-perdue,214442.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_36_-5.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T10:44:54.734Z"
+  },
   {
    "id": "news_1wqz2zs",
    "timestamp": "2026-12-20T10:00:00.000Z",
@@ -804,32 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202512070140_hires_jpeg_24bit_rgb.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T08:04:32.054Z"
-  },
-  {
-   "id": "news_3fqndu",
-   "timestamp": "2026-12-18T06:44:00.000Z",
-   "category": "PADDOCK",
-   "title": "Officiel : Browning garde son poste chez Williams F1 en 2027",
-   "summary": "Williams F1 a confirmé que Luke Browning resterait pilote de réserve pour la saison 2027. Parallèlement à ce rôle, le Britannique fera ses débuts aux 24 Heures de Daytona avec Action Express Racing. Promu pilote de réserve en 2026, il a accumulé un kilométrage…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-browning-garde-son-poste-chez-williams-f1-en-2027,214463.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/luke_browning_to_continue_as_atlassian_williams_f1_team_reserve_driver_for_2027_alongside_24_hours_of_daytona.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T07:04:25.423Z"
-  },
-  {
-   "id": "news_1xar6j4",
-   "timestamp": "2026-12-18T06:43:46.000Z",
-   "category": "PADDOCK",
-   "title": "Jack Doohan décroche un baquet d'usine Toyota en Super GT",
-   "summary": "L'ancien pilote de Formule 1 Jack Doohan disputera une saison complète avec Toyota dans le championnat japonais de Super GT. L'Australien pilotera une Toyota Supra du Team SARD dans la catégorie reine, le GT500. Il partagera la voiture n°39 avec le champion…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/supergt/news/jack-doohan-baquet-super-gt-2027-contrat-usine-toyota/10883598/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T07:04:25.423Z"
   }
  ]
 }
