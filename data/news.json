@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T11:45:02.740Z",
+ "updated": "2026-12-20T12:15:06.770Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-20T12:15:02.740Z",
+ "next": "2026-12-20T12:45:06.770Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -11,8 +11,8 @@
   },
   {
    "name": "Nextgen-Auto",
-   "ok": true,
-   "n": 45
+   "ok": false,
+   "err": "HTTP 415"
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_grgiup",
+   "timestamp": "2026-12-20T12:00:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan F1 2026 – La révolution : La réglementation 2026",
+   "summary": "Elle faisait peur à tout le monde, cette nouvelle ère réglementaire. Entre une aérodynamique profondément remaniée, des monoplaces plus compactes et un moteur à moitié électrique, c’est un chantier colossal qui attendait les pilotes, mais surtout les…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-revolution-la-reglementation-2026.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Russell-Verstappen.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-20T12:15:06.770Z"
+  },
   {
    "id": "news_dduqfj",
    "timestamp": "2026-12-20T11:00:00.000Z",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/isack-hadjar-aucun-plaisir-parcours-avant-f1/10882535/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/YK13DAO0/s6/isack-hadjar-red-bull-racing-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T08:04:32.054Z"
-  },
-  {
-   "id": "news_wegsl9",
-   "timestamp": "2026-12-18T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Russell, le pétard mouillé",
-   "summary": "Le coup de pied au fond de la piscine devra être sacrément puissant durant l’hiver pour que George Russell revoie la surface sous laquelle Kimi Antonelli, marchant sur l’eau, lui maintient la tête depuis de longs mois. Asphyxié, le n°63 doit puiser dans ses…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-russell-le-petard-mouille.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/09/DPPI_00126018_2876.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T08:04:32.054Z"
   }
