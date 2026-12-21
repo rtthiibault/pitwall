@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T13:50:25.068Z",
+ "updated": "2026-12-21T14:20:28.399Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T14:20:25.068Z",
+ "next": "2026-12-21T14:50:28.399Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_8aie3",
+   "timestamp": "2026-12-21T13:58:12.000Z",
+   "category": "TECHNIQUE",
+   "title": "Aston Martin annonce le départ d’Andy Cowell et l’arrivée d’un nouveau directeur technique dédié au moteur",
+   "summary": "Directeur technique en charge de l’intégration et de la performance du groupe propulseur, tel est l’intitulé du rôle de David George en vue de la saison 2027 de F1 aux côtés d’Aston Martin à partir du mois de janvier. Directeur de la stratégie, Andy Cowell…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/aston-martin-annonce-le-depart-dandy-cowell-et-larrivee-dun-nouveau-directeur-technique-dedie-au-moteur.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/a0c0accc-3ff7-f00f-194c-0c8d62096118.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T14:20:28.399Z"
+  },
   {
    "id": "news_1hy1wcw",
    "timestamp": "2026-12-21T13:43:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1401506_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-19T09:39:41.591Z"
-  },
-  {
-   "id": "news_1lz3wpm",
-   "timestamp": "2026-12-19T09:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Où en est le Red Bull Junior Team en 2027 ?",
-   "summary": "Depuis l’arrivée de Laurent Mekies à la tête de l’écurie Red Bull, et depuis le départ d’Helmut Marko du giron, la politique de la formation autrichienne a quelque peu changé. Il serait galvaudé de parler d’assouplissement, mais le fait est que la stabilité…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/monoplace/formule-2/ou-en-est-le-red-bull-junior-team-en-2027.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/theophile-nael-red-bull.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T09:09:36.984Z"
   }
  ]
 }
