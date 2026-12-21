@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T09:49:33.786Z",
+ "updated": "2026-12-21T10:19:38.968Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T10:19:33.786Z",
+ "next": "2026-12-21T10:49:38.968Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 43
+   "n": 45
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1gtt2c4",
+   "timestamp": "2026-12-21T10:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "Après Musk et Clarkson, Joe Rogan s'en prend à son tour à Hamilton",
+   "summary": "Les récentes déclarations de Lewis Hamilton au sujet des inégalités dans le monde et de l'immense fortune d'Elon Musk continuent de susciter de vives réactions, bien au-delà du paddock de la Formule 1. Après une confrontation publique avec le milliardaire…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/apres-musk-et-clarkson-joe-rogan-s-en-prend-a-son-tour-a-hamilton,214532.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari0_11_-14.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T10:19:38.968Z"
+  },
   {
    "id": "news_1ugk99o",
    "timestamp": "2026-12-21T09:33:04.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_62_.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T16:36:01.256Z"
-  },
-  {
-   "id": "news_af1426",
-   "timestamp": "2026-12-18T15:22:33.000Z",
-   "category": "TECHNIQUE",
-   "title": "Ferrari juge sa dernière évolution inutile et peut-être coûteuse pour 2027",
-   "summary": "Ferrari a introduit cinq évolutions majeures au cours de la saison 2026 de Formule 1 : quatre sur le châssis, auxquelles s'ajoute le package de Monza, qui ne se limitait pas à une configuration à faible traînée puisqu'il concernait surtout le turbo et l'unité…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/ferrari-derniere-evolution-inutile-peut-etre-couteuse-pour-2027/10883610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyv50/s6/lewis-hamilton-ferrari.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T15:35:53.001Z"
   }
  ]
 }
