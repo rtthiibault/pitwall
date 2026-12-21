@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T08:19:23.087Z",
+ "updated": "2026-12-21T08:49:26.817Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T08:49:23.087Z",
+ "next": "2026-12-21T09:19:26.817Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 42
+   "n": 44
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_9q2732",
+   "timestamp": "2026-12-21T08:30:11.000Z",
+   "category": "PADDOCK",
+   "title": "Le patron de Ferrari a trois axes de progression pour 2027",
+   "summary": "Le directeur général de Ferrari, Benedetto Vigna, qui assure désormais l'intérim à la tête de l'écurie depuis la démission de Frédéric Vasseur lundi dernier, a fixé le cap que devra suivre la Scuderia en 2027. Le message de Vigna est simple : Ferrari doit…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/trois-axes-progression-ferrari-2027/10884014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T08:49:26.817Z"
+  },
+  {
+   "id": "news_7ampaw",
+   "timestamp": "2026-12-21T08:09:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Enfin de bonnes nouvelles pour 2027 du côté du moteur Honda F1",
+   "summary": "Honda a arrêté les spécifications du groupe propulseur qui équipera les monoplaces d'Aston Martin F1 lors du premier Grand Prix de la saison 2027 à Bahreïn. Yoichiro Fukao, qui a pris la direction du programme moteur de Formule 1 du constructeur japonais au…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/enfin-de-bonnes-nouvelles-pour-2027-du-cote-du-moteur-honda-f1,214500.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin2_4_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T08:49:26.817Z"
+  },
   {
    "id": "news_1k53pa9",
    "timestamp": "2026-12-21T07:32:00.000Z",
@@ -802,32 +828,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-limbroglio-le-podium-de-monaco.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Podium-Monaco.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T14:05:40.490Z"
-  },
-  {
-   "id": "news_u2cu68",
-   "timestamp": "2026-12-18T13:49:54.000Z",
-   "category": "PADDOCK",
-   "title": "On en sait plus sur le roulage de Max Verstappen à Portimão",
-   "summary": "Le test de Max Verstappen dans une Mercedes Class 1 aux couleurs de Verstappen Racing a beaucoup fait parler. Selon les informations de Motorsport-Total.com, il s'agit bien d'une voiture engagée lors de la saison 2018 du DTM, qui se trouvait dernièrement dans…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/dtm/news/max-verstappen-roulage-portimao-dtm-f3-explications/10883750/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EkApY/s6/max-verstappen-dans-une-merced.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T14:05:40.490Z"
-  },
-  {
-   "id": "news_1d8q8i2",
-   "timestamp": "2026-12-18T13:36:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Coulthard reproche à la F1 d'avoir laissé se produire ce que tout le monde avait prédit",
-   "summary": "David Coulthard regrette l'entêtement dont ont fait preuve les dirigeants de la Formule 1 et de la FIA au moment de l'introduction de la nouvelle réglementation technique de 2026. L'ancien pilote écossais estime que les difficultés rencontrées en début de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/coulthard-reproche-a-la-f1-d-avoir-laisse-se-produire-ce-que-tout-le-monde,214341.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1399852_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T14:05:40.490Z"
   }
