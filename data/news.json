@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T15:50:38.798Z",
+ "updated": "2026-12-21T16:20:42.324Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T16:20:38.798Z",
+ "next": "2026-12-21T16:50:42.324Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 44
+   "n": 45
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1zwc41",
+   "timestamp": "2026-12-21T16:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Haas : les limites d'un modèle avec les moyens du bord",
+   "summary": "Haas F1 a terminé la saison 2026 à la septième place du championnat du monde des constructeurs avec 32 points, préservant de justesse son avantage sur Audi après avoir pourtant occupé la quatrième position en début d'année. Si l'écurie américaine avait…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-haas-les-limites-d-un-modele-avec-les-moyens-du-bord,214462.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas1_10_-8.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T16:20:42.324Z"
+  },
   {
    "id": "news_13xbhcu",
    "timestamp": "2026-12-21T14:50:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YBeAnyn2/s6/david-coulthard-mclaren-mp4-17-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-19T10:40:06.112Z"
-  },
-  {
-   "id": "news_1swxylz",
-   "timestamp": "2026-12-19T10:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Le faux départ : Cadillac",
-   "summary": "C’était là un bel exemple du rêve américain. Haas avait frappé très fort à ses débuts en Formule 1 en 2016, grâce à Romain Grosjean, surprenant sixième en Australie. Un début en fanfare que Cadillac savait très difficile à imiter. L’arrivée des Américains sur…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-faux-depart-cadillac.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Cadillac-Abou-Dhabi.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T10:10:02.448Z"
   }
  ]
 }
