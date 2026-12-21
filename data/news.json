@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T09:19:30.378Z",
+ "updated": "2026-12-21T09:49:33.786Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T09:49:30.378Z",
+ "next": "2026-12-21T10:19:33.786Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 44
+   "n": 43
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ugk99o",
+   "timestamp": "2026-12-21T09:33:04.000Z",
+   "category": "PADDOCK",
+   "title": "Essais hivernaux F1 2027 : les dates et toutes les infos",
+   "summary": "C'est le traditionnel lever de rideau d'une nouvelle saison : les essais hivernaux 2027 de Formule 1 permettront aux nouvelles monoplaces de rouler ensemble pour la première fois. Pilotes et écuries mettront à profit ce temps de roulage limité pour reprendre…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/essais-hivernaux-f1-2027-dates-infos/10884061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVoEWvY/s6/cadillac-pushed-down-the-pit-l.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T09:49:33.786Z"
+  },
+  {
+   "id": "news_oszav8",
+   "timestamp": "2026-12-21T09:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari : Horner traîne un passif, 'certains en F1 espèrent qu'il ne reviendra pas'",
+   "summary": "Alors que Ferrari étudie les différentes options qui s'offrent à elle pour remplacer Frédéric Vasseur à la tête de son écurie de Formule 1, Johnny Herbert estime qu'un éventuel recrutement de Christian Horner soulèverait plusieurs interrogations quant à la…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-horner-traine-un-passif-certains-en-f1-esperent-qu-il-ne-reviendra-pas,214526.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull0_33_-5.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T09:49:33.786Z"
+  },
+  {
+   "id": "news_1lz4roq",
+   "timestamp": "2026-12-21T09:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Nikola Tsolov fête ses 20 ans, quelles sont ses chances d’être promu en Formule 1 ?",
+   "summary": "« C’est lui qui fait la différence. Nous faisons ce qu’il faut, nous lui fournissons une bonne voiture, mais c’est lui qui fait la différence. Il fait tout avec une telle facilité, et cela surprend tout le monde. Et pour être honnête, j’espère vraiment qu’il…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/nikola-tsolov-fete-ses-20-ans-quelles-sont-ses-chances-detre-promu-en-formule-1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Nikola-Tsolov.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T09:49:33.786Z"
+  },
   {
    "id": "news_9q2732",
    "timestamp": "2026-12-21T08:30:11.000Z",
@@ -791,45 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/01QNyv50/s6/lewis-hamilton-ferrari.jpg",
    "impact": null,
    "firstSeen": "2026-12-18T15:35:53.001Z"
-  },
-  {
-   "id": "news_1lfh93w",
-   "timestamp": "2026-12-18T15:17:00.000Z",
-   "category": "PADDOCK",
-   "title": "Une affaire judiciaire refait surface pour la famille Antonelli",
-   "summary": "Alors que Kimi Antonelli s'apprête à célébrer son premier titre de champion du monde de Formule 1 avec ses supporters italiens à Imola, son père Marco se retrouve rattrapé par une affaire judiciaire remontant au Grand Prix d'Émilie-Romagne de 2025. L'homme…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-affaire-judiciaire-refait-surface-pour-la-famille-antonelli,214473.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460719_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T15:35:53.001Z"
-  },
-  {
-   "id": "news_r00ti2",
-   "timestamp": "2026-12-18T14:29:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 signe un pilote italien prometteur de 18 ans et l'envoie en F3 pour 2027",
-   "summary": "Audi F1 a annoncé le recrutement dans son programme de jeunes pilotes d'Emanuele Olivieri, qui a remporté cette année la Formule Régionale Européenne, l'importante FREC qui est un bon tremplin vers la F3 puis la F2 pour les pilotes qui s'y illustrent. Le jeune…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-signe-un-pilote-italien-prometteur-de-18-ans-et-l-envoie-en-f3-pour,214478.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hz0thngw0aekbfz.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T15:05:48.999Z"
-  },
-  {
-   "id": "news_1c2ocgb",
-   "timestamp": "2026-12-18T14:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – L’imbroglio : Le podium de Monaco",
-   "summary": "Qui a dit que l’on était promis à un ennui mortel devant le Grand Prix de Monaco, et que la course n’était qu’une procession découlant de l’ordre de départ, fixé par la qualification la plus attendue de l’année ? Alors que la F1 avait tenté de dynamiser…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-limbroglio-le-podium-de-monaco.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Podium-Monaco.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-18T14:05:40.490Z"
   }
  ]
 }
