@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T12:50:17.444Z",
+ "updated": "2026-12-21T13:20:21.242Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T13:20:17.444Z",
+ "next": "2026-12-21T13:50:21.242Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 45
+   "n": 46
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_lstyby",
+   "timestamp": "2026-12-21T13:04:00.000Z",
+   "category": "PADDOCK",
+   "title": "Aston Martin F1 annonce un renfort technique majeur et le départ de Cowell",
+   "summary": "Aston Martin F1 poursuit la restructuration de sa direction technique à l'approche de la saison 2027, avec l'annonce ce lundi du recrutement de David George au poste de directeur technique chargé de l'intégration et des performances du groupe propulseur. Fort…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-annonce-un-renfort-technique-majeur-et-le-depart-de-cowell,214542.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/a0c0accc-3ff7-f00f-194c-0c8d62096118.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T13:20:21.242Z"
+  },
+  {
+   "id": "news_5yc57t",
+   "timestamp": "2026-12-21T13:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Tous les Grands Prix de F1 se sont disputés à guichets fermés en 2026",
+   "summary": "Malgré un Grand Prix de moins qu’en 2025, la Formule 1 a indiqué avoir accueilli 7,2 millions de spectateurs sur ses circuits en 2026, un chiffre en hausse de 6%. Surtout, les 23 rendez-vous de l’année ont été à guichets fermés, signe de l’attractivité sans…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/tous-les-grands-prix-de-f1-se-sont-disputes-a-guichets-fermes-en-2026.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_2719-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T13:20:21.242Z"
+  },
   {
    "id": "news_pkuskx",
    "timestamp": "2026-12-21T12:21:00.000Z",
@@ -804,32 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi1_110_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-19T08:39:31.225Z"
-  },
-  {
-   "id": "news_e2rovm",
-   "timestamp": "2026-12-19T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Exclusif – Emanuele Olivieri, nouveau pilote de l’académie Audi F1 : « J’ai toujours été l’outsider »",
-   "summary": "Félicitations Emanuele, vous rejoignez ART Grand Prix en Formule 3 pour la saison 2027 en plus de rejoindre le programme Audi. Que peut-on vous souhaiter ? Je suis extrêmement reconnaissant envers ART de m’offrir l’opportunité de courir avec eux en F3 l’an…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/monoplace/formule-3/exclusif-emanuele-olivieri-nouveau-pilote-de-lacademie-audi-f1-jai-toujours-ete-loutsider.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/4e992fc2-bfe0-450f-ab56-1c41ca7d7a47.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T08:09:26.780Z"
-  },
-  {
-   "id": "news_wxo57u",
-   "timestamp": "2026-12-19T07:31:56.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull recrute un nouveau talent néerlandais pour son programme junior",
-   "summary": "Sacré champion d'Espagne de Formule 4, Kasper Schormans est le dernier pilote en date à rejoindre le programme de développement de Red Bull, qui vise à accompagner de jeunes talents vers la Formule 1. Il est le deuxième Néerlandais à intégrer le Red Bull…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/red-bull-recrute-nouveau-talent-neerlandais-programme-junior/10883855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7Bkgr2/s6/kasper-schormans-red-bull-juni.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T07:39:22.144Z"
   }
  ]
 }
