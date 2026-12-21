@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T13:20:21.242Z",
+ "updated": "2026-12-21T13:50:25.068Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T13:50:21.242Z",
+ "next": "2026-12-21T14:20:25.068Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1hy1wcw",
+   "timestamp": "2026-12-21T13:43:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Le show Max Verstappen' : le rêve d'un final spectaculaire aux 24h de Daytona",
+   "summary": "Pour ses débuts très attendus aux 24 Heures de Daytona en janvier, Max Verstappen pourrait se voir confier la responsabilité de disputer les deux dernières heures de course au volant de la Mercedes-AMG GT3 Evo qu'il partagera avec Dani Juncadella et Jules…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-show-max-verstappen-le-reve-d-un-final-spectaculaire-aux-24h-de-daytona,214535.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/verstappen-daytona_4_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T13:50:25.068Z"
+  },
+  {
+   "id": "news_4auafg",
+   "timestamp": "2026-12-21T13:34:11.000Z",
+   "category": "TECHNIQUE",
+   "title": "Andy Cowell quitte Aston Martin, un ex-ingénieur Honda arrive",
+   "summary": "Aston Martin a recruté l'ancien ingénieur de Honda F1, David George, pour renforcer l'intégration de son unité de puissance, au moment où Andy Cowell, ancien directeur d'équipe, quitte la structure de Silverstone. Ancien patron de Mercedes HPP, Cowell avait…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/andy-cowell-quitte-aston-martin-recrutement-ex-ingenieur-honda/10884216/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDrpP0/s6/david-george-aston-martin.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T13:50:25.068Z"
+  },
   {
    "id": "news_lstyby",
    "timestamp": "2026-12-21T13:04:00.000Z",
@@ -804,32 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/theophile-nael-red-bull.jpg",
    "impact": null,
    "firstSeen": "2026-12-19T09:09:36.984Z"
-  },
-  {
-   "id": "news_11cqfgm",
-   "timestamp": "2026-12-19T09:00:04.000Z",
-   "category": "PADDOCK",
-   "title": "Horner, Rivola, Stella : la seule question que Ferrari doit se poser",
-   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. Dans les jours qui ont suivi l'annonce du départ de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/horner-rivola-stella-seule-question-que-ferrari-doit-se-poser/10883667/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEop7wY/s6/le-logo-ferrari-sur-la-livree--3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T09:09:36.984Z"
-  },
-  {
-   "id": "news_u7b3ip",
-   "timestamp": "2026-12-19T08:17:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Audi F1 va s'inspirer de l'astuce moteur controversée de Mercedes et Red Bull",
-   "summary": "Audi entend profiter des modifications apportées à la réglementation technique de la Formule 1 en matière de taux de compression pour améliorer les performances de son moteur en 2027, en exploitant une marge de développement dont Mercedes et Red Bull avaient…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-va-s-inspirer-de-l-astuce-moteur-controversee-de-mercedes-et-red-bull,214477.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi1_110_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T08:39:31.225Z"
   }
  ]
 }
