@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T11:50:08.867Z",
+ "updated": "2026-12-21T12:20:13.532Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T12:20:08.867Z",
+ "next": "2026-12-21T12:50:13.532Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 45
+   "n": 44
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ivyzi9",
+   "timestamp": "2026-12-21T12:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "Franco Colapinto présent au jubilé de Carlos Tévez aux côtés de légendes du football mondial",
+   "summary": "Lionel Messi, Rio Ferdinand, Ryan Giggs, Patrice Evra ou encore Sergio Aguëro… les légendes du football ne manquaient pas à l’occasion du jubilé de fin de carrière de Carlos Tévez. Attaquant argentin de 42 ans, celui que l’on surnomme d’Apache est passé par…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/franco-colapinto-present-au-jubile-de-carlos-tevez-aux-cotes-de-legendes-du-football-mondial.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/08/Franco-Colapinto-2027.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T12:20:13.532Z"
+  },
   {
    "id": "news_1bxar0z",
    "timestamp": "2026-12-21T11:37:00.000Z",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/cadillac-ouvre-usine-moteur-v8-2030/10883850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/l-usine-moteur-de-general-moto-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T07:39:22.144Z"
-  },
-  {
-   "id": "news_x6i8e6",
-   "timestamp": "2026-12-19T07:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Des attaques 'absurdes' contre Antonelli : Wolff assure que Kimi ne fait pas de politique",
-   "summary": "Toto Wolff a pris la défense de Kimi Antonelli après la polémique suscitée en Italie par un message vidéo adressé à la Première ministre Giorgia Meloni et aux participants d'un festival organisé par son parti politique. Le directeur de Mercedes F1 juge…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/des-attaques-absurdes-contre-antonelli-wolff-assure-que-kimi-ne-fait-pas-de,214491.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1394654_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-19T07:39:22.144Z"
   }
