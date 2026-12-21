@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T16:50:45.851Z",
+ "updated": "2026-12-21T17:21:07.876Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T17:20:45.851Z",
+ "next": "2026-12-21T17:51:07.876Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_78y5lc",
+   "timestamp": "2026-12-21T17:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli fait chavirer 20 000 fans en Italie lors d'une journée inoubliable à Imola",
+   "summary": "Plus de 20 000 passionnés se sont réunis samedi 19 décembre sur le circuit d'Imola pour célébrer le titre mondial de Kimi Antonelli, premier pilote italien à décrocher la couronne en Formule 1 depuis Alberto Ascari en 1953. Malgré le brouillard et l'humidité…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-fait-chavirer-20-000-fans-en-italie-lors-d-une-journee-inoubliable-a,214544.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/antonelli-titre_30_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T17:21:07.876Z"
+  },
   {
    "id": "news_1zwc41",
    "timestamp": "2026-12-21T16:02:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/04/lance-stroll-dppi.jpg",
    "impact": null,
    "firstSeen": "2026-12-19T11:10:09.202Z"
-  },
-  {
-   "id": "news_1ojste7",
-   "timestamp": "2026-12-19T10:30:02.000Z",
-   "category": "PADDOCK",
-   "title": "Quand McLaren cachait un stéthoscope pour gagner du temps au stand !",
-   "summary": "La Formule 1 consiste à aller chercher des gains infimes partout où c'est possible. À une autre époque, McLaren en avait donné un bon exemple en trouvant le moyen de gagner du temps lors des ravitaillements, sans toucher au matériel imposé à toutes les…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/mclaren-astuce-stethoscope-ravitaillements-annees-2000/10883867/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBeAnyn2/s6/david-coulthard-mclaren-mp4-17-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T10:40:06.112Z"
   }
  ]
 }
