@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T11:19:46.732Z",
+ "updated": "2026-12-21T11:50:08.867Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-21T11:49:46.732Z",
+ "next": "2026-12-21T12:20:08.867Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 44
+   "n": 45
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1bxar0z",
+   "timestamp": "2026-12-21T11:37:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan de la saison F1 2026 - Oscar Piastri : le rapport de force défavorable s'est confirmé",
+   "summary": "La saison 2026 de Formule 1 d'Oscar Piastri s'est achevée sur une note contrastée, bien éloignée des compliments qui accompagnaient l'Australien à l'aube de ce nouveau cycle réglementaire. Après une année 2025 au cours de laquelle Piastri avait longtemps été…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-oscar-piastri-le-rapport-de-force-defavorable-s-est,214521.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_158_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-21T11:50:08.867Z"
+  },
   {
    "id": "news_2e6761",
    "timestamp": "2026-12-21T11:03:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1394654_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-19T07:39:22.144Z"
-  },
-  {
-   "id": "news_1dbgi3k",
-   "timestamp": "2026-12-19T06:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 inaugure une immense usine pour développer son V8 de 2030",
-   "summary": "General Motors vient de franchir une étape majeure dans le développement de son programme de Formule 1 avec l'inauguration du nouveau siège de GM Performance Power Units à Concord, en Caroline du Nord. Avec près de 29 000 mètres carrés d'installations…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-inaugure-une-immense-usine-pour-developper-son-v8-de-2030,214490.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/tgbla-sg.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T06:09:07.856Z"
   }
  ]
 }
