@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T13:55:12.395Z",
+ "updated": "2026-12-22T14:25:15.768Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-22T14:25:12.395Z",
+ "next": "2026-12-22T14:55:15.768Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 53
+   "n": 54
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_qli6o4",
+   "timestamp": "2026-12-22T14:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton appelé à sauver un hôpital pour enfants menacé par... un projet qu'il soutient !",
+   "summary": "Fervent défenseur du retour de la Formule 1 sur le continent africain, Lewis Hamilton est directement interpellé au sujet du projet de Grand Prix du Rwanda, envisagé à l'horizon 2030. La construction du futur circuit menacerait en effet l'existence d'un…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-appele-a-sauver-un-hopital-pour-enfants-menace-par-un-projet-qu-il,214554.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_11_-6.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "hamilton"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.25,
+    "impactLabel": "Cotes +25%",
+    "teamId": "ferrari"
+   },
+   "firstSeen": "2026-12-22T14:25:15.768Z"
+  },
+  {
+   "id": "news_1r5djap",
+   "timestamp": "2026-12-22T14:00:03.000Z",
+   "category": "PADDOCK",
+   "title": "Budkowski s'attaque à une fracture structurelle chez Cadillac",
+   "summary": "Quand Marcin Budkowski a poussé la porte du nouveau siège de Cadillac, à Silverstone, pendant la pause estivale, l'enjeu n'était pas de trouver ce qui pouvait être amélioré. Comme tout ou presque avait été compromis, d'une façon ou d'une autre, pour permettre…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/marcin-budkowski-fracture-structurelle-cadillac/10884328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T14:25:15.768Z"
+  },
   {
    "id": "news_55bbgp",
    "timestamp": "2026-12-22T13:37:00.000Z",
@@ -805,32 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_82_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-20T09:44:46.346Z"
-  },
-  {
-   "id": "news_1porttt",
-   "timestamp": "2026-12-20T08:13:00.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff a finalement tiré son épingle du jeu après avoir manqué Verstappen",
-   "summary": "David Coulthard estime que Toto Wolff a finalement bénéficié d'un concours de circonstances particulièrement favorable malgré son incapacité à recruter Max Verstappen pour Mercedes en 2014. L'ancien pilote de Formule 1 souligne que cet échec avait permis au…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-a-finalement-tire-son-epingle-du-jeu-apres-avoir-manque-verstappen,214367.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/wolff_9_-11.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T08:44:37.516Z"
-  },
-  {
-   "id": "news_1nppn8c",
-   "timestamp": "2026-12-20T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Le Sacrifié : Graeme Lowdon",
-   "summary": "Expéditif ! Entre la diffusion du communiqué signifiant le limogeage de Graeme Lowdon et l’intronisation de son successeur Marcin Budkowski, il allait s’écouler quatre-vingt-dix minutes en ce mercredi 12 août. C’était court, et brutal. Recruté en 2024 alors…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-sacrifie-graeme-lowdon.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Graeme-Lowdon.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T08:14:33.342Z"
   }
  ]
 }
