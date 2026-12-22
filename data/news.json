@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T13:25:08.798Z",
+ "updated": "2026-12-22T13:55:12.395Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-22T13:55:08.798Z",
+ "next": "2026-12-22T14:25:12.395Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_55bbgp",
+   "timestamp": "2026-12-22T13:37:00.000Z",
+   "category": "PADDOCK",
+   "title": "Une vente de la F1 écartée : Liberty Media veut continuer à investir !",
+   "summary": "Liberty Media n'a pas l'intention de préparer une revente de la Formule 1, bien au contraire. Derek Chang, président et PDG du groupe américain, a expliqué que la récente restructuration des droits de vote au sein de l'entreprise, qui a considérablement réduit…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-vente-de-la-f1-ecartee-liberty-media-veut-continuer-a-investir,213972.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1447315_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T13:55:12.395Z"
+  },
   {
    "id": "news_1r2b48f",
    "timestamp": "2026-12-22T12:45:00.000Z",
@@ -818,19 +831,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Graeme-Lowdon.jpg",
    "impact": null,
    "firstSeen": "2026-12-20T08:14:33.342Z"
-  },
-  {
-   "id": "news_9uj7f0",
-   "timestamp": "2026-12-20T07:27:03.000Z",
-   "category": "PADDOCK",
-   "title": "Norris repense à son titre : \"Je sais que c'était peut-être ma seule chance\"",
-   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. On dit que le temps passe vite quand on prend du plaisir…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/norris-repense-titre-mondial-2025-peut-etre-seule-chance/10883041/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6x7ZQZ5Y/s6/lando-norris-mclaren.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T07:43:57.909Z"
   }
  ]
 }
