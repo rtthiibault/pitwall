@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T08:24:06.272Z",
+ "updated": "2026-12-22T08:54:09.761Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-22T08:54:06.272Z",
+ "next": "2026-12-22T09:24:09.761Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_moeiwb",
+   "timestamp": "2026-12-22T08:30:04.000Z",
+   "category": "TECHNIQUE",
+   "title": "Steiner : Des top teams trompent Pirelli avec des données aéro faussées de 50 %",
+   "summary": "Comment la Formule 1 a-t-elle pu aborder la saison 2026 en étant prise de court par des faiblesses moteur et aérodynamiques que les simulateurs des écuries laissaient entrevoir depuis des années ? Au micro du podcast The Red Flags, Günther Steiner estime que…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/steiner-top-teams-trompent-pirelli-donnees-fausses/10884330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMX3jgL2/s6/pirelli-tyre-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T08:54:09.761Z"
+  },
   {
    "id": "news_18c6ige",
    "timestamp": "2026-12-22T07:30:04.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_2_-29.jpg",
    "impact": null,
    "firstSeen": "2026-12-19T13:10:25.184Z"
-  },
-  {
-   "id": "news_1ak1n0c",
-   "timestamp": "2026-12-19T12:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Le persévérant : Liam Lawson",
-   "summary": "Il avait fini par douter, et même se demander si Red Bull voulait vraiment de lui. Le Néo-Zélandais se posait plein de questions sur les raisons pouvant pousser le management de la firme de boisson énergisante à reporter, et reporter encore, la prolongation de…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-perseverant-liam-lawson.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Liam-Lawson.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T12:10:16.386Z"
   }
  ]
 }
