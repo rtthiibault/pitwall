@@ -47,7 +47,7 @@
   }
   document.addEventListener('click',handle);
   document.addEventListener('change',handle);
-  const X=F.activity={store,mg,$,esc,fmt,date,row,link,btn,select,panel,prefs,list,save,toggle,commands,modules,show,
+  const X=F.activity={store,mg,$,esc,fmt,date,row,link,btn,select,panel,prefs,list,save,toggle,commands,modules,pages:{},show,
     close:()=>dialog?.close(), get dialog(){return dialog;},
     mount(api){
       X.api=api;

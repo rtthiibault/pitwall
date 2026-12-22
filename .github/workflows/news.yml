@@ -33,16 +33,21 @@ jobs:
       - name: Relever toutes les 30 minutes pendant ~5 h 40
         env:
           FIRST_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '1' || '' }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
         run: |
           git config user.name "pitwall-bot"
           git config user.email "pitwall-bot@users.noreply.github.com"
           end=$(( $(date +%s) + 340*60 ))
           force="$FIRST_FORCE"
+          [ -z "$VAPID_PRIVATE_KEY" ] || npm install --no-save --no-package-lock --ignore-scripts --silent web-push@3.6.7 || true
           while :; do
             git pull -q --rebase origin main || true
             FORCE="$force" node scripts/update-news.mjs || echo "Relevé en échec, nouvel essai dans 30 min"
             force=""
-            git add data/news.json
+            node scripts/update-hiver.mjs || true
+            timeout 300 node scripts/rappels.mjs || echo "Rappels en échec, nouvel essai dans 30 min"
+            git add data/news.json data/hiver.json
             if ! git diff --cached --quiet; then
               git commit -q -m "Paddock Wire : relevé $(date -u '+%F %H:%M') UTC"
               for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done

@@ -7,7 +7,7 @@
        à celle en ligne (version.txt, sans cache). Plus récente : rechargement avec une URL neuve, jamais pendant une course
        ou une fenêtre ouverte (on réessaie plus tard). */
     (function () {
-      var BUILD = '202612201805', busy = false;
+      var BUILD = '202612221742', busy = false;
       function check() {
         if (busy) return; busy = true;
         fetch('version.txt?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (v) {
@@ -38,23 +38,27 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Pitwall">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   <link rel="preload" href="assets/brand/pitwall.svg" as="image">
-  <link rel="stylesheet" href="assets/brand/palette.css?v=202612201805">
+  <link rel="stylesheet" href="assets/brand/palette.css?v=202612221742">
   <link rel="preload" href="assets/hub/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/hub/archivo-latin-standard-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=202612201805">
-  <link rel="stylesheet" href="css/theme.css?v=202612201805">
-  <link rel="stylesheet" href="css/site.css?v=202612201805">
-  <link rel="stylesheet" href="css/manager.css?v=202612201805">
-  <link rel="stylesheet" href="css/hub.css?v=202612201805">
-  <link rel="stylesheet" href="css/paddock.css?v=202612201805">
-  <link rel="stylesheet" href="css/arcade.css?v=202612201805">
-  <link rel="stylesheet" href="css/muret.css?v=202612201805">
-  <link rel="stylesheet" href="css/teamdesk.css?v=202612201805">
-  <link rel="stylesheet" href="css/career.css?v=202612201805">
-  <link rel="stylesheet" href="css/activity.css?v=202612201805">
-  <link rel="stylesheet" href="css/studio.css?v=202612201805">
+  <link rel="stylesheet" href="css/style.css?v=202612221742">
+  <link rel="stylesheet" href="css/theme.css?v=202612221742">
+  <link rel="stylesheet" href="css/site.css?v=202612221742">
+  <link rel="stylesheet" href="css/manager.css?v=202612221742">
+  <link rel="stylesheet" href="css/hub.css?v=202612221742">
+  <link rel="stylesheet" href="css/paddock.css?v=202612221742">
+  <link rel="stylesheet" href="css/arcade.css?v=202612221742">
+  <link rel="stylesheet" href="css/muret.css?v=202612221742">
+  <link rel="stylesheet" href="css/teamdesk.css?v=202612221742">
+  <link rel="stylesheet" href="css/career.css?v=202612221742">
+  <link rel="stylesheet" href="css/activity.css?v=202612221742">
+  <link rel="stylesheet" href="css/studio.css?v=202612221742">
+  <link rel="stylesheet" href="css/fidelite.css?v=202612221742">
 </head>
 <body>
   <dialog class="lights" id="lights" aria-label="Départ de Pitwall">
@@ -69,7 +73,7 @@
     <div class="lights-caption" id="lightsCaption" role="status" tabindex="-1" autofocus>Connexion au <b>muret des stands</b>…</div>
     <button type="button" class="lights-skip">Passer l’intro <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m2 3 5 5-5 5M8 3l5 5-5 5"/></svg></button>
   </dialog>
-  <script src="js/lights.js?v=202612201805"></script>
+  <script src="js/lights.js?v=202612221742"></script>
   <header class="topbar">
     <a href="#/" class="logo" aria-label="PITWALL accueil">
       <svg class="logo-mark" aria-hidden="true" viewBox="0 0 104 64"><use href="assets/brand/symbole.svg#art"/></svg>
@@ -119,45 +123,48 @@
   <canvas id="confetti"></canvas>
 
   <script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
-  <script src="js/config.js?v=202612201805"></script>
-  <script src="js/icons.js?v=202612201805"></script>
-  <script src="js/numbers.js?v=202612201805"></script>
-  <script src="js/numbers-teams.js?v=202612201805"></script>
-  <script src="js/numavatar.js?v=202612201805"></script>
-  <script src="js/rdart.js?v=202612201805"></script>
-  <script src="js/scenes.js?v=202612201805"></script>
-  <script src="js/fallback.js?v=202612201805"></script>
-  <script src="js/season2027.js?v=202612201805"></script>
-  <script src="js/data.js?v=202612201805"></script>
-  <script src="js/wec.js?v=202612201805"></script>
-  <script src="js/model.js?v=202612201805"></script>
-  <script src="js/news.js?v=202612201805"></script>
-  <script src="js/markets.js?v=202612201805"></script>
-  <script src="js/manager.js?v=202612201805"></script>
-  <script src="js/lab.js?v=202612201805"></script>
-  <script src="js/store.js?v=202612201805"></script>
-  <script src="js/visuals.js?v=202612201805"></script>
-  <script src="js/social.js?v=202612201805"></script>
-  <script src="js/circuits.js?v=202612201805"></script>
-  <script src="js/racemap.js?v=202612201805"></script>
-  <script src="js/atlas.js?v=202612201805"></script>
-  <script src="js/livetiming.js?v=202612201805"></script>
-  <script src="js/circuitgeo.js?v=202612201805"></script>
-  <script src="js/fx.js?v=202612201805"></script>
-  <script src="js/sfx.js?v=202612201805"></script>
-  <script src="js/arcade.js?v=202612201805"></script>
-  <script src="js/hub.js?v=202612201805"></script>
-  <script src="js/teamdesk.js?v=202612201805"></script>
-  <script src="js/careerdesk.js?v=202612201805"></script>
-  <script src="js/activity.js?v=202612201805"></script>
-  <script src="js/analysis.js?v=202612201805"></script>
-  <script src="js/management.js?v=202612201805"></script>
-  <script src="js/journey.js?v=202612201805"></script>
-  <script src="js/challenges.js?v=202612201805"></script>
-  <script src="js/partners.js?v=202612201805"></script>
-  <script src="js/atelier.js?v=202612201805"></script>
-  <script src="js/studio.js?v=202612201805"></script>
-  <script src="js/app.js?v=202612201805"></script>
-  <script type="module" src="js/car3d.js?v=202612201805"></script>
+  <script src="js/config.js?v=202612221742"></script>
+  <script src="js/icons.js?v=202612221742"></script>
+  <script src="js/numbers.js?v=202612221742"></script>
+  <script src="js/numbers-teams.js?v=202612221742"></script>
+  <script src="js/numavatar.js?v=202612221742"></script>
+  <script src="js/rdart.js?v=202612221742"></script>
+  <script src="js/scenes.js?v=202612221742"></script>
+  <script src="js/fallback.js?v=202612221742"></script>
+  <script src="js/season2027.js?v=202612221742"></script>
+  <script src="js/data.js?v=202612221742"></script>
+  <script src="js/wec.js?v=202612221742"></script>
+  <script src="js/model.js?v=202612221742"></script>
+  <script src="js/news.js?v=202612221742"></script>
+  <script src="js/markets.js?v=202612221742"></script>
+  <script src="js/manager.js?v=202612221742"></script>
+  <script src="js/lab.js?v=202612221742"></script>
+  <script src="js/store.js?v=202612221742"></script>
+  <script src="js/visuals.js?v=202612221742"></script>
+  <script src="js/social.js?v=202612221742"></script>
+  <script src="js/circuits.js?v=202612221742"></script>
+  <script src="js/racemap.js?v=202612221742"></script>
+  <script src="js/atlas.js?v=202612221742"></script>
+  <script src="js/livetiming.js?v=202612221742"></script>
+  <script src="js/circuitgeo.js?v=202612221742"></script>
+  <script src="js/fx.js?v=202612221742"></script>
+  <script src="js/sfx.js?v=202612221742"></script>
+  <script src="js/arcade.js?v=202612221742"></script>
+  <script src="js/hub.js?v=202612221742"></script>
+  <script src="js/teamdesk.js?v=202612221742"></script>
+  <script src="js/careerdesk.js?v=202612221742"></script>
+  <script src="js/activity.js?v=202612221742"></script>
+  <script src="js/analysis.js?v=202612221742"></script>
+  <script src="js/management.js?v=202612221742"></script>
+  <script src="js/journey.js?v=202612221742"></script>
+  <script src="js/challenges.js?v=202612221742"></script>
+  <script src="js/saison.js?v=202612221742"></script>
+  <script src="js/club.js?v=202612221742"></script>
+  <script src="js/fidelite.js?v=202612221742"></script>
+  <script src="js/partners.js?v=202612221742"></script>
+  <script src="js/atelier.js?v=202612221742"></script>
+  <script src="js/studio.js?v=202612221742"></script>
+  <script src="js/app.js?v=202612221742"></script>
+  <script type="module" src="js/car3d.js?v=202612221742"></script>
 </body>
 </html>

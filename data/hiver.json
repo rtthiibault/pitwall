@@ -1,0 +1,14 @@
+{
+  "launches": [
+    { "team": "williams", "day": "2027-02-08", "place": "Londres" },
+    { "team": "ferrari", "day": "2027-02-17", "place": "Maranello" },
+    { "team": "alpine", "day": "2027-02-17", "place": "" }
+  ],
+  "show": { "day": "2027-02-18", "place": "Unipol Dome, Milan" },
+  "tests": [
+    { "day": "2027-02-24", "driver": null },
+    { "day": "2027-02-25", "driver": null },
+    { "day": "2027-02-26", "driver": null },
+    { "day": "2027-02-27", "driver": null }
+  ]
+}

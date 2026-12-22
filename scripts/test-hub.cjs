@@ -126,8 +126,7 @@ async function check(browser, width) {
   await page.waitForSelector('[href="#/gp/1/2025"]');
   await click('.pit-round');
   await click('.pit-options a[href$="/quali"]');
-  await page.waitForSelector('.pit-table');
-  assert.match(await content('.pit-table'), /Q3/);
+  await page.waitForSelector('.pit-table:has-text("Q3")');
   await go('classements', '#chartWrap svg');
   await click('.pit-person');
   await page.waitForSelector('.pit-profile');

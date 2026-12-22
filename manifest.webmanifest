@@ -1,0 +1,13 @@
+{
+  "id": "/pitwall/", "name": "Pitwall", "short_name": "Pitwall", "lang": "fr",
+  "description": "Toute la Formule 1 : actualités, pronostics, ligues et F1 Manager.",
+  "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0c0d11", "theme_color": "#0c0d11",
+  "icons": [
+    { "src": "assets/brand/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/brand/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/brand/icone-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Ma grille", "url": "./#/ligues" }, { "name": "F1 Manager", "url": "./#/manager" }, { "name": "Quiz du jour", "url": "./#/quiz" }
+  ]
+}

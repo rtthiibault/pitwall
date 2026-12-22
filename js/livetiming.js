@@ -67,7 +67,17 @@
     }
     return { phase: ph, rows, src: 'OpenF1', provisional: !result.length, note: !rows.length && ph === 'live' ? 'Les temps s\'afficheront dès qu\'OpenF1 les publie.' : '' };
   }
+  // Pendant la course : dernière position connue et meilleur tour de chaque voiture
+  async function positions(race) {
+    const ses = await sessionOf(race.season || race.date.getFullYear(), 'race', race.date);
+    if (!ses) return { pos: [], best: new Map(), lap: 0 };
+    const [p, laps] = await Promise.all([get(`/position?session_key=${ses.session_key}`), get(`/laps?session_key=${ses.session_key}`)]);
+    const last = new Map(), bests = new Map(); let lap = 0;
+    p.sort((a, b) => Date.parse(a.date) - Date.parse(b.date)).forEach((x) => last.set(x.driver_number, x.position));
+    laps.forEach((l) => { lap = Math.max(lap, l.lap_number || 0); if (l.lap_duration > 0 && !(bests.get(l.driver_number) <= l.lap_duration)) bests.set(l.driver_number, l.lap_duration); });
+    return { pos: [...last].map(([num, pos]) => ({ num, pos })).sort((a, b) => a.pos - b.pos), best: bests, lap };
+  }
   const fmtLap = (v) => { if (v == null || !(v > 0)) return '—'; const m = Math.floor(v / 60), s = v - m * 60; return (m ? m + ':' + (s < 10 ? '0' : '') : '') + s.toFixed(3).replace('.', ','); };
   const fmtGap = (g) => (g == null || g === '' ? '' : typeof g === 'number' ? '+' + g.toFixed(3).replace('.', ',') : String(g).replace('.', ','));
-  F1.live = { load, phase, fmtLap, fmtGap, DUR };
+  F1.live = { load, positions, phase, fmtLap, fmtGap, DUR };
 })(window.F1 = window.F1 || {});

@@ -19,6 +19,20 @@ Les préférences et historiques amicaux restent dans le navigateur sous `pitwal
 - **Pilotes et écuries** — explorez les fiches, comparez deux pilotes de la même saison avec `#/duel` et partagez le lien du comparatif. Consulter une archive ne change pas la saison des jeux.
 - **Communauté** — retrouvez les ligues, les pronostics, les amis, les messages et les modes de jeu sur `#/communaute`. Les cinq questions de `#/quiz` se renouvellent chaque jour. La progression du quiz et les articles de `#/favoris` sont conservés dans le navigateur de l’appareil.
 
+## Intersaison, communauté et fidélité
+
+- **Intersaison** (`#/intersaison`) : dix semaines de championnat d'hiver, un circuit par lundi dans le F1 Manager, dix meilleures courses comptées, un Pass toutes les deux semaines. Dates des présentations et résultats des essais : `data/hiver.json`.
+- **Pronostics de saison** (`#/pronos-saison`), **clubs et duels** (`#/clubs`), **bilans à partager** (`#/bilan`), **direct** (`#/direct`), **Et si ?** (`#/et-si`).
+- **Paramètres** : installation, rappels, sauvegarde en ligne par code secret, mesure d'audience anonyme.
+
+Mise en service, une seule fois :
+
+1. Exécuter `supabase/migration-fidelite.sql` dans Supabase (SQL Editor), après les autres migrations. Sans elle, tout reste jouable sur l'appareil, sans classement en ligne.
+2. Pour les rappels, créer deux secrets dans GitHub (Settings, Secrets and variables, Actions) : `SUPABASE_SERVICE_KEY` (clé secrète Supabase, à ne jamais mettre dans le code) et `VAPID_PRIVATE_KEY` (clé privée associée à `pushKey` dans `js/config.js`).
+3. Audience : `select * from public.audience;` dans l'éditeur SQL.
+
+Les rappels partent toutes les 30 minutes avec `scripts/rappels.mjs`, qui masque aussi les chronos impossibles du GP Hebdo. Avant chaque nouvelle saison, ajouter une ligne dans `season_locks`.
+
 ## Fonctionnalités
 
 - **Données live** : calendrier, résultats, qualifs, sprints et classements viennent de l'[API Jolpica](https://github.com/jolpica/jolpica-f1) (le successeur d'Ergast). Le site s'actualise tout seul après chaque Grand Prix.

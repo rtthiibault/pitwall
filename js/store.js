@@ -532,9 +532,16 @@
   }
   /* Le Pass suit le calendrier réel : cur = { id, name, circuitId, end, skins } (Grand Prix en cours).
      Quand le Grand Prix change, le Pass est clos : les paliers atteints mais pas réclamés sont crédités, puis le nouveau Pass démarre. */
+  // récompense unique : une même clé n'est créditée qu'une fois (cur : 'pc', 'cpc' ou 'jt')
+  function grantOnce(key, cur, n, reason) {
+    const s = get(); s.grants = s.grants || {}; if (s.grants[key]) return false;
+    s.grants[key] = Date.now(); creditChest(cur, n, reason); save(); return true;
+  }
   function passSync(cur) {
     if (!cur || !F1.manager) return null;
     const p = pass();
+    // Pass du premier GP commencé avant l'hiver : il devient l'étape en cours, sans perdre l'XP déjà gagnée
+    if (cur.replaces && p.gp === cur.replaces && F1.manager.passTier(p.xp) < F1.manager.PASS_TIERS) { p.gp = cur.id; p.circuitId = cur.circuitId; }
     if (p.gp === cur.id) { p.end = cur.end; p.name = cur.name; p.skins = p.skins || cur.skins; return null; }
     const got = closePass(p);
     const done = [...(p.done || [])];
@@ -881,5 +888,5 @@
   function reset() { const n = get().name; state = blank(); state.name = n; save(); }
   const popUnlocked = () => unlocked.splice(0);
 
-  F1.store = { buyPrestige, hireAero, trainAero, aeroVals, setAero, circXp, addCircXp, passSync, passReady, passXpOnce, buyLicence, careerNewsAdd, careerOpen, careerMedia, careerSetQuali, careerQualiFor, setMode, getMode, career, careerStandings, careerNewSeason, careerReset, RUNS_PER_GP, seasonRoll, passNextOpen, curMonth, betWait, mateLocked, setNumber, installPart, rushJob, unlockSlot2, jobOf, tunnel, pass, claimPass, passComplete, nextSeason, setSkin, weeklyMax, sponsorCooldown, achProgress, claimAch, achClaimable, noteStat, setAvatar, ACH_BY, buyMate, releaseMate, weeklyGP, useWeeklyAttempt, recordWeekly, claimWeeklyGP, signSponsor, load, get, save, onChange, mgr, addPC, hireStaff, upgradeGarage, racesPerDay, extraCost, refillIn, canPayExtra, setTyre, setPlan, consumeRace, objectives, claimObjective, buyDriver, buyChassis, upgrade, research, setSetup, racesLeft, recordRace, dayKey, placeBet, settleAll, claimWeekly, claimSeason, canClaimSeason, SEASON_BONUS, canClaim, rescue, canRescue, stats, setName, exportCode, importCode, reset, popUnlocked, ACH, START, WEEKLY, RESCUE, MAX_ODDS };
+  F1.store = { grantOnce, buyPrestige, hireAero, trainAero, aeroVals, setAero, circXp, addCircXp, passSync, passReady, passXpOnce, buyLicence, careerNewsAdd, careerOpen, careerMedia, careerSetQuali, careerQualiFor, setMode, getMode, career, careerStandings, careerNewSeason, careerReset, RUNS_PER_GP, seasonRoll, passNextOpen, curMonth, betWait, mateLocked, setNumber, installPart, rushJob, unlockSlot2, jobOf, tunnel, pass, claimPass, passComplete, nextSeason, setSkin, weeklyMax, sponsorCooldown, achProgress, claimAch, achClaimable, noteStat, setAvatar, ACH_BY, buyMate, releaseMate, weeklyGP, useWeeklyAttempt, recordWeekly, claimWeeklyGP, signSponsor, load, get, save, onChange, mgr, addPC, hireStaff, upgradeGarage, racesPerDay, extraCost, refillIn, canPayExtra, setTyre, setPlan, consumeRace, objectives, claimObjective, buyDriver, buyChassis, upgrade, research, setSetup, racesLeft, recordRace, dayKey, placeBet, settleAll, claimWeekly, claimSeason, canClaimSeason, SEASON_BONUS, canClaim, rescue, canRescue, stats, setName, exportCode, importCode, reset, popUnlocked, ACH, START, WEEKLY, RESCUE, MAX_ODDS };
 })(globalThis.F1 = globalThis.F1 || {});

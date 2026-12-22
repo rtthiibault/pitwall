@@ -38,17 +38,18 @@
       if (!route) return '';
       const key = ({gp:'calendrier',pilote:'pilotes',ecurie:'ecuries'})[route] || route;
       const section = [
-        ['Championnat', [['calendrier','Calendrier'],['circuits','Circuits 3D'],['classements','Classements'],['pilotes','Pilotes'],['ecuries','Écuries'],['duel','Comparateur']]],
+        ['Championnat', [['calendrier','Calendrier'],['circuits','Circuits 3D'],['classements','Classements'],['pilotes','Pilotes'],['ecuries','Écuries'],['duel','Comparateur'],['pronos-saison','Pronos de saison'],['direct','Direct']]],
         ['Paddock', [['paddock','Actualités'],['favoris','Enregistrés']]],
-        ['Jeux', [['manager','F1 Manager'],['carriere','Carrière'],['pass','Pass'],['succes','Succès']]],
-        ['Communauté', [['communaute','Accueil'],['ligues','Mes ligues'],['paris','Paris'],['mes-paris','Statistiques'],['quiz','Quiz du jour']]],
-        ['Mon espace', [['profil','Profil'],['amis','Amis'],['messagerie','Messagerie'],['notifications','Notifications'],['parametres','Paramètres']]]
+        ['Jeux', [['manager','F1 Manager'],['carriere','Carrière'],['intersaison','Intersaison'],['pass','Pass'],['et-si','Et si ?'],['succes','Succès']]],
+        ['Communauté', [['communaute','Accueil'],['ligues','Mes ligues'],['paris','Paris'],['mes-paris','Statistiques'],['clubs','Clubs et duels'],['quiz','Quiz du jour']]],
+        ['Mon espace', [['profil','Profil'],['bilan','Mes bilans'],['amis','Amis'],['messagerie','Messagerie'],['notifications','Notifications'],['parametres','Paramètres']]]
       ].find(([,items])=>items.some(([k])=>k===key));
       if (!section) return '';
       const [name,items] = section;
       const year = +parts[['gp','pilote','ecurie'].includes(route)?2:1];
       const suffix = name === 'Championnat' && years().includes(year) ? '/'+year : '';
-      const tabs = items.map(([k,label])=>`<a href="#/${k}${k==='circuits'?'':suffix}" ${key===k?'aria-current="page"':''}>${label}</a>`).join('');
+      const plain = ['circuits','pronos-saison','direct'];
+      const tabs = items.map(([k,label])=>`<a href="#/${k}${plain.includes(k)?'':suffix}" ${key===k?'aria-current="page"':''}>${label}</a>`).join('');
       return `<nav class="pw-sections" aria-label="${name}"><b>${name}</b><div>${tabs}</div>
         ${arcade.control()}<button data-pit="search" aria-label="Recherche Pitwall">${icon('search')}<kbd>/</kbd></button></nav>`;
     }

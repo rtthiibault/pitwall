@@ -190,6 +190,7 @@
   const PASS_END = 2 * 36e5;   // le Pass se termine à l'arrivée de la course (≈ 2 h après le départ)
   function passCurrent() {
     const s = S.f1; if (!s || !s.races || !s.races.length) return null;
+    const w = F1.saison.pass(s); if (w) return w;   // intersaison : un Pass toutes les deux semaines
     const now = Date.now();
     let i = s.races.findIndex((r) => r.date.getTime() + PASS_END > now), race, prev;
     if (i >= 0) { race = s.races[i]; prev = s.races[i - 1] || null; }
@@ -252,7 +253,7 @@
       case 'notifications': html = pageNotifs(); break;
       case 'circuits': html = pageCircuits(); break;
       case 'parametres': html = pageSettings(); break;
-      default: html = hub.page(parts);
+      default: if (F1.activity.pages[r]) { F1.activity.api = activityApi(parts); html = F1.activity.pages[r](parts); } else html = hub.page(parts);
     }
     app.innerHTML = hub.sectionNav(r, parts) + (['paris', 'ligues'].includes(r) ? sourceNotice() : '') + html;
     if (r === 'duel') hub.updateYears();
@@ -265,8 +266,7 @@
     if (mch) document.body.style.setProperty('--mgr', F1.teamColor(mch.id));
     F1.arcade.decorate(r,parts[1]);
     centerTabs();
-    F1.activity.mount({S,parts,ctx:mgrCtx,season:y=>hub.season(y,true),items:hub.articles,tags:pwTags,name:pwName,
-      filter:pwApply,avatarBadge,resaleD,resaleM,refresh:route,notify:t=>toast('🏁',esc(t)),resaleC,rdSelect,crAllowed});
+    F1.activity.mount(activityApi(parts));
     afterRender(r, parts);
     F1.atelier.bind(app);
     F1.studio.mount(app,lowMode());
@@ -275,6 +275,11 @@
     F1.visuals.hydrate(app);
     tick();
   }
+  // accès donné aux modules (activity.js, saison.js, club.js, fidelite.js)
+  const activityApi = (parts) => ({S,parts,ctx:mgrCtx,season:y=>hub.season(y,true),items:hub.articles,tags:pwTags,name:pwName,
+    filter:pwApply,avatarBadge,resaleD,resaleM,refresh:route,notify:t=>toast('🏁',esc(t)),resaleC,rdSelect,crAllowed,
+    gr:{stats:grStats,mine:grMine,board:grBoard,short:GR_SHORT,text:grAnsTxt,
+      scoreLive(season,race,g){const Q=grQuestions(season,{...race,results:null});let pts=0;const det=Q.map(q=>{const ans=g.answers?.[q.k],truth=q.k==='dnf'?null:grTruth(race,q),p=ans!=null&&ans!==''?grPoints(q,ans,truth,g.pv):null;if(p)pts+=p;return{q,ans:ans||null,truth,pts:p};});return{pts,det};}}});
   window.addEventListener('hashchange', () => {
     if (!S.season) return;
     route();
@@ -1516,7 +1521,7 @@
   function mgrRace() {
     const s = S.f1 || S.season;
     if (F1.store.getMode() === 'career') { const c = F1.store.career().cal; return s.races[Math.min(c.gp, s.races.length - 1)]; }
-    return s.next || s.pending || s.lastDone || s.races[0];
+    return F1.saison.race(s) || s.next || s.pending || s.lastDone || s.races[0];
   }
   const CUP_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0Z"/><path d="M8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3"/><path d="M12 13v4M8.5 20h7M10 17h4v3h-4Z"/></svg>';
   const MB = () => (F1.store.getMode() === 'career' ? '#/carriere' : '#/manager');
@@ -2347,7 +2352,7 @@
     const hist = (P.done || []).filter((d) => d.gp).slice(-6).reverse().map((d) => `<span class="pp-h">${esc(d.name)} <b>${d.tier}/${T}</b></span>`).join('');
     return `<section class="pp-hero" style="--k1:${col[0]};--k2:${col[1]};--k3:${col[2] || col[1]}">
         <div class="pp-l">${F1.atlas.ribbon(P.circuitId)}<small>${PASS_ICON}${race ? flag(race.iso, 'sm') : ''} Pass Pitwall · tous les modes de jeu</small><h1>${esc(P.name)}</h1>
-          <div class="pp-end"><span>Se termine à l'arrivée de la course, dans</span><div class="pp-cd" data-cd="${P.end}">${['j', 'h', 'min', 's'].map((u, i) => `<span><b data-u="${i}">--</b><small>${u}</small></span>`).join('')}</div></div>
+          <div class="pp-end"><span>${cur && cur.winter ? 'Se termine dans' : 'Se termine à l\'arrivée de la course, dans'}</span><div class="pp-cd" data-cd="${P.end}">${['j', 'h', 'min', 's'].map((u, i) => `<span><b data-u="${i}">--</b><small>${u}</small></span>`).join('')}</div></div>
           <div class="pp-lvl"><div class="pp-ring"><b>${tier}</b><small>/ ${T}</small></div><div class="pp-prog"><div class="pp-bar"><i style="width:${(P.xp / M.PASS_XP_MAX) * 100}%"></i></div>
             <span>${tier >= T ? 'Pass terminé : toutes les récompenses sont atteintes' : `${fmt(pg.cur)} / ${fmt(pg.need)} XP vers le palier ${tier + 1} · ${fmt(P.xp)} / ${fmt(M.PASS_XP_MAX)} XP`}</span></div>
             ${ready ? `<button class="btn" data-action="ps-all">Tout récupérer (${ready})</button>` : ''}</div></div>
