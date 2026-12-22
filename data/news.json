@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T12:25:01.422Z",
+ "updated": "2026-12-22T12:55:05.283Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-22T12:55:01.422Z",
+ "next": "2026-12-22T13:25:05.283Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1r2b48f",
+   "timestamp": "2026-12-22T12:45:00.000Z",
+   "category": "PADDOCK",
+   "title": "Audi F1 pense avoir 'démontré son potentiel' et a deux objectifs pour 2027",
+   "summary": "Audi F1 cherchera à optimiser ses processus techniques et à consolider sa position dans le milieu de peloton en 2027, avec pour objectif de devenir une prétendante régulière aux avant-postes en 2028. Nico Hülkenberg et Gabriel Bortoleto ont marqué 29 points au…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-pense-avoir-demontre-son-potentiel-et-a-deux-objectifs-pour-2027,214452.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi1_116_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T12:55:05.283Z"
+  },
   {
    "id": "news_4a1jrf",
    "timestamp": "2026-12-22T11:57:03.000Z",
@@ -818,19 +831,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6x7ZQZ5Y/s6/lando-norris-mclaren.jpg",
    "impact": null,
    "firstSeen": "2026-12-20T07:43:57.909Z"
-  },
-  {
-   "id": "news_7r1ve8",
-   "timestamp": "2026-12-20T07:08:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton aurait dû imposer un contrat de n°1 chez Ferrari comme Schumacher",
-   "summary": "Ralf Schumacher estime que les tensions entre Lewis Hamilton et Charles Leclerc auraient pu être évitées en 2026 si le septuple champion du monde avait négocié un statut de pilote numéro un dans son contrat avec Ferrari. L'ancien pilote de Formule 1 affirme…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-aurait-du-imposer-un-contrat-de-no1-chez-ferrari-comme-schumacher,214494.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_2_-17.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T08:14:33.342Z"
   }
  ]
 }
