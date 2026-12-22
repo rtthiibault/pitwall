@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T11:54:56.834Z",
+ "updated": "2026-12-22T12:25:01.422Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-22T12:24:56.834Z",
+ "next": "2026-12-22T12:55:01.422Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 52
+   "n": 53
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_4a1jrf",
+   "timestamp": "2026-12-22T11:57:03.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi Christian Horner serait le meilleur choix pour diriger Ferrari",
+   "summary": "Parmi les candidats à la succession de Frédéric Vasseur chez Ferrari, Massimo Rivola, qui dirige aujourd'hui le projet MotoGP d'Aprilia, reste le favori. Le nom d'Antonello Coletta, responsable des programmes GT et Hypercar de Ferrari, a aussi circulé, même…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pourquoi-ferrari-devrait-choisir-christian-horner/10884383/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Ld5ynN0/s6/christian-horner-red-bull-raci.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T12:25:01.422Z"
+  },
+  {
+   "id": "news_tyrjfg",
+   "timestamp": "2026-12-22T11:54:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Liam Lawson : retour en grâce pour un leader inamovible",
+   "summary": "Neuvième du championnat pilotes en tant que meilleur derrière les top teams et un seul abandon sur les 23 courses : la saison 2026 de Liam Lawson ne s'est pas jouée sur l'éclat d'un coup d'éclat, plutôt sur la capacité à transformer chaque occasion en résultat…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-liam-lawson-retour-en-grace-pour-un-leader,214523.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls2_73_-2.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "lawson"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-22T12:25:01.422Z"
+  },
   {
    "id": "news_wzxfkv",
    "timestamp": "2026-12-22T11:13:00.000Z",
@@ -792,44 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_2_-17.jpg",
    "impact": null,
    "firstSeen": "2026-12-20T08:14:33.342Z"
-  },
-  {
-   "id": "news_ot3ia4",
-   "timestamp": "2026-12-20T06:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari étudie un tout nouveau scénario pour remplacer Vasseur",
-   "summary": "Ferrari pourrait choisir de ne pas remplacer Frédéric Vasseur par un seul homme à la tête de la Scuderia. Selon les dernières indiscrétions venues d'Italie, les dirigeants de Maranello étudient aussi la possibilité de confier la gestion de leur écurie de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-etudie-un-tout-nouveau-scenario-pour-remplacer-vasseur,214504.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_12_-18.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T08:14:33.342Z"
-  },
-  {
-   "id": "news_nrid5w",
-   "timestamp": "2026-12-19T19:00:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Bilan F1 2026 – La surprise : Red Bull Ford Powertrains",
-   "summary": "À bien y regarder, avec Kimi Antonelli, il est sans doute « LA » grande révélation de cette saison 2026. Autant dire que pour son retour en F1, Ford ne pouvait guère espérer mieux que ce V6 turbo hybride qui s’est hissé en tête, selon les analyses de la FIA…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-surprise-red-bull-ford-powertrains.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Red-Bull-Las-Vegas.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "red_bull"
-    ],
-    "managerModifiers": {
-     "powerUnit": 2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.92,
-    "impactLabel": "Moteur +2 pts | Cotes -8%"
-   },
-   "firstSeen": "2026-12-19T19:11:27.585Z"
   }
  ]
 }
