@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T09:24:13.345Z",
+ "updated": "2026-12-22T09:54:41.215Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-22T09:54:13.345Z",
+ "next": "2026-12-22T10:24:41.215Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -11,8 +11,8 @@
   },
   {
    "name": "Nextgen-Auto",
-   "ok": false,
-   "err": "HTTP 415"
+   "ok": true,
+   "n": 52
   },
   {
    "name": "F1i",
@@ -27,6 +27,45 @@
  ],
  "items": [
   {
+   "id": "news_1myxbgr",
+   "timestamp": "2026-12-22T09:39:00.000Z",
+   "category": "PADDOCK",
+   "title": "Un ultimatum pour Vowles, sous pression chez Williams F1, Horner évoqué pour lui succéder",
+   "summary": "Avec le remplacement de Vasseur toujours en cours chez Ferrari, c'est peut-être l'une des autres nouvelles d'importance de l'intersaison concernant les directeurs d'équipe : James Vowles pourrait aborder la saison 2027 de Formule 1 avec un ultimatum et une…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/un-ultimatum-pour-vowles-sous-pression-chez-williams-f1-horner-evoque-pour-lui,214551.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_23_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T09:54:41.215Z"
+  },
+  {
+   "id": "news_n52pc",
+   "timestamp": "2026-12-22T09:30:03.000Z",
+   "category": "PADDOCK",
+   "title": "Ce que Audi a appris de ses débuts en F1 en 2026",
+   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. En 2026, Audi a affiché ses ambitions en étant la première…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/audi-apprentissage-premiere-saison-2026/10884340/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJdv2/s6/freddie-slater-audi-f1-team-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T09:54:41.215Z"
+  },
+  {
+   "id": "news_vevr07",
+   "timestamp": "2026-12-22T08:51:00.000Z",
+   "category": "PADDOCK",
+   "title": "BYD lorgnerait sur deux équipes de F1 pour concrétiser son arrivée en 2030",
+   "summary": "Le géant chinois de l'automobile BYD étudierait deux possibilités très différentes pour faire son entrée en Formule 1 à l'horizon 2030. Le constructeur pourrait tenter de racheter Racing Bulls, la deuxième écurie appartenant à Red Bull, ou privilégier une…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/byd-lorgnerait-sur-deux-equipes-de-f1-pour-concretiser-son-arrivee-en-2030,214552.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/byd-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T09:54:41.215Z"
+  },
+  {
    "id": "news_moeiwb",
    "timestamp": "2026-12-22T08:30:04.000Z",
    "category": "TECHNIQUE",
@@ -38,6 +77,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YMX3jgL2/s6/pirelli-tyre-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T08:54:09.761Z"
+  },
+  {
+   "id": "news_nxfilp",
+   "timestamp": "2026-12-22T08:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari : les négociations avec Rivola se compliquent, une annonce repoussée en janvier ?",
+   "summary": "La recherche d'un successeur à Frédéric Vasseur pourrait finalement se prolonger jusqu'au mois de janvier chez Ferrari, alors que certaines informations laissaient entendre qu'une annonce concernant Massimo Rivola était imminente. Le patron d'Aprilia Racing…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-les-negociations-avec-rivola-se-compliquent-une-annonce-repoussee-en,214545.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_5_-20.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T09:54:41.215Z"
   },
   {
    "id": "news_18c6ige",
@@ -53,6 +105,32 @@
    "firstSeen": "2026-12-22T07:54:02.692Z"
   },
   {
+   "id": "news_32c08",
+   "timestamp": "2026-12-22T07:19:00.000Z",
+   "category": "PADDOCK",
+   "title": "Après le départ de Vasseur, Hamilton et Leclerc doivent réfléchir au danger de leur influence",
+   "summary": "Si la démission soudaine de Frédéric Vasseur a immédiatement placé la gouvernance de Ferrari sous le feu des projecteurs, Otmar Szafnauer estime que Lewis Hamilton et Charles Leclerc doivent également prendre le temps de réfléchir à leur propre comportement…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/apres-le-depart-de-vasseur-hamilton-et-leclerc-doivent-reflechir-au-danger-de,214516.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1371501_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T09:54:41.215Z"
+  },
+  {
+   "id": "news_1p4kewt",
+   "timestamp": "2026-12-22T06:34:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Nous n'étions pas devenus subitement stupides' : comment Mercedes F1 s'est relevée sans révolution",
+   "summary": "Toto Wolff a expliqué pourquoi Mercedes F1 a résisté à la tentation de paniquer après avoir raté le début de l'ère des voitures à effet de sol en 2022, insistant sur le fait que les dirigeants doivent toujours laisser la place au doute plutôt que de s'emmurer…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/nous-n-etions-pas-devenus-subitement-stupides-comment-mercedes-f1-s-est-relevee,214451.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_72_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T09:54:41.215Z"
+  },
+  {
    "id": "news_1uhnrtc",
    "timestamp": "2026-12-22T06:30:03.000Z",
    "category": "PADDOCK",
@@ -64,6 +142,19 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9wLbKY/s6/arvid-lindblad-racing-bulls-li.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T06:53:53.763Z"
+  },
+  {
+   "id": "news_14kwzuj",
+   "timestamp": "2026-12-22T05:45:00.000Z",
+   "category": "PADDOCK",
+   "title": "La F1 dévoile les chiffres vertigineux de sa popularité en 2026... malgré les critiques",
+   "summary": "La Formule 1 a dévoilé son bilan de l'année 2026, marqué par de nouveaux records de popularité à travers le monde. Avec 7,2 millions de spectateurs accueillis sur les circuits, l'intégralité des Grands Prix disputés à guichets fermés, plus de 29 milliards de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-devoile-les-chiffres-vertigineux-de-sa-popularite-en-2026-malgre-les,214543.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli2_4_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-22T09:54:41.215Z"
   },
   {
    "id": "news_78y5lc",
@@ -739,97 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/MD1_4110edit_s8W98qDk.jpg",
    "impact": null,
    "firstSeen": "2026-12-19T16:41:10.689Z"
-  },
-  {
-   "id": "news_1p0umik",
-   "timestamp": "2026-12-19T16:09:59.000Z",
-   "category": "PADDOCK",
-   "title": "20 000 personnes acclament Antonelli à Imola pour fêter son titre mondial",
-   "summary": "Douze tours, quelques burnouts, et le point d'orgue d'une année déjà entrée dans l'histoire du sport automobile et du sport italien. Samedi, dans le brouillard et la brume de décembre propres à l'Émilie-Romagne, Kimi Antonelli a fait vibrer l'Autodromo Enzo e…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/festivites-titre-mondial-kimi-antonelli-imola-2026/10883960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXyKWbj6/s6/andrea-kimi-antonelli-saluta-i-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T16:41:10.689Z"
-  },
-  {
-   "id": "news_173bk69",
-   "timestamp": "2026-12-19T16:04:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Bilan de la saison F1 2026 - Gabriel Bortoleto : une belle progression gâchée par la fiabilité",
-   "summary": "La saison 2026 de Gabriel Bortoleto a été celle de la confirmation et de l'apprentissage dans un contexte de profonde mutation technique et de changements dans l'équipe. Pour sa deuxième année en Formule 1, il s'est intégré au projet Audi F1 après la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-gabriel-bortoleto-une-belle-progression-gachee-par,214488.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi1_41_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T16:11:05.856Z"
-  },
-  {
-   "id": "news_1ooe99i",
-   "timestamp": "2026-12-19T16:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 – Le résilient : Pierre Gasly",
-   "summary": "200e Grand Prix, l’année de ses 30 ans : Pierre Gasly est un homme qui aime les comptes ronds ! Mais il n’appréciait guère la rondeur du zéro qui s’affichait à son compteur de poles depuis son entrée en F1 courant 2017. Alors, il s’est empressé d’y remédier à…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-resilient-pierre-gasly.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T16:11:05.856Z"
-  },
-  {
-   "id": "news_1vwqjbb",
-   "timestamp": "2026-12-19T14:51:00.000Z",
-   "category": "PADDOCK",
-   "title": "De l'échec chez Red Bull à une des révélations de 2026 : Lawson explique sa métamorphose",
-   "summary": "Liam Lawson a expliqué comment il était parvenu à exploiter pleinement son potentiel en Formule 1 cette année, au terme d'une remarquable saison 2026 qui l'a vu s'imposer comme le meilleur représentant des écuries de milieu de grille. Le Néo-Zélandais attribue…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/de-l-echec-chez-red-bull-a-une-des-revelations-de-2026-lawson-explique-sa,214427.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_76_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T15:10:39.137Z"
-  },
-  {
-   "id": "news_p1vga1",
-   "timestamp": "2026-12-19T13:45:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hadjar explique comment Nadal lui a fait prendre conscience de sa vision de la F1",
-   "summary": "Isack Hadjar a révélé une de ses visions de la compétition, et la manière dont Rafael Nadal a traduit un des préceptes qu'il ressentait déjà dans sa manière d'aborder la F1, et que l'Espagnol a expliqué dans un documentaire. Le pilote Red Bull a expliqué que…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-explique-comment-nadal-lui-a-fait-prendre-conscience-de-sa-vision-de-la,214378.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_24_-9.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T14:10:32.321Z"
-  },
-  {
-   "id": "news_1fy6i1j",
-   "timestamp": "2026-12-19T13:30:02.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Wolff : Les opposants au règlement 2026 \"se sont faits plus discrets\"",
-   "summary": "Le patron de Mercedes, Toto Wolff, estime que les sceptiques du règlement 2026 \"se sont faits plus discrets\" au fil de la saison, après avoir vu des courses animées. La Formule 1 a introduit cette année une refonte réglementaire controversée, avec d'importants…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/toto-wolff-opposants-reglement-2026-plus-discrets/10883676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbPgqZ0/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T13:40:28.619Z"
-  },
-  {
-   "id": "news_1huzmqj",
-   "timestamp": "2026-12-19T12:38:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari : Vigna salue l'audace technique de l'équipe mais reconnait un manque d'harmonie",
-   "summary": "Benedetto Vigna refuse de réduire le bilan de la saison 2026 de Ferrari à sa deuxième place au championnat du monde des constructeurs. S'il reconnaît que les résultats sportifs de la Scuderia restent insuffisants au regard de ses ambitions, le directeur…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-vigna-salue-l-audace-technique-de-l-equipe-mais-reconnait-un-manque-d,214493.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari2_2_-29.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-19T13:10:25.184Z"
   }
  ]
 }
