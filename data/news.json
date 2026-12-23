@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T15:01:06.641Z",
+ "updated": "2026-12-23T15:31:11.150Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T15:31:06.641Z",
+ "next": "2026-12-23T16:01:11.150Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 64
+   "n": 65
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1rc9hw4",
+   "timestamp": "2026-12-23T15:19:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi Hamilton a retrouvé son niveau chez Ferrari malgré son âge",
+   "summary": "Dix ans après avoir pris le dessus sur Lewis Hamilton au terme de leur intense rivalité chez Mercedes F1, Nico Rosberg continue de suivre avec attention les performances de son ancien équipier. Le champion du monde 2016 estime que le Britannique, malgré un…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-hamilton-a-retrouve-son-niveau-chez-ferrari-malgre-son-age,214519.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_16_-9.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T15:31:11.150Z"
+  },
   {
    "id": "news_9gkd4u",
    "timestamp": "2026-12-23T14:24:00.000Z",
@@ -816,19 +829,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/essais-hivernaux-f1-2027-dates-infos/10884061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/YBVoEWvY/s6/cadillac-pushed-down-the-pit-l.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T09:49:33.786Z"
-  },
-  {
-   "id": "news_oszav8",
-   "timestamp": "2026-12-21T09:24:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari : Horner traîne un passif, 'certains en F1 espèrent qu'il ne reviendra pas'",
-   "summary": "Alors que Ferrari étudie les différentes options qui s'offrent à elle pour remplacer Frédéric Vasseur à la tête de son écurie de Formule 1, Johnny Herbert estime qu'un éventuel recrutement de Christian Horner soulèverait plusieurs interrogations quant à la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-horner-traine-un-passif-certains-en-f1-esperent-qu-il-ne-reviendra-pas,214526.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull0_33_-5.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T09:49:33.786Z"
   }
