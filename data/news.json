@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T12:30:20.348Z",
+ "updated": "2026-12-23T13:00:24.707Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T13:00:20.348Z",
+ "next": "2026-12-23T13:30:24.707Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 61
+   "n": 63
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ola56t",
+   "timestamp": "2026-12-23T12:40:00.000Z",
+   "category": "PADDOCK",
+   "title": "Scheckter serait prêt à licencier Leclerc pour mettre fin aux tensions chez Ferrari",
+   "summary": "Jody Scheckter a livré un avis particulièrement tranché sur la gestion de la rivalité entre Lewis Hamilton et Charles Leclerc chez Ferrari. Alors que les tensions entre les deux pilotes ont constitué l'un des principaux casse-têtes de Frédéric Vasseur durant…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/scheckter-serait-pret-a-licencier-leclerc-pour-mettre-fin-aux-tensions-chez,214573.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1434340_hires-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T13:00:24.707Z"
+  },
   {
    "id": "news_1v9qykl",
    "timestamp": "2026-12-23T12:30:00.000Z",
@@ -818,19 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes3_4_-21.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T07:49:20.088Z"
-  },
-  {
-   "id": "news_1w0rery",
-   "timestamp": "2026-12-21T06:43:00.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull n'aura 'aucune chance' de gagner en 2027 sans prendre de gros risques",
-   "summary": "Malgré l'impressionnant redressement opéré par Red Bull Racing au cours de la deuxième moitié de la saison 2026 de Formule 1, Laurent Mekies estime que son équipe n'aura d'autre choix que de prendre des risques considérables dans le développement de sa…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/red-bull-n-aura-aucune-chance-de-gagner-en-2027-sans-prendre-de-gros-risques,214512.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull1_51_-5.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T07:19:16.882Z"
   }
  ]
 }
