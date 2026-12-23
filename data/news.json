@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T10:30:02.800Z",
+ "updated": "2026-12-23T11:00:07.952Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T11:00:02.800Z",
+ "next": "2026-12-23T11:30:07.952Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 61
+   "n": 60
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_rpq3sc",
+   "timestamp": "2026-12-23T10:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "Kimi Antonelli conservera bien son n°12 en 2027",
+   "summary": "Pour la première fois depuis 2021, le n°1 ne sera pas sur la grille de départ du championnat du monde de Formule 1, puisque Kimi Antonelli a décidé de conserver, comme il l’avait indiqué, le n°12 avec lequel il a remporté sa première couronne, cette saison…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/kimi-antonelli-conservera-bien-son-n12-en-2027.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1833-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T11:00:07.952Z"
+  },
   {
    "id": "news_4wjrf7",
    "timestamp": "2026-12-23T10:15:00.000Z",
@@ -818,19 +831,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Top-50-Article-2-1.jpg",
    "impact": null,
    "firstSeen": "2026-12-20T18:16:20.348Z"
-  },
-  {
-   "id": "news_mfk869",
-   "timestamp": "2026-12-20T17:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Vers une lutte à quatre équipes aux avant-postes de la F1 en 2027",
-   "summary": "Carlos Sainz estime que Mercedes F1 conservera son statut de favorite à l'entame de la saison 2027 de Formule 1, même si le pilote espagnol s'attend à une lutte particulièrement ouverte entre les quatre écuries de pointe du championnat. McLaren, Red Bull et…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/vers-une-lutte-a-quatre-equipes-aux-avant-postes-de-la-f1-en-2027,214329.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1418262_hires-5.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T17:16:11.854Z"
   }
  ]
 }
