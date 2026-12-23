@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T08:29:45.683Z",
+ "updated": "2026-12-23T08:59:50.213Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T08:59:45.683Z",
+ "next": "2026-12-23T09:29:50.213Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 58
+   "n": 59
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_4md6nh",
+   "timestamp": "2026-12-23T08:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ce que Rivola avait déjà perçu de Leclerc, alors qu'il est pressenti pour diriger Ferrari",
+   "summary": "Alors que Massimo Rivola apparaît comme l'un des principaux candidats à la succession de Frédéric Vasseur à la tête de Ferrari, d'anciennes déclarations de l'actuel patron d'Aprilia en MotoGP concernant Charles Leclerc ont refait surface. L'Italien, qui avait…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ce-que-rivola-avait-deja-percu-de-leclerc-alors-qu-il-est-pressenti-pour,214433.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_856685_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T08:59:50.213Z"
+  },
   {
    "id": "news_1e2srx7",
    "timestamp": "2026-12-23T07:56:00.000Z",
@@ -831,19 +844,6 @@
     "teamId": "mercedes"
    },
    "firstSeen": "2026-12-20T14:45:50.433Z"
-  },
-  {
-   "id": "news_1rb4a36",
-   "timestamp": "2026-12-20T14:00:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Bilan F1 2026 – Le pschitt : Honda",
-   "summary": "Sans doute la firme nippone pensait ne jamais revivre le triste épisode 2015 ! Elle qui, à l’époque, avait espéré faire bégayer l’histoire en redonnant vie au couple McLaren-Honda dominateur dans les années quatre-vingt, avait subi un terrible revers. En toute…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-le-pschitt-honda.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Aston-Martin-Honda.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T15:15:54.862Z"
   }
  ]
 }
