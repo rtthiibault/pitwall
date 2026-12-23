@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T05:59:01.474Z",
+ "updated": "2026-12-23T06:29:05.722Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T06:29:01.474Z",
+ "next": "2026-12-23T06:59:05.722Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_jtd6u7",
+   "timestamp": "2026-12-23T06:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "Massa : Mon objectif principal est d'être reconnu champion F1 2008",
+   "summary": "Felipe Massa a confirmé que sa bataille judiciaire concernant l'issue du championnat du monde de Formule 1 2008 va enfin commencer au début du mois de février 2027 devant la justice britannique. L'ancien pilote Ferrari, qui réclame notamment 82 millions de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/massa-mon-objectif-principal-est-d-etre-reconnu-champion-f1-2008,214501.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/massa-hamilton_2_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T06:29:05.722Z"
+  },
   {
    "id": "news_1bz8g4g",
    "timestamp": "2026-12-22T17:01:00.000Z",
@@ -831,19 +844,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg",
    "impact": null,
    "firstSeen": "2026-12-20T12:45:10.937Z"
-  },
-  {
-   "id": "news_grgiup",
-   "timestamp": "2026-12-20T12:00:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bilan F1 2026 – La révolution : La réglementation 2026",
-   "summary": "Elle faisait peur à tout le monde, cette nouvelle ère réglementaire. Entre une aérodynamique profondément remaniée, des monoplaces plus compactes et un moteur à moitié électrique, c’est un chantier colossal qui attendait les pilotes, mais surtout les…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/bilan-f1-2026-la-revolution-la-reglementation-2026.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Russell-Verstappen.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T12:15:06.770Z"
   }
  ]
 }
