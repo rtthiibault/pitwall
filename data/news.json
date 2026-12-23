@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T14:00:55.884Z",
+ "updated": "2026-12-23T14:31:00.993Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T14:30:55.884Z",
+ "next": "2026-12-23T15:01:00.993Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_9gkd4u",
+   "timestamp": "2026-12-23T14:24:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen défie ses rivaux de reproduire son incroyable régularité",
+   "summary": "La formidable domination exercée par Max Verstappen et Red Bull Racing sur la saison 2023 de Formule 1 aurait pu donner naissance à un record encore plus impressionnant que celui des dix victoires consécutives établi par le Néerlandais cette année-là. Au…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-defie-ses-rivaux-de-reproduire-son-incroyable-regularite,214564.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_54_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T14:31:00.993Z"
+  },
   {
    "id": "news_1sg2bh9",
    "timestamp": "2026-12-23T13:37:00.000Z",
@@ -816,19 +829,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-horner-traine-un-passif-certains-en-f1-esperent-qu-il-ne-reviendra-pas,214526.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull0_33_-5.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T09:49:33.786Z"
-  },
-  {
-   "id": "news_1lz4roq",
-   "timestamp": "2026-12-21T09:06:00.000Z",
-   "category": "PADDOCK",
-   "title": "Nikola Tsolov fête ses 20 ans, quelles sont ses chances d’être promu en Formule 1 ?",
-   "summary": "« C’est lui qui fait la différence. Nous faisons ce qu’il faut, nous lui fournissons une bonne voiture, mais c’est lui qui fait la différence. Il fait tout avec une telle facilité, et cela surprend tout le monde. Et pour être honnête, j’espère vraiment qu’il…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/nikola-tsolov-fete-ses-20-ans-quelles-sont-ses-chances-detre-promu-en-formule-1.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Nikola-Tsolov.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T09:49:33.786Z"
   }
