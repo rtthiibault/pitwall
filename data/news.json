@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T08:59:50.213Z",
+ "updated": "2026-12-23T09:29:54.262Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T09:29:50.213Z",
+ "next": "2026-12-23T09:59:54.262Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_12bv8in",
+   "timestamp": "2026-12-23T09:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Maro Engel rejoint Sebastian Vettel pour l’Allemagne à la Race of Champions, les 16 pilotes connus",
+   "summary": "Prévue les 9 et 10 janvier prochains en Nouvelle-Zélande, la Race of Champions va faire son retour après deux ans d’absence. Pour l’occasion, on retrouvera des habitués, dont Sebastian Vettel, quadruple champion du monde de Formule 1 et multiple lauréat, à la…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/autres-courses/maro-engel-rejoint-sebastian-vettel-pour-lallemagne-a-la-race-of-champions-les-16-pilotes-connus.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/48-ME-0H5A0375-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T09:29:54.262Z"
+  },
   {
    "id": "news_4md6nh",
    "timestamp": "2026-12-23T08:41:00.000Z",
@@ -817,32 +830,6 @@
    "url": "https://www.autohebdo.fr/actualites/f1/james-vowles-williams-revient-sur-la-saison-la-plus-difficile-de-sa-carriere.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/701f92ec1712086b1efee680e0395485a998c630-3632x5446-1.jpg",
    "impact": null,
-   "firstSeen": "2026-12-20T14:45:50.433Z"
-  },
-  {
-   "id": "news_qiw581",
-   "timestamp": "2026-12-20T14:18:00.000Z",
-   "category": "PADDOCK",
-   "title": "Russell pourrait devoir quitter Mercedes F1 pour retrouver un statut de leader",
-   "summary": "Günther Steiner estime que George Russell a perdu son statut de leader chez Mercedes F1 à la suite du premier titre mondial décroché par Kimi Antonelli cette année. L'ancien directeur de Haas considère même que le Britannique pourrait être contraint de changer…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-pourrait-devoir-quitter-mercedes-f1-pour-retrouver-un-statut-de-leader,214361.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_9_-5.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "russell"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "mercedes"
-   },
    "firstSeen": "2026-12-20T14:45:50.433Z"
   }
  ]
