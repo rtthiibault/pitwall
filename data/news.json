@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T13:30:50.860Z",
+ "updated": "2026-12-23T14:00:55.884Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T14:00:50.860Z",
+ "next": "2026-12-23T14:30:55.884Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 62
+   "n": 64
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1sg2bh9",
+   "timestamp": "2026-12-23T13:37:00.000Z",
+   "category": "PADDOCK",
+   "title": "Madrid sans spectacle, Las Vegas façon Mario Kart : Schumacher livre son bilan",
+   "summary": "Ralf Schumacher a dressé un bilan sans concession de la saison 2026 de Formule 1, revenant notamment sur les contrastes saisissants entre certaines épreuves du calendrier. L'ancien pilote allemand n'a guère apprécié les débuts du nouveau Grand Prix de Madrid…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/madrid-sans-spectacle-las-vegas-facon-mario-kart-schumacher-livre-son-bilan,214570.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1436704_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T14:00:55.884Z"
+  },
   {
    "id": "news_mofvz4",
    "timestamp": "2026-12-23T13:26:28.000Z",
@@ -818,19 +831,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Nikola-Tsolov.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T09:49:33.786Z"
-  },
-  {
-   "id": "news_9q2732",
-   "timestamp": "2026-12-21T08:30:11.000Z",
-   "category": "PADDOCK",
-   "title": "Le patron de Ferrari a trois axes de progression pour 2027",
-   "summary": "Le directeur général de Ferrari, Benedetto Vigna, qui assure désormais l'intérim à la tête de l'écurie depuis la démission de Frédéric Vasseur lundi dernier, a fixé le cap que devra suivre la Scuderia en 2027. Le message de Vigna est simple : Ferrari doit…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/trois-axes-progression-ferrari-2027/10884014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T08:49:26.817Z"
   }
  ]
 }
