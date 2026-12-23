@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T09:59:58.605Z",
+ "updated": "2026-12-23T10:30:02.800Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T10:29:58.605Z",
+ "next": "2026-12-23T11:00:02.800Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 59
+   "n": 61
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_4wjrf7",
+   "timestamp": "2026-12-23T10:15:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Mansell fustige la F1 moderne et souhaite un retour aux pneus de qualification",
+   "summary": "Nigel Mansell a livré une critique particulièrement virulente de la Formule 1 actuelle, estimant que la réglementation moteur introduite en 2026 empêche les meilleurs pilotes du monde d'exprimer pleinement leur talent. Le champion du monde 1992 déplore…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mansell-fustige-la-f1-moderne-et-souhaite-un-retour-aux-pneus-de-qualification,214556.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1455748_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T10:30:02.800Z"
+  },
+  {
+   "id": "news_jzcu24",
+   "timestamp": "2026-12-23T10:02:15.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi Mekies ne regrette pas le pari de 2025 qui a pénalisé Red Bull en 2026",
+   "summary": "L'un des faits marquants de la saison 2026 a été l'entrée remarquée de Red Bull dans le cercle des motoristes de Formule 1. D'emblée, l'écurie a pu rivaliser avec Mercedes et produire un moteur plus puissant que Ferrari ou Audi. Aussi impressionnante…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pourquoi-mekies-ne-regrette-pas-pari-2025-consequences-2026-red-bull/10884549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T10:30:02.800Z"
+  },
   {
    "id": "news_1heszm5",
    "timestamp": "2026-12-23T09:27:00.000Z",
@@ -805,32 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1418262_hires-5.jpg",
    "impact": null,
    "firstSeen": "2026-12-20T17:16:11.854Z"
-  },
-  {
-   "id": "news_kar9ka",
-   "timestamp": "2026-12-20T17:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Dani Juncadella chante les louanges de Max Verstappen : « Il a beaucoup de confiance en notre capacité à l’aider »",
-   "summary": "Le trio commence à être célèbre. En commençant officiellement son aventure en GT, Max Verstappen a rapidement concouru avec deux coéquipiers qu’il connaît bien et qu’il estimait déjà dès le départ : le Français Jules Gounon et l’Espagnol Dani Juncadella. Tous…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/endurance/dani-juncadella-chante-les-louanges-de-max-verstappen-il-a-beaucoup-de-confiance-en-notre-capacite-a-laider.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Badraoui-IMSA-DISTest-12-10-26-501655.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T17:16:11.854Z"
-  },
-  {
-   "id": "news_vbu0s6",
-   "timestamp": "2026-12-20T15:37:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bilan de la saison F1 2026 - Fernando Alonso : un leader excédé par le fiasco de son équipe",
-   "summary": "La saison 2026 de Fernando Alonso n'aura pas été une simple campagne de transition sur fond de nouveau règlement, mais bien un véritable chemin de croix qui a fini par user la légendaire résilience du pilote Aston Martin F1. Pour cette première année marquée…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-fernando-alonso-un-leader-excede-par-le-fiasco-de,214489.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_42_-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T15:45:58.889Z"
   }
  ]
 }
