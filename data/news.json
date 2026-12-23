@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T11:00:07.952Z",
+ "updated": "2026-12-23T11:30:12.337Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T11:30:07.952Z",
+ "next": "2026-12-23T12:00:12.337Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 60
+   "n": 61
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_hsr16v",
+   "timestamp": "2026-12-23T11:02:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan de la saison F1 2026 - Ferrari : l'art de se compliquer la vie",
+   "summary": "Ferrari avait largement sacrifié sa saison 2025 pour préparer l'entrée en vigueur de la nouvelle réglementation technique de la Formule 1 en 2026, avec l'ambition de retrouver enfin les sommets. Si la Scuderia a effectivement renoué avec la victoire et…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-ferrari-l-art-de-se-compliquer-la-vie,214476.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1455828_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T11:30:12.337Z"
+  },
   {
    "id": "news_rpq3sc",
    "timestamp": "2026-12-23T10:30:00.000Z",
@@ -818,19 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/958296952_4703085193270994_8668064920279048742_n.jpg",
    "impact": null,
    "firstSeen": "2026-12-20T20:47:03.879Z"
-  },
-  {
-   "id": "news_16rep3i",
-   "timestamp": "2026-12-20T18:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le Top 50 AUTOhebdo des pilotes 2026 – 40e à 36e : de Earl Bamber à Rafael Câmara",
-   "summary": "Méthode de notation : Les journalistes de la rédaction d’AUTOhebdo ont chacun donné leur top 50 à partir d’une liste prédéfinie de 110 noms. Le pilote placé en première position inscrit 50 points jusqu’au cinquantième, qui marque un point. La moyenne des…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/actu-auto/top-50-autohebdo/le-top-50-autohebdo-des-pilotes-2026-40e-a-36e-de-earl-bamber-a-rafael-camara.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Top-50-Article-2-1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-20T18:16:20.348Z"
   }
  ]
 }
