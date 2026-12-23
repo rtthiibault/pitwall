@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T16:01:16.395Z",
+ "updated": "2026-12-23T16:31:22.964Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T16:31:16.395Z",
+ "next": "2026-12-23T17:01:22.964Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 64
+   "n": 65
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_10qbeq4",
+   "timestamp": "2026-12-23T16:11:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Valtteri Bottas : une année en fond de grille difficile à juger",
+   "summary": "Valtteri Bottas a retrouvé la grille de départ de la Formule 1 cette année, en acceptant de devenir un des deux pilotes de Cadillac F1 en 2026. De retour à temps plein sur la grille après son passage en retrait chez Mercedes l'an dernier, le Finlandais a vécu…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-valtteri-bottas-une-annee-en-fond-de-grille,214574.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1422719_hires.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "bottas"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.06,
+    "impactLabel": "Cotes +6%",
+    "teamId": "cadillac"
+   },
+   "firstSeen": "2026-12-23T16:31:22.964Z"
+  },
   {
    "id": "news_1rc9hw4",
    "timestamp": "2026-12-23T15:19:00.000Z",
@@ -818,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari0_11_-14.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T10:19:38.968Z"
-  },
-  {
-   "id": "news_1ugk99o",
-   "timestamp": "2026-12-21T09:33:04.000Z",
-   "category": "PADDOCK",
-   "title": "Essais hivernaux F1 2027 : les dates et toutes les infos",
-   "summary": "C'est le traditionnel lever de rideau d'une nouvelle saison : les essais hivernaux 2027 de Formule 1 permettront aux nouvelles monoplaces de rouler ensemble pour la première fois. Pilotes et écuries mettront à profit ce temps de roulage limité pour reprendre…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/essais-hivernaux-f1-2027-dates-infos/10884061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVoEWvY/s6/cadillac-pushed-down-the-pit-l.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T09:49:33.786Z"
   }
  ]
 }
