@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T13:00:24.707Z",
+ "updated": "2026-12-23T13:30:50.860Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T13:30:24.707Z",
+ "next": "2026-12-23T14:00:50.860Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 63
+   "n": 62
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_mofvz4",
+   "timestamp": "2026-12-23T13:26:28.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Quoi de neuf sur la liste officielle des engagés en F1 pour 2027 ?",
+   "summary": "La FIA a publié la liste officielle des engagés pour la saison 2027 de Formule 1. Aucun changement de pilote n'apparaît par rapport au dernier Grand Prix à Abu Dhabi, ce qui ne serait que le deuxième cas de ce type dans l'histoire de la F1. Néanmoins…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/liste-officielle-engages-saison-2027-f1/10884607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlK8GbY/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T13:30:50.860Z"
+  },
+  {
+   "id": "news_1x8ssmj",
+   "timestamp": "2026-12-23T13:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Exclusif – Doriane Pin au volant d’une F1 : « L’un des plus beaux jours de ma vie »",
+   "summary": "Doriane, vous avez effectué cette année votre premier test en Formule 1 avec Mercedes. Comment l’avez-vous vécu ? C’est un moment que j’attendais depuis très longtemps et pour lequel j’ai travaillé pendant des années. Sans Mercedes, je n’aurais jamais eu cette…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/exclusif-doriane-pin-au-volant-dune-f1-lun-des-plus-beaux-jours-de-ma-vie.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/doriane-pin-essai-test-mercedes-f1-silverstone-2026-3-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T13:30:50.860Z"
+  },
   {
    "id": "news_ola56t",
    "timestamp": "2026-12-23T12:40:00.000Z",
@@ -805,32 +831,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T08:49:26.817Z"
-  },
-  {
-   "id": "news_7ampaw",
-   "timestamp": "2026-12-21T08:09:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Enfin de bonnes nouvelles pour 2027 du côté du moteur Honda F1",
-   "summary": "Honda a arrêté les spécifications du groupe propulseur qui équipera les monoplaces d'Aston Martin F1 lors du premier Grand Prix de la saison 2027 à Bahreïn. Yoichiro Fukao, qui a pris la direction du programme moteur de Formule 1 du constructeur japonais au…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/enfin-de-bonnes-nouvelles-pour-2027-du-cote-du-moteur-honda-f1,214500.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin2_4_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T08:49:26.817Z"
-  },
-  {
-   "id": "news_1k53pa9",
-   "timestamp": "2026-12-21T07:32:00.000Z",
-   "category": "PADDOCK",
-   "title": "Irvine, impressionné par Antonelli, conseille à Russell de lui 'pourrir la vie'",
-   "summary": "Eddie Irvine ne tarit pas d'éloges au sujet de Kimi Antonelli, dont les performances en course lors de sa deuxième saison en Formule 1 lui rappellent celles de certains des plus grands pilotes de l'histoire de la discipline. L'ancien pilote Ferrari estime que…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/irvine-impressionne-par-antonelli-conseille-a-russell-de-lui-pourrir-la-vie,214499.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes3_4_-21.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T07:49:20.088Z"
   }
  ]
 }
