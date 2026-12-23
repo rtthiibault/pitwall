@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T17:01:28.197Z",
+ "updated": "2026-12-23T17:31:33.027Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-23T17:31:28.197Z",
+ "next": "2026-12-23T18:01:33.027Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_mz84id",
+   "timestamp": "2026-12-23T17:05:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Ils sont brisés moralement' : un constat accablant sur Aston Martin F1",
+   "summary": "Ancienne responsable de la stratégie d'Aston Martin F1, désormais consultante pour Sky Sports, Bernie Collins a dressé un constat particulièrement sévère de la situation de son ancienne équipe au terme de la saison 2026. Si les difficultés rencontrées par…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ils-sont-brises-moralement-un-constat-accablant-sur-aston-martin-f1,214518.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin3_22_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T17:31:33.027Z"
+  },
+  {
+   "id": "news_rpgndw",
+   "timestamp": "2026-12-23T17:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hommage – Michele Alboreto aurait eu 70 ans ce 23 décembre 2026",
+   "summary": "Impossible d’oublier ce 4 août 1985. Celui-là même où au prix d’un duel haletant avec Alain Prost, Michele Alboreto remportait le Grand Prix d’Allemagne sous les acclamations des Tifosi. Personne ne savait encore que cette cinquième victoire décrochée en…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-23T17:31:33.027Z"
+  },
   {
    "id": "news_10qbeq4",
    "timestamp": "2026-12-23T16:11:00.000Z",
@@ -818,32 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_17_-7.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T11:19:46.732Z"
-  },
-  {
-   "id": "news_n1tyc4",
-   "timestamp": "2026-12-21T10:30:04.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull : les raisons d'un redressement saisissant en 2026",
-   "summary": "Pour Pierre Waché, plusieurs facteurs expliquent la transformation de Red Bull, passée d'une faible avance sur le milieu de grille en début de saison de Formule 1 à la troisième place du championnat constructeurs. L'écurie de Milton Keynes avait abordé cette…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/red-bull-raisons-redressement-saisissant-2026/10884146/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T10:49:42.414Z"
-  },
-  {
-   "id": "news_1gtt2c4",
-   "timestamp": "2026-12-21T10:05:00.000Z",
-   "category": "PADDOCK",
-   "title": "Après Musk et Clarkson, Joe Rogan s'en prend à son tour à Hamilton",
-   "summary": "Les récentes déclarations de Lewis Hamilton au sujet des inégalités dans le monde et de l'immense fortune d'Elon Musk continuent de susciter de vives réactions, bien au-delà du paddock de la Formule 1. Après une confrontation publique avec le milliardaire…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/apres-musk-et-clarkson-joe-rogan-s-en-prend-a-son-tour-a-hamilton,214532.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari0_11_-14.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T10:19:38.968Z"
   }
  ]
 }
