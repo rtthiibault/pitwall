@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T05:34:08.685Z",
+ "updated": "2026-12-24T06:04:29.984Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T06:04:08.685Z",
+ "next": "2026-12-24T06:34:29.984Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_n93sab",
+   "timestamp": "2026-12-24T06:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "Doohan rebondit chez Toyota en Super GT et espère rester chez Haas F1",
+   "summary": "Jack Doohan a confirmé qu'il évoluera dans la catégorie reine du championnat japonais Super GT en 2027, au volant d'une Toyota engagée par le Team SARD. Après avoir partagé son temps entre ses fonctions de pilote de réserve chez Haas F1 et un programme en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/doohan-rebondit-chez-toyota-en-super-gt-et-espere-rester-chez-haas-f1,214585.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/hxntewqacaaeorr.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T06:04:29.984Z"
+  },
+  {
    "id": "news_mz84id",
    "timestamp": "2026-12-23T17:05:00.000Z",
    "category": "PADDOCK",
@@ -50,7 +63,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T05:34:08.685Z"
+   "firstSeen": "2026-12-24T06:04:29.984Z"
   },
   {
    "id": "news_10qbeq4",
@@ -829,19 +842,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/hannah-schmitz-detaille-la-remontee-spectaculaire-de-max-verstappen-au-gp-de-hongrie-2022.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126023_1418.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T11:19:46.732Z"
-  },
-  {
-   "id": "news_fhu93i",
-   "timestamp": "2026-12-21T10:50:00.000Z",
-   "category": "PADDOCK",
-   "title": "Cadillac F1 en passe de chiper un gros sponsor à McLaren... et d'utiliser Viry-Châtillon !",
-   "summary": "Cadillac poursuit son développement en Formule 1, aussi bien sur le plan commercial que sur le plan technique, malgré une première saison dans la discipline achevée sans le moindre point. Alors que l'écurie américaine serait en négociations avancées pour…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/cadillac-f1-en-passe-de-chiper-un-gros-sponsor-a-mclaren-et-d-utiliser-viry,214534.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_17_-7.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T11:19:46.732Z"
   }
