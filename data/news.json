@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T06:34:33.645Z",
+ "updated": "2026-12-24T07:04:37.385Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T07:04:33.645Z",
+ "next": "2026-12-24T07:34:37.385Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_oa2mhd",
+   "timestamp": "2026-12-24T06:46:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar ne cache plus ses ambitions chez Red Bull pour 2027 : gagner, encore et encore",
+   "summary": "Isack Hadjar aborde sa deuxième saison chez Red Bull Racing avec une confiance considérablement renforcée par les progrès accomplis en 2026. Le Français estime avoir davantage appris durant sa première année de collaboration avec Max Verstappen qu'à n'importe…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-ne-cache-plus-ses-ambitions-chez-red-bull-pour-2027-gagner-encore-et,214589.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_89_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T07:04:37.385Z"
+  },
   {
    "id": "news_n93sab",
    "timestamp": "2026-12-24T06:03:00.000Z",
@@ -63,7 +76,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T06:34:33.645Z"
+   "firstSeen": "2026-12-24T07:04:37.385Z"
   },
   {
    "id": "news_10qbeq4",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_158_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T11:50:08.867Z"
-  },
-  {
-   "id": "news_2e6761",
-   "timestamp": "2026-12-21T11:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hannah Schmitz détaille la remontée spectaculaire de Max Verstappen au GP de Hongrie 2022",
-   "summary": "Au départ du Grand Prix de Hongrie 2022, bien peu auraient misé sur une victoire de Max Verstappen sur le tourniquet du Hungaroring, le pilote Red Bull s’élançait seulement de la dixième place après un problème de moteur survenu lors de la Q3 la veille…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/hannah-schmitz-detaille-la-remontee-spectaculaire-de-max-verstappen-au-gp-de-hongrie-2022.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126023_1418.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T11:19:46.732Z"
   }
  ]
 }
