@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T13:35:54.565Z",
+ "updated": "2026-12-24T14:05:58.382Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T14:05:54.565Z",
+ "next": "2026-12-24T14:35:58.382Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 56
+   "n": 55
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1sfmw1j",
+   "timestamp": "2026-12-24T13:55:04.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi la septième place de Haas ne dit pas tout de sa saison 2026",
+   "summary": "La meilleure manière de comprendre la saison 2026 de Haas est peut-être de commencer par la toute fin. La dixième place d'Oliver Bearman à Abu Dhabi a assuré la septième place du championnat constructeurs à l'équipe américaine, devant Audi. Et ce résultat a…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/septieme-place-haas-championnat-ne-dit-pas-tout-2026/10884799/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5AJ8aY/s6/oliver-bearman-haas-f1-team-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T14:05:58.382Z"
+  },
+  {
+   "id": "news_bhtazl",
+   "timestamp": "2026-12-24T13:46:22.000Z",
+   "category": "PADDOCK",
+   "title": "Scuderia Ferrari : Qui pour succéder à Frédéric Vasseur ?",
+   "summary": "Le feuilleton devrait encore durer quelques jours. Depuis le départ de Frédéric Vasseur, qui a quitté ses fonctions au sein de la Scuderia Ferrari le 14 décembre en invoquant des raisons personnelles, c’est l’administrateur délégué Benedetto Vigna qui assure…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/scuderia-ferrari-qui-pour-succeder-a-frederic-vasseur.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/remplacement-fred-vasseur.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T14:05:58.382Z"
+  },
   {
    "id": "news_1wqvyxc",
    "timestamp": "2026-12-24T12:49:00.000Z",
@@ -141,7 +167,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T13:35:54.565Z"
+   "firstSeen": "2026-12-24T14:05:58.382Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -206,7 +232,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T13:35:54.565Z"
+   "firstSeen": "2026-12-24T14:05:58.382Z"
   },
   {
    "id": "news_10qbeq4",
@@ -818,32 +844,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9wLbKY/s6/arvid-lindblad-racing-bulls-li.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T06:53:53.763Z"
-  },
-  {
-   "id": "news_14kwzuj",
-   "timestamp": "2026-12-22T05:45:00.000Z",
-   "category": "PADDOCK",
-   "title": "La F1 dévoile les chiffres vertigineux de sa popularité en 2026... malgré les critiques",
-   "summary": "La Formule 1 a dévoilé son bilan de l'année 2026, marqué par de nouveaux records de popularité à travers le monde. Avec 7,2 millions de spectateurs accueillis sur les circuits, l'intégralité des Grands Prix disputés à guichets fermés, plus de 29 milliards de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-devoile-les-chiffres-vertigineux-de-sa-popularite-en-2026-malgre-les,214543.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli2_4_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T09:54:41.215Z"
-  },
-  {
-   "id": "news_78y5lc",
-   "timestamp": "2026-12-21T17:13:00.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli fait chavirer 20 000 fans en Italie lors d'une journée inoubliable à Imola",
-   "summary": "Plus de 20 000 passionnés se sont réunis samedi 19 décembre sur le circuit d'Imola pour célébrer le titre mondial de Kimi Antonelli, premier pilote italien à décrocher la couronne en Formule 1 depuis Alberto Ascari en 1953. Malgré le brouillard et l'humidité…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-fait-chavirer-20-000-fans-en-italie-lors-d-une-journee-inoubliable-a,214544.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/antonelli-titre_30_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T17:21:07.876Z"
   }
  ]
 }
