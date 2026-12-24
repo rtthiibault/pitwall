@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T09:34:57.916Z",
+ "updated": "2026-12-24T10:05:04.895Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T10:04:57.916Z",
+ "next": "2026-12-24T10:35:04.895Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_1sbuaug",
+   "timestamp": "2026-12-24T09:35:02.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Quel moteur pour chaque écurie en F1, et jusqu'à quand ?",
+   "summary": "L'arrivée d'un nouveau règlement technique en 2026 a aussi rebattu les cartes chez les motoristes : Audi a fait son arrivée, Honda est officiellement revenu, et Red Bull a développé pour la première fois son propre moteur, en partenariat avec Ford. Renault, de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/f1-2027-moteur-ecurie-fournisseurs-contrats/10884671/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dLdEQ0/s6/race-start.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T10:05:04.895Z"
+  },
+  {
+   "id": "news_qk8bqj",
+   "timestamp": "2026-12-24T09:17:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "La F1 dévoile la grille officielle de 2027 avec une particularité historique",
+   "summary": "A la veille des fêtes de fin d'année, la Fédération internationale de l'automobile (FIA) a publié la liste officielle des engagés pour le championnat du monde 2027 de Formule 1. Si aucun changement de pilote n'est à signaler par rapport à la dernière manche de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-devoile-la-grille-officielle-de-2027-avec-une-particularite-historique,214593.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460226_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T10:05:04.895Z"
+  },
+  {
    "id": "news_7mp027",
    "timestamp": "2026-12-24T08:20:00.000Z",
    "category": "PADDOCK",
@@ -50,7 +76,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T09:34:57.916Z"
+   "firstSeen": "2026-12-24T10:05:04.895Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -115,7 +141,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T09:34:57.916Z"
+   "firstSeen": "2026-12-24T10:05:04.895Z"
   },
   {
    "id": "news_10qbeq4",
@@ -818,32 +844,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6zoDrpP0/s6/david-george-aston-martin.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T13:50:25.068Z"
-  },
-  {
-   "id": "news_lstyby",
-   "timestamp": "2026-12-21T13:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Aston Martin F1 annonce un renfort technique majeur et le départ de Cowell",
-   "summary": "Aston Martin F1 poursuit la restructuration de sa direction technique à l'approche de la saison 2027, avec l'annonce ce lundi du recrutement de David George au poste de directeur technique chargé de l'intégration et des performances du groupe propulseur. Fort…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-annonce-un-renfort-technique-majeur-et-le-depart-de-cowell,214542.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/a0c0accc-3ff7-f00f-194c-0c8d62096118.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T13:20:21.242Z"
-  },
-  {
-   "id": "news_5yc57t",
-   "timestamp": "2026-12-21T13:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Tous les Grands Prix de F1 se sont disputés à guichets fermés en 2026",
-   "summary": "Malgré un Grand Prix de moins qu’en 2025, la Formule 1 a indiqué avoir accueilli 7,2 millions de spectateurs sur ses circuits en 2026, un chiffre en hausse de 6%. Surtout, les 23 rendez-vous de l’année ont été à guichets fermés, signe de l’attractivité sans…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/tous-les-grands-prix-de-f1-se-sont-disputes-a-guichets-fermes-en-2026.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_2719-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T13:20:21.242Z"
   }
  ]
 }
