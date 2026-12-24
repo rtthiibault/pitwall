@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T10:05:04.895Z",
+ "updated": "2026-12-24T10:35:09.328Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T10:35:04.895Z",
+ "next": "2026-12-24T11:05:09.328Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 60
+   "n": 59
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ye7yjo",
+   "timestamp": "2026-12-24T10:08:00.000Z",
+   "category": "PADDOCK",
+   "title": "Sainz attend une remise en question des 1200 employés de Williams F1, pas de Vowles uniquement",
+   "summary": "Carlos Sainz estime que l'ensemble des membres de Williams F1 auront quelque chose à prouver lors de la saison 2027 de Formule 1, après une campagne particulièrement décevante qui a vu l'écurie britannique retomber à la neuvième place du championnat du monde…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-attend-une-remise-en-question-des-1200-employes-de-williams-f1-pas-de,214350.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1393905_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T10:35:09.328Z"
+  },
   {
    "id": "news_1sbuaug",
    "timestamp": "2026-12-24T09:35:02.000Z",
@@ -76,7 +89,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T10:05:04.895Z"
+   "firstSeen": "2026-12-24T10:35:09.328Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -141,7 +154,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T10:05:04.895Z"
+   "firstSeen": "2026-12-24T10:35:09.328Z"
   },
   {
    "id": "news_10qbeq4",
@@ -829,19 +842,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-show-max-verstappen-le-reve-d-un-final-spectaculaire-aux-24h-de-daytona,214535.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/verstappen-daytona_4_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T13:50:25.068Z"
-  },
-  {
-   "id": "news_4auafg",
-   "timestamp": "2026-12-21T13:34:11.000Z",
-   "category": "TECHNIQUE",
-   "title": "Andy Cowell quitte Aston Martin, un ex-ingénieur Honda arrive",
-   "summary": "Aston Martin a recruté l'ancien ingénieur de Honda F1, David George, pour renforcer l'intégration de son unité de puissance, au moment où Andy Cowell, ancien directeur d'équipe, quitte la structure de Silverstone. Ancien patron de Mercedes HPP, Cowell avait…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/andy-cowell-quitte-aston-martin-recrutement-ex-ingenieur-honda/10884216/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDrpP0/s6/david-george-aston-martin.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T13:50:25.068Z"
   }
