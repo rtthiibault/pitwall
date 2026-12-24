@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T07:34:41.524Z",
+ "updated": "2026-12-24T08:04:45.443Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T08:04:41.524Z",
+ "next": "2026-12-24T08:34:45.443Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_fydwd6",
+   "timestamp": "2026-12-24T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "AUTOhebdo vous souhaite de très belles fêtes de fin d’année !",
+   "summary": "En ce 24 décembre, et à l’heure où nous revenons sur l’année écoulée via notre rétrospective (disponible en kiosques) ou via le Top 50 des pilotes, dont vous découvrez tous les jours cinq nouveaux noms, toute l’équipe d’AUTOhebdo vous souhaite de très joyeuses…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T08:04:45.443Z"
+  },
   {
    "id": "news_1sq6wq8",
    "timestamp": "2026-12-24T07:26:43.000Z",
@@ -89,7 +102,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T07:34:41.524Z"
+   "firstSeen": "2026-12-24T08:04:45.443Z"
   },
   {
    "id": "news_10qbeq4",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/brno.jpg",
    "impact": null,
    "firstSeen": "2026-12-21T12:50:17.444Z"
-  },
-  {
-   "id": "news_ivyzi9",
-   "timestamp": "2026-12-21T12:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Franco Colapinto présent au jubilé de Carlos Tévez aux côtés de légendes du football mondial",
-   "summary": "Lionel Messi, Rio Ferdinand, Ryan Giggs, Patrice Evra ou encore Sergio Aguëro… les légendes du football ne manquaient pas à l’occasion du jubilé de fin de carrière de Carlos Tévez. Attaquant argentin de 42 ans, celui que l’on surnomme d’Apache est passé par…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/franco-colapinto-present-au-jubile-de-carlos-tevez-aux-cotes-de-legendes-du-football-mondial.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/08/Franco-Colapinto-2027.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-21T12:20:13.532Z"
   }
  ]
 }
