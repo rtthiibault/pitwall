@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T14:36:03.023Z",
+ "updated": "2026-12-24T15:06:07.167Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T15:06:03.023Z",
+ "next": "2026-12-24T15:36:07.167Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_6ronr3",
+   "timestamp": "2026-12-24T14:49:00.000Z",
+   "category": "PADDOCK",
+   "title": "Rétro 2026 – 17 mai : Max Verstappen, un vrai passionné aux 24 Heures du Nürburgring",
+   "summary": "À quoi reconnaît-on un authentique amoureux du pilotage ? À sa propension à ne jamais vouloir lâcher le volant, même lorsqu’il pourrait s’autoriser un week-end de repos. Au printemps, Max Verstappen troque sa Red Bull pour une Mercedes-AMG GT3, afin de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/endurance/retro-2026-17-mai-max-verstappen-un-vrai-passionne-aux-24-heures-du-nurburgring.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/max-verstappen-nurburgring.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T15:06:07.167Z"
+  },
   {
    "id": "news_1etf9q9",
    "timestamp": "2026-12-24T14:08:00.000Z",
@@ -180,7 +193,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T14:36:03.023Z"
+   "firstSeen": "2026-12-24T15:06:07.167Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -245,7 +258,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T14:36:03.023Z"
+   "firstSeen": "2026-12-24T15:06:07.167Z"
   },
   {
    "id": "news_10qbeq4",
@@ -829,19 +842,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/apres-le-depart-de-vasseur-hamilton-et-leclerc-doivent-reflechir-au-danger-de,214516.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1371501_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T09:54:41.215Z"
-  },
-  {
-   "id": "news_1p4kewt",
-   "timestamp": "2026-12-22T06:34:00.000Z",
-   "category": "PADDOCK",
-   "title": "'Nous n'étions pas devenus subitement stupides' : comment Mercedes F1 s'est relevée sans révolution",
-   "summary": "Toto Wolff a expliqué pourquoi Mercedes F1 a résisté à la tentation de paniquer après avoir raté le début de l'ère des voitures à effet de sol en 2022, insistant sur le fait que les dirigeants doivent toujours laisser la place au doute plutôt que de s'emmurer…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/nous-n-etions-pas-devenus-subitement-stupides-comment-mercedes-f1-s-est-relevee,214451.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_72_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T09:54:41.215Z"
   }
