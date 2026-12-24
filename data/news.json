@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T14:05:58.382Z",
+ "updated": "2026-12-24T14:36:03.023Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T14:35:58.382Z",
+ "next": "2026-12-24T15:06:03.023Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 55
+   "n": 56
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1etf9q9",
+   "timestamp": "2026-12-24T14:08:00.000Z",
+   "category": "PADDOCK",
+   "title": "Piastri révèle pourquoi il a autant souffert en F1 en 2026",
+   "summary": "Après être passé tout près du titre mondial en 2025, Oscar Piastri a connu une saison 2026 de Formule 1 particulièrement délicate, au cours de laquelle il a nettement souffert de la comparaison avec son équipier chez McLaren, Lando Norris. L'Australien estime…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-revele-pourquoi-il-a-autant-souffert-en-f1-en-2026,214536.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren2_108_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T14:36:03.023Z"
+  },
   {
    "id": "news_1sfmw1j",
    "timestamp": "2026-12-24T13:55:04.000Z",
@@ -167,7 +180,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T14:05:58.382Z"
+   "firstSeen": "2026-12-24T14:36:03.023Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -232,7 +245,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T14:05:58.382Z"
+   "firstSeen": "2026-12-24T14:36:03.023Z"
   },
   {
    "id": "news_10qbeq4",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_72_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T09:54:41.215Z"
-  },
-  {
-   "id": "news_1uhnrtc",
-   "timestamp": "2026-12-22T06:30:03.000Z",
-   "category": "PADDOCK",
-   "title": "Comment Racing Bulls a réalisé la meilleure saison de son histoire en F1",
-   "summary": "Racing Bulls a sans doute été la grande surprise de la saison 2026 de Formule 1. La deuxième équipe de Red Bull a signé le meilleur résultat de son histoire en prenant la cinquième place du championnat constructeurs. L'écurie de Faenza a souvent fait le lien…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/comment-racing-bulls-realise-meilleure-saison-histoire-f1/10883731/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9wLbKY/s6/arvid-lindblad-racing-bulls-li.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T06:53:53.763Z"
   }
  ]
 }
