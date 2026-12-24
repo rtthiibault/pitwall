@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T16:36:20.340Z",
+ "updated": "2026-12-24T17:06:45.173Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T17:06:20.340Z",
+ "next": "2026-12-24T17:36:45.173Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 55
+   "n": 56
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_12vvu04",
+   "timestamp": "2026-12-24T16:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Racing Bulls : le top 5 enfin au bout du chemin !",
+   "summary": "La saison 2026 restera comme une année historique pour Racing Bulls, qui a enfin décroché cette cinquième place au championnat du monde des constructeurs que l'écurie de Faenza convoitait depuis de nombreuses années. Malgré les incertitudes entourant ses…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-racing-bulls-le-top-5-enfin-au-bout-du-chemin,214481.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_117_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-24T17:06:45.173Z"
+  },
   {
    "id": "news_6ronr3",
    "timestamp": "2026-12-24T14:49:00.000Z",
@@ -193,7 +206,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T16:36:20.340Z"
+   "firstSeen": "2026-12-24T17:06:45.173Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -246,19 +259,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin3_22_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-23T17:31:33.027Z"
-  },
-  {
-   "id": "news_rpgndw",
-   "timestamp": "2026-12-23T17:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hommage – Michele Alboreto aurait eu 70 ans ce 23 décembre 2026",
-   "summary": "Impossible d’oublier ce 4 août 1985. Celui-là même où au prix d’un duel haletant avec Alain Prost, Michele Alboreto remportait le Grand Prix d’Allemagne sous les acclamations des Tifosi. Personne ne savait encore que cette cinquième victoire décrochée en…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T16:36:20.340Z"
   },
   {
    "id": "news_10qbeq4",
