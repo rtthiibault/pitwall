@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T11:35:38.469Z",
+ "updated": "2026-12-24T12:05:42.037Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T12:05:38.469Z",
+ "next": "2026-12-24T12:35:42.037Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 58
+   "n": 57
   },
   {
    "name": "F1i",
@@ -115,7 +115,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T11:35:38.469Z"
+   "firstSeen": "2026-12-24T12:05:42.037Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -180,7 +180,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T11:35:38.469Z"
+   "firstSeen": "2026-12-24T12:05:42.037Z"
   },
   {
    "id": "news_10qbeq4",
