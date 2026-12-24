@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T00:33:31.584Z",
+ "updated": "2026-12-24T01:03:35.222Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-24T01:03:31.584Z",
+ "next": "2026-12-24T01:33:35.222Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -50,7 +50,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/hommage-michele-alboreto-aurait-eu-70-ans-ce-23-decembre-2026.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00000291_015.jpg",
    "impact": null,
-   "firstSeen": "2026-12-24T00:33:31.584Z"
+   "firstSeen": "2026-12-24T01:03:35.222Z"
   },
   {
    "id": "news_10qbeq4",
