@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T15:11:47.598Z",
+ "updated": "2026-12-25T15:41:51.963Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T15:41:47.598Z",
+ "next": "2026-12-25T16:11:51.963Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1bktir3",
+   "timestamp": "2026-12-25T15:34:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli a déjà marqué l'histoire de la F1, mais jusqu'où peut-il aller ?",
+   "summary": "En devenant à seulement 20 ans le plus jeune champion du monde de l'histoire de la Formule 1, dès sa deuxième saison dans la discipline, Kimi Antonelli a incontestablement confirmé son statut de phénomène du sport automobile. Mais ce premier sacre mondial…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-a-deja-marque-l-histoire-de-la-f1-mais-jusqu-ou-peut-il-aller,214400.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_78_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T15:41:51.963Z"
+  },
   {
    "id": "news_kijwsn",
    "timestamp": "2026-12-25T15:00:00.000Z",
@@ -817,32 +830,6 @@
    "url": "https://fr.motorsport.com/f1/news/pourquoi-ferrari-devrait-choisir-christian-horner/10884383/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/0Ld5ynN0/s6/christian-horner-red-bull-raci.jpg",
    "impact": null,
-   "firstSeen": "2026-12-22T12:25:01.422Z"
-  },
-  {
-   "id": "news_tyrjfg",
-   "timestamp": "2026-12-22T11:54:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Liam Lawson : retour en grâce pour un leader inamovible",
-   "summary": "Neuvième du championnat pilotes en tant que meilleur derrière les top teams et un seul abandon sur les 23 courses : la saison 2026 de Liam Lawson ne s'est pas jouée sur l'éclat d'un coup d'éclat, plutôt sur la capacité à transformer chaque occasion en résultat…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-liam-lawson-retour-en-grace-pour-un-leader,214523.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls2_73_-2.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "lawson"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
    "firstSeen": "2026-12-22T12:25:01.422Z"
   }
  ]
