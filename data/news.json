@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T11:40:47.211Z",
+ "updated": "2026-12-25T12:10:53.246Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T12:10:47.211Z",
+ "next": "2026-12-25T12:40:53.246Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 46
+   "n": 47
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_14ltuzy",
+   "timestamp": "2026-12-25T11:57:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Charles Leclerc : une année décevante dans la spirale Ferrari",
+   "summary": "La saison 2026 de Charles Leclerc laisse un goût frustrant, avec une victoire mais pas de pole positions pour la première fois depuis 2020, et avec des erreurs et une lutte intestine qui a coûté cher à Ferrari. Classé sixième du championnat pilotes avec 262…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-charles-leclerc-une-annee-decevante-dans-la-spirale,214590.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_1_-14.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T12:10:53.246Z"
+  },
+  {
+   "id": "news_19hb2ui",
+   "timestamp": "2026-12-25T11:15:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari veut tourner la page Vasseur : de troublantes révélations en Italie",
+   "summary": "La recherche d'un successeur à Frédéric Vasseur pourrait s'accompagner d'une remise en question plus profonde du fonctionnement de Ferrari en Formule 1. Selon de nouvelles informations en provenance d'Italie, le directeur français n'aurait occupé ses fonctions…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-veut-tourner-la-page-vasseur-de-troublantes-revelations-en-italie,214604.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1418892_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T12:10:53.246Z"
+  },
   {
    "id": "news_bdvwtr",
    "timestamp": "2026-12-25T10:34:00.000Z",
@@ -272,19 +298,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1397068_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-24T09:04:53.768Z"
-  },
-  {
-   "id": "news_fydwd6",
-   "timestamp": "2026-12-24T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "AUTOhebdo vous souhaite de très belles fêtes de fin d’année !",
-   "summary": "En ce 24 décembre, et à l’heure où nous revenons sur l’année écoulée via notre rétrospective (disponible en kiosques) ou via le Top 50 des pilotes, dont vous découvrez tous les jours cinq nouveaux noms, toute l’équipe d’AUTOhebdo vous souhaite de très joyeuses…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T11:40:47.211Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -831,19 +844,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/HaEAFNlW0AAbqBO.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T10:54:50.009Z"
-  },
-  {
-   "id": "news_1myxbgr",
-   "timestamp": "2026-12-22T09:39:00.000Z",
-   "category": "PADDOCK",
-   "title": "Un ultimatum pour Vowles, sous pression chez Williams F1, Horner évoqué pour lui succéder",
-   "summary": "Avec le remplacement de Vasseur toujours en cours chez Ferrari, c'est peut-être l'une des autres nouvelles d'importance de l'intersaison concernant les directeurs d'équipe : James Vowles pourrait aborder la saison 2027 de Formule 1 avec un ultimatum et une…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/un-ultimatum-pour-vowles-sous-pression-chez-williams-f1-horner-evoque-pour-lui,214551.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_23_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T09:54:41.215Z"
   }
  ]
 }
