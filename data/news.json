@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T06:09:27.517Z",
+ "updated": "2026-12-25T06:39:32.529Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T06:39:27.517Z",
+ "next": "2026-12-25T07:09:32.529Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 53
+   "n": 54
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_rnzgtq",
+   "timestamp": "2026-12-25T06:10:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pourquoi Lambiase a réussi là où d'autres auraient échoué avec Verstappen",
+   "summary": "Günther Steiner estime que la longévité exceptionnelle de la collaboration entre Max Verstappen et son ingénieur de course Gianpiero Lambiase tient autant aux compétences techniques de ce dernier qu'à ses qualités humaines et managériales. Alors que les deux…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-lambiase-a-reussi-la-ou-d-autres-auraient-echoue-avec-verstappen,214340.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1420399_hires-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T06:39:32.529Z"
+  },
   {
    "id": "news_12vvu04",
    "timestamp": "2026-12-24T16:41:00.000Z",
@@ -206,7 +219,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-25T06:09:27.517Z"
+   "firstSeen": "2026-12-25T06:39:32.529Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -831,19 +844,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis--3.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T07:54:02.692Z"
-  },
-  {
-   "id": "news_32c08",
-   "timestamp": "2026-12-22T07:19:00.000Z",
-   "category": "PADDOCK",
-   "title": "Après le départ de Vasseur, Hamilton et Leclerc doivent réfléchir au danger de leur influence",
-   "summary": "Si la démission soudaine de Frédéric Vasseur a immédiatement placé la gouvernance de Ferrari sous le feu des projecteurs, Otmar Szafnauer estime que Lewis Hamilton et Charles Leclerc doivent également prendre le temps de réfléchir à leur propre comportement…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/apres-le-depart-de-vasseur-hamilton-et-leclerc-doivent-reflechir-au-danger-de,214516.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1371501_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T09:54:41.215Z"
   }
  ]
 }
