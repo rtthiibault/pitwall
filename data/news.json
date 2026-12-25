@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T03:08:31.426Z",
+ "updated": "2026-12-25T03:38:35.328Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T03:38:31.426Z",
+ "next": "2026-12-25T04:08:35.328Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -206,7 +206,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-25T03:08:31.426Z"
+   "firstSeen": "2026-12-25T03:38:35.328Z"
   },
   {
    "id": "news_1sq6wq8",
