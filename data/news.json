@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T09:10:00.654Z",
+ "updated": "2026-12-25T09:40:26.249Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T09:40:00.654Z",
+ "next": "2026-12-25T10:10:26.249Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 48
+   "n": 49
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_prg0qm",
+   "timestamp": "2026-12-25T09:22:00.000Z",
+   "category": "PADDOCK",
+   "title": "Après ses débuts en F1 avec Mercedes, Doriane Pin décroche un volant de prestige pour Daytona",
+   "summary": "Doriane Pin débutera l'année 2027 par un rendez-vous particulièrement prestigieux puisqu'elle a été confirmée au sein de l'équipage United Autosports pour les 24 Heures de Daytona, qui se disputeront les 30 et 31 janvier prochains. La jeune Française…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/apres-ses-debuts-en-f1-avec-mercedes-doriane-pin-decroche-un-volant-de-prestige,214596.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/pin-test_5_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T09:40:26.249Z"
+  },
   {
    "id": "news_vazoih",
    "timestamp": "2026-12-25T08:15:00.000Z",
@@ -245,7 +258,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-25T09:10:00.654Z"
+   "firstSeen": "2026-12-25T09:40:26.249Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/byd-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T09:54:41.215Z"
-  },
-  {
-   "id": "news_moeiwb",
-   "timestamp": "2026-12-22T08:30:04.000Z",
-   "category": "TECHNIQUE",
-   "title": "Steiner : Des top teams trompent Pirelli avec des données aéro faussées de 50 %",
-   "summary": "Comment la Formule 1 a-t-elle pu aborder la saison 2026 en étant prise de court par des faiblesses moteur et aérodynamiques que les simulateurs des écuries laissaient entrevoir depuis des années ? Au micro du podcast The Red Flags, Günther Steiner estime que…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/steiner-top-teams-trompent-pirelli-donnees-fausses/10884330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMX3jgL2/s6/pirelli-tyre-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T08:54:09.761Z"
   }
  ]
 }
