@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T14:11:12.866Z",
+ "updated": "2026-12-25T14:41:18.003Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T14:41:12.866Z",
+ "next": "2026-12-25T15:11:18.003Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 46
+   "n": 45
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1r8s0ec",
+   "timestamp": "2026-12-25T14:21:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bortoleto estime que la F1 est passée à côté du talent de Drugovich",
+   "summary": "Gabriel Bortoleto a pris la défense de son compatriote Felipe Drugovich, estimant que le champion de Formule 2 2022 fait partie des pilotes qui mériteraient le plus d'obtenir une véritable opportunité en Formule 1. Malgré plusieurs années passées dans le rôle…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bortoleto-estime-que-la-f1-est-passee-a-cote-du-talent-de-drugovich,214581.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_3_-8.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T14:41:18.003Z"
+  },
   {
    "id": "news_16quq6c",
    "timestamp": "2026-12-25T13:06:00.000Z",
@@ -831,19 +844,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_14_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T11:24:53.203Z"
-  },
-  {
-   "id": "news_sj3jez",
-   "timestamp": "2026-12-22T10:30:03.000Z",
-   "category": "PADDOCK",
-   "title": "À Miami, Piastri a compris qu'il devait changer son style de pilotage",
-   "summary": "Après avoir joué le titre mondial un an auparavant, Oscar Piastri a connu son premier véritable coup d'arrêt en 2026. L'Australien a eu du mal à s'adapter à la McLaren MCL40 et à la façon dont il fallait l'emmener à la limite. Avant même que ce problème…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/miami-piastri-compris-changer-style-pilotage-2026/10884353/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YWKwGKOY/s6/oscar-piastri-mclaren-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T10:54:50.009Z"
   }
  ]
 }
