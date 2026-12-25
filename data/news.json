@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T10:10:30.974Z",
+ "updated": "2026-12-25T10:40:35.742Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T10:40:30.974Z",
+ "next": "2026-12-25T11:10:35.742Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 47
+   "n": 46
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_exomdw",
+   "timestamp": "2026-12-25T10:11:15.000Z",
+   "category": "PADDOCK",
+   "title": "La saison 2026 laissera-t-elle un bon ou un mauvais souvenir ?",
+   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. La saison 2026 de Formule 1 aurait difficilement pu débuter…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/quel-souvenir-laissera-saison-2026/10884830/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7BByg2/s6/charles-leclerc-ferrari-max-ve.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T10:40:35.742Z"
+  },
   {
    "id": "news_prg0qm",
    "timestamp": "2026-12-25T09:22:00.000Z",
@@ -258,7 +271,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-25T10:10:30.974Z"
+   "firstSeen": "2026-12-25T10:40:35.742Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -829,19 +842,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/audi-apprentissage-premiere-saison-2026/10884340/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJdv2/s6/freddie-slater-audi-f1-team-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T09:54:41.215Z"
-  },
-  {
-   "id": "news_vevr07",
-   "timestamp": "2026-12-22T08:51:00.000Z",
-   "category": "PADDOCK",
-   "title": "BYD lorgnerait sur deux équipes de F1 pour concrétiser son arrivée en 2030",
-   "summary": "Le géant chinois de l'automobile BYD étudierait deux possibilités très différentes pour faire son entrée en Formule 1 à l'horizon 2030. Le constructeur pourrait tenter de racheter Racing Bulls, la deuxième écurie appartenant à Red Bull, ou privilégier une…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/byd-lorgnerait-sur-deux-equipes-de-f1-pour-concretiser-son-arrivee-en-2030,214552.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/byd-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T09:54:41.215Z"
   }
