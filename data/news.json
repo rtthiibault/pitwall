@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T12:40:58.066Z",
+ "updated": "2026-12-25T13:11:03.299Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T13:10:58.066Z",
+ "next": "2026-12-25T13:41:03.299Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_16quq6c",
+   "timestamp": "2026-12-25T13:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pourchaire aimerait organiser un échange de monoplaces avec Verstappen",
+   "summary": "Théo Pourchaire aimerait voir Max Verstappen découvrir les sensations offertes par les nouvelles monoplaces de Formule E et le Français a déjà imaginé une manière assez originale de convaincre le quadruple champion du monde de Formule 1 de tenter l'expérience…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourchaire-aimerait-organiser-un-echange-de-monoplaces-avec-verstappen,214579.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_30_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T13:11:03.299Z"
+  },
   {
    "id": "news_14ltuzy",
    "timestamp": "2026-12-25T11:57:00.000Z",
@@ -829,19 +842,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alonso-se-prepare-doucement-a-une-vie-en-f1-sans-etre-derriere-un-volant,214276.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin2_18_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T10:54:50.009Z"
-  },
-  {
-   "id": "news_l177ah",
-   "timestamp": "2026-12-22T10:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Kimi Antonelli a été reçu par le Pape au Vatican",
-   "summary": "De retour en Italie pour fêter son premier titre mondial de Formule 1, Kimi Antonelli a fait un crochet, après Imola, par la capitale, Rome, où il a rencontré la Première Ministre Giorgia Meloni, puis surtout par le Vatican, pour une entrevue très spéciale…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/kimi-antonelli-a-ete-recu-par-le-pape-au-vatican.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/HaEAFNlW0AAbqBO.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T10:54:50.009Z"
   }
