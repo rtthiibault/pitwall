@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T10:40:35.742Z",
+ "updated": "2026-12-25T11:10:42.467Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T11:10:35.742Z",
+ "next": "2026-12-25T11:40:42.467Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 46
+   "n": 47
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_bdvwtr",
+   "timestamp": "2026-12-25T10:34:00.000Z",
+   "category": "PADDOCK",
+   "title": "Audi F1 revient sur une première saison douloureuse et prépare sa riposte",
+   "summary": "Audi F1 a conclu sa première saison en tant que constructeur à part entière à une modeste huitième place au championnat des constructeurs, avec seulement 29 points inscrits. Un résultat bien éloigné des ambitions associées à l'arrivée de la marque aux anneaux…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-revient-sur-une-premiere-saison-douloureuse-et-prepare-sa-riposte,214597.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi2_5_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T11:10:42.467Z"
+  },
   {
    "id": "news_exomdw",
    "timestamp": "2026-12-25T10:11:15.000Z",
@@ -271,7 +284,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-25T10:40:35.742Z"
+   "firstSeen": "2026-12-25T11:10:42.467Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -829,19 +842,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/un-ultimatum-pour-vowles-sous-pression-chez-williams-f1-horner-evoque-pour-lui,214551.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_23_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T09:54:41.215Z"
-  },
-  {
-   "id": "news_n52pc",
-   "timestamp": "2026-12-22T09:30:03.000Z",
-   "category": "PADDOCK",
-   "title": "Ce que Audi a appris de ses débuts en F1 en 2026",
-   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. En 2026, Audi a affiché ses ambitions en étant la première…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/audi-apprentissage-premiere-saison-2026/10884340/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b8ZJdv2/s6/freddie-slater-audi-f1-team-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T09:54:41.215Z"
   }
