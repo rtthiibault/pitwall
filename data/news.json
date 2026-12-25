@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T15:41:51.963Z",
+ "updated": "2026-12-25T16:11:55.503Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T16:11:51.963Z",
+ "next": "2026-12-25T16:41:55.503Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 44
+   "n": 43
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_q6ap1z",
+   "timestamp": "2026-12-25T16:00:03.000Z",
+   "category": "PADDOCK",
+   "title": "Le come-back surprise de Villeneuve qui a stoppé un jeune Français",
+   "summary": "Le retour de Jacques Villeneuve en Formule 1, qui s'est effectué chez Renault pour le Grand Prix de Chine 2004, a marqué la carrière de Franck Montagny. Alors pilote d'essai chez Renault, le Français était le choix logique pour le baquet laissé vacant par…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/come-back-surprise-villeneuve-stoppe-rookie-francais/10602797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6b7BQNB0/s6/jacques-villeneuve-cdn-renault.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T16:11:55.503Z"
+  },
   {
    "id": "news_1bktir3",
    "timestamp": "2026-12-25T15:34:00.000Z",
@@ -818,19 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi1_116_.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T12:55:05.283Z"
-  },
-  {
-   "id": "news_4a1jrf",
-   "timestamp": "2026-12-22T11:57:03.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi Christian Horner serait le meilleur choix pour diriger Ferrari",
-   "summary": "Parmi les candidats à la succession de Frédéric Vasseur chez Ferrari, Massimo Rivola, qui dirige aujourd'hui le projet MotoGP d'Aprilia, reste le favori. Le nom d'Antonello Coletta, responsable des programmes GT et Hypercar de Ferrari, a aussi circulé, même…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-ferrari-devrait-choisir-christian-horner/10884383/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Ld5ynN0/s6/christian-horner-red-bull-raci.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T12:25:01.422Z"
   }
  ]
 }
