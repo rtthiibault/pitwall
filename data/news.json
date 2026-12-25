@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T08:09:48.875Z",
+ "updated": "2026-12-25T08:39:56.080Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-25T08:39:48.875Z",
+ "next": "2026-12-25T09:09:56.080Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 49
+   "n": 50
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_vazoih",
+   "timestamp": "2026-12-25T08:15:00.000Z",
+   "category": "PADDOCK",
+   "title": "Stroll révèle 'les points principaux' qui ont fait défaut à Aston Martin F1",
+   "summary": "Lance Stroll a réitéré son appel à Honda pour augmenter la puissance de son moteur l'année prochaine. Aston Martin F1 a très rarement pu se battre dans le peloton cette année, et le pilote a subi de plein fouet le manque de performance du V6 hybride japonais…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stroll-revele-les-points-principaux-qui-ont-fait-defaut-a-aston-martin-f1,214458.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_22_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-25T08:39:56.080Z"
+  },
   {
    "id": "news_1qwnivo",
    "timestamp": "2026-12-25T07:04:00.000Z",
@@ -232,7 +245,7 @@
    "url": "https://www.autohebdo.fr/actualites/magazine/autohebdo-vous-souhaite-de-tres-belles-fetes-de-fin-dannee.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/NEWSLETTER-VOEUX-2027-2.jpg",
    "impact": null,
-   "firstSeen": "2026-12-25T08:09:48.875Z"
+   "firstSeen": "2026-12-25T08:39:56.080Z"
   },
   {
    "id": "news_1sq6wq8",
@@ -831,19 +844,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YMX3jgL2/s6/pirelli-tyre-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T08:54:09.761Z"
-  },
-  {
-   "id": "news_nxfilp",
-   "timestamp": "2026-12-22T08:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari : les négociations avec Rivola se compliquent, une annonce repoussée en janvier ?",
-   "summary": "La recherche d'un successeur à Frédéric Vasseur pourrait finalement se prolonger jusqu'au mois de janvier chez Ferrari, alors que certaines informations laissaient entendre qu'une annonce concernant Massimo Rivola était imminente. Le patron d'Aprilia Racing…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-les-negociations-avec-rivola-se-compliquent-une-annonce-repoussee-en,214545.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_5_-20.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T09:54:41.215Z"
   }
  ]
 }
