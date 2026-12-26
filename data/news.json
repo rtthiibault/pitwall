@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T10:15:05.003Z",
+ "updated": "2026-12-26T10:45:09.513Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T10:45:05.003Z",
+ "next": "2026-12-26T11:15:09.513Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 40
+   "n": 38
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_rqbcwd",
+   "timestamp": "2026-12-26T10:33:00.000Z",
+   "category": "PADDOCK",
+   "title": "Rétro 2026 – 23 août : Zandvoort tire sa révérence de la F1",
+   "summary": "Relancé en 2021 grâce à l’émergence de Max Verstappen, le Grand Prix des Pays-Bas est un des rendez-vous les plus populaires du calendrier de Formule 1. Les gradins affichent complet (325 000 spectateurs sur le week-end) et se parent d’orange pour soutenir le…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-23-aout-zandvoort-tire-sa-reverence-de-la-f1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Zandvoort-F1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T10:45:09.513Z"
+  },
   {
    "id": "news_xieeqt",
    "timestamp": "2026-12-26T09:52:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1338026_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-23T07:29:15.539Z"
-  },
-  {
-   "id": "news_jtd6u7",
-   "timestamp": "2026-12-23T06:13:00.000Z",
-   "category": "PADDOCK",
-   "title": "Massa : Mon objectif principal est d'être reconnu champion F1 2008",
-   "summary": "Felipe Massa a confirmé que sa bataille judiciaire concernant l'issue du championnat du monde de Formule 1 2008 va enfin commencer au début du mois de février 2027 devant la justice britannique. L'ancien pilote Ferrari, qui réclame notamment 82 millions de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/massa-mon-objectif-principal-est-d-etre-reconnu-champion-f1-2008,214501.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/massa-hamilton_2_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T06:29:05.722Z"
   }
  ]
 }
