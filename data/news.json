@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T10:45:09.513Z",
+ "updated": "2026-12-26T11:15:14.468Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T11:15:09.513Z",
+ "next": "2026-12-26T11:45:14.468Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_teznir",
+   "timestamp": "2026-12-26T11:05:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Bilan de la saison F1 2026 - Alpine : un rebond en trompe-l'œil ?",
+   "summary": "Sixième du championnat avec son nouveau moteur Mercedes, Alpine F1 a sauvé la face à court terme… au risque d'avoir hypothéqué son avenir. Tel est le bilan contrasté de cette saison 2026 pour l'équipe d'Enstone de plus en plus anglaise, et de moins en moins…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-alpine-un-rebond-en-trompe-l-oeil,214310.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_8_-8.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T11:15:14.468Z"
+  },
   {
    "id": "news_rqbcwd",
    "timestamp": "2026-12-26T10:33:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes2_42_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-23T08:29:45.683Z"
-  },
-  {
-   "id": "news_pro9wl",
-   "timestamp": "2026-12-23T07:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Horner revient en force dans les discussions chez Ferrari, le favori du président ?",
-   "summary": "Christian Horner est toujours au premier plan dans la course à la succession de Frédéric Vasseur à la tête de Ferrari. Alors que Massimo Rivola semblait jusqu'à présent tenir la corde pour prendre les commandes de la Scuderia, les dernières informations en…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/horner-revient-en-force-dans-les-discussions-chez-ferrari-le-favori-du,214569.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1338026_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T07:29:15.539Z"
   }
  ]
 }
