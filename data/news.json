@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T08:14:51.003Z",
+ "updated": "2026-12-26T08:44:54.865Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T08:44:51.003Z",
+ "next": "2026-12-26T09:14:54.865Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_97esja",
+   "timestamp": "2026-12-26T08:37:20.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Que peuvent faire les écuries de F1 entre Noël et le Nouvel An ?",
+   "summary": "Même pendant la trêve hivernale de la Formule 1, les usines des équipes tournent généralement à plein régime, entre la préparation des nouvelles monoplaces et le développement des moteurs. Entre Noël et le Nouvel An, en revanche, la FIA impose une fermeture…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/que-peuvent-faire-ecuries-entre-noel-et-nouvel-an/10884723/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0RrQ9Zr0/s6/l-usine-racing-bulls-a-faenza.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T08:44:54.865Z"
+  },
+  {
+   "id": "news_1yg3x2c",
+   "timestamp": "2026-12-26T08:16:36.000Z",
+   "category": "PADDOCK",
+   "title": "Rétro 2026 – 26 juillet : Le retour du champion Lando Norris au Grand Prix de Hongrie",
+   "summary": "Qu’il lui semblait long le temps depuis ce jour de titre en décembre 2025 à Abou Dhabi. Le désormais porteur du n°1 de Champion du monde a dû attendre Budapest, onzième manche de la saison (26 juillet) pour décrocher sa première victoire en 2026. Et ce, dans…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-26-juillet-le-retour-du-champion-lando-norris-au-grand-prix-de-hongrie.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Hongrie.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T08:44:54.865Z"
+  },
   {
    "id": "news_eqrzr6",
    "timestamp": "2026-12-26T07:37:22.000Z",
@@ -804,32 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1452508_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T20:57:20.145Z"
-  },
-  {
-   "id": "news_1selqcu",
-   "timestamp": "2026-12-22T15:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Russell a imaginé sa propre voiture et s'apprête à la dévoiler",
-   "summary": "George Russell s'apprête à dévoiler une mystérieuse nouvelle voiture au mois de janvier prochain. Le pilote Mercedes F1 a révélé qu'il travaillait depuis plusieurs années sur ce projet automobile personnel, dont il avait lui-même imaginé le concept en 2023…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/russell-a-imagine-sa-propre-voiture-et-s-apprete-a-la-devoiler,214496.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_43_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T20:57:20.145Z"
-  },
-  {
-   "id": "news_d4zoq3",
-   "timestamp": "2026-12-22T14:39:00.000Z",
-   "category": "PADDOCK",
-   "title": "Alpine F1 annonce la présentation de son A527 et laisse entrevoir ses couleurs Gucci",
-   "summary": "Alpine F1 a confirmé la date de présentation de sa monoplace pour la saison 2027 de Formule 1, qui marquera également un important changement d'identité visuelle pour l'écurie française avec l'arrivée de Gucci en tant que partenaire titre. La nouvelle A527…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alpine-f1-annonce-la-presentation-de-son-a527-et-laisse-entrevoir-ses-couleurs,214562.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine-gucci_5_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T14:55:19.492Z"
   }
  ]
 }
