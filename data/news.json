@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T05:44:15.356Z",
+ "updated": "2026-12-26T06:14:18.691Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T06:14:15.356Z",
+ "next": "2026-12-26T06:44:18.691Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 43
+   "n": 44
   },
   {
    "name": "F1i",
@@ -26,6 +26,31 @@
   }
  ],
  "items": [
+  {
+   "id": "news_il5vp0",
+   "timestamp": "2026-12-26T05:48:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Honda explique enfin les dessous du fiasco d'Aston Martin F1",
+   "summary": "La première saison du partenariat entre Aston Martin F1 et Honda s'est soldée par un véritable fiasco sur le plan sportif, bien loin des ambitions affichées par les deux parties durant l'hiver. Alors que l'écurie britannique tente de se réorganiser en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/honda-explique-enfin-les-dessous-du-fiasco-d-aston-martin-f1,214563.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_32_-6.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "aston_martin"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-12-26T06:14:18.691Z"
+  },
   {
    "id": "news_1ib2wlt",
    "timestamp": "2026-12-25T16:52:00.000Z",
@@ -818,19 +843,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T14:25:15.768Z"
-  },
-  {
-   "id": "news_55bbgp",
-   "timestamp": "2026-12-22T13:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Une vente de la F1 écartée : Liberty Media veut continuer à investir !",
-   "summary": "Liberty Media n'a pas l'intention de préparer une revente de la Formule 1, bien au contraire. Derek Chang, président et PDG du groupe américain, a expliqué que la récente restructuration des droits de vote au sein de l'entreprise, qui a considérablement réduit…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-vente-de-la-f1-ecartee-liberty-media-veut-continuer-a-investir,213972.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1447315_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T13:55:12.395Z"
   }
  ]
 }
