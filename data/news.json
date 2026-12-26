@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T15:46:06.204Z",
+ "updated": "2026-12-26T16:16:09.417Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T16:16:06.204Z",
+ "next": "2026-12-26T16:46:09.417Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 34
+   "n": 35
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_4juqsn",
+   "timestamp": "2026-12-26T15:55:33.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 : Cadillac cale après des débuts honorables",
+   "summary": "Pendant l'intersaison, Motorsport.com dresse son bilan équipe par équipe de la saison 2026 de F1. On commence par la lanterne rouge, Cadillac, qui a soulevé des montagnes pour arriver dans la catégorie reine, avant de constater que le sommet à atteindre était…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-cadillac-debuts-honorables-cale-progression/10884909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9ED9qY/s6/sergio-perez-cadillac-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T16:16:09.417Z"
+  },
+  {
+   "id": "news_mnor9q",
+   "timestamp": "2026-12-26T15:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "Entre le Japon et la F1, Browning a vécu une véritable course contre la fatigue",
+   "summary": "Confirmé avant la trêve hivernale dans son rôle de pilote de réserve de Williams F1 pour la saison 2027, Luke Browning a tiré de précieux enseignements de sa première année passée à jongler entre ses obligations en Formule 1 et son programme de compétition en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/entre-le-japon-et-la-f1-browning-a-vecu-une-veritable-course-contre-la-fatigue,214505.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1451315_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T16:16:09.417Z"
+  },
   {
    "id": "news_16m6cp7",
    "timestamp": "2026-12-26T15:00:00.000Z",
@@ -843,32 +869,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126005_3168-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-23T12:30:20.348Z"
-  },
-  {
-   "id": "news_wef4ff",
-   "timestamp": "2026-12-23T11:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bottas regrette d'être devenu 'invisible' en F1 avec Cadillac",
-   "summary": "De retour sur la grille de départ de la Formule 1 avec Cadillac en 2026, Valtteri Bottas reconnaît ne pas avoir été en mesure de démontrer l'étendue de ses capacités au cours d'une saison marquée par les nombreuses difficultés techniques rencontrées par la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bottas-regrette-d-etre-devenu-invisible-en-f1-avec-cadillac,214537.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_79_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T12:30:20.348Z"
-  },
-  {
-   "id": "news_hsr16v",
-   "timestamp": "2026-12-23T11:02:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bilan de la saison F1 2026 - Ferrari : l'art de se compliquer la vie",
-   "summary": "Ferrari avait largement sacrifié sa saison 2025 pour préparer l'entrée en vigueur de la nouvelle réglementation technique de la Formule 1 en 2026, avec l'ambition de retrouver enfin les sommets. Si la Scuderia a effectivement renoué avec la victoire et…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-ferrari-l-art-de-se-compliquer-la-vie,214476.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1455828_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T11:30:12.337Z"
   }
  ]
 }
