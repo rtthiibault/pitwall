@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T06:14:18.691Z",
+ "updated": "2026-12-26T06:44:21.927Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T06:44:18.691Z",
+ "next": "2026-12-26T07:14:21.927Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 44
+   "n": 42
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1m67glc",
+   "timestamp": "2026-12-26T06:39:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes F1 s'attend à une bataille à quatre pour les titres en 2027",
+   "summary": "Directeur adjoint de Mercedes F1, Bradley Lord s'attend à ce que la lutte pour les titres mondiaux se révèle beaucoup plus disputée en 2027, après une saison largement dominée par l'écurie allemande et Kimi Antonelli. Si le rapprochement observé entre…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-s-attend-a-une-bataille-a-quatre-pour-les-titres-en-2027,214510.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1447296_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T06:44:21.927Z"
+  },
   {
    "id": "news_il5vp0",
    "timestamp": "2026-12-26T05:48:00.000Z",
@@ -829,19 +842,6 @@
     "impactLabel": "Cotes +25%",
     "teamId": "ferrari"
    },
-   "firstSeen": "2026-12-22T14:25:15.768Z"
-  },
-  {
-   "id": "news_1r5djap",
-   "timestamp": "2026-12-22T14:00:03.000Z",
-   "category": "PADDOCK",
-   "title": "Budkowski s'attaque à une fracture structurelle chez Cadillac",
-   "summary": "Quand Marcin Budkowski a poussé la porte du nouveau siège de Cadillac, à Silverstone, pendant la pause estivale, l'enjeu n'était pas de trouver ce qui pouvait être amélioré. Comme tout ou presque avait été compromis, d'une façon ou d'une autre, pour permettre…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/marcin-budkowski-fracture-structurelle-cadillac/10884328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg",
-   "impact": null,
    "firstSeen": "2026-12-22T14:25:15.768Z"
   }
  ]
