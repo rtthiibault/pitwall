@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T11:15:14.468Z",
+ "updated": "2026-12-26T11:45:18.155Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T11:45:14.468Z",
+ "next": "2026-12-26T12:15:18.155Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -38,6 +38,32 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_8_-8.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T11:15:14.468Z"
+  },
+  {
+   "id": "news_1virmoq",
+   "timestamp": "2026-12-26T11:00:03.000Z",
+   "category": "TECHNIQUE",
+   "title": "Honda explique pourquoi sa \"technologie unique\" ne fonctionne plus en F1",
+   "summary": "La première année du partenariat entre Honda et Aston Martin en Formule 1 a été difficile. L'écurie de Silverstone n'a devancé que Cadillac au championnat constructeurs et a enregistré 23 abandons au total en 2026, soit un taux supérieur à 50 %. Dans le cadre…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/honda-explique-pourquoi-technologie-unique-ne-fonctionne-plus/10884978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0kZXBxV6/s6/fernando-alonso-aston-martin-r.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "aston_martin",
+     "cadillac"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-12-26T11:45:18.155Z"
   },
   {
    "id": "news_rqbcwd",
@@ -817,19 +843,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_856685_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-23T08:59:50.213Z"
-  },
-  {
-   "id": "news_1e2srx7",
-   "timestamp": "2026-12-23T07:56:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "'Les détracteurs se sont tus' : Wolff est convaincu que tout le monde a aimé la F1 en 2026",
-   "summary": "Toto Wolff estime que les sceptiques de la nouvelle réglementation 2026 de la Formule 1 ont arrêté de se plaindre au cours de la saison. Le patron de Mercedes F1 s'est porté tout au long de l'année comme un défenseur des nouveaux V6, et malgré les nombreuses…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-detracteurs-se-sont-tus-wolff-est-convaincu-que-tout-le-monde-a-aime-la-f1,214480.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes2_42_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T08:29:45.683Z"
   }
  ]
 }
