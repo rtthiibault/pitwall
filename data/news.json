@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T07:14:25.461Z",
+ "updated": "2026-12-26T07:44:47.659Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T07:44:25.461Z",
+ "next": "2026-12-26T08:14:47.659Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 40
+   "n": 41
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_eqrzr6",
+   "timestamp": "2026-12-26T07:37:22.000Z",
+   "category": "PADDOCK",
+   "title": "Piastri : \"C'est la première fois que je dois travailler autant pour changer\"",
+   "summary": "Oscar Piastri estime que les F1 2026 ont imposé \"une remise à plat fondamentale\" du style de pilotage. L'Australien assure n'avoir jamais autant travaillé, dans sa carrière, pour s'adapter à une nouvelle voiture. Sa fin de saison 2026 solide s'est traduite par…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/oscar-piastri-premiere-fois-travailler-autant-changer/10884908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T07:44:47.659Z"
+  },
+  {
+   "id": "news_crcu64",
+   "timestamp": "2026-12-26T07:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hamilton est entré dans la tête de Leclerc, un sérieux avertissement avant 2027",
+   "summary": "Lewis Hamilton a remporté une importante bataille psychologique face à Charles Leclerc lors de la saison 2026 de Formule 1. Selon Günther Steiner, l'ancien directeur de Haas F1, le Monégasque s'est progressivement laissé enfermer dans sa rivalité avec son…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-est-entre-dans-la-tete-de-leclerc-un-serieux-avertissement-avant-2027,214605.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_2_-9.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T07:44:47.659Z"
+  },
   {
    "id": "news_1m67glc",
    "timestamp": "2026-12-26T06:39:00.000Z",
@@ -804,45 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine-gucci_5_.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T14:55:19.492Z"
-  },
-  {
-   "id": "news_1vyzzlo",
-   "timestamp": "2026-12-22T14:35:41.000Z",
-   "category": "PADDOCK",
-   "title": "La première Alpine aux couleurs de Gucci sera présentée le 17 février",
-   "summary": "Après cinq ans de partenariat avec BWT, Alpine prendra les couleurs de la marque de luxe Gucci pour la saison 2027 de Formule 1. Le partenariat, officialisé cet été, entrera en effet dès le 17 février, avec la présentation de l’A527, et de ses nouvelles…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/la-premiere-alpine-aux-couleurs-de-gucci-sera-presentee-le-17-fevrier.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/2705GucciAlpine.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T14:55:19.492Z"
-  },
-  {
-   "id": "news_qli6o4",
-   "timestamp": "2026-12-22T14:24:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton appelé à sauver un hôpital pour enfants menacé par... un projet qu'il soutient !",
-   "summary": "Fervent défenseur du retour de la Formule 1 sur le continent africain, Lewis Hamilton est directement interpellé au sujet du projet de Grand Prix du Rwanda, envisagé à l'horizon 2030. La construction du futur circuit menacerait en effet l'existence d'un…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-appele-a-sauver-un-hopital-pour-enfants-menace-par-un-projet-qu-il,214554.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_11_-6.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "hamilton"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.25,
-    "impactLabel": "Cotes +25%",
-    "teamId": "ferrari"
-   },
-   "firstSeen": "2026-12-22T14:25:15.768Z"
   }
  ]
 }
