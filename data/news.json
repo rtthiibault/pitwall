@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T14:15:55.161Z",
+ "updated": "2026-12-26T14:45:58.556Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T14:45:55.161Z",
+ "next": "2026-12-26T15:15:58.556Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_tx680t",
+   "timestamp": "2026-12-26T14:31:17.000Z",
+   "category": "PADDOCK",
+   "title": "\"Il ne les rabaissait pas\" : comment Vettel a inspiré Ricciardo envers Renault",
+   "summary": "Quand Daniel Ricciardo a été promu chez Red Bull pour la saison 2014, l'écurie sortait de quatre doubles titres pilotes-constructeurs, mais elle a eu du mal à négocier l'entrée dans la nouvelle ère des V6 turbo. La Formule 1 venait d'adopter les unités de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/ricciardo-retient-vettel-ne-rabaissait-pas-renault/10884979/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6VyKkXNY/s6/sebastian-vettel-red-bull-raci.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T14:45:58.556Z"
+  },
+  {
+   "id": "news_fyds2g",
+   "timestamp": "2026-12-26T14:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lawson veut courir en dehors de la F1 et a déjà une épreuve en tête",
+   "summary": "Auteur de sa meilleure saison en Formule 1 en 2026, Liam Lawson souhaite désormais élargir ses horizons en matière de compétition automobile. Le Néo-Zélandais a révélé avoir entamé des discussions en vue de participer à des courses en parallèle de son…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lawson-veut-courir-en-dehors-de-la-f1-et-a-deja-une-epreuve-en-tete,214561.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_26_.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "lawson"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 0.95,
+    "impactLabel": "Cotes -5%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-26T14:45:58.556Z"
+  },
   {
    "id": "news_1o3ttv6",
    "timestamp": "2026-12-26T13:51:00.000Z",
@@ -830,32 +869,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1833-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-23T11:00:07.952Z"
-  },
-  {
-   "id": "news_4wjrf7",
-   "timestamp": "2026-12-23T10:15:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Mansell fustige la F1 moderne et souhaite un retour aux pneus de qualification",
-   "summary": "Nigel Mansell a livré une critique particulièrement virulente de la Formule 1 actuelle, estimant que la réglementation moteur introduite en 2026 empêche les meilleurs pilotes du monde d'exprimer pleinement leur talent. Le champion du monde 1992 déplore…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mansell-fustige-la-f1-moderne-et-souhaite-un-retour-aux-pneus-de-qualification,214556.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1455748_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T10:30:02.800Z"
-  },
-  {
-   "id": "news_jzcu24",
-   "timestamp": "2026-12-23T10:02:15.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi Mekies ne regrette pas le pari de 2025 qui a pénalisé Red Bull en 2026",
-   "summary": "L'un des faits marquants de la saison 2026 a été l'entrée remarquée de Red Bull dans le cercle des motoristes de Formule 1. D'emblée, l'écurie a pu rivaliser avec Mercedes et produire un moteur plus puissant que Ferrari ou Audi. Aussi impressionnante…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pourquoi-mekies-ne-regrette-pas-pari-2025-consequences-2026-red-bull/10884549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T10:30:02.800Z"
   }
  ]
 }
