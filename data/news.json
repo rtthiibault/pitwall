@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T16:46:14.824Z",
+ "updated": "2026-12-26T17:16:18.816Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T17:16:14.824Z",
+ "next": "2026-12-26T17:46:18.816Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5mn2qi",
+   "timestamp": "2026-12-26T17:02:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Bilan de la saison F1 2026 - George Russell : de favori à 'wingman', anatomie d'une chute",
+   "summary": "Si Mercedes abordait la grande bascule réglementaire de 2026 dans la peau du favori, George Russell semblait, lui aussi, avoir enfin son heure devant lui. Tout jouait en sa faveur. En 2025, le Britannique avait solidement tenu la maison à Brackley, bouclant…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-george-russell-de-favori-a-wingman-anatomie-d-une,214577.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_32_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T17:16:18.816Z"
+  },
   {
    "id": "news_4juqsn",
    "timestamp": "2026-12-26T15:55:33.000Z",
@@ -856,19 +869,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1434340_hires-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-23T13:00:24.707Z"
-  },
-  {
-   "id": "news_1v9qykl",
-   "timestamp": "2026-12-23T12:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rétro 2026 – 15 mars : Début de règne pour Antonelli",
-   "summary": "Le rythme effréné affiché par les Mercedes depuis les essais hivernaux, confirmé par le doublé aisément signé en Australie une semaine auparavant, laisse poindre un espoir : celui de la première victoire d’Andrea Kimi Antonelli. L’Italien, qui ne dispute que…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-15-mars-debut-de-regne-pour-antonelli.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126005_3168-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T12:30:20.348Z"
   }
  ]
 }
