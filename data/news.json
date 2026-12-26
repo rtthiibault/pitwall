@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T08:44:54.865Z",
+ "updated": "2026-12-26T09:14:58.199Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-26T09:14:54.865Z",
+ "next": "2026-12-26T09:44:58.199Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1npr9xi",
+   "timestamp": "2026-12-26T09:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Rétro 2026 – 23 août : Max Verstappen pas infaillible au Grand Prix des Pays-Bas",
+   "summary": "Lorsqu’il entre sur le circuit de Zandvoort, le jeudi lors de la journée dédiée aux médias, Max Verstappen est happé par la horde de caméramen, de photographes et de journalistes. Tous veulent en savoir davantage sur les raisons qui l’ont porté à prolonger son…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-23-aout-max-verstappen-pas-infaillible-au-grand-prix-des-pays-bas.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Verstappen-Zandvoort.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T09:14:58.199Z"
+  },
+  {
+   "id": "news_1syw8i0",
+   "timestamp": "2026-12-26T08:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar sur Verstappen : 'c'est bien le monstre que j'imaginais'",
+   "summary": "Isack Hadjar continue de mesurer l'ampleur de tout ce qu'il peut apprendre aux côtés de Max Verstappen après une première saison particulièrement instructive chez Red Bull Racing. Au-delà de la vitesse naturelle et des qualités de pilotage du quadruple…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-sur-verstappen-c-est-bien-le-monstre-que-j-imaginais,214601.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_133_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-26T09:14:58.199Z"
+  },
   {
    "id": "news_97esja",
    "timestamp": "2026-12-26T08:37:20.000Z",
@@ -802,32 +828,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-revele-ce-qui-differencie-antonelli-de-90-des-autres-pilotes-de-f1,214514.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/antonelli-titre_32_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T20:57:20.145Z"
-  },
-  {
-   "id": "news_1bzj68j",
-   "timestamp": "2026-12-22T16:33:02.000Z",
-   "category": "PADDOCK",
-   "title": "Alpine et Gucci annoncent la couleur pour leur présentation 2027",
-   "summary": "Alpine a fixé au 17 février la date de sa présentation 2027 de Formule 1. L'écurie devrait y dévoiler sa nouvelle livrée, après l'arrivée de la maison de luxe Gucci comme sponsor titre. Avec l'identité Gucci, l'équipe devrait s'éloigner de son bleu…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/alpine-gucci-annoncent-couleur-presentation-2027/10884480/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP74XNA2/s6/pierre-gasly-alpine.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-22T16:56:15.714Z"
-  },
-  {
-   "id": "news_vgnylf",
-   "timestamp": "2026-12-22T16:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Nico Hülkenberg : l'abonné aux 11e places a été solide",
-   "summary": "La saison 2026 de Nico Hülkenberg a été naturellement guidée par le fait que son équipe lançait un énorme projet industriel, avec l'arrivée d'Audi F1 et les débuts d'un tout nouveau V6 hybride fabriqué dans l'usine de Neubourg. À l'heure de refermer ce…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-nico-hulkenberg-l-abonne-aux-11e-places-a-ete-solide,214522.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1452508_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-22T20:57:20.145Z"
   }
