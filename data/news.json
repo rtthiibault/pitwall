@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T07:49:37.842Z",
+ "updated": "2026-12-27T08:19:41.485Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-27T08:19:37.842Z",
+ "next": "2026-12-27T08:49:41.485Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 33
+   "n": 34
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_e103h6",
+   "timestamp": "2026-12-27T08:17:00.000Z",
+   "category": "PADDOCK",
+   "title": "Horner brise le silence sur la rupture avec Newey et les tensions chez Red Bull",
+   "summary": "Christian Horner a livré un récit particulièrement détaillé des circonstances ayant conduit au départ d'Adrian Newey de Red Bull Racing en 2024. Dans son autobiographie intitulée Drive, l'ancien directeur de l'écurie autrichienne revient sur la dégradation…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/horner-brise-le-silence-sur-la-rupture-avec-newey-et-les-tensions-chez-red-bull,214583.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1210147_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T08:19:41.485Z"
+  },
   {
    "id": "news_10jne8i",
    "timestamp": "2026-12-27T07:30:46.000Z",
@@ -856,19 +869,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_16_-9.jpg",
    "impact": null,
    "firstSeen": "2026-12-23T15:31:11.150Z"
-  },
-  {
-   "id": "news_9gkd4u",
-   "timestamp": "2026-12-23T14:24:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen défie ses rivaux de reproduire son incroyable régularité",
-   "summary": "La formidable domination exercée par Max Verstappen et Red Bull Racing sur la saison 2023 de Formule 1 aurait pu donner naissance à un record encore plus impressionnant que celui des dix victoires consécutives établi par le Néerlandais cette année-là. Au…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-defie-ses-rivaux-de-reproduire-son-incroyable-regularite,214564.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_54_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T14:31:00.993Z"
   }
  ]
 }
