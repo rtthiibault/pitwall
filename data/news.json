@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T17:51:26.182Z",
+ "updated": "2026-12-27T18:21:29.968Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-27T18:21:26.182Z",
+ "next": "2026-12-27T18:51:29.968Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_199xwe2",
+   "timestamp": "2026-12-27T18:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le Top 50 AUTOhebdo des pilotes 2026 – 5e : Lando Norris",
+   "summary": "Méthode de notation : Les journalistes de la rédaction d’AUTOhebdo ont chacun donné leur Top 50 à partir d’une liste prédéfinie de 110 noms. Le pilote placé en première position inscrit 50 points, et ainsi de suite jusqu’au cinquantième, qui marque un point…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/actu-auto/top-50-autohebdo/le-top-50-autohebdo-des-pilotes-2026-5e-lando-norris.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Top-50-Article-Norris.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T18:21:29.968Z"
+  },
   {
    "id": "news_bmdxwh",
    "timestamp": "2026-12-27T17:06:00.000Z",
@@ -867,19 +880,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/max-verstappen-nurburgring.jpg",
    "impact": null,
    "firstSeen": "2026-12-24T15:06:07.167Z"
-  },
-  {
-   "id": "news_1etf9q9",
-   "timestamp": "2026-12-24T14:08:00.000Z",
-   "category": "PADDOCK",
-   "title": "Piastri révèle pourquoi il a autant souffert en F1 en 2026",
-   "summary": "Après être passé tout près du titre mondial en 2025, Oscar Piastri a connu une saison 2026 de Formule 1 particulièrement délicate, au cours de laquelle il a nettement souffert de la comparaison avec son équipier chez McLaren, Lando Norris. L'Australien estime…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piastri-revele-pourquoi-il-a-autant-souffert-en-f1-en-2026,214536.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren2_108_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T14:36:03.023Z"
   }
  ]
 }
