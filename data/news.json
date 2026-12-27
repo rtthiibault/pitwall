@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T13:50:37.772Z",
+ "updated": "2026-12-27T14:20:41.696Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-27T14:20:37.772Z",
+ "next": "2026-12-27T14:50:41.696Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_u7hhph",
+   "timestamp": "2026-12-27T13:50:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bottas promet une Cadillac F1 très différente en 2027 : 'un nouveau concept'",
+   "summary": "Valtteri Bottas se montre particulièrement optimiste quant aux perspectives de Cadillac F1 pour la saison 2027, après une première campagne marquée par d'innombrables problèmes de jeunesse. Si l'écurie américaine n'est pas parvenue à inscrire le moindre point…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bottas-promet-une-cadillac-f1-tres-differente-en-2027-un-nouveau-concept,214565.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_7_-11.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T14:20:41.696Z"
+  },
   {
    "id": "news_59s216",
    "timestamp": "2026-12-27T13:35:00.000Z",
@@ -867,19 +880,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_16_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-24T11:35:38.469Z"
-  },
-  {
-   "id": "news_7kw4bl",
-   "timestamp": "2026-12-24T10:40:02.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari : Horner ou Rivola, d'autres profils étudiés... Où en est la succession de Vasseur ?",
-   "summary": "John Elkann tente d'attirer Christian Horner, tandis que Benedetto Vigna, qui assure l'intérim à la tête de l'écurie depuis la démission de Frédéric Vasseur, a Massimo Rivola sur sa liste. Parallèlement, Ferrari a lancé un \"casting\" auquel s'ajoutent chaque…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/ferrari-horner-rivola-succession-vasseur/10884740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VRzEdG6/s6/le-muret-des-stands-ferrari.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T11:05:13.480Z"
   }
  ]
 }
