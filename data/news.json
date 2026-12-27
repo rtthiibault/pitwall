@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T12:50:31.102Z",
+ "updated": "2026-12-27T13:20:34.316Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-27T13:20:31.102Z",
+ "next": "2026-12-27T13:50:34.316Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_cr1cf2",
+   "timestamp": "2026-12-27T12:42:00.000Z",
+   "category": "PADDOCK",
+   "title": "Rosberg raconte le moment où sa relation avec Hamilton a 'dégénéré'",
+   "summary": "Nico Rosberg a révélé d'où sont parties les premières tensions entre lui et Lewis Hamilton, alors qu'ils étaient équipiers chez Mercedes F1, et qui ont mené à la fin de leur amitié qui remontait pourtant à l'enfance. Il a expliqué comment le GP de Bahreïn…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/rosberg-raconte-le-moment-ou-sa-relation-avec-hamilton-a-degenere,214253.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_653227_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T13:20:34.316Z"
+  },
   {
    "id": "news_15czyxj",
    "timestamp": "2026-12-27T11:45:44.000Z",
@@ -853,19 +866,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/f1-2027-moteur-ecurie-fournisseurs-contrats/10884671/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/25dLdEQ0/s6/race-start.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T10:05:04.895Z"
-  },
-  {
-   "id": "news_qk8bqj",
-   "timestamp": "2026-12-24T09:17:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La F1 dévoile la grille officielle de 2027 avec une particularité historique",
-   "summary": "A la veille des fêtes de fin d'année, la Fédération internationale de l'automobile (FIA) a publié la liste officielle des engagés pour le championnat du monde 2027 de Formule 1. Si aucun changement de pilote n'est à signaler par rapport à la dernière manche de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-devoile-la-grille-officielle-de-2027-avec-une-particularite-historique,214593.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1460226_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-24T10:05:04.895Z"
   }
