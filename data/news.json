@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T16:51:18.711Z",
+ "updated": "2026-12-27T17:21:22.471Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-27T17:21:18.711Z",
+ "next": "2026-12-27T17:51:22.471Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_bmdxwh",
+   "timestamp": "2026-12-27T17:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Quand la série Harry Potter de HBO s’inspire de la Formule 1 des années Senna",
+   "summary": "Tout est parti d’une date. L’intrigue de Harry Potter à l’école des sorciers se déroule en 1991, et l’équipe de la série HBO s’est donc demandé quels sports étaient alors vraiment rapides. La Formule 1 s’est imposée, a raconté début décembre au Hollywood…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/quand-la-serie-harry-potter-de-hbo-sinspire-de-la-formule-1-des-annees-senna.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Senna-Mansell-1991.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T17:21:22.471Z"
+  },
+  {
+   "id": "news_1cqyqy7",
+   "timestamp": "2026-12-27T17:03:01.000Z",
+   "category": "PADDOCK",
+   "title": "Pérez pointe l'ampleur des lacunes de l'infrastructure Cadillac en F1",
+   "summary": "Pour Sergio Pérez, les problèmes de freins que Cadillac a traînés tout au long de la saison 2026 de Formule 1 illustrent les principaux obstacles auxquels l'écurie est confrontée en coulisses. Ce qui peut sembler assez simple à corriger pour quiconque n'est…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/sergio-perez-pointe-lacunes-infrastructure-cadillac/10885055/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YK154L80/s6/sergio-perez-cadillac-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T17:21:22.471Z"
+  },
+  {
+   "id": "news_1f7382o",
+   "timestamp": "2026-12-27T16:37:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Rafael Câmara : des débuts anticipés mais difficiles",
+   "summary": "La fin de saison 2026 de Rafael Câmara en Formule 1 a été un baptême du feu inattendu, mais utile en vue de sa prise de repères grandeur nature puisqu'il a un contrat chez Haas F1 pour l'année prochaine. Appelé dans l'équipe américaine pour les quatre derniers…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-rafael-camara-des-debuts-anticipes-mais-difficiles,214610.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_11_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T17:21:22.471Z"
+  },
   {
    "id": "news_16gs8bm",
    "timestamp": "2026-12-27T16:01:00.000Z",
@@ -841,45 +880,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren2_108_.jpg",
    "impact": null,
    "firstSeen": "2026-12-24T14:36:03.023Z"
-  },
-  {
-   "id": "news_1sfmw1j",
-   "timestamp": "2026-12-24T13:55:04.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi la septième place de Haas ne dit pas tout de sa saison 2026",
-   "summary": "La meilleure manière de comprendre la saison 2026 de Haas est peut-être de commencer par la toute fin. La dixième place d'Oliver Bearman à Abu Dhabi a assuré la septième place du championnat constructeurs à l'équipe américaine, devant Audi. Et ce résultat a…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/septieme-place-haas-championnat-ne-dit-pas-tout-2026/10884799/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5AJ8aY/s6/oliver-bearman-haas-f1-team-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T14:05:58.382Z"
-  },
-  {
-   "id": "news_bhtazl",
-   "timestamp": "2026-12-24T13:46:22.000Z",
-   "category": "PADDOCK",
-   "title": "Scuderia Ferrari : Qui pour succéder à Frédéric Vasseur ?",
-   "summary": "Le feuilleton devrait encore durer quelques jours. Depuis le départ de Frédéric Vasseur, qui a quitté ses fonctions au sein de la Scuderia Ferrari le 14 décembre en invoquant des raisons personnelles, c’est l’administrateur délégué Benedetto Vigna qui assure…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/scuderia-ferrari-qui-pour-succeder-a-frederic-vasseur.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/remplacement-fred-vasseur.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T14:05:58.382Z"
-  },
-  {
-   "id": "news_1wqvyxc",
-   "timestamp": "2026-12-24T12:49:00.000Z",
-   "category": "PADDOCK",
-   "title": "Leclerc ne voit pas comment la F1 pourrait encore augmenter le nombre de courses",
-   "summary": "Charles Leclerc estime que la Formule 1 a déjà atteint la limite absolue du nombre de Grands Prix qu'elle peut raisonnablement organiser au cours d'une saison. Si le pilote Ferrari reconnaît prendre toujours autant de plaisir à passer du temps au volant de sa…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-ne-voit-pas-comment-la-f1-pourrait-encore-augmenter-le-nombre-de,214351.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_9_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T13:05:49.949Z"
   }
  ]
 }
