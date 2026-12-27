@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T13:20:34.316Z",
+ "updated": "2026-12-27T13:50:37.772Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-27T13:50:34.316Z",
+ "next": "2026-12-27T14:20:37.772Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,44 @@
   }
  ],
  "items": [
+  {
+   "id": "news_59s216",
+   "timestamp": "2026-12-27T13:35:00.000Z",
+   "category": "PADDOCK",
+   "title": "Jérôme d’Ambrosio fête ses 41 ans au cœur de la succession de Vasseur chez Ferrari",
+   "summary": "Jérôme d’Ambrosio souffle ce dimanche ses 41 bougies, et l’année qui s’ouvre pourrait faire basculer sa carrière. Depuis la démission de Frédéric Vasseur le 14 décembre dernier, Ferrari se cherche un nouveau patron. Si le PDG Benedetto Vigna assure…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/jerome-dambrosio-fete-ses-41-ans-au-coeur-de-la-succession-vasseur-chez-ferrari.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DAmbrosio.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T13:50:37.772Z"
+  },
+  {
+   "id": "news_8h5qzq",
+   "timestamp": "2026-12-27T13:28:56.000Z",
+   "category": "TECHNIQUE",
+   "title": "Bilan F1 2026 : Le cauchemar d'Aston Martin avec Honda",
+   "summary": "Quand Adrian Newey s'est présenté devant la presse, au début de la saison 2026 de Formule 1, pour reconnaître qu'Aston Martin s'apprêtait à vivre une année difficile, rares étaient sans doute ceux qui imaginaient à quel point elle le serait. Le nouveau…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-aston-martin-cauchemar-avec-honda/10884958/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qe8xBN2/s6/fernando-alonso-aston-martin-r.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "aston_martin"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-12-27T13:50:37.772Z"
+  },
   {
    "id": "news_cr1cf2",
    "timestamp": "2026-12-27T12:42:00.000Z",
@@ -842,32 +880,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6VRzEdG6/s6/le-muret-des-stands-ferrari.jpg",
    "impact": null,
    "firstSeen": "2026-12-24T11:05:13.480Z"
-  },
-  {
-   "id": "news_ye7yjo",
-   "timestamp": "2026-12-24T10:08:00.000Z",
-   "category": "PADDOCK",
-   "title": "Sainz attend une remise en question des 1200 employés de Williams F1, pas de Vowles uniquement",
-   "summary": "Carlos Sainz estime que l'ensemble des membres de Williams F1 auront quelque chose à prouver lors de la saison 2027 de Formule 1, après une campagne particulièrement décevante qui a vu l'écurie britannique retomber à la neuvième place du championnat du monde…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/sainz-attend-une-remise-en-question-des-1200-employes-de-williams-f1-pas-de,214350.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1393905_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T10:35:09.328Z"
-  },
-  {
-   "id": "news_1sbuaug",
-   "timestamp": "2026-12-24T09:35:02.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Quel moteur pour chaque écurie en F1, et jusqu'à quand ?",
-   "summary": "L'arrivée d'un nouveau règlement technique en 2026 a aussi rebattu les cartes chez les motoristes : Audi a fait son arrivée, Honda est officiellement revenu, et Red Bull a développé pour la première fois son propre moteur, en partenariat avec Ford. Renault, de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/f1-2027-moteur-ecurie-fournisseurs-contrats/10884671/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dLdEQ0/s6/race-start.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T10:05:04.895Z"
   }
  ]
 }
