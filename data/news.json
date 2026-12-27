@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T15:20:48.927Z",
+ "updated": "2026-12-27T15:50:53.392Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-27T15:50:48.927Z",
+ "next": "2026-12-27T16:20:53.392Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_df8xrg",
+   "timestamp": "2026-12-27T15:19:00.000Z",
+   "category": "PADDOCK",
+   "title": "Racing Bulls récolte les fruits d'un changement de philosophie",
+   "summary": "Racing Bulls a réalisé en 2026 la meilleure saison de son histoire en terminant à la cinquième place du championnat du monde des constructeurs. Régulièrement aux avant-postes du milieu de grille, l'écurie sœur de Red Bull Racing a notamment pu compter sur un…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/racing-bulls-recolte-les-fruits-d-un-changement-de-philosophie,214503.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_74_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T15:50:53.392Z"
+  },
   {
    "id": "news_u7hhph",
    "timestamp": "2026-12-27T13:50:00.000Z",
@@ -867,19 +880,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1099634_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-24T12:35:45.932Z"
-  },
-  {
-   "id": "news_1rja7dh",
-   "timestamp": "2026-12-24T11:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Esteban Ocon : une triste fin pour une aventure en demi-teinte",
-   "summary": "Après une première année encourageante chez Haas F1 en 2025, Esteban Ocon abordait la saison 2026 avec l'ambition de s'imposer comme le pilier de l'équipe et de résister à l'ascension d'Oliver Bearman. Le scénario s'est rapidement compliqué avec des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-esteban-ocon-une-triste-fin-pour-une-aventure-en,214575.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_16_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T11:35:38.469Z"
   }
  ]
 }
