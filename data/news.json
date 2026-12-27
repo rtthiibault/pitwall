@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T07:19:34.353Z",
+ "updated": "2026-12-27T07:49:37.842Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-27T07:49:34.353Z",
+ "next": "2026-12-27T08:19:37.842Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 34
+   "n": 33
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_10jne8i",
+   "timestamp": "2026-12-27T07:30:46.000Z",
+   "category": "PADDOCK",
+   "title": "Irvine et la Ferrari de 1996 : \"Une sacrée horreur, et Schumacher a gagné avec !\"",
+   "summary": "L'ancien pilote Eddie Irvine a désigné la Ferrari de la saison 1996 comme la pire monoplace de sa carrière en Formule 1, à une exception près, et estime que la capacité de son ancien coéquipier Michael Schumacher à gagner à son volant montrait à quel point il…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/eddie-irvine-ferrari-1996-horreur-michael-schumacher/10884674/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbP8WW0/s6/michael-schumacher-ferrari-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T07:49:37.842Z"
+  },
   {
    "id": "news_gna70a",
    "timestamp": "2026-12-27T07:11:00.000Z",
@@ -856,19 +869,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_54_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-23T14:31:00.993Z"
-  },
-  {
-   "id": "news_1sg2bh9",
-   "timestamp": "2026-12-23T13:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Madrid sans spectacle, Las Vegas façon Mario Kart : Schumacher livre son bilan",
-   "summary": "Ralf Schumacher a dressé un bilan sans concession de la saison 2026 de Formule 1, revenant notamment sur les contrastes saisissants entre certaines épreuves du calendrier. L'ancien pilote allemand n'a guère apprécié les débuts du nouveau Grand Prix de Madrid…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/madrid-sans-spectacle-las-vegas-facon-mario-kart-schumacher-livre-son-bilan,214570.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1436704_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T14:00:55.884Z"
   }
  ]
 }
