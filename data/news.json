@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T10:19:55.861Z",
+ "updated": "2026-12-27T10:49:59.374Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-27T10:49:55.861Z",
+ "next": "2026-12-27T11:19:59.374Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 32
+   "n": 33
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_15jgkdt",
+   "timestamp": "2026-12-27T10:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Alex Albon : une désillusion dont il faudra se relever",
+   "summary": "Le bilan de la saison 2026 d'Alex Albon est amer, après une année 2025 de Williams F1 qui lui avait laissé l'espoir de se rapprocher des top teams. D'un point de vue individuel, le Thaïlandais a affiché un retard de performance face à son équipier Carlos Sainz…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-alex-albon-une-desillusion-dont-il-faudra-se-relever,214592.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_87_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-27T10:49:59.374Z"
+  },
   {
    "id": "news_l7qxi8",
    "timestamp": "2026-12-27T09:28:00.000Z",
@@ -855,19 +868,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/hxntewqacaaeorr.jpg",
    "impact": null,
    "firstSeen": "2026-12-24T06:04:29.984Z"
-  },
-  {
-   "id": "news_mz84id",
-   "timestamp": "2026-12-23T17:05:00.000Z",
-   "category": "PADDOCK",
-   "title": "'Ils sont brisés moralement' : un constat accablant sur Aston Martin F1",
-   "summary": "Ancienne responsable de la stratégie d'Aston Martin F1, désormais consultante pour Sky Sports, Bernie Collins a dressé un constat particulièrement sévère de la situation de son ancienne équipe au terme de la saison 2026. Si les difficultés rencontrées par…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ils-sont-brises-moralement-un-constat-accablant-sur-aston-martin-f1,214518.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin3_22_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-23T17:31:33.027Z"
   }
  ]
 }
