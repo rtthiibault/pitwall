@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T12:25:02.693Z",
+ "updated": "2026-12-28T12:55:06.347Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T12:55:02.693Z",
+ "next": "2026-12-28T13:25:06.347Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 32
+   "n": 33
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1afnzep",
+   "timestamp": "2026-12-28T12:44:32.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli est lui-même surpris par la rapidité de sa métamorphose",
+   "summary": "Si Kimi Antonelli a connu une ascension fulgurante vers les sommets de la Formule 1 en 2026, le jeune Italien estime que les nombreuses difficultés rencontrées durant sa première saison dans la discipline ont largement contribué à façonner le champion du monde…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-est-lui-meme-surpris-par-la-rapidite-de-sa-metamorphose,214626.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_45_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T12:55:06.347Z"
+  },
+  {
+   "id": "news_1k7l0gh",
+   "timestamp": "2026-12-28T12:33:38.000Z",
+   "category": "PADDOCK",
+   "title": "La série \"Harry Potter\" s'inspire de la F1 des années 90 pour le Quidditch",
+   "summary": "Attention spoilers : cet article évoque un épisode de la série \"Harry Potter\" qui n'a pas encore été diffusé. La Formule 1 s'est invitée dans un endroit pour le moins inattendu : le terrain de Quidditch de Poudlard. Mark Mylod, réalisateur et producteur…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/culture/news/serie-harry-potter-hbo-quidditch-inspire-f1-1990/10885277/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Ld5r8J0/s6/ayrton-senna-mclaren-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T12:55:06.347Z"
+  },
   {
    "id": "news_m3m5l5",
    "timestamp": "2026-12-28T12:00:00.000Z",
@@ -154,7 +180,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T12:25:02.693Z"
+   "firstSeen": "2026-12-28T12:55:06.347Z"
   },
   {
    "id": "news_oo2hp3",
@@ -854,32 +880,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6b7BQNB0/s6/jacques-villeneuve-cdn-renault.jpg",
    "impact": null,
    "firstSeen": "2026-12-25T16:11:55.503Z"
-  },
-  {
-   "id": "news_1bktir3",
-   "timestamp": "2026-12-25T15:34:00.000Z",
-   "category": "PADDOCK",
-   "title": "Antonelli a déjà marqué l'histoire de la F1, mais jusqu'où peut-il aller ?",
-   "summary": "En devenant à seulement 20 ans le plus jeune champion du monde de l'histoire de la Formule 1, dès sa deuxième saison dans la discipline, Kimi Antonelli a incontestablement confirmé son statut de phénomène du sport automobile. Mais ce premier sacre mondial…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-a-deja-marque-l-histoire-de-la-f1-mais-jusqu-ou-peut-il-aller,214400.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_78_-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T15:41:51.963Z"
-  },
-  {
-   "id": "news_kijwsn",
-   "timestamp": "2026-12-25T15:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rétro 2026 – 5 juillet : Le roi Charles Leclerc à Silverstone !",
-   "summary": "Les visages observés dans la cool-room, installée avant le podium, ne mentent pas. À l’arrivée du Grand Prix de Grande-Bretagne, la victoire de Charles Leclerc associée à la deuxième place de George Russell constituaient deux véritables surprises au regard des…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-gp-de-grande-bretagne-le-roi-charles-leclerc.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126012_3122.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T15:11:47.598Z"
   }
  ]
 }
