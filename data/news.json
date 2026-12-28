@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T10:54:52.288Z",
+ "updated": "2026-12-28T11:24:55.881Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T11:24:52.288Z",
+ "next": "2026-12-28T11:54:55.881Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 33
+   "n": 32
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_40e4h4",
+   "timestamp": "2026-12-28T11:09:00.000Z",
+   "category": "PADDOCK",
+   "title": "28 décembre 1963 : en Afrique du Sud, Jim Clark conclut sa saison record par une 7e victoire",
+   "summary": "Il fut un temps où la saison de Formule 1 se prolongeait jusqu’au cœur des fêtes de fin d’année. Le 28 décembre 1963, le paddock posait ses valises à East London, sur la côte sud-africaine, pour la dixième et dernière manche du championnat. Si le titre mondial…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/28-decembre-1963-en-afrique-du-sud-jim-clark-conclut-sa-saison-record-par-une-7e-victoire.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Jim-Clark.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T11:24:55.881Z"
+  },
   {
    "id": "news_1px02am",
    "timestamp": "2026-12-28T10:38:50.000Z",
@@ -115,7 +128,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T10:54:52.288Z"
+   "firstSeen": "2026-12-28T11:24:55.881Z"
   },
   {
    "id": "news_oo2hp3",
@@ -867,19 +880,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_30_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-25T13:11:03.299Z"
-  },
-  {
-   "id": "news_utdfs5",
-   "timestamp": "2026-12-25T12:00:04.000Z",
-   "category": "RÈGLEMENT",
-   "title": "La FIA admet un règlement \"bien plus complexe que voulu\" en 2026",
-   "summary": "La saison 2026 de Formule 1 a beaucoup fait parler les pilotes comme le public, et pas seulement parce qu'elle a sacré le plus jeune champion du monde de l'histoire. En début d'année, le tout nouveau règlement technique a profondément divisé. Les pilotes et…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/bilan-fia-reglement-2026-trop-complexe/10884906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T14:11:12.866Z"
   }
  ]
 }
