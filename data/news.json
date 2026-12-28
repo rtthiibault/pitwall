@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T12:55:06.347Z",
+ "updated": "2026-12-28T13:25:09.816Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T13:25:06.347Z",
+ "next": "2026-12-28T13:55:09.816Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 33
+   "n": 32
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_12de10i",
+   "timestamp": "2026-12-28T13:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Qui seront les team principals des équipes de F1 en 2027 ?",
+   "summary": "Le marché des transferts a été assez calme chez les pilotes en 2026. Pas de grands mouvements au programme, si ce n’est la signature de Rafael Camara chez Haas en lieu et place d’Esteban Ocon. Alors, il faut regarder du côté des patrons d’équipe pour trouver…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/qui-seront-les-team-principals-des-equipes-de-f1-en-2027.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126024_3151.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T13:25:09.816Z"
+  },
   {
    "id": "news_1afnzep",
    "timestamp": "2026-12-28T12:44:32.000Z",
@@ -180,7 +193,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T12:55:06.347Z"
+   "firstSeen": "2026-12-28T13:25:09.816Z"
   },
   {
    "id": "news_oo2hp3",
@@ -867,19 +880,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin2_32_-4.jpg",
    "impact": null,
    "firstSeen": "2026-12-25T17:12:03.834Z"
-  },
-  {
-   "id": "news_q6ap1z",
-   "timestamp": "2026-12-25T16:00:03.000Z",
-   "category": "PADDOCK",
-   "title": "Le come-back surprise de Villeneuve qui a stoppé un jeune Français",
-   "summary": "Le retour de Jacques Villeneuve en Formule 1, qui s'est effectué chez Renault pour le Grand Prix de Chine 2004, a marqué la carrière de Franck Montagny. Alors pilote d'essai chez Renault, le Français était le choix logique pour le baquet laissé vacant par…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/come-back-surprise-villeneuve-stoppe-rookie-francais/10602797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6b7BQNB0/s6/jacques-villeneuve-cdn-renault.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T16:11:55.503Z"
   }
  ]
 }
