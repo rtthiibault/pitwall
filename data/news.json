@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T16:56:04.784Z",
+ "updated": "2026-12-28T17:26:09.834Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T17:26:04.784Z",
+ "next": "2026-12-28T17:56:09.834Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_14ubri8",
+   "timestamp": "2026-12-28T17:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "Il y a 17 ans, Michael Schumacher faisait un incroyable cadeau de Noël à la F1",
+   "summary": "Il y a un peu plus de 17 ans, à la veille des fêtes de Noël, une annonce allait sortir le monde de la Formule 1 de sa traditionnelle torpeur hivernale. Le 23 décembre 2009, Mercedes officialisait le retour à la compétition de Michael Schumacher, trois ans…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/il-y-a-17-ans-michael-schumacher-faisait-un-incroyable-cadeau-de-noel-a-la-f1,214629.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_397763_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T17:26:09.834Z"
+  },
   {
    "id": "news_vvdga7",
    "timestamp": "2026-12-28T16:42:12.000Z",
@@ -297,7 +310,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T16:56:04.784Z"
+   "firstSeen": "2026-12-28T17:26:09.834Z"
   },
   {
    "id": "news_oo2hp3",
@@ -855,19 +868,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_28_-10.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T10:15:05.003Z"
-  },
-  {
-   "id": "news_1npr9xi",
-   "timestamp": "2026-12-26T09:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rétro 2026 – 23 août : Max Verstappen pas infaillible au Grand Prix des Pays-Bas",
-   "summary": "Lorsqu’il entre sur le circuit de Zandvoort, le jeudi lors de la journée dédiée aux médias, Max Verstappen est happé par la horde de caméramen, de photographes et de journalistes. Tous veulent en savoir davantage sur les raisons qui l’ont porté à prolonger son…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-23-aout-max-verstappen-pas-infaillible-au-grand-prix-des-pays-bas.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Verstappen-Zandvoort.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T09:14:58.199Z"
   }
  ]
 }
