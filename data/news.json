@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T15:25:48.190Z",
+ "updated": "2026-12-28T15:55:53.936Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T15:55:48.190Z",
+ "next": "2026-12-28T16:25:53.936Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_qi30xg",
+   "timestamp": "2026-12-28T15:27:00.000Z",
+   "category": "PADDOCK",
+   "title": "Lindblad : écarter Lawson de Racing Bulls aurait été 'injuste'",
+   "summary": "Arvid Lindblad estime que Racing Bulls a pris la bonne décision en conservant Liam Lawson pour la saison 2027 de Formule 1, après les performances particulièrement convaincantes réalisées par le Néo-Zélandais cette année. Le jeune pilote britannique reconnaît…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lindblad-ecarter-lawson-de-racing-bulls-aurait-ete-injuste,214599.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_9_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T15:55:53.936Z"
+  },
   {
    "id": "news_1iti03e",
    "timestamp": "2026-12-28T15:12:09.000Z",
@@ -258,7 +271,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T15:25:48.190Z"
+   "firstSeen": "2026-12-28T15:55:53.936Z"
   },
   {
    "id": "news_oo2hp3",
@@ -853,19 +866,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/que-peuvent-faire-ecuries-entre-noel-et-nouvel-an/10884723/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/0RrQ9Zr0/s6/l-usine-racing-bulls-a-faenza.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T08:44:54.865Z"
-  },
-  {
-   "id": "news_1yg3x2c",
-   "timestamp": "2026-12-26T08:16:36.000Z",
-   "category": "PADDOCK",
-   "title": "Rétro 2026 – 26 juillet : Le retour du champion Lando Norris au Grand Prix de Hongrie",
-   "summary": "Qu’il lui semblait long le temps depuis ce jour de titre en décembre 2025 à Abou Dhabi. Le désormais porteur du n°1 de Champion du monde a dû attendre Budapest, onzième manche de la saison (26 juillet) pour décrocher sa première victoire en 2026. Et ce, dans…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-26-juillet-le-retour-du-champion-lando-norris-au-grand-prix-de-hongrie.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Hongrie.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T08:44:54.865Z"
   }
