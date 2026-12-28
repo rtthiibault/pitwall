@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T19:56:35.560Z",
+ "updated": "2026-12-28T20:27:00.193Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T20:26:35.560Z",
+ "next": "2026-12-28T20:57:00.193Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 34
+   "n": 35
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_epthhu",
+   "timestamp": "2026-12-28T20:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Officiel : Red Bull verrouille les deux cerveaux de son projet technique en F1",
+   "summary": "Red Bull Racing a annoncé ce soir sur ses réseaux sociaux les prolongations de contrat à long terme de son directeur technique Pierre Waché et de son homologue chez Red Bull Ford Powertrains, Ben Hodgkinson. L'écurie de Milton Keynes s'assure ainsi les…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-red-bull-verrouille-les-deux-cerveaux-de-son-projet-technique-en-f1,214639.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202606250931.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T20:27:00.193Z"
+  },
   {
    "id": "news_wfr459",
    "timestamp": "2026-12-28T17:31:00.000Z",
@@ -323,7 +336,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T19:56:35.560Z"
+   "firstSeen": "2026-12-28T20:27:00.193Z"
   },
   {
    "id": "news_oo2hp3",
@@ -855,19 +868,6 @@
     "impactLabel": "Moteur -2 pts | Cotes +8%"
    },
    "firstSeen": "2026-12-26T11:45:18.155Z"
-  },
-  {
-   "id": "news_rqbcwd",
-   "timestamp": "2026-12-26T10:33:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rétro 2026 – 23 août : Zandvoort tire sa révérence de la F1",
-   "summary": "Relancé en 2021 grâce à l’émergence de Max Verstappen, le Grand Prix des Pays-Bas est un des rendez-vous les plus populaires du calendrier de Formule 1. Les gradins affichent complet (325 000 spectateurs sur le week-end) et se parent d’orange pour soutenir le…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-23-aout-zandvoort-tire-sa-reverence-de-la-f1.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Zandvoort-F1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T10:45:09.513Z"
   }
  ]
 }
