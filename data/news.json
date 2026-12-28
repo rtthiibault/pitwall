@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T16:25:59.473Z",
+ "updated": "2026-12-28T16:56:04.784Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T16:55:59.473Z",
+ "next": "2026-12-28T17:26:04.784Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_vvdga7",
+   "timestamp": "2026-12-28T16:42:12.000Z",
+   "category": "PADDOCK",
+   "title": "Comment Jules Bianchi a ouvert les portes de Ferrari à Charles Leclerc",
+   "summary": "Avant même que Charles Leclerc ne porte les couleurs de Ferrari, Jules Bianchi avait fait en sorte que son nom soit retenu à Maranello. Invité du podcast Il Fienile, animé par Luca Zaia, Massimo Rivola, ancien directeur de la Ferrari Driver Academy, a expliqué…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/comment-jules-bianchi-ouvert-portes-ferrari-charles-leclerc/10885235/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0JByeOM0/s6/jules-bianchi-et-charles-lecle-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T16:56:04.784Z"
+  },
   {
    "id": "news_1s6p46n",
    "timestamp": "2026-12-28T16:14:00.000Z",
@@ -284,7 +297,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T16:25:59.473Z"
+   "firstSeen": "2026-12-28T16:56:04.784Z"
   },
   {
    "id": "news_oo2hp3",
@@ -853,19 +866,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-23-aout-max-verstappen-pas-infaillible-au-grand-prix-des-pays-bas.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Verstappen-Zandvoort.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T09:14:58.199Z"
-  },
-  {
-   "id": "news_1syw8i0",
-   "timestamp": "2026-12-26T08:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hadjar sur Verstappen : 'c'est bien le monstre que j'imaginais'",
-   "summary": "Isack Hadjar continue de mesurer l'ampleur de tout ce qu'il peut apprendre aux côtés de Max Verstappen après une première saison particulièrement instructive chez Red Bull Racing. Au-delà de la vitesse naturelle et des qualités de pilotage du quadruple…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-sur-verstappen-c-est-bien-le-monstre-que-j-imaginais,214601.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_133_-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T09:14:58.199Z"
   }
