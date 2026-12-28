@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T20:27:00.193Z",
+ "updated": "2026-12-28T20:57:04.901Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T20:57:00.193Z",
+ "next": "2026-12-28T21:27:04.901Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1unuk56",
+   "timestamp": "2026-12-28T20:39:31.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull verrouille des contrats importants, dont celui de Pierre Waché",
+   "summary": "Red Bull a fait de la stabilité une priorité en 2026. Max Verstappen avait annoncé, avant son dernier Grand Prix à domicile à Zandvoort, une prolongation de contrat jusqu'à fin 2030. Laurent Mekies a suivi deux mois plus tard. Depuis la signature de son nouvel…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/red-bull-verrouille-contrats-pierre-wache-ben-hodgkinson/10885355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbP5ZN0/s6/pierre-wache-technical-directo-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T20:57:04.901Z"
+  },
   {
    "id": "news_epthhu",
    "timestamp": "2026-12-28T20:16:00.000Z",
@@ -336,7 +349,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T20:27:00.193Z"
+   "firstSeen": "2026-12-28T20:57:04.901Z"
   },
   {
    "id": "news_oo2hp3",
@@ -842,32 +855,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_8_-8.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T11:15:14.468Z"
-  },
-  {
-   "id": "news_1virmoq",
-   "timestamp": "2026-12-26T11:00:03.000Z",
-   "category": "TECHNIQUE",
-   "title": "Honda explique pourquoi sa \"technologie unique\" ne fonctionne plus en F1",
-   "summary": "La première année du partenariat entre Honda et Aston Martin en Formule 1 a été difficile. L'écurie de Silverstone n'a devancé que Cadillac au championnat constructeurs et a enregistré 23 abandons au total en 2026, soit un taux supérieur à 50 %. Dans le cadre…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/honda-explique-pourquoi-technologie-unique-ne-fonctionne-plus/10884978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0kZXBxV6/s6/fernando-alonso-aston-martin-r.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "aston_martin",
-     "cadillac"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
-   },
-   "firstSeen": "2026-12-26T11:45:18.155Z"
   }
  ]
 }
