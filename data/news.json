@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T14:55:42.640Z",
+ "updated": "2026-12-28T15:25:48.190Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T15:25:42.640Z",
+ "next": "2026-12-28T15:55:48.190Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1iti03e",
+   "timestamp": "2026-12-28T15:12:09.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 : Williams n'a pas tenu ses promesses",
+   "summary": "Williams aura été l'une des déceptions de la saison 2026 de Formule 1. Les promesses n'ont pas été tenues et l'écurie a reculé jusqu'au neuvième rang du championnat, avec seulement 16 points. Ce n'était certainement pas le scénario imaginé par James Vowles. Le…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-williams-pas-tenu-promesses/10885056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6zoDP9P0/s6/carlos-sainz-williams.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T15:25:48.190Z"
+  },
+  {
+   "id": "news_hvnsxt",
+   "timestamp": "2026-12-28T15:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Rétro 2026 – 1er novembre : La consécration de Kimi Antonelli",
+   "summary": "Difficile de rêver plus bel adoubement. Juché sur les épaules de Max Verstappen et de Lewis Hamilton (11 titres à eux deux), Andrea Kimi Antonelli, bien qu’il n’ait terminé la course mexicaine qu’à la troisième place, rayonne de bonheur sur le podium. La foule…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-1-novembre-la-consecration-de-kimi-antonelli.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3286.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T15:25:48.190Z"
+  },
   {
    "id": "news_opnk5m",
    "timestamp": "2026-12-28T14:31:00.000Z",
@@ -232,7 +258,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T14:55:42.640Z"
+   "firstSeen": "2026-12-28T15:25:48.190Z"
   },
   {
    "id": "news_oo2hp3",
@@ -842,32 +868,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Hongrie.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T08:44:54.865Z"
-  },
-  {
-   "id": "news_eqrzr6",
-   "timestamp": "2026-12-26T07:37:22.000Z",
-   "category": "PADDOCK",
-   "title": "Piastri : \"C'est la première fois que je dois travailler autant pour changer\"",
-   "summary": "Oscar Piastri estime que les F1 2026 ont imposé \"une remise à plat fondamentale\" du style de pilotage. L'Australien assure n'avoir jamais autant travaillé, dans sa carrière, pour s'adapter à une nouvelle voiture. Sa fin de saison 2026 solide s'est traduite par…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/oscar-piastri-premiere-fois-travailler-autant-changer/10884908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T07:44:47.659Z"
-  },
-  {
-   "id": "news_crcu64",
-   "timestamp": "2026-12-26T07:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Hamilton est entré dans la tête de Leclerc, un sérieux avertissement avant 2027",
-   "summary": "Lewis Hamilton a remporté une importante bataille psychologique face à Charles Leclerc lors de la saison 2026 de Formule 1. Selon Günther Steiner, l'ancien directeur de Haas F1, le Monégasque s'est progressivement laissé enfermer dans sa rivalité avec son…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-est-entre-dans-la-tete-de-leclerc-un-serieux-avertissement-avant-2027,214605.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_2_-9.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T07:44:47.659Z"
   }
  ]
 }
