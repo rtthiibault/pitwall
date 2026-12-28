@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T08:54:18.039Z",
+ "updated": "2026-12-28T09:24:41.234Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T09:24:18.039Z",
+ "next": "2026-12-28T09:54:41.234Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -11,8 +11,8 @@
   },
   {
    "name": "Nextgen-Auto",
-   "ok": false,
-   "err": "HTTP 415"
+   "ok": true,
+   "n": 34
   },
   {
    "name": "F1i",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_1jpekqr",
+   "timestamp": "2026-12-28T09:18:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen avait prévenu sa famille : 'Cela pourrait bien être ma dernière année en F1'",
+   "summary": "Max Verstappen a livré de nouvelles confidences sur les circonstances dans lesquelles il avait sérieusement envisagé de mettre un terme à sa carrière en Formule 1 au cours des premiers mois de la saison 2026. Profondément insatisfait de la nouvelle…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-avait-prevenu-sa-famille-cela-pourrait-bien-etre-ma-derniere-annee,214617.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_277_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T09:24:41.234Z"
+  },
+  {
+   "id": "news_1tqpsrx",
+   "timestamp": "2026-12-28T09:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Eugène Chaboud : le destin d’un indépendant français, des 24 Heures du Mans à la F1",
+   "summary": "Né le 12 avril 1907 à Lyon, Eugène Chaboud fait partie de cette génération de pilotes dont la trajectoire a été coupée en deux par la Seconde Guerre mondiale. Il aborde les grandes épreuves en 1936 sur Delahaye 135 Sport, puis remporte les 24 Heures du Mans…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/classic/eugene-chaboud-le-destin-dun-independant-francais-des-24-heures-du-mans-a-la-f1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Eugene-Chaboud.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T09:24:41.234Z"
+  },
+  {
    "id": "news_cx0qms",
    "timestamp": "2026-12-28T08:44:33.000Z",
    "category": "PADDOCK",
@@ -40,6 +66,19 @@
    "firstSeen": "2026-12-28T08:54:18.039Z"
   },
   {
+   "id": "news_rjpw30",
+   "timestamp": "2026-12-28T08:31:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Hamilton persiste : le moteur Ferrari a privé la Scuderia du titre mondial",
+   "summary": "Lewis Hamilton reste convaincu que Ferrari aurait pu remporter les titres mondiaux de Formule 1 en 2026 si sa SF-26 avait été équipée d'un groupe propulseur Mercedes ou Red Bull-Ford. Malgré les frustrations accumulées durant la saison, le septuple champion du…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-persiste-le-moteur-ferrari-a-prive-la-scuderia-du-titre-mondial,214616.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_8_-16.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T09:24:41.234Z"
+  },
+  {
    "id": "news_o635p4",
    "timestamp": "2026-12-28T08:00:00.000Z",
    "category": "PADDOCK",
@@ -50,7 +89,46 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T08:54:18.039Z"
+   "firstSeen": "2026-12-28T09:24:41.234Z"
+  },
+  {
+   "id": "news_oo2hp3",
+   "timestamp": "2026-12-28T07:39:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari ferait une erreur en instaurant une hiérarchie entre Hamilton et Leclerc",
+   "summary": "David Coulthard a tenu à mettre en garde les supporters de Ferrari qui souhaiteraient voir la Scuderia établir une hiérarchie claire entre Charles Leclerc et Lewis Hamilton après les nombreux incidents ayant opposé les deux hommes en 2026. Si l'ancien pilote…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-ferait-une-erreur-en-instaurant-une-hierarchie-entre-hamilton-et,214393.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_12_-19.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T09:24:41.234Z"
+  },
+  {
+   "id": "news_y3dv4u",
+   "timestamp": "2026-12-28T06:47:00.000Z",
+   "category": "PADDOCK",
+   "title": "McLaren prend-elle déjà l'avantage sur Williams et Alpine pour 2030 ?",
+   "summary": "Mercedes a adressé un signal potentiellement important à McLaren concernant la poursuite de leur partenariat technique à l'horizon 2030, alors que les discussions autour du retour des moteurs V8 en Formule 1 pourraient profondément bouleverser les relations…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-prend-elle-deja-l-avantage-sur-williams-et-alpine-pour-2030,214602.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_149_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T09:24:41.234Z"
+  },
+  {
+   "id": "news_1jfkkav",
+   "timestamp": "2026-12-28T05:54:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen veut se battre avec Antonelli en 2027... et faire équipe avec lui en 2028 !",
+   "summary": "Deux saisons consécutives conclues à la deuxième place du championnat du monde de Formule 1 n'ont en rien entamé l'appétit de Max Verstappen pour un cinquième titre mondial. Encouragé par le spectaculaire redressement de Red Bull Racing en fin de saison 2026…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-veut-se-battre-avec-antonelli-en-2027-et-faire-equipe-avec-lui-en,214611.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1450795_hires-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T09:24:41.234Z"
   },
   {
    "id": "news_199xwe2",
@@ -802,84 +880,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1418892_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-25T12:10:53.246Z"
-  },
-  {
-   "id": "news_bdvwtr",
-   "timestamp": "2026-12-25T10:34:00.000Z",
-   "category": "PADDOCK",
-   "title": "Audi F1 revient sur une première saison douloureuse et prépare sa riposte",
-   "summary": "Audi F1 a conclu sa première saison en tant que constructeur à part entière à une modeste huitième place au championnat des constructeurs, avec seulement 29 points inscrits. Un résultat bien éloigné des ambitions associées à l'arrivée de la marque aux anneaux…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/audi-f1-revient-sur-une-premiere-saison-douloureuse-et-prepare-sa-riposte,214597.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi2_5_-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T11:10:42.467Z"
-  },
-  {
-   "id": "news_exomdw",
-   "timestamp": "2026-12-25T10:11:15.000Z",
-   "category": "PADDOCK",
-   "title": "La saison 2026 laissera-t-elle un bon ou un mauvais souvenir ?",
-   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. La saison 2026 de Formule 1 aurait difficilement pu débuter…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/quel-souvenir-laissera-saison-2026/10884830/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7BByg2/s6/charles-leclerc-ferrari-max-ve.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T10:40:35.742Z"
-  },
-  {
-   "id": "news_prg0qm",
-   "timestamp": "2026-12-25T09:22:00.000Z",
-   "category": "PADDOCK",
-   "title": "Après ses débuts en F1 avec Mercedes, Doriane Pin décroche un volant de prestige pour Daytona",
-   "summary": "Doriane Pin débutera l'année 2027 par un rendez-vous particulièrement prestigieux puisqu'elle a été confirmée au sein de l'équipage United Autosports pour les 24 Heures de Daytona, qui se disputeront les 30 et 31 janvier prochains. La jeune Française…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/apres-ses-debuts-en-f1-avec-mercedes-doriane-pin-decroche-un-volant-de-prestige,214596.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/pin-test_5_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T09:40:26.249Z"
-  },
-  {
-   "id": "news_vazoih",
-   "timestamp": "2026-12-25T08:15:00.000Z",
-   "category": "PADDOCK",
-   "title": "Stroll révèle 'les points principaux' qui ont fait défaut à Aston Martin F1",
-   "summary": "Lance Stroll a réitéré son appel à Honda pour augmenter la puissance de son moteur l'année prochaine. Aston Martin F1 a très rarement pu se battre dans le peloton cette année, et le pilote a subi de plein fouet le manque de performance du V6 hybride japonais…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/stroll-revele-les-points-principaux-qui-ont-fait-defaut-a-aston-martin-f1,214458.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin_22_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T08:39:56.080Z"
-  },
-  {
-   "id": "news_1qwnivo",
-   "timestamp": "2026-12-25T07:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Horner peut-il survivre à Ferrari ? Voici le prix à payer selon Villeneuve",
-   "summary": "Christian Horner serait de nouveau en position favorable pour succéder à Frédéric Vasseur à la tête de Ferrari, alors que les discussions avec Massimo Rivola se seraient compliquées autour de la question de l'autonomie accordée au futur directeur de la…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/horner-peut-il-survivre-a-ferrari-voici-le-prix-a-payer-selon-villeneuve,214595.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1260215_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T07:39:44.172Z"
-  },
-  {
-   "id": "news_rnzgtq",
-   "timestamp": "2026-12-25T06:10:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pourquoi Lambiase a réussi là où d'autres auraient échoué avec Verstappen",
-   "summary": "Günther Steiner estime que la longévité exceptionnelle de la collaboration entre Max Verstappen et son ingénieur de course Gianpiero Lambiase tient autant aux compétences techniques de ce dernier qu'à ses qualités humaines et managériales. Alors que les deux…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pourquoi-lambiase-a-reussi-la-ou-d-autres-auraient-echoue-avec-verstappen,214340.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1420399_hires-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T06:39:32.529Z"
   }
  ]
 }
