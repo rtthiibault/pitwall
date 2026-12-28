@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T17:26:09.834Z",
+ "updated": "2026-12-28T17:56:14.992Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T17:56:09.834Z",
+ "next": "2026-12-28T18:26:14.992Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_wfr459",
+   "timestamp": "2026-12-28T17:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bruno Senna ne voit \"aucune raison\" pour qu'une femme ne soit pas en F1",
+   "summary": "L'ancien pilote de Formule 1 Bruno Senna en est convaincu : une femme pourra un jour être sacrée championne du monde dans la catégorie reine. Sur la chaîne YouTube Kidd in a Sweet Shop, de Jodie Kidd, le Brésilien a été interrogé sur la possibilité de voir une…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bruno-senna-aucune-raison-empeche-femme-championne-f1/10885333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rGb1Dd2/s6/bruno-senna-se-prepare-a-emmen-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T17:56:14.992Z"
+  },
   {
    "id": "news_14ubri8",
    "timestamp": "2026-12-28T17:03:00.000Z",
@@ -310,7 +323,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T17:26:09.834Z"
+   "firstSeen": "2026-12-28T17:56:14.992Z"
   },
   {
    "id": "news_oo2hp3",
@@ -855,19 +868,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Zandvoort-F1.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T10:45:09.513Z"
-  },
-  {
-   "id": "news_xieeqt",
-   "timestamp": "2026-12-26T09:52:00.000Z",
-   "category": "PADDOCK",
-   "title": "Piquet Jr sans pitié pour Russell : 'La majorité de la grille ferait aussi bien ou mieux'",
-   "summary": "Nelson Piquet Jr n'a pas mâché ses mots au moment de dresser le bilan de la saison 2026 de George Russell en Formule 1. Alors que le Britannique était considéré comme le grand favori pour le titre mondial avant le début du championnat, le pilote Mercedes a…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/piquet-jr-sans-pitie-pour-russell-la-majorite-de-la-grille-ferait-aussi-bien-ou,214598.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_28_-10.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T10:15:05.003Z"
   }
  ]
 }
