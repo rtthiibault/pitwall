@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T08:24:13.355Z",
+ "updated": "2026-12-28T08:54:18.039Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T08:54:13.355Z",
+ "next": "2026-12-28T09:24:18.039Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_cx0qms",
+   "timestamp": "2026-12-28T08:44:33.000Z",
+   "category": "PADDOCK",
+   "title": "Pierre Gasly explique ce qui a freiné Alpine en 2026",
+   "summary": "\"Le dernier 'walk of shame' de l'année !\" C'est par ces mots que Pierre Gasly a fait son entrée dans le paddock, le dimanche du Grand Prix d'Abu Dhabi, début décembre. Le Français faisait allusion à l'emplacement du motorhome Alpine, installé tout au bout du…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/pierre-gasly-explique-ce-qui-a-freine-alpine-2026/10885210/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlEneWY/s6/pierre-gasly-alpine-a526-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T08:54:18.039Z"
+  },
+  {
    "id": "news_o635p4",
    "timestamp": "2026-12-28T08:00:00.000Z",
    "category": "PADDOCK",
@@ -37,7 +50,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T08:24:13.355Z"
+   "firstSeen": "2026-12-28T08:54:18.039Z"
   },
   {
    "id": "news_199xwe2",
@@ -867,19 +880,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1420399_hires-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-25T06:39:32.529Z"
-  },
-  {
-   "id": "news_12vvu04",
-   "timestamp": "2026-12-24T16:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Racing Bulls : le top 5 enfin au bout du chemin !",
-   "summary": "La saison 2026 restera comme une année historique pour Racing Bulls, qui a enfin décroché cette cinquième place au championnat du monde des constructeurs que l'écurie de Faenza convoitait depuis de nombreuses années. Malgré les incertitudes entourant ses…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-racing-bulls-le-top-5-enfin-au-bout-du-chemin,214481.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_117_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-24T17:06:45.173Z"
   }
  ]
 }
