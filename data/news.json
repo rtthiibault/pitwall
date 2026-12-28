@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T14:25:17.868Z",
+ "updated": "2026-12-28T14:55:42.640Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T14:55:17.868Z",
+ "next": "2026-12-28T15:25:42.640Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_opnk5m",
+   "timestamp": "2026-12-28T14:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Albon : Williams F1 a encore 'une montagne à gravir' en 2027",
+   "summary": "Alex Albon a reconnu que Williams F1 avait encore un chemin considérable à parcourir pour retrouver sa place parmi les meilleures équipes du milieu de grille en 2027. Après une saison 2026 catastrophique, dont les premiers signes inquiétants étaient apparus…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/albon-williams-f1-a-encore-une-montagne-a-gravir-en-2027,214588.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_21_-7.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T14:55:42.640Z"
+  },
   {
    "id": "news_1ntidan",
    "timestamp": "2026-12-28T14:20:33.000Z",
@@ -219,7 +232,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T14:25:17.868Z"
+   "firstSeen": "2026-12-28T14:55:42.640Z"
   },
   {
    "id": "news_oo2hp3",
@@ -855,19 +868,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_2_-9.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T07:44:47.659Z"
-  },
-  {
-   "id": "news_1m67glc",
-   "timestamp": "2026-12-26T06:39:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 s'attend à une bataille à quatre pour les titres en 2027",
-   "summary": "Directeur adjoint de Mercedes F1, Bradley Lord s'attend à ce que la lutte pour les titres mondiaux se révèle beaucoup plus disputée en 2027, après une saison largement dominée par l'écurie allemande et Kimi Antonelli. Si le rapprochement observé entre…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-s-attend-a-une-bataille-a-quatre-pour-les-titres-en-2027,214510.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1447296_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T06:44:21.927Z"
   }
  ]
 }
