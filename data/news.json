@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T11:54:59.015Z",
+ "updated": "2026-12-28T12:25:02.693Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-28T12:24:59.015Z",
+ "next": "2026-12-28T12:55:02.693Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 33
+   "n": 32
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_m3m5l5",
+   "timestamp": "2026-12-28T12:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Rétro 2026 – 31 octobre : L’incompréhension Ocon",
+   "summary": "Dans la nuit de vendredi à samedi, l’hospitalité Haas présente dans l’Autodromo Hermanos Rodriguez de Mexico s’active anormalement. Les employés décollent les stickers faisant mention de la présence d’Esteban Ocon dans l’équipe. Son nom, son visage et son…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-31-octobre-lincomprehension-ocon.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/08/Esteban-Ocon-Zandvoort.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-28T12:25:02.693Z"
+  },
   {
    "id": "news_8haq5u",
    "timestamp": "2026-12-28T11:37:00.000Z",
@@ -141,7 +154,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-28T11:54:59.015Z"
+   "firstSeen": "2026-12-28T12:25:02.693Z"
   },
   {
    "id": "news_oo2hp3",
@@ -867,19 +880,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126012_3122.jpg",
    "impact": null,
    "firstSeen": "2026-12-25T15:11:47.598Z"
-  },
-  {
-   "id": "news_1r8s0ec",
-   "timestamp": "2026-12-25T14:21:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bortoleto estime que la F1 est passée à côté du talent de Drugovich",
-   "summary": "Gabriel Bortoleto a pris la défense de son compatriote Felipe Drugovich, estimant que le champion de Formule 2 2022 fait partie des pilotes qui mériteraient le plus d'obtenir une véritable opportunité en Formule 1. Malgré plusieurs années passées dans le rôle…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bortoleto-estime-que-la-f1-est-passee-a-cote-du-talent-de-drugovich,214581.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_3_-8.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-25T14:41:18.003Z"
   }
  ]
 }
