@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T08:59:41.094Z",
+ "updated": "2026-12-29T09:29:45.974Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T09:29:41.094Z",
+ "next": "2026-12-29T09:59:45.974Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 34
+   "n": 35
   },
   {
    "name": "F1i",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_wqht7b",
+   "timestamp": "2026-12-29T09:15:00.000Z",
+   "category": "PADDOCK",
+   "title": "Red Bull annonce les prolongations de Pierre Waché et Ben Hodgkinson",
+   "summary": "On ne change pas une équipe qui gagne ! Alors que Red Bull a illuminé la fin de saison 2026 en revenant aux avant-postes, portée par un Max Verstappen auteur de cinq victoires, Milton Keynes renouvelle sa confiance à son équipe technique. Ce lundi 28 décembre…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/red-bull-annonce-les-prolongations-de-pierre-wache-et-ben-hodgkinson.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126002_1488.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T09:29:45.974Z"
+  },
+  {
+   "id": "news_kjtyln",
+   "timestamp": "2026-12-29T08:58:00.000Z",
+   "category": "PADDOCK",
+   "title": "Chez Aston Martin F1, personne n'a remis en question la décision radicale de Newey",
+   "summary": "Aston Martin a délibérément accepté de perdre du terrain sur ses adversaires durant une grande partie de la saison 2026 de Formule 1, plutôt que de tenter de corriger progressivement les nombreuses faiblesses de son AMR26. Pedro de la Rosa est revenu sur cette…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/chez-aston-martin-f1-personne-n-a-remis-en-question-la-decision-radicale-de,214631.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_45_-6.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T09:29:45.974Z"
+  },
+  {
    "id": "news_dvdabf",
    "timestamp": "2026-12-29T08:00:00.000Z",
    "category": "PADDOCK",
@@ -37,7 +63,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T08:59:41.094Z"
+   "firstSeen": "2026-12-29T09:29:45.974Z"
   },
   {
    "id": "news_1xppsbc",
@@ -427,7 +453,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T08:59:41.094Z"
+   "firstSeen": "2026-12-29T09:29:45.974Z"
   },
   {
    "id": "news_oo2hp3",
@@ -816,32 +842,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1451315_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T16:16:09.417Z"
-  },
-  {
-   "id": "news_16m6cp7",
-   "timestamp": "2026-12-26T15:00:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Rétro 2026 – 6 septembre : La mission impossible d’Antonelli au Grand Prix d’Italie à Monza",
-   "summary": "Contraint de s’élancer au Grand Prix d’Italie depuis la 19e place à la suite d’une pénalité pour changement d’unité de puissance Mercedes, Andrea Kimi Antonelli n’en mène pas large sur la grille de départ. Il sait que la tâche va être ardue, mais il vise au…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-6-septembre-la-mission-impossible-dantonelli-au-grand-prix-ditalie-a-monza.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Kimi-Antonelli-Monza.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T15:16:02.505Z"
-  },
-  {
-   "id": "news_tx680t",
-   "timestamp": "2026-12-26T14:31:17.000Z",
-   "category": "PADDOCK",
-   "title": "\"Il ne les rabaissait pas\" : comment Vettel a inspiré Ricciardo envers Renault",
-   "summary": "Quand Daniel Ricciardo a été promu chez Red Bull pour la saison 2014, l'écurie sortait de quatre doubles titres pilotes-constructeurs, mais elle a eu du mal à négocier l'entrée dans la nouvelle ère des V6 turbo. La Formule 1 venait d'adopter les unités de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/ricciardo-retient-vettel-ne-rabaissait-pas-renault/10884979/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyKkXNY/s6/sebastian-vettel-red-bull-raci.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T14:45:58.556Z"
   }
  ]
 }
