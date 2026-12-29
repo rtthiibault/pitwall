@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T08:29:36.314Z",
+ "updated": "2026-12-29T08:59:41.094Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T08:59:36.314Z",
+ "next": "2026-12-29T09:29:41.094Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 35
+   "n": 34
   },
   {
    "name": "F1i",
@@ -37,7 +37,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T08:29:36.314Z"
+   "firstSeen": "2026-12-29T08:59:41.094Z"
   },
   {
    "id": "news_1xppsbc",
@@ -427,7 +427,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T08:29:36.314Z"
+   "firstSeen": "2026-12-29T08:59:41.094Z"
   },
   {
    "id": "news_oo2hp3",
