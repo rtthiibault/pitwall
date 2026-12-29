@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T07:59:30.255Z",
+ "updated": "2026-12-29T08:29:36.314Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T08:29:30.255Z",
+ "next": "2026-12-29T08:59:36.314Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_dvdabf",
+   "timestamp": "2026-12-29T08:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Rétro 2026 – 8 novembre : Les cavaliers de l’apocalypse au Grand Prix du Brésil",
+   "summary": "Dans l’imaginaire collectif, le Brésil est une terre magique, baignée par le soleil, où en avril on peut aisément se découvrir d’un fil. Malgré l’approche de l’été (les saisons étant inversées dans l’hémisphère sud), le printemps n’a pas été très bienveillant…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T08:29:36.314Z"
+  },
   {
    "id": "news_1xppsbc",
    "timestamp": "2026-12-29T07:43:00.000Z",
@@ -414,7 +427,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T07:59:30.255Z"
+   "firstSeen": "2026-12-29T08:29:36.314Z"
   },
   {
    "id": "news_oo2hp3",
@@ -828,32 +841,6 @@
    "url": "https://fr.motorsport.com/f1/news/ricciardo-retient-vettel-ne-rabaissait-pas-renault/10884979/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6VyKkXNY/s6/sebastian-vettel-red-bull-raci.jpg",
    "impact": null,
-   "firstSeen": "2026-12-26T14:45:58.556Z"
-  },
-  {
-   "id": "news_fyds2g",
-   "timestamp": "2026-12-26T14:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lawson veut courir en dehors de la F1 et a déjà une épreuve en tête",
-   "summary": "Auteur de sa meilleure saison en Formule 1 en 2026, Liam Lawson souhaite désormais élargir ses horizons en matière de compétition automobile. Le Néo-Zélandais a révélé avoir entamé des discussions en vue de participer à des courses en parallèle de son…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lawson-veut-courir-en-dehors-de-la-f1-et-a-deja-une-epreuve-en-tete,214561.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_26_.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "lawson"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "red_bull"
-   },
    "firstSeen": "2026-12-26T14:45:58.556Z"
   }
  ]
