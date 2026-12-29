@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T06:58:52.407Z",
+ "updated": "2026-12-29T07:29:15.991Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T07:28:52.407Z",
+ "next": "2026-12-29T07:59:15.991Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -16,8 +16,8 @@
   },
   {
    "name": "F1i",
-   "ok": true,
-   "n": 30
+   "ok": false,
+   "err": "fetch failed"
   },
   {
    "name": "AutoHebdo",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1u3nqp5",
+   "timestamp": "2026-12-29T06:51:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen : la Red Bull RB22 est 'née malade', la RB23 va 'beaucoup changer'",
+   "summary": "Malgré la spectaculaire remontée de Red Bull dans la seconde moitié de la saison 2026 de Formule 1, Max Verstappen refuse de considérer son équipe comme favorite pour le championnat du monde 2027. Le Néerlandais estime que les progrès accomplis au cours des…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-la-red-bull-rb22-est-nee-malade-la-rb23-va-beaucoup-changer,214618.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_63_-7.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "max_verstappen"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.25,
+    "impactLabel": "Cotes +25%",
+    "teamId": "red_bull"
+   },
+   "firstSeen": "2026-12-29T07:29:15.991Z"
+  },
   {
    "id": "news_1ia46tw",
    "timestamp": "2026-12-29T06:04:00.000Z",
@@ -362,7 +388,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T06:58:52.407Z"
+   "firstSeen": "2026-12-29T07:29:15.991Z"
   },
   {
    "id": "news_oo2hp3",
@@ -842,19 +868,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1439457_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T13:45:50.251Z"
-  },
-  {
-   "id": "news_xnx00j",
-   "timestamp": "2026-12-26T12:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "L'indice qui a convaincu Verstappen de tenter son dépassement historique sur Hamilton",
-   "summary": "Cinq ans après avoir décroché son premier titre de champion du monde de Formule 1 au terme du controversé Grand Prix d'Abu Dhabi 2021, Max Verstappen a levé le voile sur un détail méconnu de son dépassement décisif sur Lewis Hamilton. Alors que beaucoup…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/l-indice-qui-a-convaincu-verstappen-de-tenter-son-depassement-historique-sur,214506.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/abu-dhabi-2021_8_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T12:45:25.638Z"
   }
  ]
 }
