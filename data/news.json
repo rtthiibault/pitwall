@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T15:31:04.922Z",
+ "updated": "2026-12-29T16:01:09.559Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T16:01:04.922Z",
+ "next": "2026-12-29T16:31:09.559Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1gb6oc3",
+   "timestamp": "2026-12-29T16:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pierre Gasly et Red Bull, l’histoire d’un rendez-vous manqué",
+   "summary": "Quand on lui demande ce que lui a apporté l’opportunité Red Bull, Pierre Gasly évoque d’abord sa déception. « Un sacré chagrin, même si ce n’est pas la réponse attendue », répond-il. Le Français venait pourtant d’atteindre l’objectif qu’il poursuivait depuis…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/?p=714732",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-Red-Bull.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T16:01:09.559Z"
+  },
   {
    "id": "news_1mi9r9u",
    "timestamp": "2026-12-29T15:03:00.000Z",
@@ -193,7 +206,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T15:31:04.922Z"
+   "firstSeen": "2026-12-29T16:01:09.559Z"
   },
   {
    "id": "news_1xppsbc",
@@ -817,31 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_87_.jpg",
    "impact": null,
    "firstSeen": "2026-12-27T10:49:59.374Z"
-  },
-  {
-   "id": "news_l7qxi8",
-   "timestamp": "2026-12-27T09:28:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Comment Haas F1 a surmonté une erreur qui aurait pu ruiner sa saison",
-   "summary": "Ayao Komatsu estime que la culture de travail instaurée au sein de Haas F1, qui consiste à ne pas chercher de coupables lorsque des erreurs sont commises, a joué un rôle déterminant dans le redressement de l'équipe américaine en 2026. Après avoir…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/comment-haas-f1-a-surmonte-une-erreur-qui-aurait-pu-ruiner-sa-saison,214600.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas1_10_-9.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "haas"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
-   },
-   "firstSeen": "2026-12-27T09:49:52.500Z"
   }
  ]
 }
