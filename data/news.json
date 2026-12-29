@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T12:00:12.122Z",
+ "updated": "2026-12-29T12:30:16.666Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T12:30:12.122Z",
+ "next": "2026-12-29T13:00:16.666Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 35
+   "n": 34
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_o7g3gi",
+   "timestamp": "2026-12-29T12:25:21.000Z",
+   "category": "PADDOCK",
+   "title": "Max Verstappen élu pilote de l'année par les patrons d'écurie",
+   "summary": "Le titre mondial lui a largement échappé, mais pas les faveurs du paddock. Max Verstappen a été élu pilote de l'année 2026 par les patrons d'écurie, à l'issue du sondage annuel organisé en exclusivité par le site officiel de la Formule 1. Neuf des onze…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/top-10-pilotes-2026-selon-patrons-ecurie/10885428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjPl2/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T12:30:16.666Z"
+  },
   {
    "id": "news_1petw5f",
    "timestamp": "2026-12-29T11:31:00.000Z",
@@ -115,7 +128,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T12:00:12.122Z"
+   "firstSeen": "2026-12-29T12:30:16.666Z"
   },
   {
    "id": "news_1xppsbc",
@@ -505,7 +518,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T12:00:12.122Z"
+   "firstSeen": "2026-12-29T12:30:16.666Z"
   },
   {
    "id": "news_oo2hp3",
@@ -829,19 +842,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_203_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-27T07:19:34.353Z"
-  },
-  {
-   "id": "news_xjr20m",
-   "timestamp": "2026-12-27T06:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pressenti pour la diriger, Rivola n'a pas oublié l'accueil glacial que lui avait réservé Ferrari",
-   "summary": "Massimo Rivola, l'un des principaux candidats à la succession de Frédéric Vasseur à la tête de Ferrari, s'est confié sur les conditions particulièrement difficiles dans lesquelles il avait rejoint la Scuderia il y a près de 18 ans. Sans évoquer directement les…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pressenti-pour-la-diriger-rivola-n-a-pas-oublie-l-accueil-glacial-que-lui-avait,214609.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_932425_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T06:19:26.410Z"
   }
  ]
 }
