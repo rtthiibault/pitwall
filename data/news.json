@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T05:58:43.967Z",
+ "updated": "2026-12-29T06:28:47.621Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T06:28:43.967Z",
+ "next": "2026-12-29T06:58:47.621Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ia46tw",
+   "timestamp": "2026-12-29T06:04:00.000Z",
+   "category": "PADDOCK",
+   "title": "Horner se rapproche de Ferrari mais exige les pleins pouvoirs",
+   "summary": "Ferrari a officiellement approché Christian Horner pour envisager sa nomination à la tête de la Scuderia, selon de nouvelles informations de la BBC, mais sa candidature diviserait profondément les plus hauts dirigeants du constructeur italien. Soutenu par John…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/horner-se-rapproche-de-ferrari-mais-exige-les-pleins-pouvoirs,214632.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1259955_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T06:28:47.621Z"
+  },
   {
    "id": "news_1unuk56",
    "timestamp": "2026-12-28T20:39:31.000Z",
@@ -349,7 +362,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T05:58:43.967Z"
+   "firstSeen": "2026-12-29T06:28:47.621Z"
   },
   {
    "id": "news_oo2hp3",
@@ -842,19 +855,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/abu-dhabi-2021_8_.jpg",
    "impact": null,
    "firstSeen": "2026-12-26T12:45:25.638Z"
-  },
-  {
-   "id": "news_teznir",
-   "timestamp": "2026-12-26T11:05:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Bilan de la saison F1 2026 - Alpine : un rebond en trompe-l'œil ?",
-   "summary": "Sixième du championnat avec son nouveau moteur Mercedes, Alpine F1 a sauvé la face à court terme… au risque d'avoir hypothéqué son avenir. Tel est le bilan contrasté de cette saison 2026 pour l'équipe d'Enstone de plus en plus anglaise, et de moins en moins…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-alpine-un-rebond-en-trompe-l-oeil,214310.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_8_-8.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T11:15:14.468Z"
   }
  ]
 }
