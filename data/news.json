@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T16:01:09.559Z",
+ "updated": "2026-12-29T16:31:14.420Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T16:31:09.559Z",
+ "next": "2026-12-29T17:01:14.420Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -27,6 +27,19 @@
  ],
  "items": [
   {
+   "id": "news_164mbti",
+   "timestamp": "2026-12-29T16:03:30.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Plafonner les salaires des pilotes de F1 : la FIA ouvre un dossier polémique !",
+   "summary": "Le président de la FIA, Mohammed Ben Sulayem, a évoqué la possibilité d'introduire un plafonnement des rémunérations des pilotes de Formule 1 afin de poursuivre les efforts de réduction des coûts dans la discipline. Alors que certains salaires dépasseraient…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/plafonner-les-salaires-des-pilotes-de-f1-la-fia-ouvre-un-dossier-polemique,214644.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1442335_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T16:31:14.420Z"
+  },
+  {
    "id": "news_1gb6oc3",
    "timestamp": "2026-12-29T16:01:00.000Z",
    "category": "PADDOCK",
@@ -38,6 +51,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-Red-Bull.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T16:01:09.559Z"
+  },
+  {
+   "id": "news_1sjhtvv",
+   "timestamp": "2026-12-29T16:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Pierre Gasly et Red Bull, l’histoire d’un rendez-vous manqué",
+   "summary": "Quand on lui demande ce que lui a apporté l’opportunité Red Bull, Pierre Gasly évoque d’abord sa déception. « Un sacré chagrin, même si ce n’est pas la réponse attendue », répond-il. Le Français venait pourtant d’atteindre l’objectif qu’il poursuivait depuis…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-et-red-bull-lhistoire-dun-rendez-vous-manque.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-Red-Bull.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T16:31:14.420Z"
   },
   {
    "id": "news_1mi9r9u",
@@ -206,7 +232,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T16:01:09.559Z"
+   "firstSeen": "2026-12-29T16:31:14.420Z"
   },
   {
    "id": "news_1xppsbc",
@@ -804,32 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/6e15d5_c5c2316da15e4c1394085f67e7322a78mv2.avif",
    "impact": null,
    "firstSeen": "2026-12-27T11:50:23.913Z"
-  },
-  {
-   "id": "news_1qj2129",
-   "timestamp": "2026-12-27T11:00:04.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Cet aspect du règlement F1 2026 qui a finalement déjoué les pronostics",
-   "summary": "À l'approche de profonds changements du règlement technique, à la fois sur les châssis et les unités de puissance, deux grandes inquiétudes dominaient dans le paddock en 2026. La première portait sur le risque de voir des courses plus artificielles, avec un…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/aspect-reglement-2026-dejoue-pronostics/10885054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw5eX2/s6/lando-norris-mclaren-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T11:20:20.402Z"
-  },
-  {
-   "id": "news_15jgkdt",
-   "timestamp": "2026-12-27T10:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Alex Albon : une désillusion dont il faudra se relever",
-   "summary": "Le bilan de la saison 2026 d'Alex Albon est amer, après une année 2025 de Williams F1 qui lui avait laissé l'espoir de se rapprocher des top teams. D'un point de vue individuel, le Thaïlandais a affiché un retard de performance face à son équipier Carlos Sainz…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-alex-albon-une-desillusion-dont-il-faudra-se-relever,214592.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_87_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T10:49:59.374Z"
   }
  ]
 }
