@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T13:30:46.922Z",
+ "updated": "2026-12-29T14:00:51.011Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T14:00:46.922Z",
+ "next": "2026-12-29T14:30:51.011Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1l0ijx0",
+   "timestamp": "2026-12-29T13:50:00.000Z",
+   "category": "PADDOCK",
+   "title": "L'avenir de Piastri en F1 devrait s'écrire chez Audi",
+   "summary": "Günther Steiner persiste et signe : Oscar Piastri devrait sérieusement envisager de poursuivre sa carrière en Formule 1 en dehors de McLaren. Après avoir récemment conseillé au pilote australien de préparer dès maintenant son départ de l'écurie de Woking…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/l-avenir-de-piastri-en-f1-devrait-s-ecrire-chez-audi,214630.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren0_85_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T14:00:51.011Z"
+  },
+  {
+   "id": "news_1exd0d0",
+   "timestamp": "2026-12-29T13:46:22.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 : Audi a fait une arrivée solide mais discrète",
+   "summary": "Les débuts d'Audi en Formule 1 étaient attendus. Ils ont été honorables, sans être spectaculaires, au fil d'une saison 2026 passée d'un thème de nouvelle ère à celui d'une année de transition. La marque allemande s'était exposée en devenant la première équipe…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-audi-arrivee-solide-mais-discrete/10885175/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T14:00:51.011Z"
+  },
   {
    "id": "news_1j75wkv",
    "timestamp": "2026-12-29T12:37:00.000Z",
@@ -141,7 +167,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T13:30:46.922Z"
+   "firstSeen": "2026-12-29T14:00:51.011Z"
   },
   {
    "id": "news_1xppsbc",
@@ -531,7 +557,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T13:30:46.922Z"
+   "firstSeen": "2026-12-29T14:00:51.011Z"
   },
   {
    "id": "news_oo2hp3",
@@ -816,32 +842,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/10/Kyalami-DPPI.jpg",
    "impact": null,
    "firstSeen": "2026-12-27T09:49:52.500Z"
-  },
-  {
-   "id": "news_e103h6",
-   "timestamp": "2026-12-27T08:17:00.000Z",
-   "category": "PADDOCK",
-   "title": "Horner brise le silence sur la rupture avec Newey et les tensions chez Red Bull",
-   "summary": "Christian Horner a livré un récit particulièrement détaillé des circonstances ayant conduit au départ d'Adrian Newey de Red Bull Racing en 2024. Dans son autobiographie intitulée Drive, l'ancien directeur de l'écurie autrichienne revient sur la dégradation…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/horner-brise-le-silence-sur-la-rupture-avec-newey-et-les-tensions-chez-red-bull,214583.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1210147_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T08:19:41.485Z"
-  },
-  {
-   "id": "news_10jne8i",
-   "timestamp": "2026-12-27T07:30:46.000Z",
-   "category": "PADDOCK",
-   "title": "Irvine et la Ferrari de 1996 : \"Une sacrée horreur, et Schumacher a gagné avec !\"",
-   "summary": "L'ancien pilote Eddie Irvine a désigné la Ferrari de la saison 1996 comme la pire monoplace de sa carrière en Formule 1, à une exception près, et estime que la capacité de son ancien coéquipier Michael Schumacher à gagner à son volant montrait à quel point il…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/eddie-irvine-ferrari-1996-horreur-michael-schumacher/10884674/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbP8WW0/s6/michael-schumacher-ferrari-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T07:49:37.842Z"
   }
  ]
 }
