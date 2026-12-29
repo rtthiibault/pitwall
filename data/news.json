@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T11:30:06.514Z",
+ "updated": "2026-12-29T12:00:12.122Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T12:00:06.514Z",
+ "next": "2026-12-29T12:30:12.122Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 34
+   "n": 35
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1petw5f",
+   "timestamp": "2026-12-29T11:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari aurait contacté Christian Horner pour remplacer Frédéric Vasseur",
+   "summary": "La rumeur enflait depuis plusieurs semaines, mais elle aurait franchi une nouvelle étape. Selon nos confrères britanniques de la BBC, Ferrari aurait officiellement approché Christian Horner pour lui confier le poste de team principal. Le média assure toutefois…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/ferrari-aurait-contacte-christian-horner-pour-remplacer-frederic-vasseur.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125015_302-1.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T12:00:12.122Z"
+  },
+  {
+   "id": "news_3a5g7",
+   "timestamp": "2026-12-29T11:25:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Yuki Tsunoda : un pigiste discret mais solide pour Racing Bulls",
+   "summary": "Yuki Tsunoda n'avait pas imaginé piloter en en Formule 1 en 2026, et sa présence s'est résumée à une parenthèse courte et inattendue de trois Grands Prix chez Racing Bulls, avec un point à la clé et un bilan mesuré dans un contexte peu favorable. Appelé en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-yuki-tsunoda-un-pigiste-discret-mais-solide-pour,214622.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_61_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T12:00:12.122Z"
+  },
   {
    "id": "news_1eyce2a",
    "timestamp": "2026-12-29T10:37:46.000Z",
@@ -89,7 +115,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T11:30:06.514Z"
+   "firstSeen": "2026-12-29T12:00:12.122Z"
   },
   {
    "id": "news_1xppsbc",
@@ -479,7 +505,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T11:30:06.514Z"
+   "firstSeen": "2026-12-29T12:00:12.122Z"
   },
   {
    "id": "news_oo2hp3",
@@ -816,32 +842,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_932425_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-27T06:19:26.410Z"
-  },
-  {
-   "id": "news_1dypeu5",
-   "timestamp": "2026-12-26T18:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le Top 50 AUTOhebdo des pilotes 2026 – 10e à 6e : d’Isack Hadjar à Oliver Solberg",
-   "summary": "Méthode de notation : Les journalistes de la rédaction d’AUTOhebdo ont chacun donné leur Top 50 à partir d’une liste prédéfinie de 110 noms. Le pilote placé en première position inscrit 50 points, et ainsi de suite jusqu’au cinquantième, qui marque un point…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/actu-auto/top-50-autohebdo/le-top-50-autohebdo-des-pilotes-2026-10e-a-6e-disack-hadjar-a-oliver-solberg.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Top-50-Article-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T18:16:26.005Z"
-  },
-  {
-   "id": "news_5mn2qi",
-   "timestamp": "2026-12-26T17:02:00.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Bilan de la saison F1 2026 - George Russell : de favori à 'wingman', anatomie d'une chute",
-   "summary": "Si Mercedes abordait la grande bascule réglementaire de 2026 dans la peau du favori, George Russell semblait, lui aussi, avoir enfin son heure devant lui. Tout jouait en sa faveur. En 2025, le Britannique avait solidement tenu la maison à Brackley, bouclant…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-george-russell-de-favori-a-wingman-anatomie-d-une,214577.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_32_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T17:16:18.816Z"
   }
  ]
 }
