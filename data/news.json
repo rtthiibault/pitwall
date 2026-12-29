@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T17:01:19.363Z",
+ "updated": "2026-12-29T17:31:23.833Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T17:31:19.363Z",
+ "next": "2026-12-29T18:01:23.833Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 35
+   "n": 36
   },
   {
    "name": "F1i",
@@ -26,6 +26,57 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1a5xdci",
+   "timestamp": "2026-12-29T17:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "Des essais hivernaux F1 et un premier Grand Prix de 2027 à Sepang ? La Malaisie répond !",
+   "summary": "La F1 prépare-t-elle déjà un plan B pour le début de saison 2027 ? Le circuit international de Sepang a en tout cas démenti aujourd'hui les informations selon lesquelles il serait en discussions avec la Formule 1 pour accueillir la première manche du…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/des-essais-hivernaux-f1-et-un-premier-grand-prix-de-2027-a-sepang-la-malaisie,214647.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1440662_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T17:31:23.833Z"
+  },
+  {
+   "id": "news_g8crqn",
+   "timestamp": "2026-12-29T17:00:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le Top 50 AUTOhebdo des pilotes 2026 – 3e : Max Verstappen",
+   "summary": "Méthode de notation : Les journalistes de la rédaction d’AUTOhebdo ont chacun donné leur Top 50 à partir d’une liste prédéfinie de 110 noms. Le pilote placé en première position inscrit 50 points, et ainsi de suite jusqu’au cinquantième, qui marque un point…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/actu-auto/top-50-autohebdo/le-top-50-autohebdo-des-pilotes-2026-3e-max-verstappen.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Top-50-Article-7.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T17:31:23.833Z"
+  },
+  {
+   "id": "news_1fscl4c",
+   "timestamp": "2026-12-29T16:46:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Bilan de la saison F1 2026 - Aston Martin : Newey, Honda, Alonso... tout ça pour ça ?",
+   "summary": "Il est difficile de trouver les mots justes pour qualifier la saison 2026 d'Aston Martin F1 sans verser dans l'excès, tant le contraste entre les ambitions affichées par l'écurie britannique et la réalité de ses performances est saisissant. Avec Adrian Newey…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-aston-martin-newey-honda-alonso-tout-ca-pour-ca,214484.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_23_-8.jpg",
+   "impact": {
+    "targetType": "team",
+    "targetIds": [
+     "aston_martin"
+    ],
+    "managerModifiers": {
+     "powerUnit": -2,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.08,
+    "impactLabel": "Moteur -2 pts | Cotes +8%"
+   },
+   "firstSeen": "2026-12-29T17:31:23.833Z"
+  },
   {
    "id": "news_164mbti",
    "timestamp": "2026-12-29T16:03:30.000Z",
@@ -232,7 +283,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T17:01:19.363Z"
+   "firstSeen": "2026-12-29T17:31:23.833Z"
   },
   {
    "id": "news_1xppsbc",
@@ -791,45 +842,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_653227_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-27T13:20:34.316Z"
-  },
-  {
-   "id": "news_15czyxj",
-   "timestamp": "2026-12-27T11:45:44.000Z",
-   "category": "PADDOCK",
-   "title": "Exclusif - Verstappen révèle à quel point il a été proche de quitter la F1",
-   "summary": "Lorsque Max Verstappen a annoncé à Zandvoort qu'il prolongeait son contrat, il a aussitôt expliqué qu'il avait auparavant été plus proche de quitter la Formule 1 que de changer d'écurie. Son nom avait circulé chez McLaren, une piste largement exagérée par…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/max-verstappen-revele-reflexion-quitter-f1-2026/10885134/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6O7zvoG6/s6/max-verstappen-red-bull-racing-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T11:50:23.913Z"
-  },
-  {
-   "id": "news_9mnqrw",
-   "timestamp": "2026-12-27T11:36:00.000Z",
-   "category": "PADDOCK",
-   "title": "Une F1 avec 12 pilotes capables de gagner n'est plus très loin",
-   "summary": "Zak Brown ne voit aucune raison pour la Formule 1 de relancer le débat concernant la possibilité pour les équipes d'engager une troisième monoplace lors des Grands Prix afin d'augmenter le nombre de pilotes susceptibles de jouer la victoire. Le directeur…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/une-f1-avec-12-pilotes-capables-de-gagner-n-est-plus-tres-loin,214584.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli3_29_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T11:50:23.913Z"
-  },
-  {
-   "id": "news_1n6eqs8",
-   "timestamp": "2026-12-27T11:22:00.000Z",
-   "category": "PADDOCK",
-   "title": "Race Of Champions 2027 : Vettel, Bottas et Lawson au départ en Nouvelle-Zélande",
-   "summary": "Le plateau de la prochaine Race Of Champions (ROC) est désormais complet. Pour sa première finale mondiale en Nouvelle-Zélande, l’épreuve investira le Hnry Stadium de Wellington, où un circuit asphalté sera spécialement aménagé. Fidèle à son principe, elle…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/autres-courses/the-r-o-c/race-of-champions-2027-vettel-bottas-et-lawson-au-depart-en-nouvelle-zelande.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/6e15d5_c5c2316da15e4c1394085f67e7322a78mv2.avif",
-   "impact": null,
-   "firstSeen": "2026-12-27T11:50:23.913Z"
   }
  ]
 }
