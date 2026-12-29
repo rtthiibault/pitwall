@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T07:29:15.991Z",
+ "updated": "2026-12-29T07:59:30.255Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T07:59:15.991Z",
+ "next": "2026-12-29T08:29:30.255Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -16,8 +16,8 @@
   },
   {
    "name": "F1i",
-   "ok": false,
-   "err": "fetch failed"
+   "ok": true,
+   "n": 30
   },
   {
    "name": "AutoHebdo",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1xppsbc",
+   "timestamp": "2026-12-29T07:43:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mercedes F1 est 'entièrement tournée' vers 2027, Wolff se dit un peu inquiet",
+   "summary": "Toto Wolff a admis que Mercedes F1 ne peut pas se permettre de se reposer sur ses lauriers en vue de la saison 2027 après avoir vu un avantage net se réduire au fil de la saison. Mais des courses solides en fin d'année ont montré que l'équipe de Brackley est…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-est-entierement-tournee-vers-2027-wolff-se-dit-un-peu-inquiet,214407.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_23_-7.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T07:59:30.255Z"
+  },
+  {
+   "id": "news_ivpzdt",
+   "timestamp": "2026-12-29T07:36:46.000Z",
+   "category": "PADDOCK",
+   "title": "Notre top 10 des pilotes de Formule 1 en 2026",
+   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. La saison 2026 de Formule 1 a été dominée par Mercedes, qui…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/top-10-pilotes-formule-1-2026/10885080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvVP1Y/s6/andrea-kimi-antonelli-mercedes-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T07:59:30.255Z"
+  },
   {
    "id": "news_1u3nqp5",
    "timestamp": "2026-12-29T06:51:00.000Z",
@@ -388,7 +414,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-13-octobre-la-rwanda-prend-date-pour-le-grand-prix-dafrique.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/F1-RWANDA-┬®-Rwanda-PresidencyHUgynJ5WsAEdc6h.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T07:29:15.991Z"
+   "firstSeen": "2026-12-29T07:59:30.255Z"
   },
   {
    "id": "news_oo2hp3",
@@ -829,45 +855,6 @@
     "teamId": "red_bull"
    },
    "firstSeen": "2026-12-26T14:45:58.556Z"
-  },
-  {
-   "id": "news_1o3ttv6",
-   "timestamp": "2026-12-26T13:51:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rétro 2026 – 5 septembre : Gasly le magnifique en pole position du Grand Prix d’Italie à Monza",
-   "summary": "L’éclair bleu et rose file sur l’Autodrome de Monza. Les trajectoires sont optimales, la vitesse de pointe est élevée grâce à l’aspiration offerte par plusieurs voitures. Pour 60 millièmes, Pierre Gasly devance George Russell (Mercedes) dans ce tour…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-5-septembre-gasly-le-magnifique-en-pole-position-du-grand-prix-ditalie-a-monza.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-Monza.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "gasly"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 0.95,
-    "impactLabel": "Cotes -5%",
-    "teamId": "alpine"
-   },
-   "firstSeen": "2026-12-26T14:15:55.161Z"
-  },
-  {
-   "id": "news_qxbli1",
-   "timestamp": "2026-12-26T13:23:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le rêve de F1 d'Alex Dunne n'est 'pas terminé' malgré un contrat en IndyCar",
-   "summary": "Alex Dunne déclare que son objectif de courir en F1 n'est pas encore abandonné, malgré la signature d'un contrat en IndyCar qui va occuper sa saison 2027. Le champion de Formule 2 a trouvé cette solution après avoir vu la voie de la Formule 1 se fermer, quand…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-reve-de-f1-d-alex-dunne-n-est-pas-termine-malgre-un-contrat-en-indycar,214482.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1439457_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-26T13:45:50.251Z"
   }
  ]
 }
