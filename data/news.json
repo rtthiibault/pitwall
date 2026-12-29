@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T15:01:00.867Z",
+ "updated": "2026-12-29T15:31:04.922Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T15:31:00.867Z",
+ "next": "2026-12-29T16:01:04.922Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 34
+   "n": 35
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1mi9r9u",
+   "timestamp": "2026-12-29T15:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "La Bugatti jaune de Michael Schumacher bientôt au cœur d'une vente exceptionnelle",
+   "summary": "L'une des voitures personnelles les plus célèbres de Michael Schumacher s'apprête à changer de propriétaire. La Bugatti EB110 Super Sport que le septuple champion du monde de Formule 1 avait achetée neuve en 1994, l'année de son premier titre mondial avec…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-bugatti-jaune-de-michael-schumacher-bientot-au-coeur-d-une-vente,214627.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/1b75c374b57282d9495323ad7058f5c05e23b47a.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T15:31:04.922Z"
+  },
+  {
+   "id": "news_7rkpu8",
+   "timestamp": "2026-12-29T15:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Rétro 2026 – 7 novembre : L’Auto Leclerc reprend son bien en Lamera Cup",
+   "summary": "Si les Belges de Milo Sens se sont offert le doublé au Mugello, c’est bien l’équipage de la n°73 L’Auto Leclerc qui a sablé le champagne dès le samedi soir. Deux ans après leur précédent sacre, Emmanuel Orgeval, Benoît Gruau et Adrien Harang retrouvaient les…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/gt-tourisme/lamera/retro-2026-7-novembre-lauto-leclerc-reprend-son-bien-en-lamera-cup.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/J2-Dimanche-Lamera-Cup-Mugello-2026-229.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T15:31:04.922Z"
+  },
   {
    "id": "news_1l0ijx0",
    "timestamp": "2026-12-29T13:50:00.000Z",
@@ -167,7 +193,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T15:01:00.867Z"
+   "firstSeen": "2026-12-29T15:31:04.922Z"
   },
   {
    "id": "news_1xppsbc",
@@ -816,32 +842,6 @@
     "impactLabel": "Moteur -2 pts | Cotes +8%"
    },
    "firstSeen": "2026-12-27T09:49:52.500Z"
-  },
-  {
-   "id": "news_19zsz2z",
-   "timestamp": "2026-12-27T09:10:00.000Z",
-   "category": "PADDOCK",
-   "title": "L’Afrique, bien plus qu’une terre de Grands Prix",
-   "summary": "L’histoire mondiale de la F1 en Afrique commence par un sacre. Le 19 octobre 1958, sur le circuit d’Aïn-Diab, à Casablanca, Stirling Moss impose sa Vanwall, mais c’est Mike Hawthorn qui décroche le titre avec Ferrari. Cette unique manche marocaine du…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/lafrique-bien-plus-quune-terre-de-grands-prix.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/10/Kyalami-DPPI.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T09:49:52.500Z"
-  },
-  {
-   "id": "news_e103h6",
-   "timestamp": "2026-12-27T08:17:00.000Z",
-   "category": "PADDOCK",
-   "title": "Horner brise le silence sur la rupture avec Newey et les tensions chez Red Bull",
-   "summary": "Christian Horner a livré un récit particulièrement détaillé des circonstances ayant conduit au départ d'Adrian Newey de Red Bull Racing en 2024. Dans son autobiographie intitulée Drive, l'ancien directeur de l'écurie autrichienne revient sur la dégradation…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/horner-brise-le-silence-sur-la-rupture-avec-newey-et-les-tensions-chez-red-bull,214583.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1210147_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T14:30:55.015Z"
   }
  ]
 }
