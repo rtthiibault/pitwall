@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T17:31:23.833Z",
+ "updated": "2026-12-29T18:01:28.625Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-29T18:01:23.833Z",
+ "next": "2026-12-29T18:31:28.625Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1ak5nhn",
+   "timestamp": "2026-12-29T17:51:24.000Z",
+   "category": "RÈGLEMENT",
+   "title": "\"Alors je suis un peu le Pogacar de la F1 !\" : Verstappen ironise sur les courses yo-yo",
+   "summary": "Si Max Verstappen n'a jamais caché son peu d'enthousiasme pour la réglementation actuelle de la Formule 1, le Néerlandais a démontré à Las Vegas comme à Abu Dhabi qu'il savait parfaitement gérer l'énergie. Pierre Gasly a comparé la course nocturne sur le Strip…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/verstappen-pogacar-f1-courses-yo-yo/10885401/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-29T18:01:28.625Z"
+  },
   {
    "id": "news_1a5xdci",
    "timestamp": "2026-12-29T17:30:00.000Z",
@@ -283,7 +296,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T17:31:23.833Z"
+   "firstSeen": "2026-12-29T18:01:28.625Z"
   },
   {
    "id": "news_1xppsbc",
@@ -829,19 +842,6 @@
     "impactLabel": "Moteur -2 pts | Cotes +8%"
    },
    "firstSeen": "2026-12-27T13:50:37.772Z"
-  },
-  {
-   "id": "news_cr1cf2",
-   "timestamp": "2026-12-27T12:42:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rosberg raconte le moment où sa relation avec Hamilton a 'dégénéré'",
-   "summary": "Nico Rosberg a révélé d'où sont parties les premières tensions entre lui et Lewis Hamilton, alors qu'ils étaient équipiers chez Mercedes F1, et qui ont mené à la fin de leur amitié qui remontait pourtant à l'enfance. Il a expliqué comment le GP de Bahreïn…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/rosberg-raconte-le-moment-ou-sa-relation-avec-hamilton-a-degenere,214253.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_653227_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T13:20:34.316Z"
   }
  ]
 }
