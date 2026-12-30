@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T14:06:07.883Z",
+ "updated": "2026-12-30T14:36:11.543Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T14:36:07.883Z",
+ "next": "2026-12-30T15:06:11.543Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_e50d7o",
+   "timestamp": "2026-12-30T14:12:14.000Z",
+   "category": "RÈGLEMENT",
+   "title": "De la bourde de Bakou au rebond, Colapinto dresse son bilan 2026",
+   "summary": "Entre autres à cause des débats incessants autour du nouveau règlement, la saison 2026 de Formule 1 a pris pour beaucoup des allures de montagnes russes. Franco Colapinto n'y a pas échappé. Douzième du championnat, l'Argentin a marqué des points à neuf…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/franco-colapinto-bourde-bakou-rebond-bilan-f1-2026/10885545/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6DGgjLwY/s6/franco-colapinto-alpine-lando--2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T14:36:11.543Z"
+  },
   {
    "id": "news_1zdkv",
    "timestamp": "2026-12-30T13:43:00.000Z",
@@ -491,7 +504,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-30T14:06:07.883Z"
+   "firstSeen": "2026-12-30T14:36:11.543Z"
   },
   {
    "id": "news_1xppsbc",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_12_-14.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T10:54:52.288Z"
-  },
-  {
-   "id": "news_1jpekqr",
-   "timestamp": "2026-12-28T09:18:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen avait prévenu sa famille : 'Cela pourrait bien être ma dernière année en F1'",
-   "summary": "Max Verstappen a livré de nouvelles confidences sur les circonstances dans lesquelles il avait sérieusement envisagé de mettre un terme à sa carrière en Formule 1 au cours des premiers mois de la saison 2026. Profondément insatisfait de la nouvelle…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-avait-prevenu-sa-famille-cela-pourrait-bien-etre-ma-derniere-annee,214617.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_277_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T09:24:41.234Z"
   }
  ]
 }
