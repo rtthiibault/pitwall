@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T16:06:22.335Z",
+ "updated": "2026-12-30T16:36:48.542Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T16:36:22.335Z",
+ "next": "2026-12-30T17:06:48.542Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 37
+   "n": 38
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_go0wrl",
+   "timestamp": "2026-12-30T16:21:48.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Salaires en F1 : Ben Sulayem veut fixer une limite",
+   "summary": "La Formule 1 devrait-elle limiter les salaires de ses pilotes ? Pour Mohammed Ben Sulayem, président de la FIA, la question mérite d'être étudiée, quitte à ce qu'une telle proposition lui vaille une nouvelle vague d'impopularité, ce dont il s'est lui-même…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/f1-ben-sulayem-plafonnement-salaires-pilotes/10885628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0LdeRX90/s6/isack-hadjar-red-bull-racing-m-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T16:36:48.542Z"
+  },
+  {
+   "id": "news_16jj4a1",
+   "timestamp": "2026-12-30T16:06:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Isack Hadjar : une première saison réussie aux avant-postes",
+   "summary": "Promu chez Red Bull Racing en 2026 aux côtés de Max Verstappen après une première saison convaincante chez Racing Bulls, Isack Hadjar a vécu une année à la fois éprouvante et prometteuse. Dans une saison marquée par les interrogations techniques du côté de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-isack-hadjar-une-premiere-saison-reussie-aux-avant,214625.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_94_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T16:36:48.542Z"
+  },
   {
    "id": "news_x5f6pa",
    "timestamp": "2026-12-30T16:03:57.000Z",
@@ -804,32 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_187_.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T11:54:59.015Z"
-  },
-  {
-   "id": "news_40e4h4",
-   "timestamp": "2026-12-28T11:09:00.000Z",
-   "category": "PADDOCK",
-   "title": "28 décembre 1963 : en Afrique du Sud, Jim Clark conclut sa saison record par une 7e victoire",
-   "summary": "Il fut un temps où la saison de Formule 1 se prolongeait jusqu’au cœur des fêtes de fin d’année. Le 28 décembre 1963, le paddock posait ses valises à East London, sur la côte sud-africaine, pour la dixième et dernière manche du championnat. Si le titre mondial…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/28-decembre-1963-en-afrique-du-sud-jim-clark-conclut-sa-saison-record-par-une-7e-victoire.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Jim-Clark.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T11:24:55.881Z"
-  },
-  {
-   "id": "news_1px02am",
-   "timestamp": "2026-12-28T10:38:50.000Z",
-   "category": "PADDOCK",
-   "title": "Les trois éléments derrière le début de saison difficile de Red Bull en 2026",
-   "summary": "Max Verstappen abordera la saison 2027 de Formule 1 dans la peau du favori des bookmakers pour un cinquième titre mondial. Un scénario qui paraissait encore très improbable il y a quelques mois à peine. Red Bull avait en effet mal négocié le changement de…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/red-bull-trois-elements-derriere-debut-saison-2026-difficile/10885209/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6AlvmxvY/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T10:54:52.288Z"
   }
  ]
 }
