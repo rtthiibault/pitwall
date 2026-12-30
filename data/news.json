@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T07:04:55.846Z",
+ "updated": "2026-12-30T07:34:59.096Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T07:34:55.846Z",
+ "next": "2026-12-30T08:04:59.096Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_8tehcs",
+   "timestamp": "2026-12-30T07:32:00.000Z",
+   "category": "PADDOCK",
+   "title": "Dix courses pour départager Hamilton et Leclerc : la proposition pour Ferrari en 2027",
+   "summary": "Personne n'a mâché ses mots dernièrement au moment d'évoquer la rivalité entre Lewis Hamilton et Charles Leclerc chez Ferrari en 2026. Y compris René Arnoux ! L'ancien pilote de la Scuderia juge \"impardonnable\" le comportement des deux hommes et estime que le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/dix-courses-pour-departager-hamilton-et-leclerc-la-proposition-pour-ferrari-en,214643.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_16_-11.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T07:34:59.096Z"
+  },
   {
    "id": "news_ojng0v",
    "timestamp": "2026-12-30T06:41:00.000Z",
@@ -322,7 +335,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-30T07:04:55.846Z"
+   "firstSeen": "2026-12-30T07:34:59.096Z"
   },
   {
    "id": "news_1xppsbc",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_74_.jpg",
    "impact": null,
    "firstSeen": "2026-12-27T15:50:53.392Z"
-  },
-  {
-   "id": "news_u7hhph",
-   "timestamp": "2026-12-27T13:50:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bottas promet une Cadillac F1 très différente en 2027 : 'un nouveau concept'",
-   "summary": "Valtteri Bottas se montre particulièrement optimiste quant aux perspectives de Cadillac F1 pour la saison 2027, après une première campagne marquée par d'innombrables problèmes de jeunesse. Si l'écurie américaine n'est pas parvenue à inscrire le moindre point…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bottas-promet-une-cadillac-f1-tres-differente-en-2027-un-nouveau-concept,214565.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_7_-11.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T14:20:41.696Z"
   }
  ]
 }
