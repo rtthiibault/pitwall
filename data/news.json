@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T10:05:17.595Z",
+ "updated": "2026-12-30T10:35:21.160Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T10:35:17.595Z",
+ "next": "2026-12-30T11:05:21.160Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 37
+   "n": 38
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_5twwj5",
+   "timestamp": "2026-12-30T10:22:00.000Z",
+   "category": "PADDOCK",
+   "title": "Moins de Grands Prix, plus d'équipes : Ben Sulayem dévoile sa vision de la F1",
+   "summary": "Mohammed Ben Sulayem a réaffirmé sa volonté de voir la Formule 1 privilégier l'arrivée de nouvelles équipes plutôt que la multiplication des Grands Prix. Préoccupé par les conséquences d'un calendrier de 24 courses sur la fatigue des pilotes et du personnel…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/moins-de-grands-prix-plus-d-equipes-ben-sulayem-devoile-sa-vision-de-la-f1,214646.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli2_19_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T10:35:21.160Z"
+  },
   {
    "id": "news_1ier0gj",
    "timestamp": "2026-12-30T10:00:04.000Z",
@@ -387,7 +400,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-30T10:05:17.595Z"
+   "firstSeen": "2026-12-30T10:35:21.160Z"
   },
   {
    "id": "news_1xppsbc",
@@ -817,19 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Top-50-Article-Norris.jpg",
    "impact": null,
    "firstSeen": "2026-12-27T18:21:29.968Z"
-  },
-  {
-   "id": "news_bmdxwh",
-   "timestamp": "2026-12-27T17:06:00.000Z",
-   "category": "PADDOCK",
-   "title": "Quand la série Harry Potter de HBO s’inspire de la Formule 1 des années Senna",
-   "summary": "Tout est parti d’une date. L’intrigue de Harry Potter à l’école des sorciers se déroule en 1991, et l’équipe de la série HBO s’est donc demandé quels sports étaient alors vraiment rapides. La Formule 1 s’est imposée, a raconté début décembre au Hollywood…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/quand-la-serie-harry-potter-de-hbo-sinspire-de-la-formule-1-des-annees-senna.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Senna-Mansell-1991.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T17:21:22.471Z"
   }
  ]
 }
