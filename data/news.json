@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T06:34:52.379Z",
+ "updated": "2026-12-30T07:04:55.846Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T07:04:52.379Z",
+ "next": "2026-12-30T07:34:55.846Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 36
+   "n": 37
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ojng0v",
+   "timestamp": "2026-12-30T06:41:00.000Z",
+   "category": "PADDOCK",
+   "title": "F1, le film : la suite se précise avec une date de sortie",
+   "summary": "Les amateurs de Formule 1 et de cinéma devraient retrouver leur discipline favorite sur grand écran d'ici quelques années. Stefano Domenicali, le PDG de la F1, a confirmé que la suite de \"F1, le film\", sorti en juin 2025 avec Brad Pitt en tête d'affiche, était…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/f1-le-film-la-suite-se-precise-avec-une-date-de-sortie,214642.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/film-f1_4_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T07:04:55.846Z"
+  },
   {
    "id": "news_2h5gh6",
    "timestamp": "2026-12-30T05:53:00.000Z",
@@ -309,7 +322,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-30T06:34:52.379Z"
+   "firstSeen": "2026-12-30T07:04:55.846Z"
   },
   {
    "id": "news_1xppsbc",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_7_-11.jpg",
    "impact": null,
    "firstSeen": "2026-12-27T14:20:41.696Z"
-  },
-  {
-   "id": "news_59s216",
-   "timestamp": "2026-12-27T13:35:00.000Z",
-   "category": "PADDOCK",
-   "title": "Jérôme d’Ambrosio fête ses 41 ans au cœur de la succession de Vasseur chez Ferrari",
-   "summary": "Jérôme d’Ambrosio souffle ce dimanche ses 41 bougies, et l’année qui s’ouvre pourrait faire basculer sa carrière. Depuis la démission de Frédéric Vasseur le 14 décembre dernier, Ferrari se cherche un nouveau patron. Si le PDG Benedetto Vigna assure…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/jerome-dambrosio-fete-ses-41-ans-au-coeur-de-la-succession-vasseur-chez-ferrari.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DAmbrosio.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-27T13:50:37.772Z"
   }
  ]
 }
