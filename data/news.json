@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T13:05:59.979Z",
+ "updated": "2026-12-30T13:36:04.425Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T13:35:59.979Z",
+ "next": "2026-12-30T14:06:04.425Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -478,7 +478,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-30T13:05:59.979Z"
+   "firstSeen": "2026-12-30T13:36:04.425Z"
   },
   {
    "id": "news_1xppsbc",
