@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T16:36:48.542Z",
+ "updated": "2026-12-30T17:06:52.749Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T17:06:48.542Z",
+ "next": "2026-12-30T17:36:52.749Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1cqes1z",
+   "timestamp": "2026-12-30T16:57:20.000Z",
+   "category": "PADDOCK",
+   "title": "Luca de Meo provoque un tollé à quelques semaines des débuts de Gucci avec Alpine F1",
+   "summary": "A quelques semaines du lancement de la nouvelle identité d'Alpine F1, qui évoluera sous le nom de Gucci Racing Alpine F1 Team en 2027, Luca de Meo se retrouve au cœur d'une importante polémique dans le monde du luxe. L'ancien PDG du groupe Renault, désormais…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/luca-de-meo-provoque-un-tolle-a-quelques-semaines-des-debuts-de-gucci-avec,214653.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine-gucci_1_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T17:06:52.749Z"
+  },
   {
    "id": "news_go0wrl",
    "timestamp": "2026-12-30T16:21:48.000Z",
@@ -817,19 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/08/Esteban-Ocon-Zandvoort.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T12:25:02.693Z"
-  },
-  {
-   "id": "news_8haq5u",
-   "timestamp": "2026-12-28T11:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Red Bull : le pari était immense, la suite s'annonce grandiose",
-   "summary": "Si Red Bull Racing n'a retrouvé le chemin de la victoire qu'au mois d'octobre, la saison 2026 restera incontestablement comme l'une des plus importantes de son histoire en Formule 1. Pour la première fois, l'écurie de Milton Keynes a disputé un championnat…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-red-bull-le-pari-etait-immense-la-suite-s-annonce,214483.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_187_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T11:54:59.015Z"
   }
  ]
 }
