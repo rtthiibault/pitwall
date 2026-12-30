@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T12:05:52.636Z",
+ "updated": "2026-12-30T12:35:56.304Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T12:35:52.636Z",
+ "next": "2026-12-30T13:05:56.304Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_afz2uk",
+   "timestamp": "2026-12-30T12:32:52.000Z",
+   "category": "PADDOCK",
+   "title": "Qui a été le meilleur pilote de F1 de 2026… selon les pilotes eux-mêmes ?",
+   "summary": "Comme chaque année, les journalistes du site officiel de la Formule 1 ont demandé à plusieurs pilotes (14 ont accepté de répondre cette année) de noter leur Top 10 de la saison, en leur attribuant les mêmes points que ceux disponibles à l’issue d’un Grand Prix…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/actu-auto/qui-a-ete-le-meilleur-pilote-de-f1-de-2026-selon-les-pilotes-eux-memes.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3279-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T12:35:56.304Z"
+  },
+  {
+   "id": "news_129uvij",
+   "timestamp": "2026-12-30T12:23:43.000Z",
+   "category": "PADDOCK",
+   "title": "Le gros coup de pression de Ben Sulayem sur les pilotes pour courir au Moyen-Orient",
+   "summary": "Alors que des changements de dates commencent à être évoqués pour le calendrier 2027 de la Formule , avec notamment l'idée d'intervertir le Grand Prix d'Arabie saoudite, prévu à Djeddah le 21 mars, et le Grand Prix du Qatar, programmé le 5 décembre, des…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/f1-ben-sulayem-pression-pilotes-qatar-abu-dhabi/10885586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdK9ZVY/s6/george-russell-mercedes-lando-.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T12:35:56.304Z"
+  },
   {
    "id": "news_5bdywe",
    "timestamp": "2026-12-30T11:30:00.000Z",
@@ -413,7 +439,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-30T12:05:52.636Z"
+   "firstSeen": "2026-12-30T12:35:56.304Z"
   },
   {
    "id": "news_1xppsbc",
@@ -802,32 +828,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-ferait-une-erreur-en-instaurant-une-hierarchie-entre-hamilton-et,214393.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_12_-19.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T09:24:41.234Z"
-  },
-  {
-   "id": "news_y3dv4u",
-   "timestamp": "2026-12-28T06:47:00.000Z",
-   "category": "PADDOCK",
-   "title": "McLaren prend-elle déjà l'avantage sur Williams et Alpine pour 2030 ?",
-   "summary": "Mercedes a adressé un signal potentiellement important à McLaren concernant la poursuite de leur partenariat technique à l'horizon 2030, alors que les discussions autour du retour des moteurs V8 en Formule 1 pourraient profondément bouleverser les relations…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mclaren-prend-elle-deja-l-avantage-sur-williams-et-alpine-pour-2030,214602.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_149_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T09:24:41.234Z"
-  },
-  {
-   "id": "news_1jfkkav",
-   "timestamp": "2026-12-28T05:54:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen veut se battre avec Antonelli en 2027... et faire équipe avec lui en 2028 !",
-   "summary": "Deux saisons consécutives conclues à la deuxième place du championnat du monde de Formule 1 n'ont en rien entamé l'appétit de Max Verstappen pour un cinquième titre mondial. Encouragé par le spectaculaire redressement de Red Bull Racing en fin de saison 2026…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-veut-se-battre-avec-antonelli-en-2027-et-faire-equipe-avec-lui-en,214611.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1450795_hires-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T09:24:41.234Z"
   }
