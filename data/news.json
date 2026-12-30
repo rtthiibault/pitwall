@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T15:06:15.044Z",
+ "updated": "2026-12-30T15:36:18.439Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T15:36:15.044Z",
+ "next": "2026-12-30T16:06:18.439Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 38
+   "n": 37
   },
   {
    "name": "F1i",
@@ -517,7 +517,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-30T15:06:15.044Z"
+   "firstSeen": "2026-12-30T15:36:18.439Z"
   },
   {
    "id": "news_1xppsbc",
