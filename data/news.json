@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T13:36:04.425Z",
+ "updated": "2026-12-30T14:06:07.883Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T14:06:04.425Z",
+ "next": "2026-12-30T14:36:07.883Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1zdkv",
+   "timestamp": "2026-12-30T13:43:00.000Z",
+   "category": "PADDOCK",
+   "title": "Wolff ne veut pas qu'Antonelli soit le champion d'une seule saison",
+   "summary": "Toto Wolff a lancé un nouveau défi à Kimi Antonelli après son premier titre mondial en Formule 1. Si l'Italien a déjà réécrit une partie des livres d'histoire de la discipline en devenant le plus jeune champion du monde de tous les temps, le directeur de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-ne-veut-pas-qu-antonelli-soit-le-champion-d-une-seule-saison,214637.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1415432_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T14:06:07.883Z"
+  },
   {
    "id": "news_67bvf",
    "timestamp": "2026-12-30T12:53:59.000Z",
@@ -478,7 +491,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-30T13:36:04.425Z"
+   "firstSeen": "2026-12-30T14:06:07.883Z"
   },
   {
    "id": "news_1xppsbc",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-avait-prevenu-sa-famille-cela-pourrait-bien-etre-ma-derniere-annee,214617.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_277_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T09:24:41.234Z"
-  },
-  {
-   "id": "news_1tqpsrx",
-   "timestamp": "2026-12-28T09:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Eugène Chaboud : le destin d’un indépendant français, des 24 Heures du Mans à la F1",
-   "summary": "Né le 12 avril 1907 à Lyon, Eugène Chaboud fait partie de cette génération de pilotes dont la trajectoire a été coupée en deux par la Seconde Guerre mondiale. Il aborde les grandes épreuves en 1936 sur Delahaye 135 Sport, puis remporte les 24 Heures du Mans…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/classic/eugene-chaboud-le-destin-dun-independant-francais-des-24-heures-du-mans-a-la-f1.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Eugene-Chaboud.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T09:24:41.234Z"
   }
