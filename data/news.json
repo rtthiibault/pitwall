@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T12:35:56.304Z",
+ "updated": "2026-12-30T13:05:59.979Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T13:05:56.304Z",
+ "next": "2026-12-30T13:35:59.979Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -27,6 +27,32 @@
  ],
  "items": [
   {
+   "id": "news_67bvf",
+   "timestamp": "2026-12-30T12:53:59.000Z",
+   "category": "PADDOCK",
+   "title": "Sepang dément toute discussion pour ouvrir la saison 2027 de F1",
+   "summary": "Le circuit de Sepang a démenti toute discussion visant à accueillir la manche d'ouverture de la saison 2027 de Formule 1, ou à organiser les essais de pré-saison à la place de Bahreïn. Plusieurs médias européens ont récemment affirmé que Liberty Media avait…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/sepang-dement-discussions-ouverture-saison-f1-2027/10885598/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/68Vw9J42/s6/le-depart-retarde-du-grand-pri-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T13:05:59.979Z"
+  },
+  {
+   "id": "news_1ngcaf6",
+   "timestamp": "2026-12-30T12:36:00.000Z",
+   "category": "PADDOCK",
+   "title": "'Pour information, je vais le faire' : comment Verstappen impose ses projets",
+   "summary": "Alors que la plupart des pilotes de Formule 1 profitent de la moindre occasion pour se ressourcer loin des circuits, Max Verstappen semble au contraire déterminé à consacrer une part toujours plus importante de son temps libre à la compétition automobile. Le…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pour-information-je-vais-le-faire-comment-verstappen-impose-ses-projets,214619.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_53_-10.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T13:05:59.979Z"
+  },
+  {
    "id": "news_afz2uk",
    "timestamp": "2026-12-30T12:32:52.000Z",
    "category": "PADDOCK",
@@ -38,6 +64,19 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3279-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T12:35:56.304Z"
+  },
+  {
+   "id": "news_18ior76",
+   "timestamp": "2026-12-30T12:32:52.000Z",
+   "category": "PADDOCK",
+   "title": "Qui a été le meilleur pilote de F1 de 2026… selon les pilotes eux-mêmes ?",
+   "summary": "Comme chaque année, les journalistes du site officiel de la Formule 1 ont demandé à plusieurs pilotes (14 ont accepté de répondre cette année) de noter leur Top 10 de la saison, en leur attribuant les mêmes points que ceux disponibles à l’issue d’un Grand Prix…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/qui-a-ete-le-meilleur-pilote-de-f1-de-2026-selon-les-pilotes-eux-memes.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3279-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T13:05:59.979Z"
   },
   {
    "id": "news_129uvij",
@@ -439,7 +478,7 @@
    "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
    "impact": null,
-   "firstSeen": "2026-12-30T12:35:56.304Z"
+   "firstSeen": "2026-12-30T13:05:59.979Z"
   },
   {
    "id": "news_1xppsbc",
@@ -789,45 +828,6 @@
    "lang": "fr",
    "url": "https://www.autohebdo.fr/actualites/classic/eugene-chaboud-le-destin-dun-independant-francais-des-24-heures-du-mans-a-la-f1.html",
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Eugene-Chaboud.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T09:24:41.234Z"
-  },
-  {
-   "id": "news_cx0qms",
-   "timestamp": "2026-12-28T08:44:33.000Z",
-   "category": "PADDOCK",
-   "title": "Pierre Gasly explique ce qui a freiné Alpine en 2026",
-   "summary": "\"Le dernier 'walk of shame' de l'année !\" C'est par ces mots que Pierre Gasly a fait son entrée dans le paddock, le dimanche du Grand Prix d'Abu Dhabi, début décembre. Le Français faisait allusion à l'emplacement du motorhome Alpine, installé tout au bout du…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/pierre-gasly-explique-ce-qui-a-freine-alpine-2026/10885210/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlEneWY/s6/pierre-gasly-alpine-a526-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T08:54:18.039Z"
-  },
-  {
-   "id": "news_rjpw30",
-   "timestamp": "2026-12-28T08:31:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Hamilton persiste : le moteur Ferrari a privé la Scuderia du titre mondial",
-   "summary": "Lewis Hamilton reste convaincu que Ferrari aurait pu remporter les titres mondiaux de Formule 1 en 2026 si sa SF-26 avait été équipée d'un groupe propulseur Mercedes ou Red Bull-Ford. Malgré les frustrations accumulées durant la saison, le septuple champion du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hamilton-persiste-le-moteur-ferrari-a-prive-la-scuderia-du-titre-mondial,214616.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_8_-16.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T09:24:41.234Z"
-  },
-  {
-   "id": "news_oo2hp3",
-   "timestamp": "2026-12-28T07:39:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari ferait une erreur en instaurant une hiérarchie entre Hamilton et Leclerc",
-   "summary": "David Coulthard a tenu à mettre en garde les supporters de Ferrari qui souhaiteraient voir la Scuderia établir une hiérarchie claire entre Charles Leclerc et Lewis Hamilton après les nombreux incidents ayant opposé les deux hommes en 2026. Si l'ancien pilote…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ferrari-ferait-une-erreur-en-instaurant-une-hierarchie-entre-hamilton-et,214393.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_12_-19.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T09:24:41.234Z"
   }
