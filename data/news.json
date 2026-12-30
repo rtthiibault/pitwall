@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-30T15:36:18.439Z",
+ "updated": "2026-12-30T16:06:22.335Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-30T16:06:18.439Z",
+ "next": "2026-12-30T16:36:22.335Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_x5f6pa",
+   "timestamp": "2026-12-30T16:03:57.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 : Haas progresse malgré une saison agitée",
+   "summary": "Selon la manière dont on analyse la saison 2026 de Haas en Formule 1, l'écurie peut donner l'image d'une dynamique positive ou, au contraire, d'une certaine déception sur le plan des performances. Dans la colonne des points positifs, la structure américaine a…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-haas-progresse-malgre-saison-agitee/10885336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-30T16:06:22.335Z"
+  },
   {
    "id": "news_1bdo8k3",
    "timestamp": "2026-12-30T14:54:00.000Z",
@@ -505,19 +518,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_45_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T09:29:45.974Z"
-  },
-  {
-   "id": "news_dvdabf",
-   "timestamp": "2026-12-29T08:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rétro 2026 – 8 novembre : Les cavaliers de l’apocalypse au Grand Prix du Brésil",
-   "summary": "Dans l’imaginaire collectif, le Brésil est une terre magique, baignée par le soleil, où en avril on peut aisément se découvrir d’un fil. Malgré l’approche de l’été (les saisons étant inversées dans l’hémisphère sud), le printemps n’a pas été très bienveillant…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-8-novembre-les-cavaliers-de-lapocalypse-au-grand-prix-du-bresil.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Lando-Norris-Bresil.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T15:36:18.439Z"
   },
   {
    "id": "news_1xppsbc",
