@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T06:39:31.785Z",
+ "updated": "2026-12-31T07:09:35.713Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T07:09:31.785Z",
+ "next": "2026-12-31T07:39:35.713Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1eolvhx",
+   "timestamp": "2026-12-31T06:52:00.000Z",
+   "category": "PADDOCK",
+   "title": "Ben Sulayem a menacé de remplacer les pilotes refusant de courir au Qatar et à Abu Dhabi",
+   "summary": "Mohammed Ben Sulayem a révélé avoir fait pression sur les pilotes de Formule 1 afin de s'assurer de leur participation aux deux derniers Grands Prix de la saison 2026, au Qatar et à Abu Dhabi. Alors que les inquiétudes liées à la situation sécuritaire au…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/ben-sulayem-a-menace-de-remplacer-les-pilotes-refusant-de-courir-au-qatar-et-a,214655.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457733_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T07:09:35.713Z"
+  },
   {
    "id": "news_1occn4l",
    "timestamp": "2026-12-31T06:01:00.000Z",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-est-lui-meme-surpris-par-la-rapidite-de-sa-metamorphose,214626.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_45_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T12:55:06.347Z"
-  },
-  {
-   "id": "news_1k7l0gh",
-   "timestamp": "2026-12-28T12:33:38.000Z",
-   "category": "PADDOCK",
-   "title": "La série \"Harry Potter\" s'inspire de la F1 des années 90 pour le Quidditch",
-   "summary": "Attention spoilers : cet article évoque un épisode de la série \"Harry Potter\" qui n'a pas encore été diffusé. La Formule 1 s'est invitée dans un endroit pour le moins inattendu : le terrain de Quidditch de Poudlard. Mark Mylod, réalisateur et producteur…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/culture/news/serie-harry-potter-hbo-quidditch-inspire-f1-1990/10885277/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0Ld5r8J0/s6/ayrton-senna-mclaren-4.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T12:55:06.347Z"
   }
