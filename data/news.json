@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T12:10:37.811Z",
+ "updated": "2026-12-31T12:40:41.575Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T12:40:37.811Z",
+ "next": "2026-12-31T13:10:41.575Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1opxdkz",
+   "timestamp": "2026-12-31T12:08:05.000Z",
+   "category": "PADDOCK",
+   "title": "Câmara et Beganovic changent de statut chez Ferrari",
+   "summary": "Un post publié sur les réseaux sociaux, qui devait simplement refermer un chapitre pour Rafael Câmara et Dino Beganovic, a d'abord été mal interprété. Plusieurs médias ont affirmé que les deux jeunes pilotes avaient quitté l'orbite de Ferrari en sortant de la…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/camara-beganovic-changent-statut-ferrari-2027/10885733/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YWKAWB1Y/s6/rafael-camara-haas-f1-team.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T12:40:41.575Z"
+  },
   {
    "id": "news_11bmixr",
    "timestamp": "2026-12-31T11:59:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0rGb1Dd2/s6/bruno-senna-se-prepare-a-emmen-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T17:56:14.992Z"
-  },
-  {
-   "id": "news_14ubri8",
-   "timestamp": "2026-12-28T17:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "Il y a 17 ans, Michael Schumacher faisait un incroyable cadeau de Noël à la F1",
-   "summary": "Il y a un peu plus de 17 ans, à la veille des fêtes de Noël, une annonce allait sortir le monde de la Formule 1 de sa traditionnelle torpeur hivernale. Le 23 décembre 2009, Mercedes officialisait le retour à la compétition de Michael Schumacher, trois ans…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/il-y-a-17-ans-michael-schumacher-faisait-un-incroyable-cadeau-de-noel-a-la-f1,214629.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_397763_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T17:26:09.834Z"
   }
  ]
 }
