@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T17:11:46.553Z",
+ "updated": "2026-12-31T17:41:51.671Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T17:41:46.553Z",
+ "next": "2026-12-31T18:11:51.671Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 37
+   "n": 38
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_b4dfbc",
+   "timestamp": "2026-12-31T17:15:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Kimi Antonelli : l'Italie tient son messie",
+   "summary": "Il a fait basculer la Formule 1 dans une nouvelle ère à 20 ans et 68 jours. En s'offrant la couronne mondiale dès le Grand Prix de Mexico, à quatre manches du terme, Andrea Kimi Antonelli est devenu le 36e champion de F1 de l'histoire, le plus jeune jamais…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-kimi-antonelli-l-italie-tient-son-messie,214608.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/gala-fia_2_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T17:41:51.671Z"
+  },
   {
    "id": "news_1kyixb9",
    "timestamp": "2026-12-31T17:01:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YMXbjPl2/s6/max-verstappen-red-bull-racing.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T12:30:16.666Z"
-  },
-  {
-   "id": "news_1petw5f",
-   "timestamp": "2026-12-29T11:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Ferrari aurait contacté Christian Horner pour remplacer Frédéric Vasseur",
-   "summary": "La rumeur enflait depuis plusieurs semaines, mais elle aurait franchi une nouvelle étape. Selon nos confrères britanniques de la BBC, Ferrari aurait officiellement approché Christian Horner pour lui confier le poste de team principal. Le média assure toutefois…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/ferrari-aurait-contacte-christian-horner-pour-remplacer-frederic-vasseur.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00125015_302-1.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T12:00:12.122Z"
   }
  ]
 }
