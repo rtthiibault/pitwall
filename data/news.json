@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T08:39:47.514Z",
+ "updated": "2026-12-31T09:10:11.198Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T09:09:47.514Z",
+ "next": "2026-12-31T09:40:11.198Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1f125v2",
+   "timestamp": "2026-12-31T08:45:20.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Comment Max Verstappen a maîtrisé un règlement qu'il déteste tant",
+   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. À l'approche du Nouvel An, l'heure est traditionnellement…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/comment-max-verstappen-maitrise-reglement-desteste-tant/10885083/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlKwL8Y/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T09:10:11.198Z"
+  },
+  {
+   "id": "news_1k0lnlg",
+   "timestamp": "2026-12-31T08:35:00.000Z",
+   "category": "PADDOCK",
+   "title": "Norris décoré par le roi Charles III pour ses services au sport automobile",
+   "summary": "Lando Norris a été nommé membre de l'ordre de l'Empire britannique (MBE) dans le cadre des distinctions du Nouvel An 2027 décernées par le roi Charles III. Le pilote McLaren est ainsi récompensé pour sa contribution au sport automobile, notamment son titre…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-decore-par-le-roi-charles-iii-pour-ses-services-au-sport-automobile,214666.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren3_209_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T09:10:11.198Z"
+  },
   {
    "id": "news_13d5ou2",
    "timestamp": "2026-12-31T07:48:45.000Z",
@@ -804,32 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_21_-7.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T14:55:42.640Z"
-  },
-  {
-   "id": "news_1ntidan",
-   "timestamp": "2026-12-28T14:20:33.000Z",
-   "category": "PADDOCK",
-   "title": "La suite du film F1 avec Brad Pitt attendue pour 2029",
-   "summary": "Après avoir appelé à la patience il y a un an, Stefano Domenicali avance désormais une échéance. L'Italien a confirmé qu'une suite du succès hollywoodien porté par Brad Pitt et Damson Idris était en préparation. Invité de Myrta Confidential, l'émission…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/suite-film-f1-attendue-2029/10885305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6gploQ70/s6/brad-pitt-dans-le-film-f1-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T14:25:17.868Z"
-  },
-  {
-   "id": "news_lqi6y7",
-   "timestamp": "2026-12-28T13:23:09.000Z",
-   "category": "PADDOCK",
-   "title": "Haas F1 efface Ocon de sa saison 2026 et provoque la colère des fans",
-   "summary": "Haas F1 a manifestement choisi de tourner définitivement la page Esteban Ocon de manière radicale, au point de ne pas faire apparaître le pilote français dans sa vidéo rétrospective de la saison 2026 de Formule 1. Publié sur les réseaux sociaux de l'écurie…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/haas-f1-efface-ocon-de-sa-saison-2026-et-provoque-la-colere-des-fans,214628.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas2_15_-11.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T13:55:14.127Z"
   }
  ]
 }
