@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T13:40:49.653Z",
+ "updated": "2026-12-31T14:10:53.448Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T14:10:49.653Z",
+ "next": "2026-12-31T14:40:53.448Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 38
+   "n": 39
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1j8mle",
+   "timestamp": "2026-12-31T14:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Jean-Michel Desnoues, Grand Reporter AUTOhebdo : « Si Frédéric Vasseur avait fondé ASM ou ART GP dans les années 70, il aurait été l’égal des Ken Tyrrell et autres Frank Williams »",
+   "summary": "Le 1er juillet sortait chez City Éditions ton livre consacré à Frédéric Vasseur. Qu’est-ce qui t’a suggéré d’écrire un livre sur lui ? Sa personnalité ! Il y a chez Frédéric Vasseur quelque chose d’un peu vintage assorti d’une modernité qui va bien avec la…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/jean-michel-desnoues-grand-reporter-autohebdo-si-frederic-vasseur-avait-fonde-asm-ou-art-gp-dans-les-annees-70-il-aurait-ete-legal-des-ken-tyrrell-et-autres-frank-williams.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/desnoues-vasseur.jpeg",
+   "impact": null,
+   "firstSeen": "2026-12-31T14:10:53.448Z"
+  },
+  {
+   "id": "news_1n73ekz",
+   "timestamp": "2026-12-31T13:48:00.000Z",
+   "category": "PADDOCK",
+   "title": "L'effet Verstappen frappe déjà Daytona... en attendant les 24 Heures du Mans ?",
+   "summary": "Max Verstappen n'attendra pas nécessairement la fin de sa carrière en Formule 1 pour réaliser son rêve de participer aux 24 Heures du Mans. En attendant, le quadruple champion du monde provoque déjà un engouement sans précédent autour de sa participation aux…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/l-effet-verstappen-frappe-deja-daytona-en-attendant-les-24-heures-du-mans,214667.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/verstappen-daytona_2_.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T14:10:53.448Z"
+  },
   {
    "id": "news_1tme66h",
    "timestamp": "2026-12-31T13:13:54.000Z",
@@ -804,45 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6AlvVP1Y/s6/andrea-kimi-antonelli-mercedes-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T07:59:30.255Z"
-  },
-  {
-   "id": "news_1u3nqp5",
-   "timestamp": "2026-12-29T06:51:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen : la Red Bull RB22 est 'née malade', la RB23 va 'beaucoup changer'",
-   "summary": "Malgré la spectaculaire remontée de Red Bull dans la seconde moitié de la saison 2026 de Formule 1, Max Verstappen refuse de considérer son équipe comme favorite pour le championnat du monde 2027. Le Néerlandais estime que les progrès accomplis au cours des…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-la-red-bull-rb22-est-nee-malade-la-rb23-va-beaucoup-changer,214618.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_63_-7.jpg",
-   "impact": {
-    "targetType": "driver",
-    "targetIds": [
-     "max_verstappen"
-    ],
-    "managerModifiers": {
-     "powerUnit": 0,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.25,
-    "impactLabel": "Cotes +25%",
-    "teamId": "red_bull"
-   },
-   "firstSeen": "2026-12-29T07:29:15.991Z"
-  },
-  {
-   "id": "news_1ia46tw",
-   "timestamp": "2026-12-29T06:04:00.000Z",
-   "category": "PADDOCK",
-   "title": "Horner se rapproche de Ferrari mais exige les pleins pouvoirs",
-   "summary": "Ferrari a officiellement approché Christian Horner pour envisager sa nomination à la tête de la Scuderia, selon de nouvelles informations de la BBC, mais sa candidature diviserait profondément les plus hauts dirigeants du constructeur italien. Soutenu par John…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/horner-se-rapproche-de-ferrari-mais-exige-les-pleins-pouvoirs,214632.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1259955_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T06:28:47.621Z"
   }
  ]
 }
