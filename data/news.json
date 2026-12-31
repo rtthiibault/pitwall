@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T09:40:15.179Z",
+ "updated": "2026-12-31T10:10:19.308Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T10:10:15.179Z",
+ "next": "2026-12-31T10:40:19.308Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1hzemz0",
+   "timestamp": "2026-12-31T09:41:18.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari libère officiellement Rafael Câmara et Dino Beganovic",
+   "summary": "C’est une page qui se tourne pour deux sérieux prospects de la formation Ferrari. Pilote de Formule 1 depuis sa promotion au sein de l’écurie Haas au Mexique, Rafael Câmara ne sera en l’occurrence plus chapeauté par l’académie italienne. Soutenu depuis 2022 et…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/ferrari-libere-officiellement-rafael-camara-et-dino-beganovic.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/10/DPPI_03326022_035.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T10:10:19.308Z"
+  },
   {
    "id": "news_fjb67o",
    "timestamp": "2026-12-31T09:28:00.000Z",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-williams-pas-tenu-promesses/10885056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
    "image": "https://cdn-1.motorsport.com/images/amp/6zoDP9P0/s6/carlos-sainz-williams.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T15:25:48.190Z"
-  },
-  {
-   "id": "news_hvnsxt",
-   "timestamp": "2026-12-28T15:02:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rétro 2026 – 1er novembre : La consécration de Kimi Antonelli",
-   "summary": "Difficile de rêver plus bel adoubement. Juché sur les épaules de Max Verstappen et de Lewis Hamilton (11 titres à eux deux), Andrea Kimi Antonelli, bien qu’il n’ait terminé la course mexicaine qu’à la troisième place, rayonne de bonheur sur le podium. La foule…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-1-novembre-la-consecration-de-kimi-antonelli.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3286.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T15:25:48.190Z"
   }
