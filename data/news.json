@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T14:10:53.448Z",
+ "updated": "2026-12-31T14:41:18.016Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T14:40:53.448Z",
+ "next": "2026-12-31T15:11:18.016Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 39
+   "n": 38
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1afpslh",
+   "timestamp": "2026-12-31T14:14:56.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Une bonne pioche pour le moteur Ferrari aux dépens de Mercedes ?",
+   "summary": "Avant la fermeture de son département sportif pour la trêve des fêtes imposée par la FIA, Ferrari aurait bouclé un recrutement d'importance : au terme d'un très long congé de préavis, l'ingénieur Ettore Musu aurait posé ses valises à Maranello. Ce motoriste…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bonne-pioche-moteur-ferrari-recrutement-depens-mercedes/10885763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YWKAgpBY/s6/lewis-hamilton-ferrari.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T14:41:18.016Z"
+  },
   {
    "id": "news_1j8mle",
    "timestamp": "2026-12-31T14:02:00.000Z",
@@ -815,19 +828,6 @@
    "lang": "fr",
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-est-entierement-tournee-vers-2027-wolff-se-dit-un-peu-inquiet,214407.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_23_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T07:59:30.255Z"
-  },
-  {
-   "id": "news_ivpzdt",
-   "timestamp": "2026-12-29T07:36:46.000Z",
-   "category": "PADDOCK",
-   "title": "Notre top 10 des pilotes de Formule 1 en 2026",
-   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. La saison 2026 de Formule 1 a été dominée par Mercedes, qui…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/top-10-pilotes-formule-1-2026/10885080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6AlvVP1Y/s6/andrea-kimi-antonelli-mercedes-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T07:59:30.255Z"
   }
