@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T09:10:11.198Z",
+ "updated": "2026-12-31T09:40:15.179Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T09:40:11.198Z",
+ "next": "2026-12-31T10:10:15.179Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_fjb67o",
+   "timestamp": "2026-12-31T09:28:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bearman et Câmara vont-ils jouer leur avenir chez Ferrari au volant des Haas ?",
+   "summary": "Oliver Bearman reconnaît que sa collaboration avec Rafael Câmara chez Haas F1 présente une particularité, puisque les deux hommes appartiennent à la filière de jeunes pilotes de Ferrari et nourrissent naturellement la même ambition à long terme : rejoindre un…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bearman-et-camara-vont-ils-jouer-leur-avenir-chez-ferrari-au-volant-des-haas,214318.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/haas0_5_-13.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T09:40:15.179Z"
+  },
   {
    "id": "news_1f125v2",
    "timestamp": "2026-12-31T08:45:20.000Z",
@@ -817,19 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3286.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T15:25:48.190Z"
-  },
-  {
-   "id": "news_opnk5m",
-   "timestamp": "2026-12-28T14:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Albon : Williams F1 a encore 'une montagne à gravir' en 2027",
-   "summary": "Alex Albon a reconnu que Williams F1 avait encore un chemin considérable à parcourir pour retrouver sa place parmi les meilleures équipes du milieu de grille en 2027. Après une saison 2026 catastrophique, dont les premiers signes inquiétants étaient apparus…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/albon-williams-f1-a-encore-une-montagne-a-gravir-en-2027,214588.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_21_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T14:55:42.640Z"
   }
  ]
 }
