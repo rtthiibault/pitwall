@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T16:11:36.007Z",
+ "updated": "2026-12-31T16:41:41.242Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T16:41:36.007Z",
+ "next": "2026-12-31T17:11:41.242Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 39
+   "n": 38
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_b97kjt",
+   "timestamp": "2026-12-31T16:23:25.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Moteurs F1 2026 : les grands écarts entre motoristes",
+   "summary": "Seuls trois pilotes ont disputé toute la première saison de la nouvelle réglementation de2026 sans dépasser le quota d'éléments autorisé. Tous les autres ont eu besoin d'au moins un composant supplémentaire. Au total, 118 éléments supplémentaires d'unités de…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/moteurs-f1-2026-grands-ecarts-motoristes/10885759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8JDY/s6/fernando-alonso-aston-martin-r-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T16:41:41.242Z"
+  },
   {
    "id": "news_1s67wzy",
    "timestamp": "2026-12-31T16:04:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_61_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T12:00:12.122Z"
-  },
-  {
-   "id": "news_1eyce2a",
-   "timestamp": "2026-12-29T10:37:46.000Z",
-   "category": "PADDOCK",
-   "title": "Pérez a \"sous-estimé\" l'importance d'un bon environnement durant sa carrière",
-   "summary": "\"Mieux vaut être seul que mal accompagné\". Cette citation généralement attribuée à George Washington, devrait parler à tous les pilotes de Formule 1 qui ont traversé une période difficile sans trouver beaucoup de compréhension au sein de leur équipe. Sergio…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/sergio-perez-sous-estime-importance-environnement-carriere/10885318/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNx4q0/s6/sergio-perez-cadillac-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T10:59:59.888Z"
   }
  ]
 }
