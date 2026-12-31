@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T15:41:29.809Z",
+ "updated": "2026-12-31T16:11:36.007Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T16:11:29.809Z",
+ "next": "2026-12-31T16:41:36.007Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 38
+   "n": 39
   },
   {
    "name": "F1i",
@@ -26,6 +26,45 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1s67wzy",
+   "timestamp": "2026-12-31T16:04:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bortoleto place la barre très haut pour Audi F1",
+   "summary": "Gabriel Bortoleto refuse de revoir ses ambitions à la baisse malgré les difficultés rencontrées par Audi lors de sa première saison en Formule 1. S'il se dit fier du travail accompli par le constructeur allemand pour ses débuts dans la discipline en tant…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bortoleto-place-la-barre-tres-haut-pour-audi-f1,214620.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/audi2_17_-4.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T16:11:36.007Z"
+  },
+  {
+   "id": "news_1pye9xd",
+   "timestamp": "2026-12-31T16:02:00.000Z",
+   "category": "PADDOCK",
+   "title": "Mohammed Ben Sulayem milite pour l’arrivée d’une écurie chinoise en Formule 1",
+   "summary": "L’idée d’introduire une onzième écurie de F1 avait fait polémique… Mohammed Ben Sulayem n’a pas l’air de vouloir ralentir la cadence à ce propos. Détaillant les axes de progression que pouvaient prendre la Formule 1 dans les années à venir, le président de la…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mohammed-ben-sulayem-milite-pour-larrivee-dune-ecurie-chinoise-en-formule-1.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/06/mohammed-ben-sulayem-wrc.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T16:11:36.007Z"
+  },
+  {
+   "id": "news_mi416s",
+   "timestamp": "2026-12-31T15:42:35.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 : Alpine surmonte les turbulences pour entrevoir la lumière",
+   "summary": "\"C'est 'ni'. Ça veut dire non, ça veut dire oui, ça veut dire entre les deux.\" Flavio Briatore a peut-être mieux résumé que quiconque la saison d'Alpine, lors du week-end du Grand Prix de Las Vegas. L'écurie française basée à Enstone a terminé sixième du…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-alpine-surmonte-turbulences-entrevoir-lumiere/10885385/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T16:11:36.007Z"
+  },
   {
    "id": "news_jy76lf",
    "timestamp": "2026-12-31T14:53:00.000Z",
@@ -791,45 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/01QNx4q0/s6/sergio-perez-cadillac-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T10:59:59.888Z"
-  },
-  {
-   "id": "news_lptfec",
-   "timestamp": "2026-12-29T10:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Colapinto a identifié la clé pour devenir un meilleur pilote de F1",
-   "summary": "Franco Colapinto estime avoir considérablement progressé en tant que pilote durant la saison 2026 de Formule 1, sa première campagne complète dans la discipline après deux expériences de remplaçant chez Williams et Alpine. Auteur de 35 points et douzième du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/colapinto-a-identifie-la-cle-pour-devenir-un-meilleur-pilote-de-f1,214614.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_1_-8.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T10:59:59.888Z"
-  },
-  {
-   "id": "news_wqht7b",
-   "timestamp": "2026-12-29T09:15:00.000Z",
-   "category": "PADDOCK",
-   "title": "Red Bull annonce les prolongations de Pierre Waché et Ben Hodgkinson",
-   "summary": "On ne change pas une équipe qui gagne ! Alors que Red Bull a illuminé la fin de saison 2026 en revenant aux avant-postes, portée par un Max Verstappen auteur de cinq victoires, Milton Keynes renouvelle sa confiance à son équipe technique. Ce lundi 28 décembre…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/red-bull-annonce-les-prolongations-de-pierre-wache-et-ben-hodgkinson.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126002_1488.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T09:29:45.974Z"
-  },
-  {
-   "id": "news_kjtyln",
-   "timestamp": "2026-12-29T08:58:00.000Z",
-   "category": "PADDOCK",
-   "title": "Chez Aston Martin F1, personne n'a remis en question la décision radicale de Newey",
-   "summary": "Aston Martin a délibérément accepté de perdre du terrain sur ses adversaires durant une grande partie de la saison 2026 de Formule 1, plutôt que de tenter de corriger progressivement les nombreuses faiblesses de son AMR26. Pedro de la Rosa est revenu sur cette…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/chez-aston-martin-f1-personne-n-a-remis-en-question-la-decision-radicale-de,214631.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_45_-6.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T09:29:45.974Z"
   }
  ]
 }
