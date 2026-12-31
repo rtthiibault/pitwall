@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T10:10:19.308Z",
+ "updated": "2026-12-31T10:40:24.667Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T10:40:19.308Z",
+ "next": "2026-12-31T11:10:24.667Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1gkosjk",
+   "timestamp": "2026-12-31T10:31:00.000Z",
+   "category": "PADDOCK",
+   "title": "Où en sont les écuries de F1 avec leurs essais hivernaux et leurs quotas en soufflerie ?",
+   "summary": "En l’occurrence, les allocations ATR (essais en soufflerie et simulations) pour le début de 2027, calées sur le classement constructeurs 2026, ne sont pas des plus surprenantes. Elles permettent cependant de se faire une première idée de la marge de travail de…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/ou-en-sont-les-ecuries-de-f1-avec-leurs-essais-hivernaux-et-leurs-quotas-en-soufflerie.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126026_1833-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T10:40:24.667Z"
+  },
+  {
+   "id": "news_whvc57",
+   "timestamp": "2026-12-31T10:21:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Aston Martin F1 et Honda contraints de revoir leur manière de travailler",
+   "summary": "Aston Martin F1 a reconnu que les résultats de sa première saison de collaboration avec Honda étaient très loin des attentes initiales de l'écurie britannique. Alors que le partenariat avec le constructeur japonais devait permettre à l'équipe de Silverstone de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-et-honda-contraints-de-revoir-leur-maniere-de-travailler,214586.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_46_-2.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T10:40:24.667Z"
+  },
   {
    "id": "news_1hzemz0",
    "timestamp": "2026-12-31T09:41:18.000Z",
@@ -804,32 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_459_.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T16:25:59.473Z"
-  },
-  {
-   "id": "news_qi30xg",
-   "timestamp": "2026-12-28T15:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Lindblad : écarter Lawson de Racing Bulls aurait été 'injuste'",
-   "summary": "Arvid Lindblad estime que Racing Bulls a pris la bonne décision en conservant Liam Lawson pour la saison 2027 de Formule 1, après les performances particulièrement convaincantes réalisées par le Néo-Zélandais cette année. Le jeune pilote britannique reconnaît…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/lindblad-ecarter-lawson-de-racing-bulls-aurait-ete-injuste,214599.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_9_-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T15:55:53.936Z"
-  },
-  {
-   "id": "news_1iti03e",
-   "timestamp": "2026-12-28T15:12:09.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 : Williams n'a pas tenu ses promesses",
-   "summary": "Williams aura été l'une des déceptions de la saison 2026 de Formule 1. Les promesses n'ont pas été tenues et l'écurie a reculé jusqu'au neuvième rang du championnat, avec seulement 16 points. Ce n'était certainement pas le scénario imaginé par James Vowles. Le…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-williams-pas-tenu-promesses/10885056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDP9P0/s6/carlos-sainz-williams.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T15:25:48.190Z"
   }
  ]
 }
