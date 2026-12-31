@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T11:10:28.677Z",
+ "updated": "2026-12-31T11:40:33.823Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T11:40:28.677Z",
+ "next": "2026-12-31T12:10:33.823Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1im5kgg",
+   "timestamp": "2026-12-31T11:30:00.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan de la saison F1 2026 - Mercedes : un retour au sommet déjà menacé ?",
+   "summary": "À l'aube de la grande révolution technique de 2026, le scénario semblait écrit d'avance. Comme douze ans plus tôt, à l'entrée dans l'ère hybride de 2014, Mercedes apparaissait comme l'équipe la mieux armée pour faire la différence : un motoriste d'exception…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-mercedes-un-retour-au-sommet-deja-menace,214576.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_42_-3.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T11:40:33.823Z"
+  },
   {
    "id": "news_1gkosjk",
    "timestamp": "2026-12-31T10:31:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0JByeOM0/s6/jules-bianchi-et-charles-lecle-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T16:56:04.784Z"
-  },
-  {
-   "id": "news_1s6p46n",
-   "timestamp": "2026-12-28T16:14:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Lando Norris : une excellente saison passée inaperçue",
-   "summary": "La saison 2026 de Formule 1 restera pour Lando Norris une expérience de défense de titre éprouvante, bien éloignée de la saison précédente qui avait permis à McLaren F1 de dominer les deux championnats et au Britannique de décrocher la couronne mondiale en…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-lando-norris-une-excellente-saison-passee-inapercue,214621.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren1_459_.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T16:25:59.473Z"
   }
  ]
 }
