@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T14:41:18.016Z",
+ "updated": "2026-12-31T15:11:24.765Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T15:11:18.016Z",
+ "next": "2026-12-31T15:41:24.765Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 38
+   "n": 39
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_jy76lf",
+   "timestamp": "2026-12-31T14:53:00.000Z",
+   "category": "PADDOCK",
+   "title": "L'étonnant lien entre la F1 des années 1990 et la nouvelle série Harry Potter",
+   "summary": "Quel rapport peut-il bien exister entre la Formule 1 de l'époque d'Ayrton Senna et de Michael Schumacher et l'univers de Harry Potter ? La réponse est aussi inattendue que fascinante. Mark Mylod, producteur exécutif et réalisateur de la nouvelle série…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/l-etonnant-lien-entre-la-f1-des-annees-1990-et-la-nouvelle-serie-harry-potter,214634.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1033617_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T15:11:24.765Z"
+  },
   {
    "id": "news_1afpslh",
    "timestamp": "2026-12-31T14:14:56.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_45_-6.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T09:29:45.974Z"
-  },
-  {
-   "id": "news_1xppsbc",
-   "timestamp": "2026-12-29T07:43:00.000Z",
-   "category": "PADDOCK",
-   "title": "Mercedes F1 est 'entièrement tournée' vers 2027, Wolff se dit un peu inquiet",
-   "summary": "Toto Wolff a admis que Mercedes F1 ne peut pas se permettre de se reposer sur ses lauriers en vue de la saison 2027 après avoir vu un avantage net se réduire au fil de la saison. Mais des courses solides en fin d'année ont montré que l'équipe de Brackley est…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/mercedes-f1-est-entierement-tournee-vers-2027-wolff-se-dit-un-peu-inquiet,214407.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_23_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T07:59:30.255Z"
   }
  ]
 }
