@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T05:39:23.383Z",
+ "updated": "2026-12-31T06:09:27.596Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T06:09:23.383Z",
+ "next": "2026-12-31T06:39:27.596Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1occn4l",
+   "timestamp": "2026-12-31T06:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Les pilotes F1 dévoilent leur propre top 10 de 2026 avec quelques surprises",
+   "summary": "Après avoir été désigné meilleur pilote de Formule 1 de la saison 2026 par les directeurs d'équipe, Max Verstappen a également obtenu les faveurs de ses pairs pour la sixième année consécutive. Le quadruple champion du monde devance de peu Kimi Antonelli…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-pilotes-f1-devoilent-leur-propre-top-10-de-2026-avec-quelques-surprises,214654.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1457332_hires.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T06:09:27.596Z"
+  },
   {
    "id": "news_1cqes1z",
    "timestamp": "2026-12-30T16:57:20.000Z",
@@ -817,19 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0Ld5r8J0/s6/ayrton-senna-mclaren-4.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T12:55:06.347Z"
-  },
-  {
-   "id": "news_m3m5l5",
-   "timestamp": "2026-12-28T12:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Rétro 2026 – 31 octobre : L’incompréhension Ocon",
-   "summary": "Dans la nuit de vendredi à samedi, l’hospitalité Haas présente dans l’Autodromo Hermanos Rodriguez de Mexico s’active anormalement. Les employés décollent les stickers faisant mention de la présence d’Esteban Ocon dans l’équipe. Son nom, son visage et son…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/retro-2026-31-octobre-lincomprehension-ocon.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/08/Esteban-Ocon-Zandvoort.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T12:25:02.693Z"
   }
  ]
 }
