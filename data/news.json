@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T12:40:41.575Z",
+ "updated": "2026-12-31T13:10:45.516Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2026-12-31T13:10:41.575Z",
+ "next": "2026-12-31T13:40:45.516Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1vqueqx",
+   "timestamp": "2026-12-31T13:03:00.000Z",
+   "category": "PADDOCK",
+   "title": "Que deviennent les Formule 1 à la fin d’une saison ?",
+   "summary": "La F1 est-elle un produit consommable ? Si la question ne se pose plus vraiment concernant la compétition en elle-même, elle mérite de se poser concernant les voitures en piste. Au nombre de 22 en 2026, les voitures développées et conçues dans le plus grand…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/que-deviennent-les-formule-1-a-la-fin-dune-saison.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/ferrari-civilites.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T13:10:45.516Z"
+  },
+  {
+   "id": "news_14u0nw2",
+   "timestamp": "2026-12-31T12:42:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Williams F1 : quatre kilos de trop, puis cinq... puis plus aucune information !",
+   "summary": "James Vowles a révélé l'ampleur des dysfonctionnements internes qui ont précipité Williams F1 dans une saison 2026 particulièrement difficile. Alors que l'écurie britannique espérait profiter de la nouvelle réglementation technique pour poursuivre sa…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/williams-f1-quatre-kilos-de-trop-puis-cinq-puis-plus-aucune-information,214507.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/williams_18_-5.jpg",
+   "impact": null,
+   "firstSeen": "2026-12-31T13:10:45.516Z"
+  },
   {
    "id": "news_1opxdkz",
    "timestamp": "2026-12-31T12:08:05.000Z",
@@ -804,32 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YpbP5ZN0/s6/pierre-wache-technical-directo-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-28T20:57:04.901Z"
-  },
-  {
-   "id": "news_epthhu",
-   "timestamp": "2026-12-28T20:16:00.000Z",
-   "category": "PADDOCK",
-   "title": "Officiel : Red Bull verrouille les deux cerveaux de son projet technique en F1",
-   "summary": "Red Bull Racing a annoncé ce soir sur ses réseaux sociaux les prolongations de contrat à long terme de son directeur technique Pierre Waché et de son homologue chez Red Bull Ford Powertrains, Ben Hodgkinson. L'écurie de Milton Keynes s'assure ainsi les…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/officiel-red-bull-verrouille-les-deux-cerveaux-de-son-projet-technique-en-f1,214639.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/si202606250931.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T20:27:00.193Z"
-  },
-  {
-   "id": "news_wfr459",
-   "timestamp": "2026-12-28T17:31:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bruno Senna ne voit \"aucune raison\" pour qu'une femme ne soit pas en F1",
-   "summary": "L'ancien pilote de Formule 1 Bruno Senna en est convaincu : une femme pourra un jour être sacrée championne du monde dans la catégorie reine. Sur la chaîne YouTube Kidd in a Sweet Shop, de Jodie Kidd, le Brésilien a été interrogé sur la possibilité de voir une…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/bruno-senna-aucune-raison-empeche-femme-championne-f1/10885333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rGb1Dd2/s6/bruno-senna-se-prepare-a-emmen-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-28T17:56:14.992Z"
   }
  ]
 }
