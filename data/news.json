@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T06:44:19.542Z",
+ "updated": "2027-01-01T07:14:41.010Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-01T07:14:19.542Z",
+ "next": "2027-01-01T07:44:41.010Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_rh0392",
+   "timestamp": "2027-01-01T07:13:00.000Z",
+   "category": "PADDOCK",
+   "title": "Norris juge sa distinction royale presque plus importante que son titre mondial",
+   "summary": "Lando Norris considère que sa nomination au sein de l'ordre de l'Empire britannique pourrait représenter un accomplissement encore plus important que son titre mondial de Formule 1 remporté en 2025. Distingué par le roi Charles III pour ses services rendus au…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/norris-juge-sa-distinction-royale-presque-plus-importante-que-son-titre-mondial,214668.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren0_77_-2.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T07:14:41.010Z"
+  },
   {
    "id": "news_gbrznk",
    "timestamp": "2027-01-01T06:10:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T14:00:51.011Z"
-  },
-  {
-   "id": "news_1j75wkv",
-   "timestamp": "2026-12-29T12:37:00.000Z",
-   "category": "PADDOCK",
-   "title": "Horner révèle ses désaccords avec Marko sur la promotion de Lawson",
-   "summary": "Christian Horner a reconnu que la promotion de Liam Lawson chez Red Bull Racing à l'aube de la saison 2025 de Formule 1 constituait une erreur et que cette décision l'avait mis mal à l'aise dès le départ. Dans son autobiographie intitulée Drive, l'ancien…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/horner-revele-ses-desaccords-avec-marko-sur-la-promotion-de-lawson,214578.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1330271_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T13:00:41.713Z"
   }
  ]
 }
