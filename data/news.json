@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T14:15:54.349Z",
+ "updated": "2027-01-01T14:45:58.793Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-01T14:45:54.349Z",
+ "next": "2027-01-01T15:15:58.793Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 37
+   "n": 38
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_cnd42u",
+   "timestamp": "2027-01-01T14:27:24.000Z",
+   "category": "PADDOCK",
+   "title": "Bilan F1 2026 : Racing Bulls n'avait jamais fait aussi bien",
+   "summary": "Après quatre sixièmes places depuis qu'elle existe, l'écurie Racing Bulls a franchi un nouveau cap en prenant pour la première fois la tête du milieu de grille en Formule 1. L'équipe anglo-italienne n'a peut-être pas connu un moment aussi fort que le podium…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-racing-bulls-meilleure-saison-histoire/10885623/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T14:45:58.793Z"
+  },
+  {
+   "id": "news_1b7wfis",
+   "timestamp": "2027-01-01T14:26:00.000Z",
+   "category": "PADDOCK",
+   "title": "Un circuit mythique de la F1 visé par une tentative de sabotage avec des explosifs !",
+   "summary": "Un vétérinaire australien connu sur les réseaux sociaux a été arrêté et inculpé après une tentative présumée de sabotage sur le chantier du circuit d'Adélaïde, qui doit accueillir le MotoGP à partir de cette année. Le projet de réaménagement de l'ancien tracé…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/un-circuit-mythique-de-la-f1-vise-par-une-tentative-de-sabotage-avec-des,214673.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/adelaide-circuit.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T14:45:58.793Z"
+  },
   {
    "id": "news_1xalnwt",
    "timestamp": "2027-01-01T13:17:00.000Z",
@@ -791,44 +817,6 @@
    "url": "https://motorsport.nextgen-auto.com/fr/formule-1/des-essais-hivernaux-f1-et-un-premier-grand-prix-de-2027-a-sepang-la-malaisie,214647.html",
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1440662_hires.jpg",
    "impact": null,
-   "firstSeen": "2026-12-29T17:31:23.833Z"
-  },
-  {
-   "id": "news_g8crqn",
-   "timestamp": "2026-12-29T17:00:00.000Z",
-   "category": "PADDOCK",
-   "title": "Le Top 50 AUTOhebdo des pilotes 2026 – 3e : Max Verstappen",
-   "summary": "Méthode de notation : Les journalistes de la rédaction d’AUTOhebdo ont chacun donné leur Top 50 à partir d’une liste prédéfinie de 110 noms. Le pilote placé en première position inscrit 50 points, et ainsi de suite jusqu’au cinquantième, qui marque un point…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/actu-auto/top-50-autohebdo/le-top-50-autohebdo-des-pilotes-2026-3e-max-verstappen.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Top-50-Article-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T17:31:23.833Z"
-  },
-  {
-   "id": "news_1fscl4c",
-   "timestamp": "2026-12-29T16:46:00.000Z",
-   "category": "TECHNIQUE",
-   "title": "Bilan de la saison F1 2026 - Aston Martin : Newey, Honda, Alonso... tout ça pour ça ?",
-   "summary": "Il est difficile de trouver les mots justes pour qualifier la saison 2026 d'Aston Martin F1 sans verser dans l'excès, tant le contraste entre les ambitions affichées par l'écurie britannique et la réalité de ses performances est saisissant. Avec Adrian Newey…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-aston-martin-newey-honda-alonso-tout-ca-pour-ca,214484.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin1_23_-8.jpg",
-   "impact": {
-    "targetType": "team",
-    "targetIds": [
-     "aston_martin"
-    ],
-    "managerModifiers": {
-     "powerUnit": -2,
-     "aero": 0,
-     "reliability": 0
-    },
-    "bettingOddsMultiplier": 1.08,
-    "impactLabel": "Moteur -2 pts | Cotes +8%"
-   },
    "firstSeen": "2026-12-29T17:31:23.833Z"
   }
  ]
