@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T09:45:02.427Z",
+ "updated": "2027-01-01T10:15:06.787Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-01T10:15:02.427Z",
+ "next": "2027-01-01T10:45:06.787Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 36
+   "n": 37
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1qafnkq",
+   "timestamp": "2027-01-01T09:32:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "La F1 a officialisé les compensations de développement pour le début 2027",
+   "summary": "La F1 a publié les pourcentages d'ATR, le système de compensation des temps de soufflerie et de développement informatique, pour la première moitié de la saison 2027. Le règlement détermine le temps que les équipes sont autorisées à consacrer aux essais en…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-a-officialise-les-compensations-de-developpement-pour-le-debut-2027,214486.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1393692_hires-2.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T10:15:06.787Z"
+  },
   {
    "id": "news_1u2s9zp",
    "timestamp": "2027-01-01T08:28:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/J2-Dimanche-Lamera-Cup-Mugello-2026-229.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T15:31:04.922Z"
-  },
-  {
-   "id": "news_1l0ijx0",
-   "timestamp": "2026-12-29T13:50:00.000Z",
-   "category": "PADDOCK",
-   "title": "L'avenir de Piastri en F1 devrait s'écrire chez Audi",
-   "summary": "Günther Steiner persiste et signe : Oscar Piastri devrait sérieusement envisager de poursuivre sa carrière en Formule 1 en dehors de McLaren. Après avoir récemment conseillé au pilote australien de préparer dès maintenant son départ de l'écurie de Woking…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/l-avenir-de-piastri-en-f1-devrait-s-ecrire-chez-audi,214630.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mclaren0_85_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T14:00:51.011Z"
   }
  ]
 }
