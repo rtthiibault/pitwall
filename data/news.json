@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T11:15:16.228Z",
+ "updated": "2027-01-01T11:45:20.606Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-01T11:45:16.228Z",
+ "next": "2027-01-01T12:15:20.606Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1pprshh",
+   "timestamp": "2027-01-01T11:36:32.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen explique pourquoi il risque de ne jamais piloter pour Ferrari",
+   "summary": "Si Max Verstappen a sérieusement pensé à quitter la Formule 1 à plusieurs reprises dans les premiers mois de 2026, comme il l'a expliqué sans détour dans un entretien exclusif accordé à Motorsport.com, l'issue a finalement été bien plus favorable, y compris…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/max-verstappen-explique-pourquoi-risque-jamais-piloter-ferrari/10885833/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T11:45:20.606Z"
+  },
+  {
+   "id": "news_139fu01",
+   "timestamp": "2027-01-01T11:30:03.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Guide F1 2027 : Tout ce qui change dans les règlements et le calendrier cette année",
+   "summary": "Un an après avoir connu l'une des plus importantes révolutions réglementaires de son histoire, la Formule 1 apporte plusieurs corrections à ses règlements technique et sportif pour la saison 2027. Le rééquilibrage des puissances thermique et électrique…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/guide-f1-2027-tout-ce-qui-change-dans-les-reglements-et-le-calendrier-cette,214670.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1434385_hires.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T11:45:20.606Z"
+  },
   {
    "id": "news_1gx954k",
    "timestamp": "2027-01-01T10:41:00.000Z",
@@ -804,32 +830,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-Red-Bull.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T16:01:09.559Z"
-  },
-  {
-   "id": "news_1sjhtvv",
-   "timestamp": "2026-12-29T16:01:00.000Z",
-   "category": "PADDOCK",
-   "title": "Pierre Gasly et Red Bull, l’histoire d’un rendez-vous manqué",
-   "summary": "Quand on lui demande ce que lui a apporté l’opportunité Red Bull, Pierre Gasly évoque d’abord sa déception. « Un sacré chagrin, même si ce n’est pas la réponse attendue », répond-il. Le Français venait pourtant d’atteindre l’objectif qu’il poursuivait depuis…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/pierre-gasly-et-red-bull-lhistoire-dun-rendez-vous-manque.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/Pierre-Gasly-Red-Bull.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T16:31:14.420Z"
-  },
-  {
-   "id": "news_1mi9r9u",
-   "timestamp": "2026-12-29T15:03:00.000Z",
-   "category": "PADDOCK",
-   "title": "La Bugatti jaune de Michael Schumacher bientôt au cœur d'une vente exceptionnelle",
-   "summary": "L'une des voitures personnelles les plus célèbres de Michael Schumacher s'apprête à changer de propriétaire. La Bugatti EB110 Super Sport que le septuple champion du monde de Formule 1 avait achetée neuve en 1994, l'année de son premier titre mondial avec…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-bugatti-jaune-de-michael-schumacher-bientot-au-coeur-d-une-vente,214627.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/1b75c374b57282d9495323ad7058f5c05e23b47a.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T15:31:04.922Z"
   }
  ]
 }
