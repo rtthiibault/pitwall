@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T13:15:46.218Z",
+ "updated": "2027-01-01T13:45:50.581Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-01T13:45:46.218Z",
+ "next": "2027-01-01T14:15:50.581Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 37
+   "n": 38
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1xalnwt",
+   "timestamp": "2027-01-01T13:17:00.000Z",
+   "category": "PADDOCK",
+   "title": "Hadjar dévoile ses progrès, ses regrets et ses porte-bonheur en F1",
+   "summary": "Isack Hadjar considère sa troisième place décrochée lors du Grand Prix du Brésil à São Paulo comme le meilleur souvenir de sa première saison chez Red Bull Racing. Au-delà de ce podium obtenu dans des conditions particulièrement difficiles, le Français estime…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/hadjar-devoile-ses-progres-ses-regrets-et-ses-porte-bonheur-en-f1,214672.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_215_.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T13:45:50.581Z"
+  },
   {
    "id": "news_17ajvgw",
    "timestamp": "2027-01-01T12:24:00.000Z",
@@ -817,19 +830,6 @@
     "impactLabel": "Moteur -2 pts | Cotes +8%"
    },
    "firstSeen": "2026-12-29T17:31:23.833Z"
-  },
-  {
-   "id": "news_164mbti",
-   "timestamp": "2026-12-29T16:03:30.000Z",
-   "category": "RÈGLEMENT",
-   "title": "Plafonner les salaires des pilotes de F1 : la FIA ouvre un dossier polémique !",
-   "summary": "Le président de la FIA, Mohammed Ben Sulayem, a évoqué la possibilité d'introduire un plafonnement des rémunérations des pilotes de Formule 1 afin de poursuivre les efforts de réduction des coûts dans la discipline. Alors que certains salaires dépasseraient…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/plafonner-les-salaires-des-pilotes-de-f1-la-fia-ouvre-un-dossier-polemique,214644.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1442335_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T16:31:14.420Z"
   }
  ]
 }
