@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T15:46:06.912Z",
+ "updated": "2027-01-01T16:16:11.317Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-01T16:16:06.912Z",
+ "next": "2027-01-01T16:46:11.317Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_p3d1k0",
+   "timestamp": "2027-01-01T15:39:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "Aston Martin F1 doit-elle déjà renoncer à Honda ?",
+   "summary": "Gunther Steiner estime qu'Aston Martin F1 devrait envisager de mettre un terme à son partenariat avec Honda si l'écurie britannique souhaite obtenir rapidement des résultats en Formule 1. L'ancien directeur de Haas préconise même un retour aux unités de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/aston-martin-f1-doit-elle-deja-renoncer-a-honda,214659.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/astonmartin2_8_-4.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T16:16:11.317Z"
+  },
   {
    "id": "news_cnd42u",
    "timestamp": "2027-01-01T14:27:24.000Z",
@@ -805,19 +818,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T18:01:28.625Z"
-  },
-  {
-   "id": "news_1a5xdci",
-   "timestamp": "2026-12-29T17:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "Des essais hivernaux F1 et un premier Grand Prix de 2027 à Sepang ? La Malaisie répond !",
-   "summary": "La F1 prépare-t-elle déjà un plan B pour le début de saison 2027 ? Le circuit international de Sepang a en tout cas démenti aujourd'hui les informations selon lesquelles il serait en discussions avec la Formule 1 pour accueillir la première manche du…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/des-essais-hivernaux-f1-et-un-premier-grand-prix-de-2027-a-sepang-la-malaisie,214647.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1440662_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T17:31:23.833Z"
   }
  ]
 }
