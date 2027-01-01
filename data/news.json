@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T16:46:15.888Z",
+ "updated": "2027-01-01T17:16:20.331Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-01T17:16:15.888Z",
+ "next": "2027-01-01T17:46:20.331Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_bw2cj8",
+   "timestamp": "2027-01-01T17:01:00.000Z",
+   "category": "PADDOCK",
+   "title": "Les fans de F1 français parmi les plus dépensiers au monde malgré l'absence de Grand Prix",
+   "summary": "Alors que la Formule 1 vient d'enregistrer de nouveaux records de fréquentation en 2026, une étude réalisée par Revolut met en lumière le poids économique des week-ends de Grand Prix pour les pays qui accueillent le championnat. Les dépenses enregistrées par…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/les-fans-de-f1-francais-parmi-les-plus-depensiers-au-monde-malgre-l-absence-de,214559.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1418087_hires.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T17:16:20.331Z"
+  },
+  {
+   "id": "news_qkr4m3",
+   "timestamp": "2027-01-01T16:49:22.000Z",
+   "category": "RÈGLEMENT",
+   "title": "Règlement F1 : ce qui change en 2027",
+   "summary": "Après l'introduction d'une nouvelle génération de monoplaces pour la saison 2026, la FIA a apporté des ajustements au règlement pour 2027. Les règlements sportif et technique sont les plus touchés, mais certaines nouvelles règles concernent aussi ce qui se…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/reglement-f1-ce-qui-change-2027/10885898/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKkxOY/s6/george-russell-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T17:16:20.331Z"
+  },
   {
    "id": "news_p3d1k0",
    "timestamp": "2027-01-01T15:39:00.000Z",
@@ -792,32 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/film-f1_4_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T07:04:55.846Z"
-  },
-  {
-   "id": "news_2h5gh6",
-   "timestamp": "2026-12-30T05:53:00.000Z",
-   "category": "PADDOCK",
-   "title": "Plus de trois ans après, la F1 indemnise les spectateurs lésés à Las Vegas",
-   "summary": "Plus de trois ans après le fiasco des premières séances d'essais libres du Grand Prix de Las Vegas 2023, la Formule 1 et les organisateurs de l'épreuve ont finalement indemnisé les spectateurs concernés. Une action collective en justice a débouché sur un…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/plus-de-trois-ans-apres-la-f1-indemnise-les-spectateurs-leses-a-las-vegas,214651.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1253344_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T06:04:48.331Z"
-  },
-  {
-   "id": "news_1ak5nhn",
-   "timestamp": "2026-12-29T17:51:24.000Z",
-   "category": "RÈGLEMENT",
-   "title": "\"Alors je suis un peu le Pogacar de la F1 !\" : Verstappen ironise sur les courses yo-yo",
-   "summary": "Si Max Verstappen n'a jamais caché son peu d'enthousiasme pour la réglementation actuelle de la Formule 1, le Néerlandais a démontré à Las Vegas comme à Abu Dhabi qu'il savait parfaitement gérer l'énergie. Pierre Gasly a comparé la course nocturne sur le Strip…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/verstappen-pogacar-f1-courses-yo-yo/10885401/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T18:01:28.625Z"
   }
  ]
 }
