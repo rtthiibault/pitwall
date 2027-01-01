@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T17:16:20.331Z",
+ "updated": "2027-01-01T17:46:24.711Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-01T17:46:20.331Z",
+ "next": "2027-01-01T18:16:24.711Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 37
+   "n": 36
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ywwnpb",
+   "timestamp": "2027-01-01T17:22:43.000Z",
+   "category": "RÈGLEMENT",
+   "title": "La FIA promet une \"différence notable\" grâce aux ajustements moteur 2027",
+   "summary": "Les changements apportés aux unités de puissance de Formule 1 pour 2027 se feront ressentir, à en croire les premiers retours des pilotes rapportés par Nikolas Tombazis, responsable Monoplace à la FIA. Avec cette réglementation ajustée, celui-ci s'attend aussi…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/f1-2027-fia-difference-notable-ajustements-moteur/10885902/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T17:46:24.711Z"
+  },
   {
    "id": "news_bw2cj8",
    "timestamp": "2027-01-01T17:01:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari3_16_-11.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T07:34:59.096Z"
-  },
-  {
-   "id": "news_ojng0v",
-   "timestamp": "2026-12-30T06:41:00.000Z",
-   "category": "PADDOCK",
-   "title": "F1, le film : la suite se précise avec une date de sortie",
-   "summary": "Les amateurs de Formule 1 et de cinéma devraient retrouver leur discipline favorite sur grand écran d'ici quelques années. Stefano Domenicali, le PDG de la F1, a confirmé que la suite de \"F1, le film\", sorti en juin 2025 avec Brad Pitt en tête d'affiche, était…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/f1-le-film-la-suite-se-precise-avec-une-date-de-sortie,214642.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/film-f1_4_-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T07:04:55.846Z"
   }
  ]
 }
