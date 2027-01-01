@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T05:44:11.925Z",
+ "updated": "2027-01-01T06:14:15.722Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-01T06:14:11.925Z",
+ "next": "2027-01-01T06:44:15.722Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_gbrznk",
+   "timestamp": "2027-01-01T06:10:00.000Z",
+   "category": "PADDOCK",
+   "title": "Comment le Nürburgring a sauvé la carrière de Verstappen en F1",
+   "summary": "Max Verstappen a révélé qu'il aurait probablement mis un terme à sa carrière en Formule 1 à l'issue de la saison 2026 sans ses aventures en endurance sur la Nordschleife du Nürburgring. Le quadruple champion du monde, profondément déçu par la nouvelle…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/comment-le-nurburgring-a-sauve-la-carriere-de-verstappen-en-f1,214669.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_185_-2.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-01T06:14:15.722Z"
+  },
   {
    "id": "news_b4dfbc",
    "timestamp": "2026-12-31T17:15:00.000Z",
@@ -817,19 +830,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1330271_hires.jpg",
    "impact": null,
    "firstSeen": "2026-12-29T13:00:41.713Z"
-  },
-  {
-   "id": "news_o7g3gi",
-   "timestamp": "2026-12-29T12:25:21.000Z",
-   "category": "PADDOCK",
-   "title": "Max Verstappen élu pilote de l'année par les patrons d'écurie",
-   "summary": "Le titre mondial lui a largement échappé, mais pas les faveurs du paddock. Max Verstappen a été élu pilote de l'année 2026 par les patrons d'écurie, à l'issue du sondage annuel organisé en exclusivité par le site officiel de la Formule 1. Neuf des onze…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/top-10-pilotes-2026-selon-patrons-ecurie/10885428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXbjPl2/s6/max-verstappen-red-bull-racing.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-29T12:30:16.666Z"
   }
  ]
 }
