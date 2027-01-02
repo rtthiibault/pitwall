@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T12:20:05.017Z",
+ "updated": "2027-01-02T12:50:10.162Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T12:50:05.017Z",
+ "next": "2027-01-02T13:20:10.162Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 36
+   "n": 35
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_1q5icyz",
+   "timestamp": "2027-01-02T12:30:00.000Z",
+   "category": "TECHNIQUE",
+   "title": "McLaren ne prévoit pas de concevoir son propre moteur en 2030",
+   "summary": "Invité du podcast « The F1 Show » de la chaîne britannique Sky Sports F1, Zak Brown, patron de l’écurie McLaren, a admis que les troupes de Woking ont évalué la possibilité de concevoir leur propre moteur de Formule 1, comme Red Bull le fait désormais en…",
+   "source": "AutoHebdo",
+   "lang": "fr",
+   "url": "https://www.autohebdo.fr/actualites/f1/mclaren-ne-prevoit-pas-de-concevoir-son-propre-moteur-en-2030.html",
+   "image": "https://www.autohebdo.fr/wp-content/uploads/2027/01/DPPI_00126025_2240-3.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T12:50:10.162Z"
+  },
   {
    "id": "news_i62t7z",
    "timestamp": "2027-01-02T11:36:00.000Z",
@@ -818,19 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_53_-10.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T13:05:59.979Z"
-  },
-  {
-   "id": "news_afz2uk",
-   "timestamp": "2026-12-30T12:32:52.000Z",
-   "category": "PADDOCK",
-   "title": "Qui a été le meilleur pilote de F1 de 2026… selon les pilotes eux-mêmes ?",
-   "summary": "Comme chaque année, les journalistes du site officiel de la Formule 1 ont demandé à plusieurs pilotes (14 ont accepté de répondre cette année) de noter leur Top 10 de la saison, en leur attribuant les mêmes points que ceux disponibles à l’issue d’un Grand Prix…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/actu-auto/qui-a-ete-le-meilleur-pilote-de-f1-de-2026-selon-les-pilotes-eux-memes.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3279-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T12:35:56.304Z"
   }
  ]
 }
