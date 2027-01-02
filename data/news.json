@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T09:19:21.161Z",
+ "updated": "2027-01-02T09:49:24.459Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T09:49:21.161Z",
+ "next": "2027-01-02T10:19:24.459Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_14q7hti",
+   "timestamp": "2027-01-02T09:33:00.000Z",
+   "category": "PADDOCK",
+   "title": "Gasly veut qu'Alpine F1 transforme ses promesses en résultats en 2027",
+   "summary": "Pierre Gasly espère qu'Alpine F1 sera en mesure de franchir un nouveau cap dans la hiérarchie en 2027, après avoir enregistré une progression significative l'année dernière. Si le Français se félicite du chemin parcouru depuis la dernière place du championnat…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/gasly-veut-qu-alpine-f1-transforme-ses-promesses-en-resultats-en-2027,214679.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/alpine_3_-9.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T09:49:24.459Z"
+  },
+  {
+   "id": "news_1yazih1",
+   "timestamp": "2027-01-02T09:30:04.000Z",
+   "category": "PADDOCK",
+   "title": "Ferrari : Leclerc assume le risque de \"partir avec zéro titre\"",
+   "summary": "Huit saisons en rouge sans le moindre titre en Formule 1 mettraient à l'épreuve la patience de presque n'importe quel pilote. Pour Charles Leclerc, il n'est pourtant toujours pas question de quitter Maranello pour aller chercher le Graal ailleurs. Dans un…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/ferrari-leclerc-assume-risque-finir-zero-titre/10885879/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdKknEY/s6/charles-leclerc-ferrari-3.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T09:49:24.459Z"
+  },
   {
    "id": "news_ztg7v3",
    "timestamp": "2027-01-02T08:21:00.000Z",
@@ -792,32 +818,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2GdK9ZVY/s6/george-russell-mercedes-lando-.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T12:35:56.304Z"
-  },
-  {
-   "id": "news_5bdywe",
-   "timestamp": "2026-12-30T11:30:00.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan de la saison F1 2026 - Sergio Pérez : une année d'apprentissage et une frustration à Monaco",
-   "summary": "Il y a des saisons de pilotes de Formule 1 plus difficiles à juger que d'autres, et pour Sergio Pérez, l'année 2026 aura été de celles-ci. En acceptant de devenir le fer de lance de Cadillac F1 pour l'arrivée du constructeur américain sur la grille, le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/bilan-de-la-saison-f1-2026-sergio-perez-une-annee-d-apprentissage-et-une,214624.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/cadillac_21_-9.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T11:35:48.907Z"
-  },
-  {
-   "id": "news_5twwj5",
-   "timestamp": "2026-12-30T10:22:00.000Z",
-   "category": "PADDOCK",
-   "title": "Moins de Grands Prix, plus d'équipes : Ben Sulayem dévoile sa vision de la F1",
-   "summary": "Mohammed Ben Sulayem a réaffirmé sa volonté de voir la Formule 1 privilégier l'arrivée de nouvelles équipes plutôt que la multiplication des Grands Prix. Préoccupé par les conséquences d'un calendrier de 24 courses sur la fatigue des pilotes et du personnel…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/moins-de-grands-prix-plus-d-equipes-ben-sulayem-devoile-sa-vision-de-la-f1,214646.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ambiance-pirelli2_19_-4.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T10:35:21.160Z"
   }
  ]
 }
