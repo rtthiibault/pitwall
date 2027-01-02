@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T10:49:47.825Z",
+ "updated": "2027-01-02T11:19:54.121Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T11:19:47.825Z",
+ "next": "2027-01-02T11:49:54.121Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 35
+   "n": 36
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_40ezay",
+   "timestamp": "2027-01-02T10:45:00.000Z",
+   "category": "PADDOCK",
+   "title": "Leclerc lance un appel aux tifosi et ne veut pas d'une fracture entre deux clans",
+   "summary": "Charles Leclerc a tenu à rappeler aux supporters de Ferrari que les intérêts de la Scuderia devaient primer sur sa rivalité avec Lewis Hamilton. Alors que les tensions entre les deux pilotes ont régulièrement alimenté les débats l'année dernière et que…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/leclerc-lance-un-appel-aux-tifosi-et-ne-veut-pas-d-une-fracture-entre-deux,214682.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari1_23_-3.jpg",
+   "impact": {
+    "targetType": "driver",
+    "targetIds": [
+     "leclerc"
+    ],
+    "managerModifiers": {
+     "powerUnit": 0,
+     "aero": 0,
+     "reliability": 0
+    },
+    "bettingOddsMultiplier": 1.25,
+    "impactLabel": "Cotes +25%",
+    "teamId": "ferrari"
+   },
+   "firstSeen": "2027-01-02T11:19:54.121Z"
+  },
   {
    "id": "news_14q7hti",
    "timestamp": "2027-01-02T09:33:00.000Z",
@@ -805,19 +831,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3279-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T13:05:59.979Z"
-  },
-  {
-   "id": "news_129uvij",
-   "timestamp": "2026-12-30T12:23:43.000Z",
-   "category": "PADDOCK",
-   "title": "Le gros coup de pression de Ben Sulayem sur les pilotes pour courir au Moyen-Orient",
-   "summary": "Alors que des changements de dates commencent à être évoqués pour le calendrier 2027 de la Formule , avec notamment l'idée d'intervertir le Grand Prix d'Arabie saoudite, prévu à Djeddah le 21 mars, et le Grand Prix du Qatar, programmé le 5 décembre, des…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/f1-ben-sulayem-pression-pilotes-qatar-abu-dhabi/10885586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdK9ZVY/s6/george-russell-mercedes-lando-.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T12:35:56.304Z"
   }
  ]
 }
