@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T05:48:51.549Z",
+ "updated": "2027-01-02T06:18:55.259Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T06:18:51.549Z",
+ "next": "2027-01-02T06:48:55.259Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_9ekqxy",
+   "timestamp": "2027-01-02T06:04:00.000Z",
+   "category": "RÈGLEMENT",
+   "title": "La FIA revoit son système de points pour accéder à la Formule 1",
+   "summary": "La FIA a modifié son système d'attribution des points nécessaires à l'obtention de la Super Licence de Formule 1 à compter de ce 1er janvier. Deux championnats du monde sont directement concernés par cette évolution : la Formule E et le Championnat du monde…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-fia-revoit-son-systeme-de-points-pour-acceder-a-la-formule-1,214680.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1421400_hires-3.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T06:18:55.259Z"
+  },
   {
    "id": "news_xd6k4g",
    "timestamp": "2027-01-01T17:58:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T09:05:10.427Z"
-  },
-  {
-   "id": "news_bhns7t",
-   "timestamp": "2026-12-30T08:27:00.000Z",
-   "category": "PADDOCK",
-   "title": "Verstappen plébiscité, Hamilton en hausse et Leclerc en recul selon les directeurs d'équipe de la F1",
-   "summary": "Max Verstappen a été désigné meilleur pilote de Formule 1 de la saison 2026 par les directeurs d'équipe pour la sixième année consécutive, à l'occasion du traditionnel scrutin organisé par le site officiel de la discipline. Malgré son premier titre mondial…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-plebiscite-hamilton-en-hausse-et-leclerc-en-recul-selon-les,214645.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1444059_hires.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T08:35:06.964Z"
   }
  ]
 }
