@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T12:50:10.162Z",
+ "updated": "2027-01-02T13:20:15.104Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T13:20:10.162Z",
+ "next": "2027-01-02T13:50:15.104Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 35
+   "n": 36
   },
   {
    "name": "F1i",
@@ -26,6 +26,32 @@
   }
  ],
  "items": [
+  {
+   "id": "news_qpp0m8",
+   "timestamp": "2027-01-02T12:51:00.000Z",
+   "category": "PADDOCK",
+   "title": "Verstappen voit dans sa Red Bull ce que les capteurs et l'IA ne voient pas",
+   "summary": "Malgré les milliers de capteurs embarqués sur les monoplaces modernes de Formule 1, la sophistication des modèles mathématiques et l'utilisation croissante de l'intelligence artificielle, Max Verstappen continue de détecter des limites que les ingénieurs de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/verstappen-voit-dans-sa-red-bull-ce-que-les-capteurs-et-l-ia-ne-voient-pas,214686.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_125_.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T13:20:15.104Z"
+  },
+  {
+   "id": "news_1u8s6b4",
+   "timestamp": "2027-01-02T12:50:25.000Z",
+   "category": "TECHNIQUE",
+   "title": "Bilan F1 2026 : McLaren n'a pas pu défendre son titre",
+   "summary": "Pour une écurie qui, avec ses deux voitures, n'avait en réalité pris qu'un seul départ lors des deux premiers week-ends, voir McLaren boucler l'année avec trois victoires en Grand Prix, un succès en sprint et neuf autres podiums pouvait inspirer une certaine…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-mclaren-pas-pu-defendre-titre/10885692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0JXRklOY/s6/lando-norris-mclaren-2.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T13:20:15.104Z"
+  },
   {
    "id": "news_1q5icyz",
    "timestamp": "2027-01-02T12:30:00.000Z",
@@ -805,32 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1415432_hires-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T14:06:07.883Z"
-  },
-  {
-   "id": "news_67bvf",
-   "timestamp": "2026-12-30T12:53:59.000Z",
-   "category": "PADDOCK",
-   "title": "Sepang dément toute discussion pour ouvrir la saison 2027 de F1",
-   "summary": "Le circuit de Sepang a démenti toute discussion visant à accueillir la manche d'ouverture de la saison 2027 de Formule 1, ou à organiser les essais de pré-saison à la place de Bahreïn. Plusieurs médias européens ont récemment affirmé que Liberty Media avait…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/sepang-dement-discussions-ouverture-saison-f1-2027/10885598/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw9J42/s6/le-depart-retarde-du-grand-pri-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T13:05:59.979Z"
-  },
-  {
-   "id": "news_1ngcaf6",
-   "timestamp": "2026-12-30T12:36:00.000Z",
-   "category": "PADDOCK",
-   "title": "'Pour information, je vais le faire' : comment Verstappen impose ses projets",
-   "summary": "Alors que la plupart des pilotes de Formule 1 profitent de la moindre occasion pour se ressourcer loin des circuits, Max Verstappen semble au contraire déterminé à consacrer une part toujours plus importante de son temps libre à la compétition automobile. Le…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/pour-information-je-vais-le-faire-comment-verstappen-impose-ses-projets,214619.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_53_-10.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T13:05:59.979Z"
   }
  ]
 }
