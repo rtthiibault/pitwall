@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T16:51:07.961Z",
+ "updated": "2027-01-02T17:21:12.015Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T17:21:07.961Z",
+ "next": "2027-01-02T17:51:12.015Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_og47bs",
+   "timestamp": "2027-01-02T16:54:00.000Z",
+   "category": "PADDOCK",
+   "title": "Tsunoda va quitter Red Bull pour rejoindre Cadillac F1 en 2027",
+   "summary": "Yuki Tsunoda devrait poursuivre sa carrière en Formule 1 en dehors de la famille Red Bull cette année. Selon plusieurs informations concordantes et vérifiées ce soir par Nextgen-Auto.com, le pilote japonais aurait trouvé un accord avec Cadillac F1 pour devenir…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/tsunoda-va-quitter-red-bull-pour-rejoindre-cadillac-f1-en-2027,214692.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/racingbulls_7_.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T17:21:12.015Z"
+  },
   {
    "id": "news_1ize9c1",
    "timestamp": "2027-01-02T16:07:31.000Z",
@@ -818,19 +831,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/redbull_94_-2.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T16:36:48.542Z"
-  },
-  {
-   "id": "news_x5f6pa",
-   "timestamp": "2026-12-30T16:03:57.000Z",
-   "category": "PADDOCK",
-   "title": "Bilan F1 2026 : Haas progresse malgré une saison agitée",
-   "summary": "Selon la manière dont on analyse la saison 2026 de Haas en Formule 1, l'écurie peut donner l'image d'une dynamique positive ou, au contraire, d'une certaine déception sur le plan des performances. Dans la colonne des points positifs, la structure américaine a…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-haas-progresse-malgre-saison-agitee/10885336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T16:06:22.335Z"
   }
  ]
 }
