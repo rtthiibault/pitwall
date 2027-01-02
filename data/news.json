@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T07:49:06.644Z",
+ "updated": "2027-01-02T08:19:11.133Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T08:19:06.644Z",
+ "next": "2027-01-02T08:49:11.133Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_mbhna9",
+   "timestamp": "2027-01-02T07:58:02.000Z",
+   "category": "PADDOCK",
+   "title": "Laurent Mekies se confie : \"La prolongation de Verstappen a été un tournant\"",
+   "summary": "Cet article est issu du contenu réservé aux abonnés d'Autosport et vous est offert. Pour accéder à davantage d'analyses et informations exclusives, vous pouvez souscrire un abonnement en cliquant ici. Quand Oliver Mintzlaff lui a confié les clés de Red Bull…",
+   "source": "Motorsport.com",
+   "lang": "fr",
+   "url": "https://fr.motorsport.com/f1/news/interview-laurent-mekies-prolongation-verstappen-tournant/10885622/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXRwkA6/s6/max-verstappen-red-bull-racing-2.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T08:19:11.133Z"
+  },
   {
    "id": "news_kaentf",
    "timestamp": "2027-01-02T07:16:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2y7Qzyg6/s6/max-verstappen-red-bull-racing.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T10:05:17.595Z"
-  },
-  {
-   "id": "news_1lm4ktc",
-   "timestamp": "2026-12-30T09:18:00.000Z",
-   "category": "PADDOCK",
-   "title": "Alesi se reconnaît en Leclerc mais craint de le voir perdre la foi en Ferrari",
-   "summary": "Plus de trente ans après avoir quitté Ferrari, Jean Alesi demeure l'un des pilotes les plus appréciés des tifosi, qui avaient reconnu en lui cette passion dévorante pour la Scuderia qui les animait eux-mêmes. Le Français a livré un regard particulièrement…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/alesi-se-reconnait-en-leclerc-mais-craint-de-le-voir-perdre-la-foi-en-ferrari,214633.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_14_-7.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T09:35:14.262Z"
   }
  ]
 }
