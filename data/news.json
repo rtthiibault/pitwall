@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T07:19:02.932Z",
+ "updated": "2027-01-02T07:49:06.644Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T07:49:02.932Z",
+ "next": "2027-01-02T08:19:06.644Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_kaentf",
+   "timestamp": "2027-01-02T07:16:00.000Z",
+   "category": "PADDOCK",
+   "title": "Le jour où le contrat de Ricciardo a provoqué une crise au sommet chez Red Bull",
+   "summary": "Christian Horner a révélé l'existence d'un profond désaccord entre Helmut Marko et Dietrich Mateschitz lors des négociations visant à prolonger le contrat de Daniel Ricciardo chez Red Bull Racing en 2018. Dans son autobiographie Drive, l'ancien directeur de…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/le-jour-ou-le-contrat-de-ricciardo-a-provoque-une-crise-au-sommet-chez-red-bull,214612.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_958320_hires.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T07:49:06.644Z"
+  },
   {
    "id": "news_9ekqxy",
    "timestamp": "2027-01-02T06:04:00.000Z",
@@ -805,19 +818,6 @@
    "image": "https://motorsport.nextgen-auto.com/IMG/logo/ferrari_14_-7.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T09:35:14.262Z"
-  },
-  {
-   "id": "news_8fqrl",
-   "timestamp": "2026-12-30T08:51:19.000Z",
-   "category": "PADDOCK",
-   "title": "Les 50 ans de Williams mêleront fierté et culpabilité en 2027",
-   "summary": "La saison 2027 marquera le 50e anniversaire de l'une des plus anciennes écuries de Formule 1. Williams fêtera ses 50 ans le 8 février, un anniversaire que l'écurie célébrera à Londres avec un événement destiné aux fans, baptisé W50 Live. Williams aborde ce cap…",
-   "source": "Motorsport.com",
-   "lang": "fr",
-   "url": "https://fr.motorsport.com/f1/news/50-ans-williams-meler-fierte-et-culpabilite/10885394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=fr",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T09:05:10.427Z"
   }
  ]
 }
