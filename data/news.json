@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T13:50:20.377Z",
+ "updated": "2027-01-02T14:20:25.388Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T14:20:20.377Z",
+ "next": "2027-01-02T14:50:25.388Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -12,7 +12,7 @@
   {
    "name": "Nextgen-Auto",
    "ok": true,
-   "n": 35
+   "n": 36
   },
   {
    "name": "F1i",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_ee5in9",
+   "timestamp": "2027-01-02T14:12:00.000Z",
+   "category": "PADDOCK",
+   "title": "Antonelli face aux légendes, le décryptage des chiffres et records de son premier titre",
+   "summary": "En devenant le plus jeune champion du monde de l'histoire de la Formule 1 à seulement 20 ans, Kimi Antonelli a fait bien plus que confirmer les espoirs placés en lui par Mercedes. Au terme d'une deuxième saison exceptionnelle dans la discipline, l'Italien a…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/antonelli-face-aux-legendes-le-decryptage-des-chiffres-et-records-de-son,214502.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/mercedes_108_-2.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T14:20:25.388Z"
+  },
   {
    "id": "news_qpp0m8",
    "timestamp": "2027-01-02T12:51:00.000Z",
@@ -818,19 +831,6 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6DGgjLwY/s6/franco-colapinto-alpine-lando--2.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T14:36:11.543Z"
-  },
-  {
-   "id": "news_1zdkv",
-   "timestamp": "2026-12-30T13:43:00.000Z",
-   "category": "PADDOCK",
-   "title": "Wolff ne veut pas qu'Antonelli soit le champion d'une seule saison",
-   "summary": "Toto Wolff a lancé un nouveau défi à Kimi Antonelli après son premier titre mondial en Formule 1. Si l'Italien a déjà réécrit une partie des livres d'histoire de la discipline en devenant le plus jeune champion du monde de tous les temps, le directeur de…",
-   "source": "Nextgen-Auto",
-   "lang": "fr",
-   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/wolff-ne-veut-pas-qu-antonelli-soit-le-champion-d-une-seule-saison,214637.html",
-   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1415432_hires-2.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T14:06:07.883Z"
   }
  ]
 }
