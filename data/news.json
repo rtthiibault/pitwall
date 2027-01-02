@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-02T11:19:54.121Z",
+ "updated": "2027-01-02T11:49:59.931Z",
  "periodHours": 0.5,
  "periodMinutes": 30,
- "next": "2027-01-02T11:49:54.121Z",
+ "next": "2027-01-02T12:19:59.931Z",
  "sources": [
   {
    "name": "Motorsport.com",
@@ -26,6 +26,19 @@
   }
  ],
  "items": [
+  {
+   "id": "news_i62t7z",
+   "timestamp": "2027-01-02T11:36:00.000Z",
+   "category": "PADDOCK",
+   "title": "La F1 face à un bouleversement de ses essais et de son début de saison 2027 au Moyen-Orient",
+   "summary": "La Formule 1 pourrait être contrainte de revoir son programme de début de saison 2027 après la reprise massive des bombardements américains et israéliens sur l'Iran ce 2 janvier. Les représailles iraniennes touchent plusieurs pays du Moyen-Orient, dont Bahreïn…",
+   "source": "Nextgen-Auto",
+   "lang": "fr",
+   "url": "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-face-a-un-bouleversement-de-ses-essais-et-de-son-debut-de-saison-2027-au,214687.html",
+   "image": "https://motorsport.nextgen-auto.com/IMG/logo/xpb_1397412_hires-4.jpg",
+   "impact": null,
+   "firstSeen": "2027-01-02T11:49:59.931Z"
+  },
   {
    "id": "news_40ezay",
    "timestamp": "2027-01-02T10:45:00.000Z",
@@ -818,19 +831,6 @@
    "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3279-3.jpg",
    "impact": null,
    "firstSeen": "2026-12-30T12:35:56.304Z"
-  },
-  {
-   "id": "news_18ior76",
-   "timestamp": "2026-12-30T12:32:52.000Z",
-   "category": "PADDOCK",
-   "title": "Qui a été le meilleur pilote de F1 de 2026… selon les pilotes eux-mêmes ?",
-   "summary": "Comme chaque année, les journalistes du site officiel de la Formule 1 ont demandé à plusieurs pilotes (14 ont accepté de répondre cette année) de noter leur Top 10 de la saison, en leur attribuant les mêmes points que ceux disponibles à l’issue d’un Grand Prix…",
-   "source": "AutoHebdo",
-   "lang": "fr",
-   "url": "https://www.autohebdo.fr/actualites/f1/qui-a-ete-le-meilleur-pilote-de-f1-de-2026-selon-les-pilotes-eux-memes.html",
-   "image": "https://www.autohebdo.fr/wp-content/uploads/2026/12/DPPI_00126022_3279-3.jpg",
-   "impact": null,
-   "firstSeen": "2026-12-30T13:05:59.979Z"
   }
  ]
 }
